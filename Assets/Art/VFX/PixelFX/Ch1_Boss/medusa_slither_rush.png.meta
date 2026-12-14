@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: 39c40417909042b4a8fb6b175b81e4b5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2028912288749696430
+    second: medusa_slither_rush_0
+  - first:
+      213: -42015465857400675
+    second: medusa_slither_rush_1
+  - first:
+      213: 4412779968664604991
+    second: medusa_slither_rush_2
+  - first:
+      213: 5339317554146115796
+    second: medusa_slither_rush_3
+  - first:
+      213: -5434137219032326167
+    second: medusa_slither_rush_4
+  - first:
+      213: -8305118826850859686
+    second: medusa_slither_rush_5
+  - first:
+      213: 7263469381343576288
+    second: medusa_slither_rush_6
+  - first:
+      213: 2444180860905176370
+    second: medusa_slither_rush_7
+  - first:
+      213: 2922050221352617542
+    second: medusa_slither_rush_8
+  - first:
+      213: -7638019980990635214
+    second: medusa_slither_rush_9
+  - first:
+      213: 4883163398047823612
+    second: medusa_slither_rush_10
+  - first:
+      213: 1382331358510458179
+    second: medusa_slither_rush_11
+  - first:
+      213: -3829620045350432076
+    second: medusa_slither_rush_12
+  - first:
+      213: 8708779127830464789
+    second: medusa_slither_rush_13
+  - first:
+      213: 7754807466814592072
+    second: medusa_slither_rush_14
+  - first:
+      213: -2058160960270451959
+    second: medusa_slither_rush_15
+  - first:
+      213: -5940281519207238861
+    second: medusa_slither_rush_16
+  - first:
+      213: -6442564535873435488
+    second: medusa_slither_rush_17
+  - first:
+      213: -349212342245651115
+    second: medusa_slither_rush_18
+  - first:
+      213: 1003956195757743264
+    second: medusa_slither_rush_19
+  - first:
+      213: 6167117616443619577
+    second: medusa_slither_rush_20
+  - first:
+      213: 2023025070923272216
+    second: medusa_slither_rush_21
+  - first:
+      213: -1554832177598905691
+    second: medusa_slither_rush_22
+  - first:
+      213: 8867722696946162454
+    second: medusa_slither_rush_23
+  - first:
+      213: -5445916901417904456
+    second: medusa_slither_rush_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: medusa_slither_rush_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2842a60c243a45a40a23d254291b32de
+      internalID: 288512350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_001
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 480
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 430577c1a6954d549bfdb0fee3100a53
+      internalID: 1791970068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_002
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 480
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d832c4361fa8044f8df378212b72800
+      internalID: 146435236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94942d34ba1e4e54a879fa2bff5f7513
+      internalID: -1487612084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_004
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 384
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3bcefccf10106042aeeedb73b1b8a05
+      internalID: -2082371096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_005
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 384
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48a3e9cb07a6e2d40a6d66390b5c9a08
+      internalID: 91240852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc9ddea4804dc6546923e29968c0bb68
+      internalID: 940333149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_007
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 288
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2e84e5d735055a488f96fa3bf90cefc
+      internalID: 971175638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_008
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 288
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d2ab23bac608ce419ff678c560ff486
+      internalID: 621346547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fe96d3200a42b44ba5e153478b5bd6d
+      internalID: 135300753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_010
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 192
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72e1b52a65055874dba321ef9cb6e217
+      internalID: 1245014946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_011
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 192
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 202897d3586fb454c8a7dec3224e2fbb
+      internalID: -141212203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cf549c9552c2b24e81c460784900133
+      internalID: 699177813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_013
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 96
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67fb436e21789e94cb64b68f589ab92a
+      internalID: 59710142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_014
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 96
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 993a199c221a77e46a43500097851c89
+      internalID: 2028484736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_slither_rush_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 840c8f50c2c31754aa6b60ed5c73ef51
+      internalID: 2028808259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2d2016d4bcd462043a95eb6235b19eb3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      medusa_slither_rush_0: 2028912288749696430
+      medusa_slither_rush_000: 288512350
+      medusa_slither_rush_001: 1791970068
+      medusa_slither_rush_002: 146435236
+      medusa_slither_rush_003: -1487612084
+      medusa_slither_rush_004: -2082371096
+      medusa_slither_rush_005: 91240852
+      medusa_slither_rush_006: 940333149
+      medusa_slither_rush_007: 971175638
+      medusa_slither_rush_008: 621346547
+      medusa_slither_rush_009: 135300753
+      medusa_slither_rush_010: 1245014946
+      medusa_slither_rush_011: -141212203
+      medusa_slither_rush_012: 699177813
+      medusa_slither_rush_013: 59710142
+      medusa_slither_rush_014: 2028484736
+      medusa_slither_rush_015: 2028808259
+      medusa_slither_rush_1: -42015465857400675
+      medusa_slither_rush_10: 4883163398047823612
+      medusa_slither_rush_11: 1382331358510458179
+      medusa_slither_rush_12: -3829620045350432076
+      medusa_slither_rush_13: 8708779127830464789
+      medusa_slither_rush_14: 7754807466814592072
+      medusa_slither_rush_15: -2058160960270451959
+      medusa_slither_rush_16: -5940281519207238861
+      medusa_slither_rush_17: -6442564535873435488
+      medusa_slither_rush_18: -349212342245651115
+      medusa_slither_rush_19: 1003956195757743264
+      medusa_slither_rush_2: 4412779968664604991
+      medusa_slither_rush_20: 6167117616443619577
+      medusa_slither_rush_21: 2023025070923272216
+      medusa_slither_rush_22: -1554832177598905691
+      medusa_slither_rush_23: 8867722696946162454
+      medusa_slither_rush_24: -5445916901417904456
+      medusa_slither_rush_3: 5339317554146115796
+      medusa_slither_rush_4: -5434137219032326167
+      medusa_slither_rush_5: -8305118826850859686
+      medusa_slither_rush_6: 7263469381343576288
+      medusa_slither_rush_7: 2444180860905176370
+      medusa_slither_rush_8: 2922050221352617542
+      medusa_slither_rush_9: -7638019980990635214
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

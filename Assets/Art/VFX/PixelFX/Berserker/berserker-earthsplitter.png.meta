@@ -1,0 +1,1643 @@
+fileFormatVersion: 2
+guid: a6e4e219cc95314489b1d5f07fd2a696
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8105810165759806816
+    second: berserker-earthsplitter_0
+  - first:
+      213: 4711888576631422835
+    second: berserker-earthsplitter_1
+  - first:
+      213: 6784476080695213396
+    second: berserker-earthsplitter_2
+  - first:
+      213: -443601030335561433
+    second: berserker-earthsplitter_3
+  - first:
+      213: -6288064843445273604
+    second: berserker-earthsplitter_4
+  - first:
+      213: 723326002926010036
+    second: berserker-earthsplitter_5
+  - first:
+      213: -7758937637071347568
+    second: berserker-earthsplitter_6
+  - first:
+      213: 1507361148028093607
+    second: berserker-earthsplitter_7
+  - first:
+      213: 7072498232743635922
+    second: berserker-earthsplitter_8
+  - first:
+      213: 7497308700727158
+    second: berserker-earthsplitter_9
+  - first:
+      213: 3667020370707777416
+    second: berserker-earthsplitter_10
+  - first:
+      213: 3637395799051841921
+    second: berserker-earthsplitter_11
+  - first:
+      213: 9087473030848021681
+    second: berserker-earthsplitter_12
+  - first:
+      213: -3047546753037983864
+    second: berserker-earthsplitter_13
+  - first:
+      213: 2220818240346289308
+    second: berserker-earthsplitter_14
+  - first:
+      213: -8230862843865365678
+    second: berserker-earthsplitter_15
+  - first:
+      213: 2030221496188680063
+    second: berserker-earthsplitter_16
+  - first:
+      213: 5189992855539702176
+    second: berserker-earthsplitter_17
+  - first:
+      213: -1008889379717581117
+    second: berserker-earthsplitter_18
+  - first:
+      213: -7524486458469606272
+    second: berserker-earthsplitter_19
+  - first:
+      213: -9070202668607294173
+    second: berserker-earthsplitter_20
+  - first:
+      213: -7315002016841497815
+    second: berserker-earthsplitter_21
+  - first:
+      213: -5567253365494983890
+    second: berserker-earthsplitter_22
+  - first:
+      213: -7743478991032628288
+    second: berserker-earthsplitter_23
+  - first:
+      213: -8555700767432208044
+    second: berserker-earthsplitter_24
+  - first:
+      213: -5790919966258148513
+    second: berserker-earthsplitter_25
+  - first:
+      213: -7428820766209761897
+    second: berserker-earthsplitter_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: berserker-earthsplitter_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1120
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94bacae8425fd5046a00b9594c8e9866
+      internalID: 381297471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1120
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29174272a61459f4098c81ca54e30e97
+      internalID: -17921207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1120
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8480e89aaa46074aaa9bbec135a4a58
+      internalID: -1886084398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1120
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aaf7ffcba97e874badad7d8c780b226
+      internalID: 908170170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1120
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f525cdfc1c3fc5b4db07a36332bf446b
+      internalID: -1153560962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1120
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c60b1da19a329754981cf81423ad13ec
+      internalID: -719590647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1008
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8c6f840a121a664289786997b9aa7de
+      internalID: 897147358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_007
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1008
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e37f9aed5218024c8b7d6a291b0a532
+      internalID: 1202813561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_008
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1008
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a67f2f07b6a834345a3f3e7dcfdd3452
+      internalID: 1300544748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_009
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1008
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f70600a8c9946d2468a6518d1c8e06a9
+      internalID: 624250104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_010
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1008
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16537e00a55bf2a40b25fe632a42fd55
+      internalID: 1887368553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_011
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1008
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3910424808ad8e845948f295b69aff8d
+      internalID: -1789277665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 713b0f5ff888dee47b1928646db17b05
+      internalID: -1948318025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_013
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 896
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08c4eef8752cb3b429f27861c5b9002c
+      internalID: -1861246224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_014
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 896
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d369860b39b5b048b4ce0d4de92afc3
+      internalID: -482124261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_015
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 896
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5edb991a0af7c345ba9a761bb70336d
+      internalID: -535880572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_016
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 896
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b06d32d44ef2ea744ad289db039c6667
+      internalID: 1067590737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_017
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 896
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f7304467980d16448a5f22491f51bba
+      internalID: 65041869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 784
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28374a19fcef23a45aa951e8d8bb760a
+      internalID: 1979480369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_019
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 784
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ab8c2cfeed651f4ba09b8fe5ee9572b
+      internalID: -482817949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_020
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 784
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e36da90f7ad97a4aac2e7ab2a1e4634
+      internalID: 971475420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_021
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 784
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d08e51b7f9948f34e86737ce3eabcf9f
+      internalID: 1873409757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_022
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 784
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bed04478628530a42a50e0a1478b566d
+      internalID: 1732691451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_023
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 784
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48f528da7f3412f4986cb76268648c43
+      internalID: 1031424932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40a1b990cedd59842bcd62a78e8aaef4
+      internalID: 1192649833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_025
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 672
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da7d499863192fc4e813860dee124d9f
+      internalID: 969652043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_026
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 672
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e6aab20d7ae9f7448ea1915b0195267
+      internalID: 2094222377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_027
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 672
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91477c21414654c4ab3c4cad4c1b01eb
+      internalID: 877912797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_028
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 672
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6e6cfa936dc1d2468b00f1bd3cc6d23
+      internalID: -167590583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_029
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 672
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff85ecb0c0f83bd44bdf691fc54af54a
+      internalID: 616569128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a41b94c2d4ee0b54ead7e3b1b9ff2569
+      internalID: 848055412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_031
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 560
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d832264e93d99a240972e5a568b16979
+      internalID: -1616155853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_032
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 560
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c41845ec27fa60429ea8b8f8fe4511f
+      internalID: -1479765908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_033
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 560
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72205001d99d8fd41bee0959f097e770
+      internalID: 1990165313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_034
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 560
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c41097afffe0b1a4a92510345e8da9a8
+      internalID: -913549052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_035
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 560
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34cb88a27ec86844da01ebaafb86bf77
+      internalID: 680227025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c028b399c960a344825632f26087449
+      internalID: 1990317217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_037
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 448
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c154c55f015c414a8101c234f753c36
+      internalID: 1067449900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_038
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 448
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cb7e863a0c69ac4190a6a124de29c08
+      internalID: -533608884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_039
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 448
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b3e12f3da8ee2b4cb8f9e05505d5768
+      internalID: -161172259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_040
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 448
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 584649a4ac212374d965f7517028badb
+      internalID: 312595841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_041
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 448
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69dd39429b012ed43bc0aaf91b151bf5
+      internalID: 2100404631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19f9815cb25261d4f980da32df13b438
+      internalID: -1700324986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_043
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 336
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77c62a03c559a3b43bb79b99807ae283
+      internalID: 269407449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_044
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 336
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a048e5cdc1d9954e90727fdbdbd5ad0
+      internalID: -504844485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_045
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 336
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e76705748c656b746ad989e5f2ff56a7
+      internalID: -1021907995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_046
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 336
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c307d362f50b3c74f8070a51c0671168
+      internalID: -718487845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_047
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 336
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05df56eb6a5045d44853b3edb99a10f6
+      internalID: 77081200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60b0549cfb580cb4088d6b9ed30fcc87
+      internalID: -1618844204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_049
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 224
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5174d8e96fc930849a16492478666f9f
+      internalID: -1156058725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_050
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 224
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ba9d959052ba0b44bc09e5d1617e3fd
+      internalID: -567720551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_051
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 224
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3ad6eee0bc3ce646af63929e71d27bc
+      internalID: -1726252388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_052
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 224
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc656c332c8ff43448d14bc592c10db9
+      internalID: 1392227825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_053
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 224
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dd49bfb661a0294ea21f17d9419b2eb
+      internalID: 2000888117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40d6eb010711028429e487106f2fa5f5
+      internalID: 1256220523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_055
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 112
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 669e0a02df3807a40ae24c9a57e09d1d
+      internalID: 764901469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_056
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 112
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1af3a5e167a4ae4cad0a41341fa426a
+      internalID: 627887080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_057
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 112
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeb320f233dab4a4eba80f7512a16a15
+      internalID: 422812835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_058
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 112
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e2a0d8756b6e2944ae713c1fd011729
+      internalID: 299549446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_059
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 112
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3154963f6b59543428de628aebfaff9f
+      internalID: -2067714995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker-earthsplitter_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 112
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.17857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b1ee4d2c31ce2e458f8a48a7c20ad88
+      internalID: -539347973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ee386de88b2e3cd4fbb74ec85a0b6bb7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      berserker-earthsplitter_0: -8105810165759806816
+      berserker-earthsplitter_000: 381297471
+      berserker-earthsplitter_001: -17921207
+      berserker-earthsplitter_002: -1886084398
+      berserker-earthsplitter_003: 908170170
+      berserker-earthsplitter_004: -1153560962
+      berserker-earthsplitter_005: -719590647
+      berserker-earthsplitter_006: 897147358
+      berserker-earthsplitter_007: 1202813561
+      berserker-earthsplitter_008: 1300544748
+      berserker-earthsplitter_009: 624250104
+      berserker-earthsplitter_010: 1887368553
+      berserker-earthsplitter_011: -1789277665
+      berserker-earthsplitter_012: -1948318025
+      berserker-earthsplitter_013: -1861246224
+      berserker-earthsplitter_014: -482124261
+      berserker-earthsplitter_015: -535880572
+      berserker-earthsplitter_016: 1067590737
+      berserker-earthsplitter_017: 65041869
+      berserker-earthsplitter_018: 1979480369
+      berserker-earthsplitter_019: -482817949
+      berserker-earthsplitter_020: 971475420
+      berserker-earthsplitter_021: 1873409757
+      berserker-earthsplitter_022: 1732691451
+      berserker-earthsplitter_023: 1031424932
+      berserker-earthsplitter_024: 1192649833
+      berserker-earthsplitter_025: 969652043
+      berserker-earthsplitter_026: 2094222377
+      berserker-earthsplitter_027: 877912797
+      berserker-earthsplitter_028: -167590583
+      berserker-earthsplitter_029: 616569128
+      berserker-earthsplitter_030: 848055412
+      berserker-earthsplitter_031: -1616155853
+      berserker-earthsplitter_032: -1479765908
+      berserker-earthsplitter_033: 1990165313
+      berserker-earthsplitter_034: -913549052
+      berserker-earthsplitter_035: 680227025
+      berserker-earthsplitter_036: 1990317217
+      berserker-earthsplitter_037: 1067449900
+      berserker-earthsplitter_038: -533608884
+      berserker-earthsplitter_039: -161172259
+      berserker-earthsplitter_040: 312595841
+      berserker-earthsplitter_041: 2100404631
+      berserker-earthsplitter_042: -1700324986
+      berserker-earthsplitter_043: 269407449
+      berserker-earthsplitter_044: -504844485
+      berserker-earthsplitter_045: -1021907995
+      berserker-earthsplitter_046: -718487845
+      berserker-earthsplitter_047: 77081200
+      berserker-earthsplitter_048: -1618844204
+      berserker-earthsplitter_049: -1156058725
+      berserker-earthsplitter_050: -567720551
+      berserker-earthsplitter_051: -1726252388
+      berserker-earthsplitter_052: 1392227825
+      berserker-earthsplitter_053: 2000888117
+      berserker-earthsplitter_054: 1256220523
+      berserker-earthsplitter_055: 764901469
+      berserker-earthsplitter_056: 627887080
+      berserker-earthsplitter_057: 422812835
+      berserker-earthsplitter_058: 299549446
+      berserker-earthsplitter_059: -2067714995
+      berserker-earthsplitter_060: -539347973
+      berserker-earthsplitter_1: 4711888576631422835
+      berserker-earthsplitter_10: 3667020370707777416
+      berserker-earthsplitter_11: 3637395799051841921
+      berserker-earthsplitter_12: 9087473030848021681
+      berserker-earthsplitter_13: -3047546753037983864
+      berserker-earthsplitter_14: 2220818240346289308
+      berserker-earthsplitter_15: -8230862843865365678
+      berserker-earthsplitter_16: 2030221496188680063
+      berserker-earthsplitter_17: 5189992855539702176
+      berserker-earthsplitter_18: -1008889379717581117
+      berserker-earthsplitter_19: -7524486458469606272
+      berserker-earthsplitter_2: 6784476080695213396
+      berserker-earthsplitter_20: -9070202668607294173
+      berserker-earthsplitter_21: -7315002016841497815
+      berserker-earthsplitter_22: -5567253365494983890
+      berserker-earthsplitter_23: -7743478991032628288
+      berserker-earthsplitter_24: -8555700767432208044
+      berserker-earthsplitter_25: -5790919966258148513
+      berserker-earthsplitter_26: -7428820766209761897
+      berserker-earthsplitter_3: -443601030335561433
+      berserker-earthsplitter_4: -6288064843445273604
+      berserker-earthsplitter_5: 723326002926010036
+      berserker-earthsplitter_6: -7758937637071347568
+      berserker-earthsplitter_7: 1507361148028093607
+      berserker-earthsplitter_8: 7072498232743635922
+      berserker-earthsplitter_9: 7497308700727158
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

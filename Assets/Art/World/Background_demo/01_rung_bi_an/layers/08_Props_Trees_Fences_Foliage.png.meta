@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: 8eef290906e01294b9dc3760ab7f54e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8472714604245173508
+    second: 08_Props_Trees_Fences_Foliage_0
+  - first:
+      213: -2863805578925636812
+    second: 08_Props_Trees_Fences_Foliage_1
+  - first:
+      213: -2894955517603779993
+    second: 08_Props_Trees_Fences_Foliage_2
+  - first:
+      213: 190614590456467331
+    second: 08_Props_Trees_Fences_Foliage_3
+  - first:
+      213: 3528329615666831235
+    second: 08_Props_Trees_Fences_Foliage_4
+  - first:
+      213: 1565878537682956770
+    second: 08_Props_Trees_Fences_Foliage_5
+  - first:
+      213: -8254105784262522974
+    second: 08_Props_Trees_Fences_Foliage_6
+  - first:
+      213: -7812877413865302160
+    second: 08_Props_Trees_Fences_Foliage_7
+  - first:
+      213: 3250195230258301719
+    second: 08_Props_Trees_Fences_Foliage_8
+  - first:
+      213: 486341928782828989
+    second: 08_Props_Trees_Fences_Foliage_9
+  - first:
+      213: 1649497191704638101
+    second: 08_Props_Trees_Fences_Foliage_10
+  - first:
+      213: -1011008013608078712
+    second: 08_Props_Trees_Fences_Foliage_11
+  - first:
+      213: -3433891714265186618
+    second: 08_Props_Trees_Fences_Foliage_12
+  - first:
+      213: 7140239744748437278
+    second: 08_Props_Trees_Fences_Foliage_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 6
+  spritePivot: {x: 0, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 95
+        width: 57
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfab3b235feda6a80800000000000000
+      internalID: -8472714604245173508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_1
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 79
+        width: 158
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4330b52cff7b148d0800000000000000
+      internalID: -2863805578925636812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_2
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 95
+        width: 115
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a6bac7b4d03d7d0800000000000000
+      internalID: -2894955517603779993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_3
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 111
+        width: 57
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f0a29c5f235a200800000000000000
+      internalID: 190614590456467331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_4
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 95
+        width: 60
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fdf40771527f030800000000000000
+      internalID: 3528329615666831235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_5
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 175
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e13000db3e1bb510800000000000000
+      internalID: 1565878537682956770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_6
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 175
+        width: 57
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a709867586837d80800000000000000
+      internalID: -8254105784262522974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 95
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077d2e0f265139390800000000000000
+      internalID: -7812877413865302160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_8
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 95
+        width: 50
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b073677530b1d20800000000000000
+      internalID: 3250195230258301719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_9
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 111
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db59a705865dfb600800000000000000
+      internalID: 486341928782828989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_10
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 111
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5923f89d4f034e610800000000000000
+      internalID: 1649497191704638101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_11
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 111
+        width: 50
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88231d3719d28f1f0800000000000000
+      internalID: -1011008013608078712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_12
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 95
+        width: 66
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cef01eedad5850d0800000000000000
+      internalID: -3433891714265186618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Props_Trees_Fences_Foliage_13
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 79
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f3bdc973a371360800000000000000
+      internalID: 7140239744748437278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      08_Props_Trees_Fences_Foliage_0: -8472714604245173508
+      08_Props_Trees_Fences_Foliage_1: -2863805578925636812
+      08_Props_Trees_Fences_Foliage_10: 1649497191704638101
+      08_Props_Trees_Fences_Foliage_11: -1011008013608078712
+      08_Props_Trees_Fences_Foliage_12: -3433891714265186618
+      08_Props_Trees_Fences_Foliage_13: 7140239744748437278
+      08_Props_Trees_Fences_Foliage_2: -2894955517603779993
+      08_Props_Trees_Fences_Foliage_3: 190614590456467331
+      08_Props_Trees_Fences_Foliage_4: 3528329615666831235
+      08_Props_Trees_Fences_Foliage_5: 1565878537682956770
+      08_Props_Trees_Fences_Foliage_6: -8254105784262522974
+      08_Props_Trees_Fences_Foliage_7: -7812877413865302160
+      08_Props_Trees_Fences_Foliage_8: 3250195230258301719
+      08_Props_Trees_Fences_Foliage_9: 486341928782828989
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

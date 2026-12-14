@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: berserker_j11_lv70
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: berserker_j11_lv70
+  displayName: "Di\u1EC7t Th\u1EBF Huy\u1EBFt Ph\u1EE7"
+  description: "Ti\xEAu hao 12% HP hi\u1EC7n t\u1EA1i, g\xE2y 5.5 AD trong b\xE1n k\xEDnh 7.2m. Nh\u1EA3y cao t\u1EE5 to\xE0n b\u1ED9 huy\u1EBFt kh\xED v\xE0o l\u01B0\u1EE1i r\xECu kh\u1ED5ng l\u1ED3 r\u1ED3i b\u1ED5 n\u1EE9t chi\u1EBFn tr\u01B0\u1EDDng th\xE0nh bi\u1EC3n dung nham."
+  icon: {fileID: 21300000, guid: 33a6aa71ba9c2554286ee2ca5bd90d64, type: 3}
+  ownerClass: 0
+  ownerJob: 3
+  requiredLevel: 70
+  category: 1
+  baseCooldown: 30
+  adRatio: 5.5
+  apRatio: 0
+  damageType: 0
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 7.2
+  vfxColor: {r: 1, g: 0.42, b: 0.36, a: 1}
+  vfxAssetId: explosions/big-explosion
+  windup: 0.3
+  hitStop: 0.2
+  shake: 0.3
+  recovery: 0.36
+  allowAirCast: 0
+  requiresTargetPoint: 1

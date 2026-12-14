@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch4_m2_rest2
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch4_m2_rest2
+  entries:
+  - speakerName: "\u0110\u1ED9i Tr\u01B0\u1EDFng Ti\xEAn Phong H\u1EAFc Di\u1EC7n Th\u1EA1ch"
+    portrait: {fileID: 21300000, guid: 9093510be36264642b67a781470af784, type: 3}
+    side: 0
+    text: "K\u1EBB ph\xE0m tr\u1EA7n to gan! D\u01B0\u1EDBi l\u1EC7nh Ch\xFAa T\u1EC3 Slime v\xE0 Golem H\u1EAFc Di\u1EC7n Th\u1EA1ch, ta s\u1EBD \u0111\u1EADp n\xE1t L\xF5i Kh\xF3a Nhi\u1EC7t n\xE0y b\u1EB1ng khi\xEAn dung nham!"
+    commsDuration: 0
+  - speakerName: Uriel
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 0
+    text: "R\u01B0\u01A1ng Ti\u1EBFp T\u1EBF L\xF2 R\xE8n v\u1EEBa m\u1EDF \u1EDF ph\xEDa T\xE2y l\xF5i! C\u1EA9n th\u1EADn l\u1EDBp gi\xE1p gai l\u1EEDa c\u1EE7a \u0110\u1ED9i Tr\u01B0\u1EDFng Ti\xEAn Phong \u2014 tr\u1EE5 v\u1EEFng \u0111\u1EE3t cu\u1ED1i c\xF9ng!"
+    commsDuration: 0

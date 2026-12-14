@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/World.unity
+    guid: c87279802d0f6384ea5d9d9e6dd1593e
+  - enabled: 1
+    path: Assets/Scenes/Ch1_M1_CastleDefense.unity
+    guid: 1c85c0a0568db954fa968eb0987f0bc3
+  - enabled: 1
+    path: Assets/Scenes/Ch1_M2_ForestEscort.unity
+    guid: b4f9eab71541b63489e6bcc6db0f4ed6
+  - enabled: 1
+    path: Assets/Scenes/Ch1_M3_MedusaSanctum.unity
+    guid: 16efbd62c558b7449a39a89797dbdf4a
+  - enabled: 1
+    path: Assets/Scenes/Ch2_M1_CryptExpedition.unity
+    guid: 081583dd828d25045b189f746cf4b064
+  - enabled: 1
+    path: Assets/Scenes/Ch2_M2_BoneLabyrinth.unity
+    guid: 428a62f733037d24a90d5cdd86962a95
+  - enabled: 1
+    path: Assets/Scenes/Ch2_M3_MinotaurCitadel.unity
+    guid: f2fa5117e123d044da534fa9721d9bdc
+  - enabled: 1
+    path: Assets/Scenes/Ch3_M1_MistyOldTown.unity
+    guid: 49638926c2e069c4ca4989ede1a3a14f
+  - enabled: 1
+    path: Assets/Scenes/Ch3_M2_DemonShrinePath.unity
+    guid: b4740b9a596543043b87db48eb7f3243
+  - enabled: 1
+    path: Assets/Scenes/Ch3_M3_TwinYokaiSanctum.unity
+    guid: 1f4a63b92eccb544f9f0e036a5c7b434
+  - enabled: 1
+    path: Assets/Scenes/Ch4_M1_LavaGorge.unity
+    guid: 9115a81be924e3d449267f1ed7ba116f
+  - enabled: 1
+    path: Assets/Scenes/Ch4_M2_ObsidianForge.unity
+    guid: fc93e92f689783340b90f8322b707007
+  - enabled: 1
+    path: Assets/Scenes/Ch4_M3_InfernalAbyss.unity
+    guid: 6268909184a321c47bc51684f00a9322
+  - enabled: 1
+    path: Assets/Scenes/Ch5_M1_CelestialStairs.unity
+    guid: f136519d0948edb478ac56ec23059c03
+  - enabled: 1
+    path: Assets/Scenes/Ch5_M2_HallOfBetrayal.unity
+    guid: a24645335c8fe4e40acb7b907c78cb70
+  - enabled: 1
+    path: Assets/Scenes/Ch5_M3_EmptyThrone.unity
+    guid: 9b7e34faa772077419774a8650bff3ae
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

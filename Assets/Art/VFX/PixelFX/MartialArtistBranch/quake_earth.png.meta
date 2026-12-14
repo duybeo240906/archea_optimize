@@ -1,0 +1,3966 @@
+fileFormatVersion: 2
+guid: a897b7df46c9b5f4ea41e81ceed6f32f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5261297512475168386
+    second: quake_earth_0
+  - first:
+      213: 4502083371309629772
+    second: quake_earth_1
+  - first:
+      213: -1212197655291754429
+    second: quake_earth_2
+  - first:
+      213: -7974667251531999478
+    second: quake_earth_3
+  - first:
+      213: 376856092196628865
+    second: quake_earth_4
+  - first:
+      213: -3362549346652952497
+    second: quake_earth_5
+  - first:
+      213: 2451234318322023405
+    second: quake_earth_6
+  - first:
+      213: 2354922381025618698
+    second: quake_earth_7
+  - first:
+      213: -323315780101853480
+    second: quake_earth_8
+  - first:
+      213: 6460703351079490032
+    second: quake_earth_9
+  - first:
+      213: -8578306836102491447
+    second: quake_earth_10
+  - first:
+      213: -3181166736040469541
+    second: quake_earth_11
+  - first:
+      213: -4081680471725684525
+    second: quake_earth_12
+  - first:
+      213: 1743453507579812342
+    second: quake_earth_13
+  - first:
+      213: -6836424117486933601
+    second: quake_earth_14
+  - first:
+      213: -8257032657603151902
+    second: quake_earth_15
+  - first:
+      213: 9042795103149434669
+    second: quake_earth_16
+  - first:
+      213: -3189151200093810870
+    second: quake_earth_17
+  - first:
+      213: -1228817355392976976
+    second: quake_earth_18
+  - first:
+      213: -8425433165972626566
+    second: quake_earth_19
+  - first:
+      213: 2281469914942160326
+    second: quake_earth_20
+  - first:
+      213: 3254751328813135300
+    second: quake_earth_21
+  - first:
+      213: 4603757734711087842
+    second: quake_earth_22
+  - first:
+      213: 8216304743429442254
+    second: quake_earth_23
+  - first:
+      213: 3498406228657137979
+    second: quake_earth_24
+  - first:
+      213: 5107214252628758519
+    second: quake_earth_25
+  - first:
+      213: -1195139987882185675
+    second: quake_earth_26
+  - first:
+      213: 1903435463284298693
+    second: quake_earth_27
+  - first:
+      213: 5483935825492672289
+    second: quake_earth_28
+  - first:
+      213: -5936266341711791889
+    second: quake_earth_29
+  - first:
+      213: 20046459672240932
+    second: quake_earth_30
+  - first:
+      213: -4180695900995543928
+    second: quake_earth_31
+  - first:
+      213: 4485494555268190176
+    second: quake_earth_32
+  - first:
+      213: -2529615303346249312
+    second: quake_earth_33
+  - first:
+      213: 3209787533175253006
+    second: quake_earth_34
+  - first:
+      213: -8514124548125803819
+    second: quake_earth_35
+  - first:
+      213: 2238452846548550682
+    second: quake_earth_36
+  - first:
+      213: -6067664975506356490
+    second: quake_earth_37
+  - first:
+      213: 488340944027898219
+    second: quake_earth_38
+  - first:
+      213: 335407216353759720
+    second: quake_earth_39
+  - first:
+      213: -5428098897684029830
+    second: quake_earth_40
+  - first:
+      213: 8049413898786361669
+    second: quake_earth_41
+  - first:
+      213: 2673078059078363403
+    second: quake_earth_42
+  - first:
+      213: 8478734549413014364
+    second: quake_earth_43
+  - first:
+      213: 5491067420570125170
+    second: quake_earth_44
+  - first:
+      213: 4375934748117368843
+    second: quake_earth_45
+  - first:
+      213: 2575389485460894304
+    second: quake_earth_46
+  - first:
+      213: -8421714883992035156
+    second: quake_earth_47
+  - first:
+      213: -188585394651811553
+    second: quake_earth_48
+  - first:
+      213: 450691723805416354
+    second: quake_earth_49
+  - first:
+      213: -7926124198321875243
+    second: quake_earth_50
+  - first:
+      213: 8131969605536792783
+    second: quake_earth_51
+  - first:
+      213: -3749055586145912591
+    second: quake_earth_52
+  - first:
+      213: 441068038251427571
+    second: quake_earth_53
+  - first:
+      213: 3479420837045213161
+    second: quake_earth_54
+  - first:
+      213: 1750274771780146065
+    second: quake_earth_55
+  - first:
+      213: 1735803009371166545
+    second: quake_earth_56
+  - first:
+      213: 7932628389969288149
+    second: quake_earth_57
+  - first:
+      213: 85373782466145404
+    second: quake_earth_58
+  - first:
+      213: 3443223364771572776
+    second: quake_earth_59
+  - first:
+      213: 3245788177923468764
+    second: quake_earth_60
+  - first:
+      213: -2482331641973048406
+    second: quake_earth_61
+  - first:
+      213: 1444462597814457601
+    second: quake_earth_62
+  - first:
+      213: 2151645569784663467
+    second: quake_earth_63
+  - first:
+      213: -8386965151032881029
+    second: quake_earth_64
+  - first:
+      213: -1396147603193250390
+    second: quake_earth_65
+  - first:
+      213: 184683928970569924
+    second: quake_earth_66
+  - first:
+      213: 5916553521410229228
+    second: quake_earth_67
+  - first:
+      213: 8143889443108879017
+    second: quake_earth_68
+  - first:
+      213: 2129393934574442507
+    second: quake_earth_69
+  - first:
+      213: -567466388495009851
+    second: quake_earth_70
+  - first:
+      213: 29885554362971773
+    second: quake_earth_71
+  - first:
+      213: 3600705339204510336
+    second: quake_earth_72
+  - first:
+      213: -653613631342583760
+    second: quake_earth_73
+  - first:
+      213: -3573971409141052776
+    second: quake_earth_74
+  - first:
+      213: -2933881152719577119
+    second: quake_earth_75
+  - first:
+      213: -5071010945224817396
+    second: quake_earth_76
+  - first:
+      213: 2881032511402653124
+    second: quake_earth_77
+  - first:
+      213: -3590975566545398473
+    second: quake_earth_78
+  - first:
+      213: -2496662176566672494
+    second: quake_earth_79
+  - first:
+      213: -3976461876745849076
+    second: quake_earth_80
+  - first:
+      213: 7643573794602881369
+    second: quake_earth_81
+  - first:
+      213: -3965766440690461852
+    second: quake_earth_82
+  - first:
+      213: 790899576373008044
+    second: quake_earth_83
+  - first:
+      213: -2289193881508721306
+    second: quake_earth_84
+  - first:
+      213: -9047920020007079019
+    second: quake_earth_85
+  - first:
+      213: 887340349369200498
+    second: quake_earth_86
+  - first:
+      213: -5380280452750462652
+    second: quake_earth_87
+  - first:
+      213: -4445323508897822286
+    second: quake_earth_88
+  - first:
+      213: -3991918340513545060
+    second: quake_earth_89
+  - first:
+      213: 5235994963961929771
+    second: quake_earth_90
+  - first:
+      213: 3010229157686163863
+    second: quake_earth_91
+  - first:
+      213: -6170202918862096411
+    second: quake_earth_92
+  - first:
+      213: 6531182336693533126
+    second: quake_earth_93
+  - first:
+      213: 4674630008899761012
+    second: quake_earth_94
+  - first:
+      213: -2336445536113359514
+    second: quake_earth_95
+  - first:
+      213: 3065041810702823197
+    second: quake_earth_96
+  - first:
+      213: 4945674520336821932
+    second: quake_earth_97
+  - first:
+      213: -1695670664465208767
+    second: quake_earth_98
+  - first:
+      213: -4041057800562015494
+    second: quake_earth_99
+  - first:
+      213: -7682130117314371346
+    second: quake_earth_100
+  - first:
+      213: 8401292758111174735
+    second: quake_earth_101
+  - first:
+      213: 2881914867533605584
+    second: quake_earth_102
+  - first:
+      213: -6422741834845930556
+    second: quake_earth_103
+  - first:
+      213: -4730243254914256352
+    second: quake_earth_104
+  - first:
+      213: 5894191562041730251
+    second: quake_earth_105
+  - first:
+      213: 5268326275211928064
+    second: quake_earth_106
+  - first:
+      213: 7003128247030500463
+    second: quake_earth_107
+  - first:
+      213: 7166014810629514117
+    second: quake_earth_108
+  - first:
+      213: 8177746320312228865
+    second: quake_earth_109
+  - first:
+      213: 508776669359443291
+    second: quake_earth_110
+  - first:
+      213: -3471868673179050694
+    second: quake_earth_111
+  - first:
+      213: -3872069193262900607
+    second: quake_earth_112
+  - first:
+      213: -1427515797671463176
+    second: quake_earth_113
+  - first:
+      213: -7039222037917452503
+    second: quake_earth_114
+  - first:
+      213: -2588345262465521494
+    second: quake_earth_115
+  - first:
+      213: -3642213790822900499
+    second: quake_earth_116
+  - first:
+      213: 8334542680218780071
+    second: quake_earth_117
+  - first:
+      213: -3400171786082717822
+    second: quake_earth_118
+  - first:
+      213: -8371490416840259245
+    second: quake_earth_119
+  - first:
+      213: 1605183818114620947
+    second: quake_earth_120
+  - first:
+      213: 2362117429084717261
+    second: quake_earth_121
+  - first:
+      213: 8492832738960757266
+    second: quake_earth_122
+  - first:
+      213: -5843136220469020109
+    second: quake_earth_123
+  - first:
+      213: 3856258282115787666
+    second: quake_earth_124
+  - first:
+      213: -3644500113110629566
+    second: quake_earth_125
+  - first:
+      213: -5349817541001897015
+    second: quake_earth_126
+  - first:
+      213: 884547241692578191
+    second: quake_earth_127
+  - first:
+      213: -8873251619688556235
+    second: quake_earth_128
+  - first:
+      213: 2482535246898909903
+    second: quake_earth_129
+  - first:
+      213: 8565365044316730326
+    second: quake_earth_130
+  - first:
+      213: 1569779588901138934
+    second: quake_earth_131
+  - first:
+      213: -6761778672603157136
+    second: quake_earth_132
+  - first:
+      213: 2037642079543881177
+    second: quake_earth_133
+  - first:
+      213: -791685204447729757
+    second: quake_earth_134
+  - first:
+      213: 4824484579361048504
+    second: quake_earth_135
+  - first:
+      213: -4174277496534163084
+    second: quake_earth_136
+  - first:
+      213: -8872391929290288635
+    second: quake_earth_137
+  - first:
+      213: -6313538832019570209
+    second: quake_earth_138
+  - first:
+      213: -7219688053706474505
+    second: quake_earth_139
+  - first:
+      213: 519012907523695395
+    second: quake_earth_140
+  - first:
+      213: -8049898952499290294
+    second: quake_earth_141
+  - first:
+      213: -3158444533729148427
+    second: quake_earth_142
+  - first:
+      213: 2790880321824745388
+    second: quake_earth_143
+  - first:
+      213: 3272186905550688572
+    second: quake_earth_144
+  - first:
+      213: -8602025043796464627
+    second: quake_earth_145
+  - first:
+      213: 4352683877062172589
+    second: quake_earth_146
+  - first:
+      213: -7817851826268800455
+    second: quake_earth_147
+  - first:
+      213: -9193501573521498938
+    second: quake_earth_148
+  - first:
+      213: -1179640740945423777
+    second: quake_earth_149
+  - first:
+      213: -5334317636716830343
+    second: quake_earth_150
+  - first:
+      213: 8948422862900939799
+    second: quake_earth_151
+  - first:
+      213: 6329652076092931236
+    second: quake_earth_152
+  - first:
+      213: -270962160187297574
+    second: quake_earth_153
+  - first:
+      213: -1171947726872420678
+    second: quake_earth_154
+  - first:
+      213: -3095897553417952757
+    second: quake_earth_155
+  - first:
+      213: 4996783051028478590
+    second: quake_earth_156
+  - first:
+      213: -4478668120152969921
+    second: quake_earth_157
+  - first:
+      213: 7945476023063560735
+    second: quake_earth_158
+  - first:
+      213: -6755307456819020622
+    second: quake_earth_159
+  - first:
+      213: -5380653634349176831
+    second: quake_earth_160
+  - first:
+      213: -1272500396769938572
+    second: quake_earth_161
+  - first:
+      213: -591706220177241505
+    second: quake_earth_162
+  - first:
+      213: -9012364500678121152
+    second: quake_earth_163
+  - first:
+      213: -3557188256520814998
+    second: quake_earth_164
+  - first:
+      213: 2898652412466451730
+    second: quake_earth_165
+  - first:
+      213: -1986863838785915936
+    second: quake_earth_166
+  - first:
+      213: -5806078134608568501
+    second: quake_earth_167
+  - first:
+      213: 2969765441463373878
+    second: quake_earth_168
+  - first:
+      213: -1331697810455618035
+    second: quake_earth_169
+  - first:
+      213: -5299179721836973129
+    second: quake_earth_170
+  - first:
+      213: -1473834583515092482
+    second: quake_earth_171
+  - first:
+      213: -8092812577193671684
+    second: quake_earth_172
+  - first:
+      213: 1592707746678630813
+    second: quake_earth_173
+  - first:
+      213: 3295101946098150421
+    second: quake_earth_174
+  - first:
+      213: 5861985057060084673
+    second: quake_earth_175
+  - first:
+      213: 7619106876704295215
+    second: quake_earth_176
+  - first:
+      213: 5677566169116178847
+    second: quake_earth_177
+  - first:
+      213: -6689017216862497760
+    second: quake_earth_178
+  - first:
+      213: -3164262037165659153
+    second: quake_earth_179
+  - first:
+      213: -1804816850191797374
+    second: quake_earth_180
+  - first:
+      213: 5833502750850390504
+    second: quake_earth_181
+  - first:
+      213: -6157046038958326656
+    second: quake_earth_182
+  - first:
+      213: -7457527993949169751
+    second: quake_earth_183
+  - first:
+      213: 4104915850204273464
+    second: quake_earth_184
+  - first:
+      213: 4988094344929723071
+    second: quake_earth_185
+  - first:
+      213: -2065247534228123403
+    second: quake_earth_186
+  - first:
+      213: 6420774890385128650
+    second: quake_earth_187
+  - first:
+      213: -4969413114249261999
+    second: quake_earth_188
+  - first:
+      213: -6399999184184998478
+    second: quake_earth_189
+  - first:
+      213: -1100742594001287205
+    second: quake_earth_190
+  - first:
+      213: -7294947828024342117
+    second: quake_earth_191
+  - first:
+      213: 3276990787744745717
+    second: quake_earth_192
+  - first:
+      213: -7952251582118890512
+    second: quake_earth_193
+  - first:
+      213: -8848544070273245556
+    second: quake_earth_194
+  - first:
+      213: 8676253107561838328
+    second: quake_earth_195
+  - first:
+      213: -4191580115321320792
+    second: quake_earth_196
+  - first:
+      213: -6905987360454321392
+    second: quake_earth_197
+  - first:
+      213: -4269705005294364052
+    second: quake_earth_198
+  - first:
+      213: -6466320990125202464
+    second: quake_earth_199
+  - first:
+      213: -6331429414991234944
+    second: quake_earth_200
+  - first:
+      213: 8573469178223964079
+    second: quake_earth_201
+  - first:
+      213: 4292595299949474042
+    second: quake_earth_202
+  - first:
+      213: -977487450051522059
+    second: quake_earth_203
+  - first:
+      213: 546714551181541565
+    second: quake_earth_204
+  - first:
+      213: 3127963497440476219
+    second: quake_earth_205
+  - first:
+      213: 435442509615936475
+    second: quake_earth_206
+  - first:
+      213: 215390693520284658
+    second: quake_earth_207
+  - first:
+      213: -6852961846249442493
+    second: quake_earth_208
+  - first:
+      213: -6816135835755811883
+    second: quake_earth_209
+  - first:
+      213: -5332475206659023581
+    second: quake_earth_210
+  - first:
+      213: 6424903145065597291
+    second: quake_earth_211
+  - first:
+      213: 8303654320833413092
+    second: quake_earth_212
+  - first:
+      213: 7846245948719619687
+    second: quake_earth_213
+  - first:
+      213: 7589995082873197201
+    second: quake_earth_214
+  - first:
+      213: 4830597786109718356
+    second: quake_earth_215
+  - first:
+      213: 8247064642378923975
+    second: quake_earth_216
+  - first:
+      213: -7254066689731867118
+    second: quake_earth_217
+  - first:
+      213: -7199907555614094889
+    second: quake_earth_218
+  - first:
+      213: -5662264677285782263
+    second: quake_earth_219
+  - first:
+      213: -316374320760672351
+    second: quake_earth_220
+  - first:
+      213: -6506609821752002406
+    second: quake_earth_221
+  - first:
+      213: -3070633973773670367
+    second: quake_earth_222
+  - first:
+      213: 5313247432673307939
+    second: quake_earth_223
+  - first:
+      213: 1701496744504333423
+    second: quake_earth_224
+  - first:
+      213: 8301663537725492938
+    second: quake_earth_225
+  - first:
+      213: -289929147612665168
+    second: quake_earth_226
+  - first:
+      213: 8723203361520114653
+    second: quake_earth_227
+  - first:
+      213: -2709246166791750494
+    second: quake_earth_228
+  - first:
+      213: -1901200372917725237
+    second: quake_earth_229
+  - first:
+      213: -8956638713834435256
+    second: quake_earth_230
+  - first:
+      213: -9146410369581979636
+    second: quake_earth_231
+  - first:
+      213: 110182918390570184
+    second: quake_earth_232
+  - first:
+      213: -7756506445846122449
+    second: quake_earth_233
+  - first:
+      213: 856783601645549328
+    second: quake_earth_234
+  - first:
+      213: -7649497678097338009
+    second: quake_earth_235
+  - first:
+      213: 9182267886871855919
+    second: quake_earth_236
+  - first:
+      213: 2012814211832599028
+    second: quake_earth_237
+  - first:
+      213: 986264341770676406
+    second: quake_earth_238
+  - first:
+      213: -1350586982737952948
+    second: quake_earth_239
+  - first:
+      213: -3602243552172727684
+    second: quake_earth_240
+  - first:
+      213: 1639020646902894468
+    second: quake_earth_241
+  - first:
+      213: 2077770679308911192
+    second: quake_earth_242
+  - first:
+      213: 1317311555234948369
+    second: quake_earth_243
+  - first:
+      213: -8202275641652220227
+    second: quake_earth_244
+  - first:
+      213: -2028838465359609656
+    second: quake_earth_245
+  - first:
+      213: 6354963271646810966
+    second: quake_earth_246
+  - first:
+      213: -5083242690514851674
+    second: quake_earth_247
+  - first:
+      213: 5209515337677610585
+    second: quake_earth_248
+  - first:
+      213: 8013714675147394856
+    second: quake_earth_249
+  - first:
+      213: -2335454091108076045
+    second: quake_earth_250
+  - first:
+      213: -254623225928983570
+    second: quake_earth_251
+  - first:
+      213: -5691402125263319415
+    second: quake_earth_252
+  - first:
+      213: 6255871936189032216
+    second: quake_earth_253
+  - first:
+      213: 4705071205932186030
+    second: quake_earth_254
+  - first:
+      213: -4279975691394553675
+    second: quake_earth_255
+  - first:
+      213: -3711310452235942780
+    second: quake_earth_256
+  - first:
+      213: -6884241507287188063
+    second: quake_earth_257
+  - first:
+      213: 7477810696198968820
+    second: quake_earth_258
+  - first:
+      213: 4547065735491467518
+    second: quake_earth_259
+  - first:
+      213: -8325020123514755770
+    second: quake_earth_260
+  - first:
+      213: 1886239661036412140
+    second: quake_earth_261
+  - first:
+      213: -817448943253103191
+    second: quake_earth_262
+  - first:
+      213: 1309985800393778126
+    second: quake_earth_263
+  - first:
+      213: -8619896857009909106
+    second: quake_earth_264
+  - first:
+      213: 9039717909857708287
+    second: quake_earth_265
+  - first:
+      213: 2176397945978934055
+    second: quake_earth_266
+  - first:
+      213: -3875199033770749818
+    second: quake_earth_267
+  - first:
+      213: -3476468262798384440
+    second: quake_earth_268
+  - first:
+      213: -392269415307783880
+    second: quake_earth_269
+  - first:
+      213: 5901459004411604839
+    second: quake_earth_270
+  - first:
+      213: 7301852923960110498
+    second: quake_earth_271
+  - first:
+      213: -3816817793686115511
+    second: quake_earth_272
+  - first:
+      213: 5920968411899563909
+    second: quake_earth_273
+  - first:
+      213: -2123302906109320867
+    second: quake_earth_274
+  - first:
+      213: -3169734691901736679
+    second: quake_earth_275
+  - first:
+      213: -7050418395815929005
+    second: quake_earth_276
+  - first:
+      213: -3625518298098515878
+    second: quake_earth_277
+  - first:
+      213: 8500708618711460708
+    second: quake_earth_278
+  - first:
+      213: -5669791230729307342
+    second: quake_earth_279
+  - first:
+      213: -7607528116229461878
+    second: quake_earth_280
+  - first:
+      213: -7076537147098191677
+    second: quake_earth_281
+  - first:
+      213: 8354445595033991284
+    second: quake_earth_282
+  - first:
+      213: 4421943619990211750
+    second: quake_earth_283
+  - first:
+      213: -1343871302559630664
+    second: quake_earth_284
+  - first:
+      213: -5246600862092164982
+    second: quake_earth_285
+  - first:
+      213: -3627464127589789237
+    second: quake_earth_286
+  - first:
+      213: 1514923152342693846
+    second: quake_earth_287
+  - first:
+      213: -7992950796711532753
+    second: quake_earth_288
+  - first:
+      213: 7490843424261093847
+    second: quake_earth_289
+  - first:
+      213: -8519358687229415765
+    second: quake_earth_290
+  - first:
+      213: 8851556847657290682
+    second: quake_earth_291
+  - first:
+      213: 7577456427418132213
+    second: quake_earth_292
+  - first:
+      213: 5922000561178391866
+    second: quake_earth_293
+  - first:
+      213: -895872306722452121
+    second: quake_earth_294
+  - first:
+      213: 5307184358311012251
+    second: quake_earth_295
+  - first:
+      213: -4977482754009981197
+    second: quake_earth_296
+  - first:
+      213: -5978120850564408390
+    second: quake_earth_297
+  - first:
+      213: -1636511417716334957
+    second: quake_earth_298
+  - first:
+      213: 461185041331118730
+    second: quake_earth_299
+  - first:
+      213: 591940705879516964
+    second: quake_earth_300
+  - first:
+      213: 8928459442544625793
+    second: quake_earth_301
+  - first:
+      213: -8854633836841181771
+    second: quake_earth_302
+  - first:
+      213: -3565127581534067799
+    second: quake_earth_303
+  - first:
+      213: 4525144640691377479
+    second: quake_earth_304
+  - first:
+      213: 7586714054741841777
+    second: quake_earth_305
+  - first:
+      213: 2035533300923693098
+    second: quake_earth_306
+  - first:
+      213: -1952567609613707995
+    second: quake_earth_307
+  - first:
+      213: 3269621780215877152
+    second: quake_earth_308
+  - first:
+      213: 2486204197955327071
+    second: quake_earth_309
+  - first:
+      213: 3863957503500799054
+    second: quake_earth_310
+  - first:
+      213: 5480231199911664334
+    second: quake_earth_311
+  - first:
+      213: -6743833006477248146
+    second: quake_earth_312
+  - first:
+      213: -7209392763819604589
+    second: quake_earth_313
+  - first:
+      213: -4113331877911982826
+    second: quake_earth_314
+  - first:
+      213: 4002437192922402801
+    second: quake_earth_315
+  - first:
+      213: 1315177347781642565
+    second: quake_earth_316
+  - first:
+      213: -5147028831397335600
+    second: quake_earth_317
+  - first:
+      213: -5629474859781745190
+    second: quake_earth_318
+  - first:
+      213: -2394836606405103722
+    second: quake_earth_319
+  - first:
+      213: -3270615717920871883
+    second: quake_earth_320
+  - first:
+      213: 3142579808396419660
+    second: quake_earth_321
+  - first:
+      213: 4350180216365485631
+    second: quake_earth_322
+  - first:
+      213: -3230069380825124695
+    second: quake_earth_323
+  - first:
+      213: 8392641529525795770
+    second: quake_earth_324
+  - first:
+      213: 7720213659478125451
+    second: quake_earth_325
+  - first:
+      213: 8457371179010684580
+    second: quake_earth_326
+  - first:
+      213: -7809153109622251611
+    second: quake_earth_327
+  - first:
+      213: 6592903184363149209
+    second: quake_earth_328
+  - first:
+      213: 904422383698455160
+    second: quake_earth_329
+  - first:
+      213: 1572112524480554683
+    second: quake_earth_330
+  - first:
+      213: -362047725996727215
+    second: quake_earth_331
+  - first:
+      213: -9153590831410287766
+    second: quake_earth_332
+  - first:
+      213: 4408574447730246600
+    second: quake_earth_333
+  - first:
+      213: 213059343814656850
+    second: quake_earth_334
+  - first:
+      213: 5812978465715519855
+    second: quake_earth_335
+  - first:
+      213: -2077428521420547421
+    second: quake_earth_336
+  - first:
+      213: -2561787731948999550
+    second: quake_earth_337
+  - first:
+      213: 7575551070892949324
+    second: quake_earth_338
+  - first:
+      213: -619890895926604407
+    second: quake_earth_339
+  - first:
+      213: 5001878591047797995
+    second: quake_earth_340
+  - first:
+      213: 5172130755600874592
+    second: quake_earth_341
+  - first:
+      213: 1977185301883465282
+    second: quake_earth_342
+  - first:
+      213: -7114386143847641152
+    second: quake_earth_343
+  - first:
+      213: 3973931433384882363
+    second: quake_earth_344
+  - first:
+      213: -977842425665254976
+    second: quake_earth_345
+  - first:
+      213: 8194305795965502389
+    second: quake_earth_346
+  - first:
+      213: -3237426947836938142
+    second: quake_earth_347
+  - first:
+      213: -2456921414555048575
+    second: quake_earth_348
+  - first:
+      213: 5180851451720812156
+    second: quake_earth_349
+  - first:
+      213: 8307371912388702690
+    second: quake_earth_350
+  - first:
+      213: 3861709635864512559
+    second: quake_earth_351
+  - first:
+      213: 3828752664137718431
+    second: quake_earth_352
+  - first:
+      213: -9084698098734592672
+    second: quake_earth_353
+  - first:
+      213: 1024467794842930457
+    second: quake_earth_354
+  - first:
+      213: 4324713798745836815
+    second: quake_earth_355
+  - first:
+      213: 7926755171892736523
+    second: quake_earth_356
+  - first:
+      213: -1109090094696981239
+    second: quake_earth_357
+  - first:
+      213: -2080965489274039055
+    second: quake_earth_358
+  - first:
+      213: 3734604922329494241
+    second: quake_earth_359
+  - first:
+      213: 6535029160615575050
+    second: quake_earth_360
+  - first:
+      213: -6884127024226937375
+    second: quake_earth_361
+  - first:
+      213: 4749705394783635604
+    second: quake_earth_362
+  - first:
+      213: -5284225774169093640
+    second: quake_earth_363
+  - first:
+      213: -4933777285594373179
+    second: quake_earth_364
+  - first:
+      213: -6193606204444145250
+    second: quake_earth_365
+  - first:
+      213: -2187690838219557656
+    second: quake_earth_366
+  - first:
+      213: 7746722001148084079
+    second: quake_earth_367
+  - first:
+      213: 2501521077250957214
+    second: quake_earth_368
+  - first:
+      213: 551153518032212164
+    second: quake_earth_369
+  - first:
+      213: -7513853640866628343
+    second: quake_earth_370
+  - first:
+      213: -6963700778662590135
+    second: quake_earth_371
+  - first:
+      213: -4275886437594157448
+    second: quake_earth_372
+  - first:
+      213: 6323945480479969361
+    second: quake_earth_373
+  - first:
+      213: -3825264076238229339
+    second: quake_earth_374
+  - first:
+      213: 2939039686810328909
+    second: quake_earth_375
+  - first:
+      213: 5039513196462929496
+    second: quake_earth_376
+  - first:
+      213: 2672224521509566014
+    second: quake_earth_377
+  - first:
+      213: -7238887708266895639
+    second: quake_earth_378
+  - first:
+      213: 187681856513109434
+    second: quake_earth_379
+  - first:
+      213: 2122181822972910123
+    second: quake_earth_380
+  - first:
+      213: -7798675886310311353
+    second: quake_earth_381
+  - first:
+      213: -6439101868034616244
+    second: quake_earth_382
+  - first:
+      213: 3631322501358177512
+    second: quake_earth_383
+  - first:
+      213: 8220545519946803456
+    second: quake_earth_384
+  - first:
+      213: 1007949039042283254
+    second: quake_earth_385
+  - first:
+      213: 7009039300755880064
+    second: quake_earth_386
+  - first:
+      213: -6254304060318060091
+    second: quake_earth_387
+  - first:
+      213: -3437677730492492721
+    second: quake_earth_388
+  - first:
+      213: 2857267294211974302
+    second: quake_earth_389
+  - first:
+      213: -576507798814413381
+    second: quake_earth_390
+  - first:
+      213: 2357566150758059444
+    second: quake_earth_391
+  - first:
+      213: 138866122877940425
+    second: quake_earth_392
+  - first:
+      213: -2297521223872369562
+    second: quake_earth_393
+  - first:
+      213: -7459783880001911720
+    second: quake_earth_394
+  - first:
+      213: 4252434946632782485
+    second: quake_earth_395
+  - first:
+      213: 3714046140076176393
+    second: quake_earth_396
+  - first:
+      213: 5474707675450597381
+    second: quake_earth_397
+  - first:
+      213: 3012694653655023253
+    second: quake_earth_398
+  - first:
+      213: 1684554711742835148
+    second: quake_earth_399
+  - first:
+      213: -8603058377711067016
+    second: quake_earth_400
+  - first:
+      213: -1506060943944462298
+    second: quake_earth_401
+  - first:
+      213: 2881262316162246139
+    second: quake_earth_402
+  - first:
+      213: 6062665862964878023
+    second: quake_earth_403
+  - first:
+      213: 1493437259857161960
+    second: quake_earth_404
+  - first:
+      213: 6613551677064784994
+    second: quake_earth_405
+  - first:
+      213: 8183369933137312439
+    second: quake_earth_406
+  - first:
+      213: -1629101654444491690
+    second: quake_earth_407
+  - first:
+      213: 3739135189787183876
+    second: quake_earth_408
+  - first:
+      213: 3871482465211084570
+    second: quake_earth_409
+  - first:
+      213: 3531244200136544027
+    second: quake_earth_410
+  - first:
+      213: -2668787995302345126
+    second: quake_earth_411
+  - first:
+      213: -2099223933268368269
+    second: quake_earth_412
+  - first:
+      213: 2029523018074605401
+    second: quake_earth_413
+  - first:
+      213: 8562934554442901467
+    second: quake_earth_414
+  - first:
+      213: -6721626113667144017
+    second: quake_earth_415
+  - first:
+      213: 7981219572121381016
+    second: quake_earth_416
+  - first:
+      213: -1372236688979672859
+    second: quake_earth_417
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: quake_earth_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1560
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a36038cb730394458f45da1da5970db
+      internalID: 2125229559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_001
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1560
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e123ec70d5d23b94da8083e440ed2a57
+      internalID: 1740534501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_002
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1560
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe645106955a7e1488b60fa518136303
+      internalID: 1330774966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_003
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1560
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b68a9834175db2f43871cbbf28049d3f
+      internalID: 701467993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_004
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1560
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5960eb671aa273f4abe110987c0f4aac
+      internalID: -2018587105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_005
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1560
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31773252e57bade45abac802070cdeea
+      internalID: -1420155346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1456
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19ce8a5c83e43ce40873431e3c686176
+      internalID: 437057053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_007
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1456
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13485afa454ab8448902ed30670c1710
+      internalID: 1910376459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_008
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1456
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cc09f27de244dd4983e8198499679be
+      internalID: -711929026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_009
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1456
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30d934581c3266842875bc388cc8bde9
+      internalID: 733281238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_010
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1456
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6f20ee54ad008d4d82dad8fbcbd637d
+      internalID: -384725000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_011
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1456
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e66da70411280e4ca43182dd76a041c
+      internalID: -1663421890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1352
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edc2eab9714d0e44788e3cbd87aae5f2
+      internalID: -695774551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_013
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1352
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 756f8d590e466d045b9913c4a465bcdf
+      internalID: -1901134350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_014
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1352
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ac90793ccdba3c4cbb932efc8b26af1
+      internalID: -1018086167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_015
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1352
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d8dd70027ae3a847858a71a3dad8e07
+      internalID: 1305599941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_016
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1352
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90b569a91f87f0642a47038c76b09210
+      internalID: -1836798079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_017
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1352
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e9893cf59c43f94f82bc7d21d51fffa
+      internalID: 787510978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317d80eb705fc394e936a043a38c832b
+      internalID: -11547900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_019
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 513797e8377ab864ab0cea5accaa2e88
+      internalID: 2038515731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_020
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bfaf05ff7f63f14fa8cec5f62ef1b2f
+      internalID: -1781493676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_021
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b63c3595e0ab48141a6dc7016647c7a3
+      internalID: -1444159772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_022
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf1dfc9dc08c99b48b3733db2936adc2
+      internalID: 120237656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_023
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eed211f953889794892c7db8f514e768
+      internalID: 980548327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5af1af9124d1a5448a4e76f53b1aa1c2
+      internalID: -1527136814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_025
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c892b14f235639148b549d6cfa80c8db
+      internalID: 675834595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_026
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b0921e36e5f6d34c890eeca0d6310f0
+      internalID: 1948611987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_027
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a868567d2099ef24293e030a2e726846
+      internalID: 381930031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_028
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2d3f12b2299e364ab1fa63e68724805
+      internalID: 740769411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_029
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a6e153dba58ff24090c937ba00c89d4
+      internalID: -1460921246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbeaecaabf98b4746acf6572d1e2abda
+      internalID: 778562049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_031
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3625075225500294fb974d025f4d4920
+      internalID: -1491241728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_032
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 713b05d889c492c4984b1259c92d8ff4
+      internalID: 411555004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_033
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51a74f7a6bd83664f8c252dacf9802f9
+      internalID: 1630410655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_034
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a434fea8b3a88f488f8e8c6acc768a9
+      internalID: -1236805339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_035
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b045afb75a1ffbf4a8190e53997af5ae
+      internalID: -375676327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 572def52cc43ac447b721984ea24f353
+      internalID: -1385810997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_037
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 786681ea83e5a654896f9a63b68dee7e
+      internalID: -609732547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_038
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcbe7eca1e71dc940ab278cfbe9a5589
+      internalID: 1566852955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_039
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3344dea5538337748b01e526ce540dec
+      internalID: -870944723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_040
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3bc01b83c56d514299ba9689a2dd8c5
+      internalID: -1053501573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_041
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5397a8121181c84193714c4b4f7e837
+      internalID: -470199576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfddad7479da32f45bceff01a53700d4
+      internalID: -1501456142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_043
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62f39a3e9419dcb439ea57b42f1cfad0
+      internalID: -177323269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_044
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb67229d092550d44abd049af0cd7b78
+      internalID: 408323278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_045
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d8496ce194cf2d409315d38858db19c
+      internalID: -1482797776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_046
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c08cbabde9f041147b156ca6050d7cc1
+      internalID: 937053838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_047
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccde6aa54aae0b3468af16a6620c3b1f
+      internalID: 632217479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45287938f9ad559418e0c9cd9f684a76
+      internalID: 500231832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_049
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30fdf0c07a031b64ea7d8070840d3c2c
+      internalID: 498307304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_050
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c6e5857ea51c44409f1dd23b9ab2843
+      internalID: -159208389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_051
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0905d4ef7273ab478f3eb7e03fed654
+      internalID: 1291855694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_052
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 334435e811e505849abb4b88a66d6e38
+      internalID: -1799434378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_053
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fc4f07d544624d468b578a666e67086
+      internalID: 838752445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cb84c4340f9e3549844d6a201b24395
+      internalID: 1611990829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_055
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ec56c437d46b4642a3264220540befc
+      internalID: 1645368370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_056
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c873528ea567f93478ab8534b70c758a
+      internalID: -991958717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_057
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff1255692182b2c4ebf7d70f077ca76e
+      internalID: 932997567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_058
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a06b9c47585c04348aade9b20199d010
+      internalID: -1564161066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_059
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f0866847acce3d45ac3814ceef85b2d
+      internalID: -989539866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3b33db56a80973419d14f1161376e14
+      internalID: 884026494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_061
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6e26f42e9f9d284ea3ad74256cd15c2
+      internalID: -1954637743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_062
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ab6ddf04854c874e9595df42e49f163
+      internalID: -358175845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_063
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fda09e871516b1944b3e8626fb69588e
+      internalID: -496549816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_064
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4929517449d751c4ab95dce03c0b2d5b
+      internalID: -661646623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_065
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af73bdb029db7e247a8d2f63765d171c
+      internalID: 1488623176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e89196b5ae8c7f841a9438c399259b61
+      internalID: 22347400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_067
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1424d607075c5c04dac82ec86aba191b
+      internalID: -1806933693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_068
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7ca09254548f764c92a052d329ce42a
+      internalID: -1681234984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_069
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86b10bf2e0c23ab4eb1c7a1927df2751
+      internalID: -2095325222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_070
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b29f458a4a31dd8488d089f879302807
+      internalID: 1245172152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_071
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0c55bd7358a4784c875e86900278ef1
+      internalID: -277457994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de32291813ebbf44fbe155246eedcb71
+      internalID: -1692536157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_073
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ea2e5cb404c5e498cc144116d91c6a
+      internalID: 553001428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_074
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8674128941c26d148ae3400eecbb9a36
+      internalID: 986863871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_075
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7309311efc391c4b9fcc314f4b75c59
+      internalID: -1210010439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_076
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28b6aa3b0cb932c4f9e175f518022afa
+      internalID: -918146760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_077
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4631a4bcccde8584384a0f0cb855bb11
+      internalID: -246510230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_078
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fa7cfd7dcbb4104e88c046b3098b1c1
+      internalID: -673923933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_079
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bee7b2a2106e5147bc6f8bda1d5daa2
+      internalID: -754068668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_080
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6296c1ba5ce576140871a00bdc05d2f0
+      internalID: 1649935960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_081
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e0a83c73f974e541ac17bf6d0b01890
+      internalID: -497191723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_082
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bc0b3d23ae080d409e23157f44b344e
+      internalID: -494449897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_083
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9121d4f0bde0cd4e89920dac3a72df9
+      internalID: -829921318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b17cd61642f67446b53ad39d7e96418
+      internalID: 1661413990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_085
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4446fdd2cd4db240b374fc987960c42
+      internalID: -272005046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_086
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4e83babc2f2e2b42a1b523a82dc9b8f
+      internalID: 578674375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_087
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58aea4f2b7f45374886173ea59288f65
+      internalID: -1486949027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_088
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bacc7c0739ad9604094c7d02498e3d47
+      internalID: -2053324712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_089
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01403b91047d38e4f993cbb1ae2afbdd
+      internalID: -731780042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a9724fd7a27a0948a2013ddb8e82be3
+      internalID: 741474932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_091
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e0484d09ab17f04a9da1a687b21e20b
+      internalID: -986874940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_092
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbd5fbc536056af4f8d0b94025ba7fb8
+      internalID: 796321833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_earth_093
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48adec54abbf5174688433e8967b7249
+      internalID: -1124710154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a339b7f85d3c59743a5e08c9424105ff
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      quake_earth_0: 5261297512475168386
+      quake_earth_000: 2125229559
+      quake_earth_001: 1740534501
+      quake_earth_002: 1330774966
+      quake_earth_003: 701467993
+      quake_earth_004: -2018587105
+      quake_earth_005: -1420155346
+      quake_earth_006: 437057053
+      quake_earth_007: 1910376459
+      quake_earth_008: -711929026
+      quake_earth_009: 733281238
+      quake_earth_010: -384725000
+      quake_earth_011: -1663421890
+      quake_earth_012: -695774551
+      quake_earth_013: -1901134350
+      quake_earth_014: -1018086167
+      quake_earth_015: 1305599941
+      quake_earth_016: -1836798079
+      quake_earth_017: 787510978
+      quake_earth_018: -11547900
+      quake_earth_019: 2038515731
+      quake_earth_020: -1781493676
+      quake_earth_021: -1444159772
+      quake_earth_022: 120237656
+      quake_earth_023: 980548327
+      quake_earth_024: -1527136814
+      quake_earth_025: 675834595
+      quake_earth_026: 1948611987
+      quake_earth_027: 381930031
+      quake_earth_028: 740769411
+      quake_earth_029: -1460921246
+      quake_earth_030: 778562049
+      quake_earth_031: -1491241728
+      quake_earth_032: 411555004
+      quake_earth_033: 1630410655
+      quake_earth_034: -1236805339
+      quake_earth_035: -375676327
+      quake_earth_036: -1385810997
+      quake_earth_037: -609732547
+      quake_earth_038: 1566852955
+      quake_earth_039: -870944723
+      quake_earth_040: -1053501573
+      quake_earth_041: -470199576
+      quake_earth_042: -1501456142
+      quake_earth_043: -177323269
+      quake_earth_044: 408323278
+      quake_earth_045: -1482797776
+      quake_earth_046: 937053838
+      quake_earth_047: 632217479
+      quake_earth_048: 500231832
+      quake_earth_049: 498307304
+      quake_earth_050: -159208389
+      quake_earth_051: 1291855694
+      quake_earth_052: -1799434378
+      quake_earth_053: 838752445
+      quake_earth_054: 1611990829
+      quake_earth_055: 1645368370
+      quake_earth_056: -991958717
+      quake_earth_057: 932997567
+      quake_earth_058: -1564161066
+      quake_earth_059: -989539866
+      quake_earth_060: 884026494
+      quake_earth_061: -1954637743
+      quake_earth_062: -358175845
+      quake_earth_063: -496549816
+      quake_earth_064: -661646623
+      quake_earth_065: 1488623176
+      quake_earth_066: 22347400
+      quake_earth_067: -1806933693
+      quake_earth_068: -1681234984
+      quake_earth_069: -2095325222
+      quake_earth_070: 1245172152
+      quake_earth_071: -277457994
+      quake_earth_072: -1692536157
+      quake_earth_073: 553001428
+      quake_earth_074: 986863871
+      quake_earth_075: -1210010439
+      quake_earth_076: -918146760
+      quake_earth_077: -246510230
+      quake_earth_078: -673923933
+      quake_earth_079: -754068668
+      quake_earth_080: 1649935960
+      quake_earth_081: -497191723
+      quake_earth_082: -494449897
+      quake_earth_083: -829921318
+      quake_earth_084: 1661413990
+      quake_earth_085: -272005046
+      quake_earth_086: 578674375
+      quake_earth_087: -1486949027
+      quake_earth_088: -2053324712
+      quake_earth_089: -731780042
+      quake_earth_090: 741474932
+      quake_earth_091: -986874940
+      quake_earth_092: 796321833
+      quake_earth_093: -1124710154
+      quake_earth_1: 4502083371309629772
+      quake_earth_10: -8578306836102491447
+      quake_earth_100: -7682130117314371346
+      quake_earth_101: 8401292758111174735
+      quake_earth_102: 2881914867533605584
+      quake_earth_103: -6422741834845930556
+      quake_earth_104: -4730243254914256352
+      quake_earth_105: 5894191562041730251
+      quake_earth_106: 5268326275211928064
+      quake_earth_107: 7003128247030500463
+      quake_earth_108: 7166014810629514117
+      quake_earth_109: 8177746320312228865
+      quake_earth_11: -3181166736040469541
+      quake_earth_110: 508776669359443291
+      quake_earth_111: -3471868673179050694
+      quake_earth_112: -3872069193262900607
+      quake_earth_113: -1427515797671463176
+      quake_earth_114: -7039222037917452503
+      quake_earth_115: -2588345262465521494
+      quake_earth_116: -3642213790822900499
+      quake_earth_117: 8334542680218780071
+      quake_earth_118: -3400171786082717822
+      quake_earth_119: -8371490416840259245
+      quake_earth_12: -4081680471725684525
+      quake_earth_120: 1605183818114620947
+      quake_earth_121: 2362117429084717261
+      quake_earth_122: 8492832738960757266
+      quake_earth_123: -5843136220469020109
+      quake_earth_124: 3856258282115787666
+      quake_earth_125: -3644500113110629566
+      quake_earth_126: -5349817541001897015
+      quake_earth_127: 884547241692578191
+      quake_earth_128: -8873251619688556235
+      quake_earth_129: 2482535246898909903
+      quake_earth_13: 1743453507579812342
+      quake_earth_130: 8565365044316730326
+      quake_earth_131: 1569779588901138934
+      quake_earth_132: -6761778672603157136
+      quake_earth_133: 2037642079543881177
+      quake_earth_134: -791685204447729757
+      quake_earth_135: 4824484579361048504
+      quake_earth_136: -4174277496534163084
+      quake_earth_137: -8872391929290288635
+      quake_earth_138: -6313538832019570209
+      quake_earth_139: -7219688053706474505
+      quake_earth_14: -6836424117486933601
+      quake_earth_140: 519012907523695395
+      quake_earth_141: -8049898952499290294
+      quake_earth_142: -3158444533729148427
+      quake_earth_143: 2790880321824745388
+      quake_earth_144: 3272186905550688572
+      quake_earth_145: -8602025043796464627
+      quake_earth_146: 4352683877062172589
+      quake_earth_147: -7817851826268800455
+      quake_earth_148: -9193501573521498938
+      quake_earth_149: -1179640740945423777
+      quake_earth_15: -8257032657603151902
+      quake_earth_150: -5334317636716830343
+      quake_earth_151: 8948422862900939799
+      quake_earth_152: 6329652076092931236
+      quake_earth_153: -270962160187297574
+      quake_earth_154: -1171947726872420678
+      quake_earth_155: -3095897553417952757
+      quake_earth_156: 4996783051028478590
+      quake_earth_157: -4478668120152969921
+      quake_earth_158: 7945476023063560735
+      quake_earth_159: -6755307456819020622
+      quake_earth_16: 9042795103149434669
+      quake_earth_160: -5380653634349176831
+      quake_earth_161: -1272500396769938572
+      quake_earth_162: -591706220177241505
+      quake_earth_163: -9012364500678121152
+      quake_earth_164: -3557188256520814998
+      quake_earth_165: 2898652412466451730
+      quake_earth_166: -1986863838785915936
+      quake_earth_167: -5806078134608568501
+      quake_earth_168: 2969765441463373878
+      quake_earth_169: -1331697810455618035
+      quake_earth_17: -3189151200093810870
+      quake_earth_170: -5299179721836973129
+      quake_earth_171: -1473834583515092482
+      quake_earth_172: -8092812577193671684
+      quake_earth_173: 1592707746678630813
+      quake_earth_174: 3295101946098150421
+      quake_earth_175: 5861985057060084673
+      quake_earth_176: 7619106876704295215
+      quake_earth_177: 5677566169116178847
+      quake_earth_178: -6689017216862497760
+      quake_earth_179: -3164262037165659153
+      quake_earth_18: -1228817355392976976
+      quake_earth_180: -1804816850191797374
+      quake_earth_181: 5833502750850390504
+      quake_earth_182: -6157046038958326656
+      quake_earth_183: -7457527993949169751
+      quake_earth_184: 4104915850204273464
+      quake_earth_185: 4988094344929723071
+      quake_earth_186: -2065247534228123403
+      quake_earth_187: 6420774890385128650
+      quake_earth_188: -4969413114249261999
+      quake_earth_189: -6399999184184998478
+      quake_earth_19: -8425433165972626566
+      quake_earth_190: -1100742594001287205
+      quake_earth_191: -7294947828024342117
+      quake_earth_192: 3276990787744745717
+      quake_earth_193: -7952251582118890512
+      quake_earth_194: -8848544070273245556
+      quake_earth_195: 8676253107561838328
+      quake_earth_196: -4191580115321320792
+      quake_earth_197: -6905987360454321392
+      quake_earth_198: -4269705005294364052
+      quake_earth_199: -6466320990125202464
+      quake_earth_2: -1212197655291754429
+      quake_earth_20: 2281469914942160326
+      quake_earth_200: -6331429414991234944
+      quake_earth_201: 8573469178223964079
+      quake_earth_202: 4292595299949474042
+      quake_earth_203: -977487450051522059
+      quake_earth_204: 546714551181541565
+      quake_earth_205: 3127963497440476219
+      quake_earth_206: 435442509615936475
+      quake_earth_207: 215390693520284658
+      quake_earth_208: -6852961846249442493
+      quake_earth_209: -6816135835755811883
+      quake_earth_21: 3254751328813135300
+      quake_earth_210: -5332475206659023581
+      quake_earth_211: 6424903145065597291
+      quake_earth_212: 8303654320833413092
+      quake_earth_213: 7846245948719619687
+      quake_earth_214: 7589995082873197201
+      quake_earth_215: 4830597786109718356
+      quake_earth_216: 8247064642378923975
+      quake_earth_217: -7254066689731867118
+      quake_earth_218: -7199907555614094889
+      quake_earth_219: -5662264677285782263
+      quake_earth_22: 4603757734711087842
+      quake_earth_220: -316374320760672351
+      quake_earth_221: -6506609821752002406
+      quake_earth_222: -3070633973773670367
+      quake_earth_223: 5313247432673307939
+      quake_earth_224: 1701496744504333423
+      quake_earth_225: 8301663537725492938
+      quake_earth_226: -289929147612665168
+      quake_earth_227: 8723203361520114653
+      quake_earth_228: -2709246166791750494
+      quake_earth_229: -1901200372917725237
+      quake_earth_23: 8216304743429442254
+      quake_earth_230: -8956638713834435256
+      quake_earth_231: -9146410369581979636
+      quake_earth_232: 110182918390570184
+      quake_earth_233: -7756506445846122449
+      quake_earth_234: 856783601645549328
+      quake_earth_235: -7649497678097338009
+      quake_earth_236: 9182267886871855919
+      quake_earth_237: 2012814211832599028
+      quake_earth_238: 986264341770676406
+      quake_earth_239: -1350586982737952948
+      quake_earth_24: 3498406228657137979
+      quake_earth_240: -3602243552172727684
+      quake_earth_241: 1639020646902894468
+      quake_earth_242: 2077770679308911192
+      quake_earth_243: 1317311555234948369
+      quake_earth_244: -8202275641652220227
+      quake_earth_245: -2028838465359609656
+      quake_earth_246: 6354963271646810966
+      quake_earth_247: -5083242690514851674
+      quake_earth_248: 5209515337677610585
+      quake_earth_249: 8013714675147394856
+      quake_earth_25: 5107214252628758519
+      quake_earth_250: -2335454091108076045
+      quake_earth_251: -254623225928983570
+      quake_earth_252: -5691402125263319415
+      quake_earth_253: 6255871936189032216
+      quake_earth_254: 4705071205932186030
+      quake_earth_255: -4279975691394553675
+      quake_earth_256: -3711310452235942780
+      quake_earth_257: -6884241507287188063
+      quake_earth_258: 7477810696198968820
+      quake_earth_259: 4547065735491467518
+      quake_earth_26: -1195139987882185675
+      quake_earth_260: -8325020123514755770
+      quake_earth_261: 1886239661036412140
+      quake_earth_262: -817448943253103191
+      quake_earth_263: 1309985800393778126
+      quake_earth_264: -8619896857009909106
+      quake_earth_265: 9039717909857708287
+      quake_earth_266: 2176397945978934055
+      quake_earth_267: -3875199033770749818
+      quake_earth_268: -3476468262798384440
+      quake_earth_269: -392269415307783880
+      quake_earth_27: 1903435463284298693
+      quake_earth_270: 5901459004411604839
+      quake_earth_271: 7301852923960110498
+      quake_earth_272: -3816817793686115511
+      quake_earth_273: 5920968411899563909
+      quake_earth_274: -2123302906109320867
+      quake_earth_275: -3169734691901736679
+      quake_earth_276: -7050418395815929005
+      quake_earth_277: -3625518298098515878
+      quake_earth_278: 8500708618711460708
+      quake_earth_279: -5669791230729307342
+      quake_earth_28: 5483935825492672289
+      quake_earth_280: -7607528116229461878
+      quake_earth_281: -7076537147098191677
+      quake_earth_282: 8354445595033991284
+      quake_earth_283: 4421943619990211750
+      quake_earth_284: -1343871302559630664
+      quake_earth_285: -5246600862092164982
+      quake_earth_286: -3627464127589789237
+      quake_earth_287: 1514923152342693846
+      quake_earth_288: -7992950796711532753
+      quake_earth_289: 7490843424261093847
+      quake_earth_29: -5936266341711791889
+      quake_earth_290: -8519358687229415765
+      quake_earth_291: 8851556847657290682
+      quake_earth_292: 7577456427418132213
+      quake_earth_293: 5922000561178391866
+      quake_earth_294: -895872306722452121
+      quake_earth_295: 5307184358311012251
+      quake_earth_296: -4977482754009981197
+      quake_earth_297: -5978120850564408390
+      quake_earth_298: -1636511417716334957
+      quake_earth_299: 461185041331118730
+      quake_earth_3: -7974667251531999478
+      quake_earth_30: 20046459672240932
+      quake_earth_300: 591940705879516964
+      quake_earth_301: 8928459442544625793
+      quake_earth_302: -8854633836841181771
+      quake_earth_303: -3565127581534067799
+      quake_earth_304: 4525144640691377479
+      quake_earth_305: 7586714054741841777
+      quake_earth_306: 2035533300923693098
+      quake_earth_307: -1952567609613707995
+      quake_earth_308: 3269621780215877152
+      quake_earth_309: 2486204197955327071
+      quake_earth_31: -4180695900995543928
+      quake_earth_310: 3863957503500799054
+      quake_earth_311: 5480231199911664334
+      quake_earth_312: -6743833006477248146
+      quake_earth_313: -7209392763819604589
+      quake_earth_314: -4113331877911982826
+      quake_earth_315: 4002437192922402801
+      quake_earth_316: 1315177347781642565
+      quake_earth_317: -5147028831397335600
+      quake_earth_318: -5629474859781745190
+      quake_earth_319: -2394836606405103722
+      quake_earth_32: 4485494555268190176
+      quake_earth_320: -3270615717920871883
+      quake_earth_321: 3142579808396419660
+      quake_earth_322: 4350180216365485631
+      quake_earth_323: -3230069380825124695
+      quake_earth_324: 8392641529525795770
+      quake_earth_325: 7720213659478125451
+      quake_earth_326: 8457371179010684580
+      quake_earth_327: -7809153109622251611
+      quake_earth_328: 6592903184363149209
+      quake_earth_329: 904422383698455160
+      quake_earth_33: -2529615303346249312
+      quake_earth_330: 1572112524480554683
+      quake_earth_331: -362047725996727215
+      quake_earth_332: -9153590831410287766
+      quake_earth_333: 4408574447730246600
+      quake_earth_334: 213059343814656850
+      quake_earth_335: 5812978465715519855
+      quake_earth_336: -2077428521420547421
+      quake_earth_337: -2561787731948999550
+      quake_earth_338: 7575551070892949324
+      quake_earth_339: -619890895926604407
+      quake_earth_34: 3209787533175253006
+      quake_earth_340: 5001878591047797995
+      quake_earth_341: 5172130755600874592
+      quake_earth_342: 1977185301883465282
+      quake_earth_343: -7114386143847641152
+      quake_earth_344: 3973931433384882363
+      quake_earth_345: -977842425665254976
+      quake_earth_346: 8194305795965502389
+      quake_earth_347: -3237426947836938142
+      quake_earth_348: -2456921414555048575
+      quake_earth_349: 5180851451720812156
+      quake_earth_35: -8514124548125803819
+      quake_earth_350: 8307371912388702690
+      quake_earth_351: 3861709635864512559
+      quake_earth_352: 3828752664137718431
+      quake_earth_353: -9084698098734592672
+      quake_earth_354: 1024467794842930457
+      quake_earth_355: 4324713798745836815
+      quake_earth_356: 7926755171892736523
+      quake_earth_357: -1109090094696981239
+      quake_earth_358: -2080965489274039055
+      quake_earth_359: 3734604922329494241
+      quake_earth_36: 2238452846548550682
+      quake_earth_360: 6535029160615575050
+      quake_earth_361: -6884127024226937375
+      quake_earth_362: 4749705394783635604
+      quake_earth_363: -5284225774169093640
+      quake_earth_364: -4933777285594373179
+      quake_earth_365: -6193606204444145250
+      quake_earth_366: -2187690838219557656
+      quake_earth_367: 7746722001148084079
+      quake_earth_368: 2501521077250957214
+      quake_earth_369: 551153518032212164
+      quake_earth_37: -6067664975506356490
+      quake_earth_370: -7513853640866628343
+      quake_earth_371: -6963700778662590135
+      quake_earth_372: -4275886437594157448
+      quake_earth_373: 6323945480479969361
+      quake_earth_374: -3825264076238229339
+      quake_earth_375: 2939039686810328909
+      quake_earth_376: 5039513196462929496
+      quake_earth_377: 2672224521509566014
+      quake_earth_378: -7238887708266895639
+      quake_earth_379: 187681856513109434
+      quake_earth_38: 488340944027898219
+      quake_earth_380: 2122181822972910123
+      quake_earth_381: -7798675886310311353
+      quake_earth_382: -6439101868034616244
+      quake_earth_383: 3631322501358177512
+      quake_earth_384: 8220545519946803456
+      quake_earth_385: 1007949039042283254
+      quake_earth_386: 7009039300755880064
+      quake_earth_387: -6254304060318060091
+      quake_earth_388: -3437677730492492721
+      quake_earth_389: 2857267294211974302
+      quake_earth_39: 335407216353759720
+      quake_earth_390: -576507798814413381
+      quake_earth_391: 2357566150758059444
+      quake_earth_392: 138866122877940425
+      quake_earth_393: -2297521223872369562
+      quake_earth_394: -7459783880001911720
+      quake_earth_395: 4252434946632782485
+      quake_earth_396: 3714046140076176393
+      quake_earth_397: 5474707675450597381
+      quake_earth_398: 3012694653655023253
+      quake_earth_399: 1684554711742835148
+      quake_earth_4: 376856092196628865
+      quake_earth_40: -5428098897684029830
+      quake_earth_400: -8603058377711067016
+      quake_earth_401: -1506060943944462298
+      quake_earth_402: 2881262316162246139
+      quake_earth_403: 6062665862964878023
+      quake_earth_404: 1493437259857161960
+      quake_earth_405: 6613551677064784994
+      quake_earth_406: 8183369933137312439
+      quake_earth_407: -1629101654444491690
+      quake_earth_408: 3739135189787183876
+      quake_earth_409: 3871482465211084570
+      quake_earth_41: 8049413898786361669
+      quake_earth_410: 3531244200136544027
+      quake_earth_411: -2668787995302345126
+      quake_earth_412: -2099223933268368269
+      quake_earth_413: 2029523018074605401
+      quake_earth_414: 8562934554442901467
+      quake_earth_415: -6721626113667144017
+      quake_earth_416: 7981219572121381016
+      quake_earth_417: -1372236688979672859
+      quake_earth_42: 2673078059078363403
+      quake_earth_43: 8478734549413014364
+      quake_earth_44: 5491067420570125170
+      quake_earth_45: 4375934748117368843
+      quake_earth_46: 2575389485460894304
+      quake_earth_47: -8421714883992035156
+      quake_earth_48: -188585394651811553
+      quake_earth_49: 450691723805416354
+      quake_earth_5: -3362549346652952497
+      quake_earth_50: -7926124198321875243
+      quake_earth_51: 8131969605536792783
+      quake_earth_52: -3749055586145912591
+      quake_earth_53: 441068038251427571
+      quake_earth_54: 3479420837045213161
+      quake_earth_55: 1750274771780146065
+      quake_earth_56: 1735803009371166545
+      quake_earth_57: 7932628389969288149
+      quake_earth_58: 85373782466145404
+      quake_earth_59: 3443223364771572776
+      quake_earth_6: 2451234318322023405
+      quake_earth_60: 3245788177923468764
+      quake_earth_61: -2482331641973048406
+      quake_earth_62: 1444462597814457601
+      quake_earth_63: 2151645569784663467
+      quake_earth_64: -8386965151032881029
+      quake_earth_65: -1396147603193250390
+      quake_earth_66: 184683928970569924
+      quake_earth_67: 5916553521410229228
+      quake_earth_68: 8143889443108879017
+      quake_earth_69: 2129393934574442507
+      quake_earth_7: 2354922381025618698
+      quake_earth_70: -567466388495009851
+      quake_earth_71: 29885554362971773
+      quake_earth_72: 3600705339204510336
+      quake_earth_73: -653613631342583760
+      quake_earth_74: -3573971409141052776
+      quake_earth_75: -2933881152719577119
+      quake_earth_76: -5071010945224817396
+      quake_earth_77: 2881032511402653124
+      quake_earth_78: -3590975566545398473
+      quake_earth_79: -2496662176566672494
+      quake_earth_8: -323315780101853480
+      quake_earth_80: -3976461876745849076
+      quake_earth_81: 7643573794602881369
+      quake_earth_82: -3965766440690461852
+      quake_earth_83: 790899576373008044
+      quake_earth_84: -2289193881508721306
+      quake_earth_85: -9047920020007079019
+      quake_earth_86: 887340349369200498
+      quake_earth_87: -5380280452750462652
+      quake_earth_88: -4445323508897822286
+      quake_earth_89: -3991918340513545060
+      quake_earth_9: 6460703351079490032
+      quake_earth_90: 5235994963961929771
+      quake_earth_91: 3010229157686163863
+      quake_earth_92: -6170202918862096411
+      quake_earth_93: 6531182336693533126
+      quake_earth_94: 4674630008899761012
+      quake_earth_95: -2336445536113359514
+      quake_earth_96: 3065041810702823197
+      quake_earth_97: 4945674520336821932
+      quake_earth_98: -1695670664465208767
+      quake_earth_99: -4041057800562015494
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

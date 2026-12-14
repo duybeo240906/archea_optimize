@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb2c21d6f016b44d8437b48e66b136a, type: 3}
+  m_Name: Ch5_M1
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.HistoricalMissionData
+  missionId: Ch5_M1
+  chapterNumber: 5
+  missionIndexInChapter: 1
+  chapterTitle: "Ch\u01B0\u01A1ng 5 \u2014 Thi\xEAn \u0110\u01B0\u1EDDng Sa Ng\xE3"
+  missionTitle: "B\u1EADc Th\u1EC1m Thi\xEAn Gi\u1EDBi"
+  historicalDate: "Th\u1EDDi Kh\u1EAFc Nh\u1EADt Th\u1EF1c \u2014 Thi\xEAn Gi\u1EDBi S\u1EE5p \u0110\u1ED5"
+  historicalSubtitle: "C\u1ED5ng Thi\xEAn \u0110\u01B0\u1EDDng M\u1EDF Kh\xF3a Sau Khi Gh\xE9p 4/4 M\u1EA3nh C\u1ED5 V\u1EADt"
+  missionMode: 3
+  sceneName: Ch5_M1_CelestialStairs
+  recommendedMinLevel: 58
+  recommendedMaxLevel: 62
+  rewardExp: 4400
+  rewardGold: 2200
+  rewardRelicId: 
+  rewardRelicName: 
+  requiredMissionIds:
+  - Ch4_M3
+  requiredRelicCount: 4
+  storySummary: "B\u01B0\u1EDBc qua C\u1ED5ng Thi\xEAn \u0110\u01B0\u1EDDng ph\u1EE7 \u0111\u1EA7y m\xE2y t\xEDm nh\u1EADt th\u1EF1c, ph\xE1 2 l\u1EDBp ph\xF2ng tuy\u1EBFn Thi\xEAn S\u1EE9 Tha H\xF3a (Fallen Seraph Sentinel & Abyssal Inquisitor) \u0111\u1EC3 ti\u1EBFn v\xE0o \u0110\u1EA1i S\u1EA3nh."
+  preMissionDialogue: "Anh H\xF9ng: \"Thi\xEAn Gi\u1EDBi... t\u1EA5t c\u1EA3 \u0111\xE3 \u0111\u1ED5 n\xE1t t\u1EEB l\xE2u r\u1ED3i. Uriel \u0111\xE3 gi\u1EA5u \u0111i\u1EC1u g\xEC \u1EDF \u0110\u1EA1i S\u1EA3nh?\""
+  postMissionDialogue: "C\xE1nh c\u1ED5ng \u0110\u1EA1i S\u1EA3nh rung chuy\u1EC3n \u2014 h\xE0o quang v\xE0ng r\u1EF1c v\xE0 l\u1EEDa t\u1ED1i b\xF9ng l\xEAn t\u1EEB b\xEAn trong."

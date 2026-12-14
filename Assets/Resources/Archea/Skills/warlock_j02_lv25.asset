@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: warlock_j02_lv25
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: warlock_j02_lv25
+  displayName: "H\u1EAFc Tr\u1EA3o Tr\xF3i H\u1ED3n"
+  description: "2.1 AP, v\xF9ng 4.8m ph\xEDa tr\u01B0\u1EDBc. M\u1EDF v\u0169ng b\xF3ng t\u1ED1i d\u01B0\u1EDBi ch\xE2n \u0111\u1ECBch, nhi\u1EC1u c\xE1nh tay ma tr\u1ED3i l\xEAn tr\xF3i ch\u1EB7t 1.5s."
+  icon: {fileID: 21300000, guid: 26076d51be720774cadab231b91f8ba1, type: 3}
+  ownerClass: 2
+  ownerJob: 7
+  requiredLevel: 25
+  category: 0
+  baseCooldown: 9
+  adRatio: 0
+  apRatio: 2.1
+  damageType: 1
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 4.8
+  vfxColor: {r: 0.76, g: 0.46, b: 1, a: 1}
+  vfxAssetId: shadow/grasping-hands
+  windup: 0.15
+  hitStop: 0.07
+  shake: 0.1
+  recovery: 0.18
+  allowAirCast: 0
+  requiresTargetPoint: 1

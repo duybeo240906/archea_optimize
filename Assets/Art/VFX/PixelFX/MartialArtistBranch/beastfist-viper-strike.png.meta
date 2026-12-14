@@ -1,0 +1,621 @@
+fileFormatVersion: 2
+guid: ad00ec57a42907a4a97c13cc11da005c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8283563393763540052
+    second: beastfist-viper-strike_0
+  - first:
+      213: 1960719417183195450
+    second: beastfist-viper-strike_1
+  - first:
+      213: 2379947398316828318
+    second: beastfist-viper-strike_2
+  - first:
+      213: 2386437194308484042
+    second: beastfist-viper-strike_3
+  - first:
+      213: 8932292163205592272
+    second: beastfist-viper-strike_4
+  - first:
+      213: 7539739429530935992
+    second: beastfist-viper-strike_5
+  - first:
+      213: 7420221022620147202
+    second: beastfist-viper-strike_6
+  - first:
+      213: -4064401694616576593
+    second: beastfist-viper-strike_7
+  - first:
+      213: -6333300187203661089
+    second: beastfist-viper-strike_8
+  - first:
+      213: 5799014795127364996
+    second: beastfist-viper-strike_9
+  - first:
+      213: -5008852192985882310
+    second: beastfist-viper-strike_10
+  - first:
+      213: -1115474960863810268
+    second: beastfist-viper-strike_11
+  - first:
+      213: -3848122124283770395
+    second: beastfist-viper-strike_12
+  - first:
+      213: 8405525200138770844
+    second: beastfist-viper-strike_13
+  - first:
+      213: 5070315425273290063
+    second: beastfist-viper-strike_14
+  - first:
+      213: -3636780047226347140
+    second: beastfist-viper-strike_15
+  - first:
+      213: -6605242062988932292
+    second: beastfist-viper-strike_16
+  - first:
+      213: -7199882674827657306
+    second: beastfist-viper-strike_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: beastfist-viper-strike_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 340
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c2ec24247e8ae44dada47e292f24fbb
+      internalID: 165918116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_001
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 340
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57ae072872ff28f48ada71eff111351e
+      internalID: 380323177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_002
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 340
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e76d366fa8897f41802cf772728d6fa
+      internalID: -1945238396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ac11882532d656429a101f032806644
+      internalID: 1162059735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_004
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 272
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8598b8b9f61b60b46bba6a398fc2e1d7
+      internalID: -1394377217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_005
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 272
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09e062d6b4eb2304dbc9138e764bff79
+      internalID: -1031710857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 204
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ff94e20ffa05a41b8d44814e3607cb
+      internalID: 1729103298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_007
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 204
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9af43324f3d99bf40ac0ce85b61c6243
+      internalID: -106445316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_008
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 204
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c16163d72895510488a9df44ee3030de
+      internalID: -2130701645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 607da1b945dc4fb4c8d87a47ee98e618
+      internalID: 358559287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_010
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 136
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6cc8856426a638418020979a8bdfa36
+      internalID: 1736785134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_011
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 136
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d783e364f9815554c82b47e98486f1f8
+      internalID: 394647417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 68
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 739545b4d5918f746a6af1e725f477bb
+      internalID: -720992870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_013
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 68
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e65f7b14e4d84e4f8315f75dd44fc97
+      internalID: -715550615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_014
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 68
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 925622baa97925c49b4e11fe788ad4a7
+      internalID: 153500989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eb17467345881745b0e0d199fe89d7e
+      internalID: -467847004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beastfist-viper-strike_016
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 224
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6785714, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e533b0761db59d49aadee24bef5f74b
+      internalID: 1473394931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1413ddbc852a7fe49bd97567277a5b70
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      beastfist-viper-strike_0: 8283563393763540052
+      beastfist-viper-strike_000: 165918116
+      beastfist-viper-strike_001: 380323177
+      beastfist-viper-strike_002: -1945238396
+      beastfist-viper-strike_003: 1162059735
+      beastfist-viper-strike_004: -1394377217
+      beastfist-viper-strike_005: -1031710857
+      beastfist-viper-strike_006: 1729103298
+      beastfist-viper-strike_007: -106445316
+      beastfist-viper-strike_008: -2130701645
+      beastfist-viper-strike_009: 358559287
+      beastfist-viper-strike_010: 1736785134
+      beastfist-viper-strike_011: 394647417
+      beastfist-viper-strike_012: -720992870
+      beastfist-viper-strike_013: -715550615
+      beastfist-viper-strike_014: 153500989
+      beastfist-viper-strike_015: -467847004
+      beastfist-viper-strike_016: 1473394931
+      beastfist-viper-strike_017: -139574793
+      beastfist-viper-strike_018: 1706882360
+      beastfist-viper-strike_019: 711157775
+      beastfist-viper-strike_020: 203867656
+      beastfist-viper-strike_021: -912358559
+      beastfist-viper-strike_022: 1328284080
+      beastfist-viper-strike_023: -184150442
+      beastfist-viper-strike_024: -649406412
+      beastfist-viper-strike_025: 1863542399
+      beastfist-viper-strike_026: -1556306660
+      beastfist-viper-strike_027: 69519379
+      beastfist-viper-strike_028: 1638912764
+      beastfist-viper-strike_029: 793549247
+      beastfist-viper-strike_030: 896727231
+      beastfist-viper-strike_031: -189996604
+      beastfist-viper-strike_032: 1009234046
+      beastfist-viper-strike_033: -1059751467
+      beastfist-viper-strike_034: 703341447
+      beastfist-viper-strike_035: -495445692
+      beastfist-viper-strike_036: -2055627610
+      beastfist-viper-strike_037: -855926326
+      beastfist-viper-strike_038: -295050220
+      beastfist-viper-strike_039: 34045297
+      beastfist-viper-strike_040: 1595265827
+      beastfist-viper-strike_041: -1848460338
+      beastfist-viper-strike_042: -1732375227
+      beastfist-viper-strike_1: 1960719417183195450
+      beastfist-viper-strike_10: -5008852192985882310
+      beastfist-viper-strike_11: -1115474960863810268
+      beastfist-viper-strike_12: -3848122124283770395
+      beastfist-viper-strike_13: 8405525200138770844
+      beastfist-viper-strike_14: 5070315425273290063
+      beastfist-viper-strike_15: -3636780047226347140
+      beastfist-viper-strike_16: -6605242062988932292
+      beastfist-viper-strike_17: -7199882674827657306
+      beastfist-viper-strike_2: 2379947398316828318
+      beastfist-viper-strike_3: 2386437194308484042
+      beastfist-viper-strike_4: 8932292163205592272
+      beastfist-viper-strike_5: 7539739429530935992
+      beastfist-viper-strike_6: 7420221022620147202
+      beastfist-viper-strike_7: -4064401694616576593
+      beastfist-viper-strike_8: -6333300187203661089
+      beastfist-viper-strike_9: 5799014795127364996
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

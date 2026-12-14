@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: beastfist_j06_lv45
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: beastfist_j06_lv45
+  displayName: "Tri\u1EC7u H\u1ED3i: B\u1EA1ch H\u1EA1c"
+  description: "Tri\u1EC7u h\u1ED3i Linh Th\xFA B\u1EA1ch H\u1EA1c bay l\u01B0\u1EE3n 10s (k\u1EBF th\u1EEBa 50% HP, 75% AP), b\u1EAFn l\xF4ng v\u0169 kh\xED c\xF4ng v\xE0o \u0111\u1ECBch v\xE0 h\u1ED3i 3% HP/2s cho ch\u1EE7 nh\xE2n."
+  icon: {fileID: 21300000, guid: f3e1cb3e91ced0a459ef0296ed9285a4, type: 3}
+  ownerClass: 1
+  ownerJob: 6
+  requiredLevel: 45
+  category: 0
+  baseCooldown: 20
+  adRatio: 0
+  apRatio: 0
+  damageType: 4
+  executionArchetype: 5
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 0.98, g: 0.55, b: 0.28, a: 1}
+  vfxAssetId: holy/feather-burst
+  windup: 0.18
+  hitStop: 0
+  shake: 0
+  recovery: 0.16
+  allowAirCast: 0
+  requiresTargetPoint: 0

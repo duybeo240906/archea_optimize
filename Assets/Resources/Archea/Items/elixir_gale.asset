@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 989aecbaf6d06db45a57f1169ed70012, type: 3}
+  m_Name: elixir_gale
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.ConsumableItemData
+  itemId: elixir_gale
+  displayName: "Thu\u1ED1c Phong H\xE0nh"
+  category: 1
+  shortTag: +35% AGI
+  description: "+35% t\u1ED1c \u0111\u1ED9 h\u1ED3i Th\u1EC3 l\u1EF1c Dash + +15% T\u1ED1c ch\u1EA1y trong 45s."
+  icon: {fileID: 21300000, guid: e7e00169bbe351040a2e940c7d8ebf69, type: 3}
+  worldPickupSprite: {fileID: 21300000, guid: e7e00169bbe351040a2e940c7d8ebf69, type: 3}
+  vfxTint: {r: 0.36, g: 0.88, b: 0.86, a: 1}
+  goldPrice: 240
+  sellPrice: 120
+  maxStashStack: 10
+  unlockRunTier: 1
+  effectType: 5
+  primaryValue: 0.35
+  secondaryValue: 0.15
+  durationSeconds: 45
+  cooldownSeconds: 15
+  cooldownGroup: 3
+  allowInPvP: 1

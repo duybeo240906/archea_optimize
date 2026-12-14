@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: mage_j11_lv70
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: mage_j11_lv70
+  displayName: "Thi\xEAn Th\u1EA1ch H\u1EE7y Di\u1EC7t"
+  description: "6.2 AP, v\xF9ng 8.5m. Ni\u1EC7m ch\xFA v\u1EBD \u0111\u1EA1i ph\xE1p tr\u1EADn g\u1ECDi Thi\xEAn Th\u1EA1ch r\u1EF1c ch\xE1y kh\u1ED5ng l\u1ED3 gi\xE1ng xu\u1ED1ng h\u1EE7y di\u1EC7t to\xE0n b\u1ED9 khu v\u1EF1c v\xE0 \u0111\u1EC3 l\u1EA1i h\u1ED1 dung nham thi\xEAu \u0111\u1ED1t 3s."
+  icon: {fileID: 21300000, guid: 3003f94d01b8502468326d46231f2c79, type: 3}
+  ownerClass: 2
+  ownerJob: 9
+  requiredLevel: 70
+  category: 1
+  baseCooldown: 31
+  adRatio: 0
+  apRatio: 6.2
+  damageType: 1
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 8.5
+  vfxColor: {r: 0.44, g: 0.82, b: 1, a: 1}
+  vfxAssetId: moves/meteor-call
+  windup: 0.38
+  hitStop: 0.22
+  shake: 0.32
+  recovery: 0.36
+  allowAirCast: 0
+  requiresTargetPoint: 1

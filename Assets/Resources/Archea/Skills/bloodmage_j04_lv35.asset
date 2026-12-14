@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: bloodmage_j04_lv35
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: bloodmage_j04_lv35
+  displayName: "Huy\u1EBFt X\xFAc Tu"
+  description: "T\u1ED1n 5% HP, g\xE2y 2.6 AP, v\xF9ng 5.0m ph\xEDa tr\u01B0\u1EDBc. Tri\u1EC7u h\u1ED3i c\xE1c x\xFAc tu m\xE1u qu\u1EA5t l\xEAn t\u1EEB m\u1EB7t \u0111\u1EA5t tr\xF3i ch\xE2n \u0111\u1ECBch 1.2s."
+  icon: {fileID: 21300000, guid: a10fc4434ecc86f4b9cf951982055bef, type: 3}
+  ownerClass: 2
+  ownerJob: 8
+  requiredLevel: 35
+  category: 0
+  baseCooldown: 9
+  adRatio: 0
+  apRatio: 2.6
+  damageType: 1
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 5
+  vfxColor: {r: 0.92, g: 0.24, b: 0.38, a: 1}
+  vfxAssetId: shadow/shadow-tendrils
+  windup: 0.14
+  hitStop: 0.08
+  shake: 0.11
+  recovery: 0.18
+  allowAirCast: 0
+  requiresTargetPoint: 1

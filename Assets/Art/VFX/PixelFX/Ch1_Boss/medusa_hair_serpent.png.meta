@@ -1,0 +1,466 @@
+fileFormatVersion: 2
+guid: c4b14112ec37d594faecd00a1fc2073f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8544281471444065566
+    second: medusa_hair_serpent_0
+  - first:
+      213: 9028492730681986501
+    second: medusa_hair_serpent_1
+  - first:
+      213: -7955415926214532874
+    second: medusa_hair_serpent_2
+  - first:
+      213: -5492885630111132738
+    second: medusa_hair_serpent_3
+  - first:
+      213: 9005209259810545871
+    second: medusa_hair_serpent_4
+  - first:
+      213: -5196374894739587260
+    second: medusa_hair_serpent_5
+  - first:
+      213: -7400839827907842181
+    second: medusa_hair_serpent_6
+  - first:
+      213: 8870054295105434736
+    second: medusa_hair_serpent_7
+  - first:
+      213: 1169191873005343612
+    second: medusa_hair_serpent_8
+  - first:
+      213: -2686896953742120074
+    second: medusa_hair_serpent_9
+  - first:
+      213: 5408477729048310960
+    second: medusa_hair_serpent_10
+  - first:
+      213: -7784001782515472365
+    second: medusa_hair_serpent_11
+  - first:
+      213: -5032376082028799378
+    second: medusa_hair_serpent_12
+  - first:
+      213: -2405793497823236581
+    second: medusa_hair_serpent_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: medusa_hair_serpent_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 972e5748e15965f4f9521199e8e6c7ac
+      internalID: -202670253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_hair_serpent_001
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 192
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 048f59a8785d76646a3192ebdf7a939d
+      internalID: -1214915006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_hair_serpent_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 192
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fed9a556f152e54bb5d628a6c26e851
+      internalID: -44910624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_hair_serpent_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a3f08ac4b60aba41b80a87de913204f
+      internalID: -1347270757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_hair_serpent_004
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 128
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a4b38c3ebdfdaa4f9bd65276cab26d3
+      internalID: 351591358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_hair_serpent_005
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 128
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f1ae40b74172d249bd1ebe3aa2f5541
+      internalID: -163477530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_hair_serpent_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e49a7691ff67cff4f9948aa1966f93aa
+      internalID: 1779231700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_hair_serpent_007
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 64
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 657a7b0a5d13cc84b93b06016e42ec0d
+      internalID: -1451125825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_hair_serpent_008
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 64
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1adbb0b806fc049409df1c728947890d
+      internalID: 619522080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_hair_serpent_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 600cbee6ef0d78647b605467e867b365
+      internalID: 1859197387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_hair_serpent_010
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4420ac19a122c7d4ea3d842dcd0e4638
+      internalID: 1518384826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_hair_serpent_011
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8c88e8266439ec4497516fb825ca923
+      internalID: -853324326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b402e4577c3e8e64ca9a3f8bdbd9d528
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      medusa_hair_serpent_0: -8544281471444065566
+      medusa_hair_serpent_000: -202670253
+      medusa_hair_serpent_001: -1214915006
+      medusa_hair_serpent_002: -44910624
+      medusa_hair_serpent_003: -1347270757
+      medusa_hair_serpent_004: 351591358
+      medusa_hair_serpent_005: -163477530
+      medusa_hair_serpent_006: 1779231700
+      medusa_hair_serpent_007: -1451125825
+      medusa_hair_serpent_008: 619522080
+      medusa_hair_serpent_009: 1859197387
+      medusa_hair_serpent_010: 1518384826
+      medusa_hair_serpent_011: -853324326
+      medusa_hair_serpent_012: 549048746
+      medusa_hair_serpent_013: 839047628
+      medusa_hair_serpent_1: 9028492730681986501
+      medusa_hair_serpent_10: 5408477729048310960
+      medusa_hair_serpent_11: -7784001782515472365
+      medusa_hair_serpent_12: -5032376082028799378
+      medusa_hair_serpent_13: -2405793497823236581
+      medusa_hair_serpent_2: -7955415926214532874
+      medusa_hair_serpent_3: -5492885630111132738
+      medusa_hair_serpent_4: 9005209259810545871
+      medusa_hair_serpent_5: -5196374894739587260
+      medusa_hair_serpent_6: -7400839827907842181
+      medusa_hair_serpent_7: 8870054295105434736
+      medusa_hair_serpent_8: 1169191873005343612
+      medusa_hair_serpent_9: -2686896953742120074
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

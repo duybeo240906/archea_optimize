@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf1ba729f8244c8479495510b8313916, type: 3}
+  m_Name: Job_Monk
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.JobGrowthProfile
+  jobId: 4
+  parentClass: 1
+  displayName: "V\xF5 T\u0103ng (Monk)"
+  isSecretJob: 0
+  summary: "C\xE2n b\u1EB1ng AD + HP + PDF, v\xF5 \u0111\u1EA1o ki\xEAn \u0111\u1ECBnh."
+  accentColor: {r: 1, g: 0.78, b: 0.4, a: 1}
+  hpPerLevel: 20
+  adPerLevel: 3.8
+  apPerLevel: 1.8
+  pdfPerLevel: 3.8
+  mdfPerLevel: 2.6
+  agiPerLevel: 2.8
+  cdPerLevel: 2.8

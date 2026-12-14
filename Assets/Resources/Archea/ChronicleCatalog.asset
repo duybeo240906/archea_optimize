@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80ec8bf1544dd93468d992a271a60eaf, type: 3}
+  m_Name: ChronicleCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.ChronicleCatalog
+  missions:
+  - {fileID: 11400000, guid: ceb92bff810082948ace96dc1b6aefcf, type: 2}
+  - {fileID: 11400000, guid: 3b4998480bedd354fa31ece835b1cee0, type: 2}
+  - {fileID: 11400000, guid: 71d42518681e2894f82cddb9b0b2f448, type: 2}
+  - {fileID: 11400000, guid: 1db5701cbc036344ab39610986afc765, type: 2}
+  - {fileID: 11400000, guid: 4bdafd2d40c292e419ad188b7542a284, type: 2}
+  - {fileID: 11400000, guid: b31446c55dab0564896365a79de4ec8b, type: 2}
+  - {fileID: 11400000, guid: 24071b5876b799c41912f14e6de2ada0, type: 2}
+  - {fileID: 11400000, guid: 309548b2767e79148b58af6b2fad8e71, type: 2}
+  - {fileID: 11400000, guid: 6835a58c95cbf6e45ada2a3d78569951, type: 2}
+  - {fileID: 11400000, guid: 61f1173a53250564cbc103136a01d0b5, type: 2}
+  - {fileID: 11400000, guid: 721d321b30cab2944bf4b88ed02456e9, type: 2}
+  - {fileID: 11400000, guid: ae116e62690653c48afd5fbe5b871297, type: 2}
+  - {fileID: 11400000, guid: 2ec3dfb8107de0940b82092e840b7aaa, type: 2}
+  - {fileID: 11400000, guid: a8eb65f6ad292e04abe9e28e4d40fe4b, type: 2}
+  - {fileID: 11400000, guid: 77fb84674b7e94c4f890b50294f03703, type: 2}

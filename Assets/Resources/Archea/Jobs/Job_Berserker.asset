@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf1ba729f8244c8479495510b8313916, type: 3}
+  m_Name: Job_Berserker
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.JobGrowthProfile
+  jobId: 3
+  parentClass: 0
+  displayName: "Cu\u1ED3ng Chi\u1EBFn (Berserker)"
+  isSecretJob: 0
+  summary: "C\u1EF1c m\u1EA1nh AD + HP, cu\u1ED3ng n\u1ED9 h\u1EE7y di\u1EC7t."
+  accentColor: {r: 1, g: 0.42, b: 0.36, a: 1}
+  hpPerLevel: 23
+  adPerLevel: 5.2
+  apPerLevel: 0.8
+  pdfPerLevel: 2.4
+  mdfPerLevel: 1.6
+  agiPerLevel: 2.4
+  cdPerLevel: 2.2

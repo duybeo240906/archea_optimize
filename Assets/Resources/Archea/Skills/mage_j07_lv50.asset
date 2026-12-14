@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: mage_j07_lv50
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: mage_j07_lv50
+  displayName: "C\u1EEDu Thi\xEAn L\xF4i Ph\u1EA1t"
+  description: "4.8 AP, v\xF9ng 6.5m ph\xEDa tr\u01B0\u1EDBc. K\xE9o m\xE2y b\xE3o v\xE0 gi\xE1ng li\xEAn ho\xE0n 3 c\u1ED9t thi\xEAn l\xF4i c\u1EF1c \u0111\u1EA1i xu\u1ED1ng chi\u1EBFn tr\u01B0\u1EDDng, g\xE2y cho\xE1ng 1.2s."
+  icon: {fileID: 21300000, guid: 72b8a856c8a785643bbba1b7c4e35db2, type: 3}
+  ownerClass: 2
+  ownerJob: 9
+  requiredLevel: 50
+  category: 1
+  baseCooldown: 25
+  adRatio: 0
+  apRatio: 4.8
+  damageType: 1
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 6.5
+  vfxColor: {r: 0.44, g: 0.82, b: 1, a: 1}
+  vfxAssetId: moves/lightning-call
+  windup: 0.28
+  hitStop: 0.15
+  shake: 0.24
+  recovery: 0.3
+  allowAirCast: 0
+  requiresTargetPoint: 1

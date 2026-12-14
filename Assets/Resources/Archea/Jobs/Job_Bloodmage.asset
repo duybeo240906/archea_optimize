@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf1ba729f8244c8479495510b8313916, type: 3}
+  m_Name: Job_Bloodmage
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.JobGrowthProfile
+  jobId: 8
+  parentClass: 2
+  displayName: "Huy\u1EBFt Ph\xE1p (Bloodmage)"
+  isSecretJob: 0
+  summary: "M\u1EA1nh HP + AP, huy\u1EBFt ph\xE1p b\u1EC1n b\u1EC9."
+  accentColor: {r: 0.92, g: 0.24, b: 0.38, a: 1}
+  hpPerLevel: 24
+  adPerLevel: 1.6
+  apPerLevel: 4.4
+  pdfPerLevel: 2.4
+  mdfPerLevel: 3
+  agiPerLevel: 1.6
+  cdPerLevel: 2.8

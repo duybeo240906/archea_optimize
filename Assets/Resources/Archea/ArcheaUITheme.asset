@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ab6a27bc01d021448813b678360fdac, type: 3}
+  m_Name: ArcheaUITheme
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.ArcheaUITheme
+  fontRegular: {fileID: 12800000, guid: 9816dbe8373ff8841aabfe9cb1da1649, type: 3}
+  fontMedium: {fileID: 12800000, guid: 1752e1a1ff7f0e84fb8350231a01e2e5, type: 3}
+  fontSemiBold: {fileID: 12800000, guid: 7498f109649bf1242a2ad7d1b2d1e0a5, type: 3}
+  fontBold: {fileID: 12800000, guid: 778798fd4fa76274c99d3d37f451853b, type: 3}
+  outlineDark: {r: 0.05490196, g: 0.047058824, b: 0.078431375, a: 1}
+  panelFill: {r: 0.078431375, g: 0.07058824, b: 0.105882354, a: 0.9411765}
+  panelSubFill: {r: 0.11372549, g: 0.101960786, b: 0.15294118, a: 0.98039216}
+  hoverFill: {r: 0.15686275, g: 0.13725491, b: 0.21176471, a: 1}
+  goldMid: {r: 0.7882353, g: 0.6039216, b: 0.29411766, a: 1}
+  goldHighlight: {r: 0.9411765, g: 0.84313726, b: 0.54901963, a: 1}
+  textPrimary: {r: 0.95686275, g: 0.9372549, b: 0.9019608, a: 1}
+  textSecondary: {r: 0.7058824, g: 0.68235296, b: 0.7607843, a: 1}
+  textAccent: {r: 0.9529412, g: 0.8509804, b: 0.54509807, a: 1}
+  textClassTag: {r: 0.9098039, g: 0.7882353, b: 0.47843137, a: 1}
+  lockedGrey: {r: 0.3882353, g: 0.38039216, b: 0.43137255, a: 1}
+  hpRed: {r: 0.7882353, g: 0.21176471, b: 0.27450982, a: 1}
+  staminaAmber: {r: 0.8862745, g: 0.65882355, b: 0.23137255, a: 1}
+  expBlue: {r: 0.2901961, g: 0.6392157, b: 0.9411765, a: 1}
+  panelMain9Slice: {fileID: 21300000, guid: ef8d2f0f9af886740a0f17fb37a15fd3, type: 3}
+  panelSub9Slice: {fileID: 21300000, guid: 09bb06281af49dc40913f8743295d9de, type: 3}
+  headerBar9Slice: {fileID: 21300000, guid: 01c32dcc3023a524abaac99d9ed89bea, type: 3}
+  ornamentCornerFlourish: {fileID: 21300000, guid: c8af03babccef2d44a297b1b6f30076e, type: 3}
+  ornamentDivider: {fileID: 21300000, guid: 377864e6a668f0b4fae7f75057aa208b, type: 3}
+  buttonNormal9Slice: {fileID: 21300000, guid: 69c76a54a35c9f143a7b97fe49d8184c, type: 3}
+  buttonHover9Slice: {fileID: 21300000, guid: c75640b4021fbc64bafa43b4d7810d75, type: 3}
+  buttonPressed9Slice: {fileID: 21300000, guid: 45aa1b14008b2534092a656c5ed7f274, type: 3}
+  buttonDisabled9Slice: {fileID: 21300000, guid: 1111408d7f3eb544597adf610204e610, type: 3}
+  closeButtonNormal: {fileID: -1300129359, guid: 5b1871c56e370f74991cb73a2873ec80, type: 3}
+  closeButtonHover: {fileID: 1303345027, guid: 5b1871c56e370f74991cb73a2873ec80, type: 3}
+  badgePill9Slice: {fileID: 21300000, guid: e231324aefe09ba4db04e456f3363793, type: 3}
+  hudPortraitFrame: {fileID: 21300000, guid: bf9d3f54c95430c4980489b1044468b9, type: 3}
+  hudLevelBadge: {fileID: 21300000, guid: 7112806d66c7b164ba160fbf8d35e457, type: 3}
+  hudHpBg9Slice: {fileID: 21300000, guid: dd3c35515b3b42c4b8ba8ef121e9e133, type: 3}
+  hudHpFill: {fileID: 21300000, guid: 0995d55656891934abcf079410e14cf7, type: 3}
+  hudStaminaBg9Slice: {fileID: 21300000, guid: 90c62e6806f6cbe478463a8b98dd4709, type: 3}
+  hudStaminaFill: {fileID: 21300000, guid: 97c7e364089237847a1f439614c3b978, type: 3}
+  hudExpBg9Slice: {fileID: 21300000, guid: 0c68a67706f809944bdc061c18977612, type: 3}
+  hudExpFill: {fileID: 21300000, guid: 7788acc181e709047afc5bcef13a9575, type: 3}
+  hudSkillSlotRegular: {fileID: 21300000, guid: c5ca18aac78a2134aa19a603a183bb7c, type: 3}
+  hudSkillSlotUltimate: {fileID: 21300000, guid: 646a051dfb8be024bb7a1baf6458763d, type: 3}
+  hudKeycapBadge: {fileID: 21300000, guid: c31530abd31c3874195eee966ab9b7fb, type: 3}
+  iconGold: {fileID: 21300000, guid: 336ea285607b0854ca8207f9a6c8df76, type: 3}
+  bossBarUnderSprite: {fileID: 21300000, guid: feb8c53c7ac73404f94951085083db89, type: 3}
+  bossBarProgressSprite: {fileID: 21300000, guid: 393a18b86945d9b4bb52ed75d41f86ba, type: 3}
+  menuBackdropDiorama: {fileID: 21300000, guid: 380c74535d7e30944b58aa861610e39d, type: 3}
+  menuTitleEmblem: {fileID: 21300000, guid: 6ad88f4bbb0114d4d807713de0560608, type: 3}
+  menuVineLeft: {fileID: 21300000, guid: 9fee3df1380029345bc7504d1376aaa4, type: 3}
+  menuVineRight: {fileID: 21300000, guid: b2b4c501e15954c48a696ddd471cbdf8, type: 3}
+  shopEmblemIcon: {fileID: 21300000, guid: 0ca1148976f86b1488adf76b632d9f53, type: 3}
+  shopItemSlotNormal: {fileID: 21300000, guid: 97dcdb697a549d447b1cb2c4cdf8ab7c, type: 3}
+  shopItemSlotHover: {fileID: 21300000, guid: 76bbf89fff214e04a86dce53e75166a4, type: 3}
+  shopItemSlotSelected: {fileID: 21300000, guid: a1ac48497d9a50345946095a00e74ad6, type: 3}
+  shopEmptyChestEmblem: {fileID: 21300000, guid: e70a77ca58e3f124d814fed25468044a, type: 3}
+  shopDecoCoinBanner: {fileID: 21300000, guid: 52b38b86cd047b8419b79489b4f14908, type: 3}
+  shopDecoHerbFlourish: {fileID: 21300000, guid: e4bef427b1609b349b99b1360ce6a75d, type: 3}
+  merchantPortrait: {fileID: 21300000, guid: a52bd95359f812d47927ea083bb823dc, type: 3}
+  stHeaderEmblem: {fileID: 21300000, guid: 355d00599a31f0f4293667073a0476fd, type: 3}
+  stBgArcaneRings: {fileID: 21300000, guid: 1d9ca6ef47bb5284480a43aa11d291ea, type: 3}
+  stNodeRegularUnlocked: {fileID: 21300000, guid: 031570711e4f0bb40b3c505b013ae6d3, type: 3}
+  stNodeLockedGrey: {fileID: 21300000, guid: b170162b6c73c114fb646718f977f668, type: 3}
+  stNodeUltimateUnlocked: {fileID: 21300000, guid: 7bd3b5ae1f8dca243b988665ccb0270a, type: 3}
+  stNodeUltimateLockedGrey: {fileID: 21300000, guid: 5937c2c1a38589243a1db83953bb5ac8, type: 3}
+  stLockOverlay: {fileID: 21300000, guid: 89b0d8998da553b4faf7591d1197926e, type: 3}
+  stNodeSelectedGlow: {fileID: 21300000, guid: bf7a93a4d7283114b93963971ea779df, type: 3}
+  stNodeLevelBadge: {fileID: 21300000, guid: 50f2e5e9bacc4304bbd4547a1d88b106, type: 3}
+  stNodeSecretIcon: {fileID: 21300000, guid: f15def685d95a7b4381357de57dc2186, type: 3}
+  stLineUnlocked: {fileID: 21300000, guid: 2ce19534eb0bfe0449f41c1a77a0fbbd, type: 3}
+  stLineLocked: {fileID: 21300000, guid: a15906a6cc8157e419c03c5b69e02e08, type: 3}
+  dialogueBox9Slice: {fileID: 21300000, guid: 06861a11e116bee44b25b317d98be1da, type: 3}
+  nameplate9Slice: {fileID: 21300000, guid: ed03f1e674627a246a01f87753b9f0b4, type: 3}
+  dialoguePortraitFrame: {fileID: 21300000, guid: 2a84102ec15433f43bfacdd59765a7aa, type: 3}
+  toastFrame9Slice: {fileID: 21300000, guid: 9c686c5eb6121c944af411a84394e475, type: 3}
+  interactBadge9Slice: {fileID: 21300000, guid: f8d45e10d1eba3d4da729b8f2b2b53ef, type: 3}

@@ -1,0 +1,804 @@
+fileFormatVersion: 2
+guid: 6e20e073ddeed7c4292cdde5f5aa7cce
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -114260461238438000
+    second: phoenix-wave_0
+  - first:
+      213: 5774044501045701845
+    second: phoenix-wave_1
+  - first:
+      213: 4237432240378159836
+    second: phoenix-wave_2
+  - first:
+      213: 4293296853453631322
+    second: phoenix-wave_3
+  - first:
+      213: -2218644223882967060
+    second: phoenix-wave_4
+  - first:
+      213: -9150935558491409861
+    second: phoenix-wave_5
+  - first:
+      213: -5224313857985319574
+    second: phoenix-wave_6
+  - first:
+      213: -6559490372846318136
+    second: phoenix-wave_7
+  - first:
+      213: 3227675565921072957
+    second: phoenix-wave_8
+  - first:
+      213: -9205573552723884248
+    second: phoenix-wave_9
+  - first:
+      213: -3320974863259050765
+    second: phoenix-wave_10
+  - first:
+      213: -6519415201360370462
+    second: phoenix-wave_11
+  - first:
+      213: 5832482485245705690
+    second: phoenix-wave_12
+  - first:
+      213: 5698312986400697637
+    second: phoenix-wave_13
+  - first:
+      213: -2612956036830055811
+    second: phoenix-wave_14
+  - first:
+      213: -829536044262624428
+    second: phoenix-wave_15
+  - first:
+      213: 5372241838990637346
+    second: phoenix-wave_16
+  - first:
+      213: -7220985826582572744
+    second: phoenix-wave_17
+  - first:
+      213: -522215110072368801
+    second: phoenix-wave_18
+  - first:
+      213: -8435831928593832802
+    second: phoenix-wave_19
+  - first:
+      213: -1576705009867571804
+    second: phoenix-wave_20
+  - first:
+      213: -6167332803535168719
+    second: phoenix-wave_21
+  - first:
+      213: 3632596069370946596
+    second: phoenix-wave_22
+  - first:
+      213: -1935973723196596256
+    second: phoenix-wave_23
+  - first:
+      213: -470506250530032217
+    second: phoenix-wave_24
+  - first:
+      213: -1622432968495832388
+    second: phoenix-wave_25
+  - first:
+      213: 9221423822111872267
+    second: phoenix-wave_26
+  - first:
+      213: 4597346992536279434
+    second: phoenix-wave_27
+  - first:
+      213: 5818545817853299133
+    second: phoenix-wave_28
+  - first:
+      213: -245411898685739212
+    second: phoenix-wave_29
+  - first:
+      213: -2993694500805798043
+    second: phoenix-wave_30
+  - first:
+      213: 71049118863579989
+    second: phoenix-wave_31
+  - first:
+      213: -7654167723852237831
+    second: phoenix-wave_32
+  - first:
+      213: -6013632281938723185
+    second: phoenix-wave_33
+  - first:
+      213: 4431005433863370346
+    second: phoenix-wave_34
+  - first:
+      213: 7003095141059449446
+    second: phoenix-wave_35
+  - first:
+      213: 4720312132874645582
+    second: phoenix-wave_36
+  - first:
+      213: -92705989573638014
+    second: phoenix-wave_37
+  - first:
+      213: 2567969056266426131
+    second: phoenix-wave_38
+  - first:
+      213: -6685697025767528316
+    second: phoenix-wave_39
+  - first:
+      213: 1537790315678224410
+    second: phoenix-wave_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: phoenix-wave_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 608
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55a4ce1dd3d34ff46b4f1d3dcb59a4fc
+      internalID: 1988892707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 608
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df3c24d21039d524b93f661a794c162d
+      internalID: -989749252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 608
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1609a6deeb56e3844a8e4e0abe55d1ba
+      internalID: -2116956595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 608
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a00ea2b74ced4af47b243705e774e25f
+      internalID: 2008939223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 608
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d801f8e33163cc143b36a91874b1692b
+      internalID: -1959245885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 456
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 784d52d8b5c804b439a0bd20afcfd00c
+      internalID: -1757537034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_006
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 456
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 752263277da401a44a553d5c6ae9c1d3
+      internalID: 1650814822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_007
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 456
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f04552b90ca48864d85ee4289b3ca0cf
+      internalID: 1904115608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_008
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 456
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9876db1c783c59940951baa07f845126
+      internalID: -972784867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_009
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 456
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f943648390440c44289b085c4dce1b62
+      internalID: 1810755237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd6557d73adff514394e546f8010c27f
+      internalID: -1044837566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_011
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 304
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fed365888eda195468a51fae96e6e6a9
+      internalID: -436523854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_012
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 304
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83f0699e8a3220e4184dee4395149b07
+      internalID: -681143482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_013
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 304
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6cf215cdaacb4f438dfb635def8e637
+      internalID: 1014931768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_014
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 304
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5906595ecbfabb408fa10caf3544e9b
+      internalID: -1671124826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baf4d9130a590754fa7df2d41cb65975
+      internalID: 1564621995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_016
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 152
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bf3e138a8877b947897676ebd86e9be
+      internalID: -1639313351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_017
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 152
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57a36d769500fc14eb0e341c70c81c21
+      internalID: 1490936520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_018
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 152
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc39f550a0c22d345a9171d54ceaf5c6
+      internalID: 90808034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_019
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 152
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bda706c654fd3e548abeac8f7c461232
+      internalID: 1969089402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d7dcfa216dd10744bcdb21b7702b208
+      internalID: -599675032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phoenix-wave_021
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 152
+      alignment: 9
+      pivot: {x: 0.6826923, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b16a5674e714e0c4a936805bb45b2bc5
+      internalID: -2071417192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b1b40ce3525d76e4b8051bed0d337ab1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      phoenix-wave_0: -114260461238438000
+      phoenix-wave_000: 1988892707
+      phoenix-wave_001: -989749252
+      phoenix-wave_002: -2116956595
+      phoenix-wave_003: 2008939223
+      phoenix-wave_004: -1959245885
+      phoenix-wave_005: -1757537034
+      phoenix-wave_006: 1650814822
+      phoenix-wave_007: 1904115608
+      phoenix-wave_008: -972784867
+      phoenix-wave_009: 1810755237
+      phoenix-wave_010: -1044837566
+      phoenix-wave_011: -436523854
+      phoenix-wave_012: -681143482
+      phoenix-wave_013: 1014931768
+      phoenix-wave_014: -1671124826
+      phoenix-wave_015: 1564621995
+      phoenix-wave_016: -1639313351
+      phoenix-wave_017: 1490936520
+      phoenix-wave_018: 90808034
+      phoenix-wave_019: 1969089402
+      phoenix-wave_020: -599675032
+      phoenix-wave_021: -2071417192
+      phoenix-wave_022: 1279006374
+      phoenix-wave_023: 1941265900
+      phoenix-wave_1: 5774044501045701845
+      phoenix-wave_10: -3320974863259050765
+      phoenix-wave_11: -6519415201360370462
+      phoenix-wave_12: 5832482485245705690
+      phoenix-wave_13: 5698312986400697637
+      phoenix-wave_14: -2612956036830055811
+      phoenix-wave_15: -829536044262624428
+      phoenix-wave_16: 5372241838990637346
+      phoenix-wave_17: -7220985826582572744
+      phoenix-wave_18: -522215110072368801
+      phoenix-wave_19: -8435831928593832802
+      phoenix-wave_2: 4237432240378159836
+      phoenix-wave_20: -1576705009867571804
+      phoenix-wave_21: -6167332803535168719
+      phoenix-wave_22: 3632596069370946596
+      phoenix-wave_23: -1935973723196596256
+      phoenix-wave_24: -470506250530032217
+      phoenix-wave_25: -1622432968495832388
+      phoenix-wave_26: 9221423822111872267
+      phoenix-wave_27: 4597346992536279434
+      phoenix-wave_28: 5818545817853299133
+      phoenix-wave_29: -245411898685739212
+      phoenix-wave_3: 4293296853453631322
+      phoenix-wave_30: -2993694500805798043
+      phoenix-wave_31: 71049118863579989
+      phoenix-wave_32: -7654167723852237831
+      phoenix-wave_33: -6013632281938723185
+      phoenix-wave_34: 4431005433863370346
+      phoenix-wave_35: 7003095141059449446
+      phoenix-wave_36: 4720312132874645582
+      phoenix-wave_37: -92705989573638014
+      phoenix-wave_38: 2567969056266426131
+      phoenix-wave_39: -6685697025767528316
+      phoenix-wave_4: -2218644223882967060
+      phoenix-wave_40: 1537790315678224410
+      phoenix-wave_5: -9150935558491409861
+      phoenix-wave_6: -5224313857985319574
+      phoenix-wave_7: -6559490372846318136
+      phoenix-wave_8: 3227675565921072957
+      phoenix-wave_9: -9205573552723884248
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,955 @@
+fileFormatVersion: 2
+guid: 0fa29ad9b81cbe141973a6b81e5388a1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5114881115783035884
+    second: spin-slash_ice_0
+  - first:
+      213: 1729474798703224914
+    second: spin-slash_ice_1
+  - first:
+      213: 761491470826683321
+    second: spin-slash_ice_2
+  - first:
+      213: 5252549142088346491
+    second: spin-slash_ice_3
+  - first:
+      213: 7834310399395066079
+    second: spin-slash_ice_4
+  - first:
+      213: -2136139866327864193
+    second: spin-slash_ice_5
+  - first:
+      213: -106610968996766757
+    second: spin-slash_ice_6
+  - first:
+      213: 8463541549440110525
+    second: spin-slash_ice_7
+  - first:
+      213: -6411864019110777816
+    second: spin-slash_ice_8
+  - first:
+      213: 54240683460026378
+    second: spin-slash_ice_9
+  - first:
+      213: 6219938055730364246
+    second: spin-slash_ice_10
+  - first:
+      213: 4928632133002759061
+    second: spin-slash_ice_11
+  - first:
+      213: -3603826209769908412
+    second: spin-slash_ice_12
+  - first:
+      213: -8450476441773829206
+    second: spin-slash_ice_13
+  - first:
+      213: 3313161395831875481
+    second: spin-slash_ice_14
+  - first:
+      213: 1280850569120234156
+    second: spin-slash_ice_15
+  - first:
+      213: -6036236112260437060
+    second: spin-slash_ice_16
+  - first:
+      213: 5956052427606523845
+    second: spin-slash_ice_17
+  - first:
+      213: 5340402824391747379
+    second: spin-slash_ice_18
+  - first:
+      213: 8820287992901572691
+    second: spin-slash_ice_19
+  - first:
+      213: -4401810885575886753
+    second: spin-slash_ice_20
+  - first:
+      213: 1752823890064574027
+    second: spin-slash_ice_21
+  - first:
+      213: 8725513591138316069
+    second: spin-slash_ice_22
+  - first:
+      213: 8201802075822896501
+    second: spin-slash_ice_23
+  - first:
+      213: 2793559947468561421
+    second: spin-slash_ice_24
+  - first:
+      213: 904889453963545183
+    second: spin-slash_ice_25
+  - first:
+      213: 4014113401164333402
+    second: spin-slash_ice_26
+  - first:
+      213: -4443294627737208771
+    second: spin-slash_ice_27
+  - first:
+      213: -5471927728174025012
+    second: spin-slash_ice_28
+  - first:
+      213: -408482378860515545
+    second: spin-slash_ice_29
+  - first:
+      213: -8221001133946499461
+    second: spin-slash_ice_30
+  - first:
+      213: 7078685420711646311
+    second: spin-slash_ice_31
+  - first:
+      213: 8863642173830408117
+    second: spin-slash_ice_32
+  - first:
+      213: -7736371265092400624
+    second: spin-slash_ice_33
+  - first:
+      213: 3005624720798911372
+    second: spin-slash_ice_34
+  - first:
+      213: 6445130854646543708
+    second: spin-slash_ice_35
+  - first:
+      213: 2222821055801117503
+    second: spin-slash_ice_36
+  - first:
+      213: 7227452702426867096
+    second: spin-slash_ice_37
+  - first:
+      213: 2565508422485184015
+    second: spin-slash_ice_38
+  - first:
+      213: 2810090178596289370
+    second: spin-slash_ice_39
+  - first:
+      213: 1915568311808551622
+    second: spin-slash_ice_40
+  - first:
+      213: -4296431569705634054
+    second: spin-slash_ice_41
+  - first:
+      213: -3451687976603367381
+    second: spin-slash_ice_42
+  - first:
+      213: -3034809950308502172
+    second: spin-slash_ice_43
+  - first:
+      213: -7308813734393785213
+    second: spin-slash_ice_44
+  - first:
+      213: -3589578000448373866
+    second: spin-slash_ice_45
+  - first:
+      213: 7614462564891356147
+    second: spin-slash_ice_46
+  - first:
+      213: -5576723122661870299
+    second: spin-slash_ice_47
+  - first:
+      213: -3629070542277628510
+    second: spin-slash_ice_48
+  - first:
+      213: -8199864886248102293
+    second: spin-slash_ice_49
+  - first:
+      213: 3615873655692719586
+    second: spin-slash_ice_50
+  - first:
+      213: 8270380803464218708
+    second: spin-slash_ice_51
+  - first:
+      213: -1896476519702462245
+    second: spin-slash_ice_52
+  - first:
+      213: -3498704910418851765
+    second: spin-slash_ice_53
+  - first:
+      213: -7547715643435763446
+    second: spin-slash_ice_54
+  - first:
+      213: 8293288602343625629
+    second: spin-slash_ice_55
+  - first:
+      213: 5052705882810444497
+    second: spin-slash_ice_56
+  - first:
+      213: 7569134360101113408
+    second: spin-slash_ice_57
+  - first:
+      213: -6129752301287185946
+    second: spin-slash_ice_58
+  - first:
+      213: -4357884131451305610
+    second: spin-slash_ice_59
+  - first:
+      213: -2751123033415418165
+    second: spin-slash_ice_60
+  - first:
+      213: -4482857749732155867
+    second: spin-slash_ice_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spin-slash_ice_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f09be9bc58f2c46a02ed131253074a
+      internalID: -364147435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 624
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6382a190f7709fb43a7286b7e0040658
+      internalID: -1867055485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 624
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63cbf892ab91d5b4f8949048b6b53347
+      internalID: -1799245456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 624
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 287220273f40dd04ab697fe3d904d427
+      internalID: -157102371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 737c14eb85bda4940a61e484838fddc0
+      internalID: 823325755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_005
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 520
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aba1961581b9b2d41a94de93fcba0ce6
+      internalID: 1782143955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_006
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 520
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2549bbfd16535547b2bf55d395619a0
+      internalID: 1087626291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_007
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 520
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 547f6cdd56734984c881aa0f527c573a
+      internalID: 1042378138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccff756560fcd6f4ab364f80006a51dd
+      internalID: -771633231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_009
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 416
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6693f41125b40b94a85582b0434e927d
+      internalID: 2118970888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_010
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 416
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc1e5873125e0444a58426361d89ef1
+      internalID: 205278048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_011
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 416
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 495e468616db7a644acf0a3c8b8ffdae
+      internalID: -793137042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ce9e743dfe9caf42989a8c02ebfd038
+      internalID: 333947548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_013
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 312
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a75b86e5afc9a374a9c0447839c131af
+      internalID: -971628148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_014
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 312
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b83b9f488d0ec904bb7ada09bba8b7be
+      internalID: 1625068388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_015
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 312
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b87ec28d0e4c21f4a96d6135f7b8a983
+      internalID: 652880642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02fba8dfc1b72404aae550f5816def4f
+      internalID: 1599252183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_017
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 208
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 950ebd60c28a44b469df79fe2c9bc48d
+      internalID: 2030902392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_018
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 208
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eace8ce68bc27c045b1b3d03628ee9d6
+      internalID: 193343229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_019
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 208
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cf7a96aaf68595458309e79f18489d8
+      internalID: 1056534046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 297a38ebaa6364e469d8229ce8de1c41
+      internalID: -835004041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_021
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 104
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aebf82ea34036042ac94cd2786ce61b
+      internalID: 1980831183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_022
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 104
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e8753b2621c2064d9dc1c47afc645db
+      internalID: -1780606171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_023
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 104
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab8d27ce337f87948b3e4c398aaf54a1
+      internalID: -116502550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spin-slash_ice_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f832c05904f724a4a85e4a9680a6e0a5
+      internalID: -1385023926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 772fa3ab1c7531d41963957034e57124
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spin-slash_ice_0: -5114881115783035884
+      spin-slash_ice_000: -364147435
+      spin-slash_ice_001: -1867055485
+      spin-slash_ice_002: -1799245456
+      spin-slash_ice_003: -157102371
+      spin-slash_ice_004: 823325755
+      spin-slash_ice_005: 1782143955
+      spin-slash_ice_006: 1087626291
+      spin-slash_ice_007: 1042378138
+      spin-slash_ice_008: -771633231
+      spin-slash_ice_009: 2118970888
+      spin-slash_ice_010: 205278048
+      spin-slash_ice_011: -793137042
+      spin-slash_ice_012: 333947548
+      spin-slash_ice_013: -971628148
+      spin-slash_ice_014: 1625068388
+      spin-slash_ice_015: 652880642
+      spin-slash_ice_016: 1599252183
+      spin-slash_ice_017: 2030902392
+      spin-slash_ice_018: 193343229
+      spin-slash_ice_019: 1056534046
+      spin-slash_ice_020: -835004041
+      spin-slash_ice_021: 1980831183
+      spin-slash_ice_022: -1780606171
+      spin-slash_ice_023: -116502550
+      spin-slash_ice_024: -1385023926
+      spin-slash_ice_1: 1729474798703224914
+      spin-slash_ice_10: 6219938055730364246
+      spin-slash_ice_11: 4928632133002759061
+      spin-slash_ice_12: -3603826209769908412
+      spin-slash_ice_13: -8450476441773829206
+      spin-slash_ice_14: 3313161395831875481
+      spin-slash_ice_15: 1280850569120234156
+      spin-slash_ice_16: -6036236112260437060
+      spin-slash_ice_17: 5956052427606523845
+      spin-slash_ice_18: 5340402824391747379
+      spin-slash_ice_19: 8820287992901572691
+      spin-slash_ice_2: 761491470826683321
+      spin-slash_ice_20: -4401810885575886753
+      spin-slash_ice_21: 1752823890064574027
+      spin-slash_ice_22: 8725513591138316069
+      spin-slash_ice_23: 8201802075822896501
+      spin-slash_ice_24: 2793559947468561421
+      spin-slash_ice_25: 904889453963545183
+      spin-slash_ice_26: 4014113401164333402
+      spin-slash_ice_27: -4443294627737208771
+      spin-slash_ice_28: -5471927728174025012
+      spin-slash_ice_29: -408482378860515545
+      spin-slash_ice_3: 5252549142088346491
+      spin-slash_ice_30: -8221001133946499461
+      spin-slash_ice_31: 7078685420711646311
+      spin-slash_ice_32: 8863642173830408117
+      spin-slash_ice_33: -7736371265092400624
+      spin-slash_ice_34: 3005624720798911372
+      spin-slash_ice_35: 6445130854646543708
+      spin-slash_ice_36: 2222821055801117503
+      spin-slash_ice_37: 7227452702426867096
+      spin-slash_ice_38: 2565508422485184015
+      spin-slash_ice_39: 2810090178596289370
+      spin-slash_ice_4: 7834310399395066079
+      spin-slash_ice_40: 1915568311808551622
+      spin-slash_ice_41: -4296431569705634054
+      spin-slash_ice_42: -3451687976603367381
+      spin-slash_ice_43: -3034809950308502172
+      spin-slash_ice_44: -7308813734393785213
+      spin-slash_ice_45: -3589578000448373866
+      spin-slash_ice_46: 7614462564891356147
+      spin-slash_ice_47: -5576723122661870299
+      spin-slash_ice_48: -3629070542277628510
+      spin-slash_ice_49: -8199864886248102293
+      spin-slash_ice_5: -2136139866327864193
+      spin-slash_ice_50: 3615873655692719586
+      spin-slash_ice_51: 8270380803464218708
+      spin-slash_ice_52: -1896476519702462245
+      spin-slash_ice_53: -3498704910418851765
+      spin-slash_ice_54: -7547715643435763446
+      spin-slash_ice_55: 8293288602343625629
+      spin-slash_ice_56: 5052705882810444497
+      spin-slash_ice_57: 7569134360101113408
+      spin-slash_ice_58: -6129752301287185946
+      spin-slash_ice_59: -4357884131451305610
+      spin-slash_ice_6: -106610968996766757
+      spin-slash_ice_60: -2751123033415418165
+      spin-slash_ice_61: -4482857749732155867
+      spin-slash_ice_7: 8463541549440110525
+      spin-slash_ice_8: -6411864019110777816
+      spin-slash_ice_9: 54240683460026378
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: windwalker_j10_lv65
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: windwalker_j10_lv65
+  displayName: "Phong V\u1EF1c T\u0129nh T\xE2m"
+  description: "M\u1EDF Phong V\u1EF1c d\u01B0\u1EDBi ch\xE2n trong 5s: \u0111\u1ED3ng \u0111\u1ED9i t\u0103ng +30% t\u1ED1c ch\u1EA1y & +20% gi\u1EA3m h\u1ED3i chi\xEAu, k\u1EBB \u0111\u1ECBch b\u01B0\u1EDBc v\xE0o b\u1ECB ch\u1EADm 35%."
+  icon: {fileID: 21300000, guid: 2cf56345e85e50c4bb8d49d43472412b, type: 3}
+  ownerClass: 1
+  ownerJob: 5
+  requiredLevel: 65
+  category: 0
+  baseCooldown: 13.5
+  adRatio: 0
+  apRatio: 0
+  damageType: 3
+  executionArchetype: 4
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 0.45, g: 1, b: 0.78, a: 1}
+  vfxAssetId: arcane/rune-circle
+  windup: 0.14
+  hitStop: 0
+  shake: 0
+  recovery: 0.15
+  allowAirCast: 0
+  requiresTargetPoint: 0

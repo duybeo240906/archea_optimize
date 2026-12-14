@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch3_m2_warden_defeated
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch3_m2_warden_defeated
+  entries:
+  - speakerName: Samurai Commander
+    portrait: {fileID: 21300000, guid: 605f4a1adf5ea37478f699bd0c285135, type: 3}
+    side: 0
+    text: "Ki\u1EBFm c\u1EE7a ta... g\xE3y r\u1ED3i... Nh\u01B0ng h\xE3y t\u1EF1 h\u1ECFi \u0111i, k\u1EBB l\u1EEF h\xE0nh \u2014 n\u1EBFu ch\xFAng ta th\u1EF1c s\u1EF1 l\xE0 tai h\u1ECDa, t\u1EA1i sao b\xF9a ch\xFA trong c\xE1c mi\u1EBFu n\xE0y l\u1EA1i h\u01B0\u1EDBng ra ngo\xE0i ch\u1EE9 kh\xF4ng h\u01B0\u1EDBng v\xE0o Ch\xEDnh \u0110i\u1EC7n?"
+    commsDuration: 4.8
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "T\u01B0\u1EDBng th\u1EE7 mi\u1EBFu \u0111\xE3 g\u1EE5c! Nh\u1EA5n [E] thu nh\u1EADn B\xF9a Gi\u1EA3i \u1EA4n Ch\xEDnh \u0110i\u1EC7n ngay!"
+    commsDuration: 3.6

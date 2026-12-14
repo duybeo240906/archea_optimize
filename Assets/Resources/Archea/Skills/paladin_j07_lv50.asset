@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: paladin_j07_lv50
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: paladin_j07_lv50
+  displayName: "Thi\xEAn S\u1EE9 Gi\xE1ng L\xE2m"
+  description: "2.4 AD + 2.4 AP, b\xE1n k\xEDnh 6.0m. Bung \u0111\xF4i c\xE1nh \xE1nh s\xE1ng, g\xE2y n\u1ED5 di\u1EC7n r\u1ED9ng, h\u1ED3i 25% HP cho c\u1EA3 \u0111\u1ED9i v\xE0 gi\u1EA3i tr\u1EEB hi\u1EC7u \u1EE9ng b\u1EA5t l\u1EE3i."
+  icon: {fileID: 21300000, guid: 157489bd60d684e4ea7d0bf22c225cee, type: 3}
+  ownerClass: 0
+  ownerJob: 2
+  requiredLevel: 50
+  category: 1
+  baseCooldown: 25
+  adRatio: 2.4
+  apRatio: 2.4
+  damageType: 2
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 6
+  vfxColor: {r: 1, g: 0.92, b: 0.52, a: 1}
+  vfxAssetId: holy/resurrection
+  windup: 0.24
+  hitStop: 0.14
+  shake: 0.22
+  recovery: 0.3
+  allowAirCast: 0
+  requiresTargetPoint: 0

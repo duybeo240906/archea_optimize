@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: beastfist_j03_lv30
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: beastfist_j03_lv30
+  displayName: "H\xF9ng Bi Thi\u1EBFt Th\xE2n"
+  description: "Nh\u1EADp th\u1EBF G\u1EA5u trong 5s: nh\u1EADn gi\xE1p 20% MaxHP, +25% AD, mi\u1EC5n kh\u1ED1ng ch\u1EBF v\xE0 \u0111\u1EADp \u0111\u1EA5t nh\u1EB9 quanh th\xE2n."
+  icon: {fileID: 21300000, guid: f4d922b32ec2a6449bdfcb761e08d028, type: 3}
+  ownerClass: 1
+  ownerJob: 6
+  requiredLevel: 30
+  category: 0
+  baseCooldown: 13.5
+  adRatio: 0
+  apRatio: 0
+  damageType: 3
+  executionArchetype: 4
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 0.98, g: 0.55, b: 0.28, a: 1}
+  vfxAssetId: impacts/heavy-landing
+  windup: 0.15
+  hitStop: 0
+  shake: 0
+  recovery: 0.16
+  allowAirCast: 0
+  requiresTargetPoint: 0

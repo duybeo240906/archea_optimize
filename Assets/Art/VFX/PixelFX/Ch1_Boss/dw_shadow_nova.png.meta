@@ -1,0 +1,5862 @@
+fileFormatVersion: 2
+guid: fdb890fe0b1323440a8d35518c2edfc4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4741343762606779865
+    second: dw_shadow_nova_0
+  - first:
+      213: 3864466321857500729
+    second: dw_shadow_nova_1
+  - first:
+      213: 7038617467154503880
+    second: dw_shadow_nova_2
+  - first:
+      213: -7024871285679213879
+    second: dw_shadow_nova_3
+  - first:
+      213: -5407855573131555755
+    second: dw_shadow_nova_4
+  - first:
+      213: -6785181952405633666
+    second: dw_shadow_nova_5
+  - first:
+      213: 3955792899654758314
+    second: dw_shadow_nova_6
+  - first:
+      213: 7873617498405589849
+    second: dw_shadow_nova_7
+  - first:
+      213: 6056865751431799380
+    second: dw_shadow_nova_8
+  - first:
+      213: 555405817035647903
+    second: dw_shadow_nova_9
+  - first:
+      213: -7443929295269381103
+    second: dw_shadow_nova_10
+  - first:
+      213: -3715380699391506525
+    second: dw_shadow_nova_11
+  - first:
+      213: -5027477664108200993
+    second: dw_shadow_nova_12
+  - first:
+      213: 4798775997401387159
+    second: dw_shadow_nova_13
+  - first:
+      213: 1317469917449422804
+    second: dw_shadow_nova_14
+  - first:
+      213: 4727825520422477692
+    second: dw_shadow_nova_15
+  - first:
+      213: 1149130581934299943
+    second: dw_shadow_nova_16
+  - first:
+      213: -2172441230535766970
+    second: dw_shadow_nova_17
+  - first:
+      213: 1208641437104787634
+    second: dw_shadow_nova_18
+  - first:
+      213: -2324796095106620934
+    second: dw_shadow_nova_19
+  - first:
+      213: -5636058603173651329
+    second: dw_shadow_nova_20
+  - first:
+      213: 1895549349587580397
+    second: dw_shadow_nova_21
+  - first:
+      213: -2094836601610196675
+    second: dw_shadow_nova_22
+  - first:
+      213: -2749888385266247235
+    second: dw_shadow_nova_23
+  - first:
+      213: 8709132026674464175
+    second: dw_shadow_nova_24
+  - first:
+      213: -3033055669397117319
+    second: dw_shadow_nova_25
+  - first:
+      213: -4755319860500749306
+    second: dw_shadow_nova_26
+  - first:
+      213: -8549505475613321015
+    second: dw_shadow_nova_27
+  - first:
+      213: -5948081568204518353
+    second: dw_shadow_nova_28
+  - first:
+      213: 7960358839454869599
+    second: dw_shadow_nova_29
+  - first:
+      213: -8893671273813368327
+    second: dw_shadow_nova_30
+  - first:
+      213: -1702651487657362230
+    second: dw_shadow_nova_31
+  - first:
+      213: 5790094436294854654
+    second: dw_shadow_nova_32
+  - first:
+      213: 3773137351780794908
+    second: dw_shadow_nova_33
+  - first:
+      213: 7158989274656225746
+    second: dw_shadow_nova_34
+  - first:
+      213: -8949749876663325945
+    second: dw_shadow_nova_35
+  - first:
+      213: 905960097167991738
+    second: dw_shadow_nova_36
+  - first:
+      213: 701207341644483406
+    second: dw_shadow_nova_37
+  - first:
+      213: 2516254060230013640
+    second: dw_shadow_nova_38
+  - first:
+      213: -3631378919802416596
+    second: dw_shadow_nova_39
+  - first:
+      213: -6017960641878276503
+    second: dw_shadow_nova_40
+  - first:
+      213: 1957304763773119525
+    second: dw_shadow_nova_41
+  - first:
+      213: 3911183967945985764
+    second: dw_shadow_nova_42
+  - first:
+      213: 5241739418816872810
+    second: dw_shadow_nova_43
+  - first:
+      213: 1938821996907783587
+    second: dw_shadow_nova_44
+  - first:
+      213: -6632641615510506730
+    second: dw_shadow_nova_45
+  - first:
+      213: 7940086894885735825
+    second: dw_shadow_nova_46
+  - first:
+      213: 1634374865542423931
+    second: dw_shadow_nova_47
+  - first:
+      213: -4277598639165210913
+    second: dw_shadow_nova_48
+  - first:
+      213: -7990093306976206829
+    second: dw_shadow_nova_49
+  - first:
+      213: -9118402885113610360
+    second: dw_shadow_nova_50
+  - first:
+      213: -7999001992606490310
+    second: dw_shadow_nova_51
+  - first:
+      213: -2349352566677770922
+    second: dw_shadow_nova_52
+  - first:
+      213: 4446894339468485434
+    second: dw_shadow_nova_53
+  - first:
+      213: -7995883257146055114
+    second: dw_shadow_nova_54
+  - first:
+      213: -7735436637545905634
+    second: dw_shadow_nova_55
+  - first:
+      213: 1302785992660046364
+    second: dw_shadow_nova_56
+  - first:
+      213: -8237813414864489252
+    second: dw_shadow_nova_57
+  - first:
+      213: 1909087439356256629
+    second: dw_shadow_nova_58
+  - first:
+      213: 9037593465076520254
+    second: dw_shadow_nova_59
+  - first:
+      213: -8841285124346129263
+    second: dw_shadow_nova_60
+  - first:
+      213: -5262722919621253741
+    second: dw_shadow_nova_61
+  - first:
+      213: -6258992265984079094
+    second: dw_shadow_nova_62
+  - first:
+      213: 1187408330367686751
+    second: dw_shadow_nova_63
+  - first:
+      213: -633855293484900093
+    second: dw_shadow_nova_64
+  - first:
+      213: -5127047530702425670
+    second: dw_shadow_nova_65
+  - first:
+      213: -5377016113540881449
+    second: dw_shadow_nova_66
+  - first:
+      213: 6048695221444650129
+    second: dw_shadow_nova_67
+  - first:
+      213: -8321033555894023234
+    second: dw_shadow_nova_68
+  - first:
+      213: 1474340098874036751
+    second: dw_shadow_nova_69
+  - first:
+      213: -1443511837847707689
+    second: dw_shadow_nova_70
+  - first:
+      213: 6041848452916417862
+    second: dw_shadow_nova_71
+  - first:
+      213: 2994862860823775676
+    second: dw_shadow_nova_72
+  - first:
+      213: -1981801429822876543
+    second: dw_shadow_nova_73
+  - first:
+      213: 280342502787604367
+    second: dw_shadow_nova_74
+  - first:
+      213: -6274611939462521993
+    second: dw_shadow_nova_75
+  - first:
+      213: -2244727331388326446
+    second: dw_shadow_nova_76
+  - first:
+      213: 8075518000545682663
+    second: dw_shadow_nova_77
+  - first:
+      213: -1042098151310059378
+    second: dw_shadow_nova_78
+  - first:
+      213: -6448631640443864268
+    second: dw_shadow_nova_79
+  - first:
+      213: -4650571126525807505
+    second: dw_shadow_nova_80
+  - first:
+      213: 5131084438082582819
+    second: dw_shadow_nova_81
+  - first:
+      213: 8397405468731438672
+    second: dw_shadow_nova_82
+  - first:
+      213: -3600944743087202171
+    second: dw_shadow_nova_83
+  - first:
+      213: 5064042521083483418
+    second: dw_shadow_nova_84
+  - first:
+      213: -3129231671254273694
+    second: dw_shadow_nova_85
+  - first:
+      213: 6103899841722131594
+    second: dw_shadow_nova_86
+  - first:
+      213: -2519983118781445165
+    second: dw_shadow_nova_87
+  - first:
+      213: 2478016944598069818
+    second: dw_shadow_nova_88
+  - first:
+      213: 9054692352382790198
+    second: dw_shadow_nova_89
+  - first:
+      213: -6659412360847643156
+    second: dw_shadow_nova_90
+  - first:
+      213: 3829034315492097928
+    second: dw_shadow_nova_91
+  - first:
+      213: -2524774421244924225
+    second: dw_shadow_nova_92
+  - first:
+      213: 3570545985809633095
+    second: dw_shadow_nova_93
+  - first:
+      213: -1108511063985410600
+    second: dw_shadow_nova_94
+  - first:
+      213: -1972030312827797227
+    second: dw_shadow_nova_95
+  - first:
+      213: -2823695036750552668
+    second: dw_shadow_nova_96
+  - first:
+      213: 5295740437273557444
+    second: dw_shadow_nova_97
+  - first:
+      213: 3867219973799109551
+    second: dw_shadow_nova_98
+  - first:
+      213: -3792301510830401130
+    second: dw_shadow_nova_99
+  - first:
+      213: -3878476254150410543
+    second: dw_shadow_nova_100
+  - first:
+      213: -3239662681615326809
+    second: dw_shadow_nova_101
+  - first:
+      213: -8517474686671505445
+    second: dw_shadow_nova_102
+  - first:
+      213: -7638630601821603074
+    second: dw_shadow_nova_103
+  - first:
+      213: -3377873578982314243
+    second: dw_shadow_nova_104
+  - first:
+      213: 1195384399332377580
+    second: dw_shadow_nova_105
+  - first:
+      213: 4538358116506430810
+    second: dw_shadow_nova_106
+  - first:
+      213: -5004799372862843616
+    second: dw_shadow_nova_107
+  - first:
+      213: 3332534093555499591
+    second: dw_shadow_nova_108
+  - first:
+      213: -7590786617840961356
+    second: dw_shadow_nova_109
+  - first:
+      213: 2573776439998633345
+    second: dw_shadow_nova_110
+  - first:
+      213: -8251611878348363788
+    second: dw_shadow_nova_111
+  - first:
+      213: -7568500081831327745
+    second: dw_shadow_nova_112
+  - first:
+      213: -8183172414051418540
+    second: dw_shadow_nova_113
+  - first:
+      213: -5417069559731256312
+    second: dw_shadow_nova_114
+  - first:
+      213: 6160661665418981625
+    second: dw_shadow_nova_115
+  - first:
+      213: 4547952756762890146
+    second: dw_shadow_nova_116
+  - first:
+      213: 8649818243421452180
+    second: dw_shadow_nova_117
+  - first:
+      213: 2447616950258471376
+    second: dw_shadow_nova_118
+  - first:
+      213: 6053788385108011947
+    second: dw_shadow_nova_119
+  - first:
+      213: 7991512521419027665
+    second: dw_shadow_nova_120
+  - first:
+      213: -1923820041236947469
+    second: dw_shadow_nova_121
+  - first:
+      213: 7091670266357223287
+    second: dw_shadow_nova_122
+  - first:
+      213: -4774868569856757918
+    second: dw_shadow_nova_123
+  - first:
+      213: -1661184449238321717
+    second: dw_shadow_nova_124
+  - first:
+      213: 4945014787850771340
+    second: dw_shadow_nova_125
+  - first:
+      213: 9131655740219442540
+    second: dw_shadow_nova_126
+  - first:
+      213: -7606013764968836305
+    second: dw_shadow_nova_127
+  - first:
+      213: -1008380297241507508
+    second: dw_shadow_nova_128
+  - first:
+      213: -361765209736708801
+    second: dw_shadow_nova_129
+  - first:
+      213: -6793497016258436462
+    second: dw_shadow_nova_130
+  - first:
+      213: -1501082969722475720
+    second: dw_shadow_nova_131
+  - first:
+      213: -2078134165045961280
+    second: dw_shadow_nova_132
+  - first:
+      213: 3182812875474139528
+    second: dw_shadow_nova_133
+  - first:
+      213: 8893380300773058263
+    second: dw_shadow_nova_134
+  - first:
+      213: -2924945630358192729
+    second: dw_shadow_nova_135
+  - first:
+      213: 8507189007190341502
+    second: dw_shadow_nova_136
+  - first:
+      213: -3115571932199607188
+    second: dw_shadow_nova_137
+  - first:
+      213: -7113254116499854524
+    second: dw_shadow_nova_138
+  - first:
+      213: -2118028914993245014
+    second: dw_shadow_nova_139
+  - first:
+      213: 5793567970740722435
+    second: dw_shadow_nova_140
+  - first:
+      213: 8555019023214365608
+    second: dw_shadow_nova_141
+  - first:
+      213: -5094467638766727176
+    second: dw_shadow_nova_142
+  - first:
+      213: 926215190476925292
+    second: dw_shadow_nova_143
+  - first:
+      213: -4495239441449534565
+    second: dw_shadow_nova_144
+  - first:
+      213: -8595057372656954646
+    second: dw_shadow_nova_145
+  - first:
+      213: 3537916204963915685
+    second: dw_shadow_nova_146
+  - first:
+      213: 8648946008262888938
+    second: dw_shadow_nova_147
+  - first:
+      213: -5706974576033716956
+    second: dw_shadow_nova_148
+  - first:
+      213: -34346918694089808
+    second: dw_shadow_nova_149
+  - first:
+      213: 7127583495102614655
+    second: dw_shadow_nova_150
+  - first:
+      213: 3810697321140718729
+    second: dw_shadow_nova_151
+  - first:
+      213: 3014652731349191953
+    second: dw_shadow_nova_152
+  - first:
+      213: 950747566789142142
+    second: dw_shadow_nova_153
+  - first:
+      213: -7993949347313579301
+    second: dw_shadow_nova_154
+  - first:
+      213: -6845509070125470379
+    second: dw_shadow_nova_155
+  - first:
+      213: 1553739756460758618
+    second: dw_shadow_nova_156
+  - first:
+      213: -7446948781176056628
+    second: dw_shadow_nova_157
+  - first:
+      213: -3476250182265072921
+    second: dw_shadow_nova_158
+  - first:
+      213: -8722166971378632485
+    second: dw_shadow_nova_159
+  - first:
+      213: 4930518749681586966
+    second: dw_shadow_nova_160
+  - first:
+      213: -8334865319119232096
+    second: dw_shadow_nova_161
+  - first:
+      213: 733219967002745148
+    second: dw_shadow_nova_162
+  - first:
+      213: -1769388699548597208
+    second: dw_shadow_nova_163
+  - first:
+      213: 6138138686731381767
+    second: dw_shadow_nova_164
+  - first:
+      213: 6368647355735850595
+    second: dw_shadow_nova_165
+  - first:
+      213: 4117051397166545502
+    second: dw_shadow_nova_166
+  - first:
+      213: -2798214048038462736
+    second: dw_shadow_nova_167
+  - first:
+      213: 8969301014760058487
+    second: dw_shadow_nova_168
+  - first:
+      213: 3388099398119665538
+    second: dw_shadow_nova_169
+  - first:
+      213: -5539530619790964763
+    second: dw_shadow_nova_170
+  - first:
+      213: -1650914019752863383
+    second: dw_shadow_nova_171
+  - first:
+      213: -2942200876516104245
+    second: dw_shadow_nova_172
+  - first:
+      213: -2370304432392329922
+    second: dw_shadow_nova_173
+  - first:
+      213: -5529904124610170562
+    second: dw_shadow_nova_174
+  - first:
+      213: -418304423384529721
+    second: dw_shadow_nova_175
+  - first:
+      213: -1690137608627573323
+    second: dw_shadow_nova_176
+  - first:
+      213: -216879163068860476
+    second: dw_shadow_nova_177
+  - first:
+      213: -5633499363373457778
+    second: dw_shadow_nova_178
+  - first:
+      213: -2433279246397349222
+    second: dw_shadow_nova_179
+  - first:
+      213: 2463718385111416565
+    second: dw_shadow_nova_180
+  - first:
+      213: 5626709065782648363
+    second: dw_shadow_nova_181
+  - first:
+      213: -4981261502416342785
+    second: dw_shadow_nova_182
+  - first:
+      213: -1375143737151358920
+    second: dw_shadow_nova_183
+  - first:
+      213: -2763643465086758896
+    second: dw_shadow_nova_184
+  - first:
+      213: -1459922886681576561
+    second: dw_shadow_nova_185
+  - first:
+      213: 5189953199588428951
+    second: dw_shadow_nova_186
+  - first:
+      213: -4780614906952916799
+    second: dw_shadow_nova_187
+  - first:
+      213: 6990746566989483171
+    second: dw_shadow_nova_188
+  - first:
+      213: -7049373247518897580
+    second: dw_shadow_nova_189
+  - first:
+      213: -5320966159112853616
+    second: dw_shadow_nova_190
+  - first:
+      213: -6797837982876403148
+    second: dw_shadow_nova_191
+  - first:
+      213: 108432642765115396
+    second: dw_shadow_nova_192
+  - first:
+      213: -5523951348826212465
+    second: dw_shadow_nova_193
+  - first:
+      213: 9062581351569144618
+    second: dw_shadow_nova_194
+  - first:
+      213: -232401259056562908
+    second: dw_shadow_nova_195
+  - first:
+      213: -2207291782434487954
+    second: dw_shadow_nova_196
+  - first:
+      213: 3328844268023427653
+    second: dw_shadow_nova_197
+  - first:
+      213: -8712675755860537558
+    second: dw_shadow_nova_198
+  - first:
+      213: -229301350637900308
+    second: dw_shadow_nova_199
+  - first:
+      213: 202129102031571069
+    second: dw_shadow_nova_200
+  - first:
+      213: -7272678744143641186
+    second: dw_shadow_nova_201
+  - first:
+      213: 5987586541367454241
+    second: dw_shadow_nova_202
+  - first:
+      213: -4165739763034254995
+    second: dw_shadow_nova_203
+  - first:
+      213: 3704264510182343416
+    second: dw_shadow_nova_204
+  - first:
+      213: -2928196925733561222
+    second: dw_shadow_nova_205
+  - first:
+      213: -4933004206724630703
+    second: dw_shadow_nova_206
+  - first:
+      213: 4765882062482305590
+    second: dw_shadow_nova_207
+  - first:
+      213: -7191962732127039444
+    second: dw_shadow_nova_208
+  - first:
+      213: -6005789510991322133
+    second: dw_shadow_nova_209
+  - first:
+      213: 419842505283049481
+    second: dw_shadow_nova_210
+  - first:
+      213: 6426037948657724630
+    second: dw_shadow_nova_211
+  - first:
+      213: -2604797942926725743
+    second: dw_shadow_nova_212
+  - first:
+      213: -6134795555344925024
+    second: dw_shadow_nova_213
+  - first:
+      213: 2999647085323080103
+    second: dw_shadow_nova_214
+  - first:
+      213: 2585835480140047185
+    second: dw_shadow_nova_215
+  - first:
+      213: 9129956542207568122
+    second: dw_shadow_nova_216
+  - first:
+      213: -1555439829427230921
+    second: dw_shadow_nova_217
+  - first:
+      213: -3831189081170252191
+    second: dw_shadow_nova_218
+  - first:
+      213: 3942726811156797747
+    second: dw_shadow_nova_219
+  - first:
+      213: -494373358680771431
+    second: dw_shadow_nova_220
+  - first:
+      213: -5537499425595734291
+    second: dw_shadow_nova_221
+  - first:
+      213: 7883882150097865141
+    second: dw_shadow_nova_222
+  - first:
+      213: 2220172422373506587
+    second: dw_shadow_nova_223
+  - first:
+      213: 144143455210555313
+    second: dw_shadow_nova_224
+  - first:
+      213: -8068355029431488631
+    second: dw_shadow_nova_225
+  - first:
+      213: 2544669726470579894
+    second: dw_shadow_nova_226
+  - first:
+      213: -1991811313074671365
+    second: dw_shadow_nova_227
+  - first:
+      213: -4959708307963547429
+    second: dw_shadow_nova_228
+  - first:
+      213: -3661979659630257392
+    second: dw_shadow_nova_229
+  - first:
+      213: 5475807067523042872
+    second: dw_shadow_nova_230
+  - first:
+      213: -7421523629871081416
+    second: dw_shadow_nova_231
+  - first:
+      213: 9060673530128218191
+    second: dw_shadow_nova_232
+  - first:
+      213: 9111398780275961862
+    second: dw_shadow_nova_233
+  - first:
+      213: 446384083284199037
+    second: dw_shadow_nova_234
+  - first:
+      213: -5504037989069819576
+    second: dw_shadow_nova_235
+  - first:
+      213: 556730088358547319
+    second: dw_shadow_nova_236
+  - first:
+      213: -1115909733271655120
+    second: dw_shadow_nova_237
+  - first:
+      213: -4501520682753393298
+    second: dw_shadow_nova_238
+  - first:
+      213: 880294365335041364
+    second: dw_shadow_nova_239
+  - first:
+      213: -2486048771611045862
+    second: dw_shadow_nova_240
+  - first:
+      213: 1654992415607490757
+    second: dw_shadow_nova_241
+  - first:
+      213: 51337752687692031
+    second: dw_shadow_nova_242
+  - first:
+      213: 6116552092364971190
+    second: dw_shadow_nova_243
+  - first:
+      213: -7386851570721885921
+    second: dw_shadow_nova_244
+  - first:
+      213: -1885385500413951500
+    second: dw_shadow_nova_245
+  - first:
+      213: -6202199032394023707
+    second: dw_shadow_nova_246
+  - first:
+      213: 1536436399090067593
+    second: dw_shadow_nova_247
+  - first:
+      213: 1157414022181504251
+    second: dw_shadow_nova_248
+  - first:
+      213: -6398559968466725261
+    second: dw_shadow_nova_249
+  - first:
+      213: -203740609932957881
+    second: dw_shadow_nova_250
+  - first:
+      213: -3218561271628728041
+    second: dw_shadow_nova_251
+  - first:
+      213: -7885983802295276679
+    second: dw_shadow_nova_252
+  - first:
+      213: -8558154069342896971
+    second: dw_shadow_nova_253
+  - first:
+      213: 9103829564873638414
+    second: dw_shadow_nova_254
+  - first:
+      213: -1087065420860974724
+    second: dw_shadow_nova_255
+  - first:
+      213: 2436110058103332081
+    second: dw_shadow_nova_256
+  - first:
+      213: -876877973118691537
+    second: dw_shadow_nova_257
+  - first:
+      213: -6229338123219913917
+    second: dw_shadow_nova_258
+  - first:
+      213: 9187678655217289923
+    second: dw_shadow_nova_259
+  - first:
+      213: 3233233051085898658
+    second: dw_shadow_nova_260
+  - first:
+      213: 5547568023365046448
+    second: dw_shadow_nova_261
+  - first:
+      213: -811354844304331395
+    second: dw_shadow_nova_262
+  - first:
+      213: -1135626481464826665
+    second: dw_shadow_nova_263
+  - first:
+      213: -8186949280798857883
+    second: dw_shadow_nova_264
+  - first:
+      213: -8315067932062318641
+    second: dw_shadow_nova_265
+  - first:
+      213: -5038493083869550997
+    second: dw_shadow_nova_266
+  - first:
+      213: -8779300424351215757
+    second: dw_shadow_nova_267
+  - first:
+      213: -8133718323061124263
+    second: dw_shadow_nova_268
+  - first:
+      213: -4450000796555223180
+    second: dw_shadow_nova_269
+  - first:
+      213: -2161635478164735268
+    second: dw_shadow_nova_270
+  - first:
+      213: -6176614266518945554
+    second: dw_shadow_nova_271
+  - first:
+      213: -7150178286125059457
+    second: dw_shadow_nova_272
+  - first:
+      213: -5297769099105114460
+    second: dw_shadow_nova_273
+  - first:
+      213: 2714691411332041524
+    second: dw_shadow_nova_274
+  - first:
+      213: -8363709587958354707
+    second: dw_shadow_nova_275
+  - first:
+      213: -2127538073907820727
+    second: dw_shadow_nova_276
+  - first:
+      213: -3609560293614158411
+    second: dw_shadow_nova_277
+  - first:
+      213: -5352773578441717498
+    second: dw_shadow_nova_278
+  - first:
+      213: 3871026301609463299
+    second: dw_shadow_nova_279
+  - first:
+      213: -8587218245213735209
+    second: dw_shadow_nova_280
+  - first:
+      213: -2641844633662897752
+    second: dw_shadow_nova_281
+  - first:
+      213: -1581625939399338148
+    second: dw_shadow_nova_282
+  - first:
+      213: -8100849622788109272
+    second: dw_shadow_nova_283
+  - first:
+      213: 1564778027186835297
+    second: dw_shadow_nova_284
+  - first:
+      213: -2925285623728353815
+    second: dw_shadow_nova_285
+  - first:
+      213: -8945529010469875062
+    second: dw_shadow_nova_286
+  - first:
+      213: 4155071418949211344
+    second: dw_shadow_nova_287
+  - first:
+      213: -8195742946319868043
+    second: dw_shadow_nova_288
+  - first:
+      213: -6887069720171229169
+    second: dw_shadow_nova_289
+  - first:
+      213: -4474020252879106332
+    second: dw_shadow_nova_290
+  - first:
+      213: -1668837926646197409
+    second: dw_shadow_nova_291
+  - first:
+      213: 3833093325210413324
+    second: dw_shadow_nova_292
+  - first:
+      213: 241948952711599596
+    second: dw_shadow_nova_293
+  - first:
+      213: 8607359814945945447
+    second: dw_shadow_nova_294
+  - first:
+      213: -4949463339691041401
+    second: dw_shadow_nova_295
+  - first:
+      213: -8887780232286200254
+    second: dw_shadow_nova_296
+  - first:
+      213: 495123279589881498
+    second: dw_shadow_nova_297
+  - first:
+      213: 8853564502014517940
+    second: dw_shadow_nova_298
+  - first:
+      213: 7353468731995749742
+    second: dw_shadow_nova_299
+  - first:
+      213: 3336409322863896623
+    second: dw_shadow_nova_300
+  - first:
+      213: -1888497892649200963
+    second: dw_shadow_nova_301
+  - first:
+      213: -1862865001430167262
+    second: dw_shadow_nova_302
+  - first:
+      213: 950104761556831382
+    second: dw_shadow_nova_303
+  - first:
+      213: -9056550728220907988
+    second: dw_shadow_nova_304
+  - first:
+      213: -6929805810068396507
+    second: dw_shadow_nova_305
+  - first:
+      213: -3451972241950396988
+    second: dw_shadow_nova_306
+  - first:
+      213: -3803593434841855892
+    second: dw_shadow_nova_307
+  - first:
+      213: -3853318470580004528
+    second: dw_shadow_nova_308
+  - first:
+      213: -4375169422818065078
+    second: dw_shadow_nova_309
+  - first:
+      213: -6573487894707991005
+    second: dw_shadow_nova_310
+  - first:
+      213: -6441987824441009426
+    second: dw_shadow_nova_311
+  - first:
+      213: 4705830585231847330
+    second: dw_shadow_nova_312
+  - first:
+      213: 6204869092151468122
+    second: dw_shadow_nova_313
+  - first:
+      213: 2689577821187640218
+    second: dw_shadow_nova_314
+  - first:
+      213: 5051542620104646767
+    second: dw_shadow_nova_315
+  - first:
+      213: 7925617596425919630
+    second: dw_shadow_nova_316
+  - first:
+      213: -1374247178796564782
+    second: dw_shadow_nova_317
+  - first:
+      213: -4735497882824547516
+    second: dw_shadow_nova_318
+  - first:
+      213: 3964949818795158234
+    second: dw_shadow_nova_319
+  - first:
+      213: -318237240138454288
+    second: dw_shadow_nova_320
+  - first:
+      213: 292821384773417071
+    second: dw_shadow_nova_321
+  - first:
+      213: 8675319640737033140
+    second: dw_shadow_nova_322
+  - first:
+      213: -2898251332986781893
+    second: dw_shadow_nova_323
+  - first:
+      213: -5765321926536471792
+    second: dw_shadow_nova_324
+  - first:
+      213: -6841223628963308321
+    second: dw_shadow_nova_325
+  - first:
+      213: -7129987902988330702
+    second: dw_shadow_nova_326
+  - first:
+      213: 3114174099418514074
+    second: dw_shadow_nova_327
+  - first:
+      213: -7064480889511049277
+    second: dw_shadow_nova_328
+  - first:
+      213: -4825644414634492839
+    second: dw_shadow_nova_329
+  - first:
+      213: -8712768379313823225
+    second: dw_shadow_nova_330
+  - first:
+      213: -3942693015672195349
+    second: dw_shadow_nova_331
+  - first:
+      213: -8618984190420996911
+    second: dw_shadow_nova_332
+  - first:
+      213: 8659474514137508630
+    second: dw_shadow_nova_333
+  - first:
+      213: -7714196137925228630
+    second: dw_shadow_nova_334
+  - first:
+      213: 8215681440282619275
+    second: dw_shadow_nova_335
+  - first:
+      213: -3340039844988275517
+    second: dw_shadow_nova_336
+  - first:
+      213: 2895071458636261276
+    second: dw_shadow_nova_337
+  - first:
+      213: -2116820696391924896
+    second: dw_shadow_nova_338
+  - first:
+      213: -3784736205419430576
+    second: dw_shadow_nova_339
+  - first:
+      213: -6360720107821247422
+    second: dw_shadow_nova_340
+  - first:
+      213: -4414567523156359980
+    second: dw_shadow_nova_341
+  - first:
+      213: -1219929320341441060
+    second: dw_shadow_nova_342
+  - first:
+      213: 3141184230356380095
+    second: dw_shadow_nova_343
+  - first:
+      213: -7917701645000112526
+    second: dw_shadow_nova_344
+  - first:
+      213: -9176936440727382371
+    second: dw_shadow_nova_345
+  - first:
+      213: -4535464046805963433
+    second: dw_shadow_nova_346
+  - first:
+      213: -2473645536231178305
+    second: dw_shadow_nova_347
+  - first:
+      213: -900000891535303268
+    second: dw_shadow_nova_348
+  - first:
+      213: -426129199138568787
+    second: dw_shadow_nova_349
+  - first:
+      213: 8617878646782182860
+    second: dw_shadow_nova_350
+  - first:
+      213: -7343444312786515472
+    second: dw_shadow_nova_351
+  - first:
+      213: -2720022207387378075
+    second: dw_shadow_nova_352
+  - first:
+      213: -5933020415219565036
+    second: dw_shadow_nova_353
+  - first:
+      213: -2548152993123779215
+    second: dw_shadow_nova_354
+  - first:
+      213: -778876890692569076
+    second: dw_shadow_nova_355
+  - first:
+      213: 4677772635102780388
+    second: dw_shadow_nova_356
+  - first:
+      213: -4129934593251506512
+    second: dw_shadow_nova_357
+  - first:
+      213: -8328802451468748801
+    second: dw_shadow_nova_358
+  - first:
+      213: -2059361351222504265
+    second: dw_shadow_nova_359
+  - first:
+      213: 6556351556829107854
+    second: dw_shadow_nova_360
+  - first:
+      213: -3695885983394262229
+    second: dw_shadow_nova_361
+  - first:
+      213: 5093437694425229816
+    second: dw_shadow_nova_362
+  - first:
+      213: -6202079079061855438
+    second: dw_shadow_nova_363
+  - first:
+      213: -6407407112331753162
+    second: dw_shadow_nova_364
+  - first:
+      213: -4670416005370575617
+    second: dw_shadow_nova_365
+  - first:
+      213: 4575423044901408016
+    second: dw_shadow_nova_366
+  - first:
+      213: 1762382067374265361
+    second: dw_shadow_nova_367
+  - first:
+      213: -2067732505571609165
+    second: dw_shadow_nova_368
+  - first:
+      213: -475709161713586604
+    second: dw_shadow_nova_369
+  - first:
+      213: -8637725882307882803
+    second: dw_shadow_nova_370
+  - first:
+      213: 7265328131896352058
+    second: dw_shadow_nova_371
+  - first:
+      213: 1937757169333931212
+    second: dw_shadow_nova_372
+  - first:
+      213: 5258885147828259436
+    second: dw_shadow_nova_373
+  - first:
+      213: -5188174728509201260
+    second: dw_shadow_nova_374
+  - first:
+      213: -5252016807592460866
+    second: dw_shadow_nova_375
+  - first:
+      213: -8445215069844542365
+    second: dw_shadow_nova_376
+  - first:
+      213: 3188637804016991763
+    second: dw_shadow_nova_377
+  - first:
+      213: 7347796881685046517
+    second: dw_shadow_nova_378
+  - first:
+      213: 1352714554598942412
+    second: dw_shadow_nova_379
+  - first:
+      213: 2697720070797008017
+    second: dw_shadow_nova_380
+  - first:
+      213: -5167882126949784477
+    second: dw_shadow_nova_381
+  - first:
+      213: -8633121447660219761
+    second: dw_shadow_nova_382
+  - first:
+      213: 6841873192859147488
+    second: dw_shadow_nova_383
+  - first:
+      213: -7823755502089852792
+    second: dw_shadow_nova_384
+  - first:
+      213: 3755931309828693257
+    second: dw_shadow_nova_385
+  - first:
+      213: 3810589021901441167
+    second: dw_shadow_nova_386
+  - first:
+      213: -5613927945791303290
+    second: dw_shadow_nova_387
+  - first:
+      213: -4029300479905423015
+    second: dw_shadow_nova_388
+  - first:
+      213: 2517974653091093337
+    second: dw_shadow_nova_389
+  - first:
+      213: -18347289495519252
+    second: dw_shadow_nova_390
+  - first:
+      213: 5213383942664016275
+    second: dw_shadow_nova_391
+  - first:
+      213: 5811265340165628245
+    second: dw_shadow_nova_392
+  - first:
+      213: 3758658560928098959
+    second: dw_shadow_nova_393
+  - first:
+      213: 5325849598519635825
+    second: dw_shadow_nova_394
+  - first:
+      213: -319284138869059226
+    second: dw_shadow_nova_395
+  - first:
+      213: 9127488547764466119
+    second: dw_shadow_nova_396
+  - first:
+      213: -1837833273255218321
+    second: dw_shadow_nova_397
+  - first:
+      213: 1385490149841895571
+    second: dw_shadow_nova_398
+  - first:
+      213: 8834853467626016033
+    second: dw_shadow_nova_399
+  - first:
+      213: -594060364821298779
+    second: dw_shadow_nova_400
+  - first:
+      213: -6682095913965201145
+    second: dw_shadow_nova_401
+  - first:
+      213: 3905349783126970480
+    second: dw_shadow_nova_402
+  - first:
+      213: 7998036271546522001
+    second: dw_shadow_nova_403
+  - first:
+      213: 1011355724013750977
+    second: dw_shadow_nova_404
+  - first:
+      213: 5107419834357175943
+    second: dw_shadow_nova_405
+  - first:
+      213: 8895907860465881412
+    second: dw_shadow_nova_406
+  - first:
+      213: -8686857696752402957
+    second: dw_shadow_nova_407
+  - first:
+      213: -2895742499209562360
+    second: dw_shadow_nova_408
+  - first:
+      213: -1325599087778068009
+    second: dw_shadow_nova_409
+  - first:
+      213: 7801877812147969440
+    second: dw_shadow_nova_410
+  - first:
+      213: 1833036613203182482
+    second: dw_shadow_nova_411
+  - first:
+      213: 5811284288536194426
+    second: dw_shadow_nova_412
+  - first:
+      213: -8091360194808840319
+    second: dw_shadow_nova_413
+  - first:
+      213: 490579140474128062
+    second: dw_shadow_nova_414
+  - first:
+      213: 5829417429924410125
+    second: dw_shadow_nova_415
+  - first:
+      213: 6408789725967451682
+    second: dw_shadow_nova_416
+  - first:
+      213: 3185664018466274916
+    second: dw_shadow_nova_417
+  - first:
+      213: -6591790765159589511
+    second: dw_shadow_nova_418
+  - first:
+      213: 750104031487232687
+    second: dw_shadow_nova_419
+  - first:
+      213: -6379662584905256580
+    second: dw_shadow_nova_420
+  - first:
+      213: -5938417246673325080
+    second: dw_shadow_nova_421
+  - first:
+      213: 1848731477043430161
+    second: dw_shadow_nova_422
+  - first:
+      213: 1921427243421339210
+    second: dw_shadow_nova_423
+  - first:
+      213: -9097215726364994961
+    second: dw_shadow_nova_424
+  - first:
+      213: -6060497556913300105
+    second: dw_shadow_nova_425
+  - first:
+      213: 8548480974135853702
+    second: dw_shadow_nova_426
+  - first:
+      213: 5122826555327477927
+    second: dw_shadow_nova_427
+  - first:
+      213: 3174995451314011653
+    second: dw_shadow_nova_428
+  - first:
+      213: -1797524541520161330
+    second: dw_shadow_nova_429
+  - first:
+      213: -5516403264672785582
+    second: dw_shadow_nova_430
+  - first:
+      213: 2281948950490112520
+    second: dw_shadow_nova_431
+  - first:
+      213: 7345432605709153221
+    second: dw_shadow_nova_432
+  - first:
+      213: 478583340363174219
+    second: dw_shadow_nova_433
+  - first:
+      213: -2706284888468620610
+    second: dw_shadow_nova_434
+  - first:
+      213: -7356062976240515959
+    second: dw_shadow_nova_435
+  - first:
+      213: -3875358343326507482
+    second: dw_shadow_nova_436
+  - first:
+      213: -1017905142965912985
+    second: dw_shadow_nova_437
+  - first:
+      213: -6250757239331568437
+    second: dw_shadow_nova_438
+  - first:
+      213: -547358960572791137
+    second: dw_shadow_nova_439
+  - first:
+      213: 5880887460522952218
+    second: dw_shadow_nova_440
+  - first:
+      213: 6587921675662938957
+    second: dw_shadow_nova_441
+  - first:
+      213: 30231675126969450
+    second: dw_shadow_nova_442
+  - first:
+      213: 691866472487452915
+    second: dw_shadow_nova_443
+  - first:
+      213: -6145170074293421265
+    second: dw_shadow_nova_444
+  - first:
+      213: 108614849578806886
+    second: dw_shadow_nova_445
+  - first:
+      213: 8214813200582819451
+    second: dw_shadow_nova_446
+  - first:
+      213: 7494471296990876238
+    second: dw_shadow_nova_447
+  - first:
+      213: 1000242806348071671
+    second: dw_shadow_nova_448
+  - first:
+      213: 1753440691494129535
+    second: dw_shadow_nova_449
+  - first:
+      213: 4368264504484442019
+    second: dw_shadow_nova_450
+  - first:
+      213: -3442368760014877100
+    second: dw_shadow_nova_451
+  - first:
+      213: -970017955299177389
+    second: dw_shadow_nova_452
+  - first:
+      213: 6305292492331357845
+    second: dw_shadow_nova_453
+  - first:
+      213: 263001609469180446
+    second: dw_shadow_nova_454
+  - first:
+      213: 2366850375676084597
+    second: dw_shadow_nova_455
+  - first:
+      213: 6660307008557232122
+    second: dw_shadow_nova_456
+  - first:
+      213: -7955212707448617575
+    second: dw_shadow_nova_457
+  - first:
+      213: 2363049252218149344
+    second: dw_shadow_nova_458
+  - first:
+      213: 3707994731629098177
+    second: dw_shadow_nova_459
+  - first:
+      213: -4322693107005774207
+    second: dw_shadow_nova_460
+  - first:
+      213: 4471944307407854499
+    second: dw_shadow_nova_461
+  - first:
+      213: -8325797583851460142
+    second: dw_shadow_nova_462
+  - first:
+      213: -941814183809861213
+    second: dw_shadow_nova_463
+  - first:
+      213: -6277585360516285132
+    second: dw_shadow_nova_464
+  - first:
+      213: -8963060534977542166
+    second: dw_shadow_nova_465
+  - first:
+      213: 2730177378260421978
+    second: dw_shadow_nova_466
+  - first:
+      213: 2626782241089621407
+    second: dw_shadow_nova_467
+  - first:
+      213: -6376835256092081252
+    second: dw_shadow_nova_468
+  - first:
+      213: 2302441421377624367
+    second: dw_shadow_nova_469
+  - first:
+      213: 1439015717219125508
+    second: dw_shadow_nova_470
+  - first:
+      213: 8502860961860473932
+    second: dw_shadow_nova_471
+  - first:
+      213: -1189842830041626740
+    second: dw_shadow_nova_472
+  - first:
+      213: -746482673523322163
+    second: dw_shadow_nova_473
+  - first:
+      213: 732114868477568612
+    second: dw_shadow_nova_474
+  - first:
+      213: 5730194404080337958
+    second: dw_shadow_nova_475
+  - first:
+      213: -1181015021926940505
+    second: dw_shadow_nova_476
+  - first:
+      213: 8244600364490726086
+    second: dw_shadow_nova_477
+  - first:
+      213: 5656060972619506258
+    second: dw_shadow_nova_478
+  - first:
+      213: -8506016705782945907
+    second: dw_shadow_nova_479
+  - first:
+      213: 8615689112780124922
+    second: dw_shadow_nova_480
+  - first:
+      213: 77043507692841351
+    second: dw_shadow_nova_481
+  - first:
+      213: 2033832757972206779
+    second: dw_shadow_nova_482
+  - first:
+      213: 3089583546182349512
+    second: dw_shadow_nova_483
+  - first:
+      213: -4982187304029789595
+    second: dw_shadow_nova_484
+  - first:
+      213: -8745489485164673793
+    second: dw_shadow_nova_485
+  - first:
+      213: -3712647310758854524
+    second: dw_shadow_nova_486
+  - first:
+      213: 8110252000274848945
+    second: dw_shadow_nova_487
+  - first:
+      213: 4422082862533056579
+    second: dw_shadow_nova_488
+  - first:
+      213: -5641168528638008490
+    second: dw_shadow_nova_489
+  - first:
+      213: 622941585110658919
+    second: dw_shadow_nova_490
+  - first:
+      213: -8310897739600762440
+    second: dw_shadow_nova_491
+  - first:
+      213: -8462634165041379201
+    second: dw_shadow_nova_492
+  - first:
+      213: 7976002606363254627
+    second: dw_shadow_nova_493
+  - first:
+      213: 3189332601434871148
+    second: dw_shadow_nova_494
+  - first:
+      213: 2984872243095281081
+    second: dw_shadow_nova_495
+  - first:
+      213: 6023538151503787389
+    second: dw_shadow_nova_496
+  - first:
+      213: -3764562450350813612
+    second: dw_shadow_nova_497
+  - first:
+      213: 7005752848896813548
+    second: dw_shadow_nova_498
+  - first:
+      213: -7235672856021509648
+    second: dw_shadow_nova_499
+  - first:
+      213: -3944743827564349598
+    second: dw_shadow_nova_500
+  - first:
+      213: 6944708067207840373
+    second: dw_shadow_nova_501
+  - first:
+      213: -8781577276015168815
+    second: dw_shadow_nova_502
+  - first:
+      213: -9054144838424245704
+    second: dw_shadow_nova_503
+  - first:
+      213: 4856599588223418854
+    second: dw_shadow_nova_504
+  - first:
+      213: -541331659000166578
+    second: dw_shadow_nova_505
+  - first:
+      213: -1217356212934037215
+    second: dw_shadow_nova_506
+  - first:
+      213: 5569600259069837139
+    second: dw_shadow_nova_507
+  - first:
+      213: -3144678123741197785
+    second: dw_shadow_nova_508
+  - first:
+      213: -8401865323460265148
+    second: dw_shadow_nova_509
+  - first:
+      213: -431707725305689344
+    second: dw_shadow_nova_510
+  - first:
+      213: 2296627836103494648
+    second: dw_shadow_nova_511
+  - first:
+      213: 7872411577025561953
+    second: dw_shadow_nova_512
+  - first:
+      213: 7023936729754343282
+    second: dw_shadow_nova_513
+  - first:
+      213: 674574432046923516
+    second: dw_shadow_nova_514
+  - first:
+      213: 8104396002014710172
+    second: dw_shadow_nova_515
+  - first:
+      213: 2025659188722265542
+    second: dw_shadow_nova_516
+  - first:
+      213: -2521355580968451948
+    second: dw_shadow_nova_517
+  - first:
+      213: -192153602548426923
+    second: dw_shadow_nova_518
+  - first:
+      213: 7518893362159532036
+    second: dw_shadow_nova_519
+  - first:
+      213: 8355149989341751068
+    second: dw_shadow_nova_520
+  - first:
+      213: -5948388622560396212
+    second: dw_shadow_nova_521
+  - first:
+      213: -3109187779732688389
+    second: dw_shadow_nova_522
+  - first:
+      213: -3474680837222867687
+    second: dw_shadow_nova_523
+  - first:
+      213: -5550734619627689077
+    second: dw_shadow_nova_524
+  - first:
+      213: 6993987739766596620
+    second: dw_shadow_nova_525
+  - first:
+      213: 8340922262275473329
+    second: dw_shadow_nova_526
+  - first:
+      213: -924060444199103265
+    second: dw_shadow_nova_527
+  - first:
+      213: -6677378627551762825
+    second: dw_shadow_nova_528
+  - first:
+      213: -6868702810302639223
+    second: dw_shadow_nova_529
+  - first:
+      213: -3751231113842438752
+    second: dw_shadow_nova_530
+  - first:
+      213: 6868049708963723554
+    second: dw_shadow_nova_531
+  - first:
+      213: -4065323000287562467
+    second: dw_shadow_nova_532
+  - first:
+      213: 8517769384046524472
+    second: dw_shadow_nova_533
+  - first:
+      213: 7870491134413392288
+    second: dw_shadow_nova_534
+  - first:
+      213: -4777244908549509473
+    second: dw_shadow_nova_535
+  - first:
+      213: -5972359461746664590
+    second: dw_shadow_nova_536
+  - first:
+      213: -3635808619868067427
+    second: dw_shadow_nova_537
+  - first:
+      213: 8049654672406926498
+    second: dw_shadow_nova_538
+  - first:
+      213: -5492452325337237352
+    second: dw_shadow_nova_539
+  - first:
+      213: -2262919360947996963
+    second: dw_shadow_nova_540
+  - first:
+      213: -4145930142258281614
+    second: dw_shadow_nova_541
+  - first:
+      213: 7034346734184837772
+    second: dw_shadow_nova_542
+  - first:
+      213: 3330628551232540043
+    second: dw_shadow_nova_543
+  - first:
+      213: 8131188967228694200
+    second: dw_shadow_nova_544
+  - first:
+      213: 4024766809387033798
+    second: dw_shadow_nova_545
+  - first:
+      213: 6903517759425021795
+    second: dw_shadow_nova_546
+  - first:
+      213: 8488692795656732987
+    second: dw_shadow_nova_547
+  - first:
+      213: 194532862040171668
+    second: dw_shadow_nova_548
+  - first:
+      213: -6396428192645421922
+    second: dw_shadow_nova_549
+  - first:
+      213: 3734231005990838767
+    second: dw_shadow_nova_550
+  - first:
+      213: 1651616911637256485
+    second: dw_shadow_nova_551
+  - first:
+      213: 5053308401131249752
+    second: dw_shadow_nova_552
+  - first:
+      213: 5940937704896909996
+    second: dw_shadow_nova_553
+  - first:
+      213: -1942407253851980903
+    second: dw_shadow_nova_554
+  - first:
+      213: 5559891351190786388
+    second: dw_shadow_nova_555
+  - first:
+      213: -5370776310569475053
+    second: dw_shadow_nova_556
+  - first:
+      213: 7372407145802096782
+    second: dw_shadow_nova_557
+  - first:
+      213: 6681705563839798022
+    second: dw_shadow_nova_558
+  - first:
+      213: -1741102571992253223
+    second: dw_shadow_nova_559
+  - first:
+      213: -174281603353768586
+    second: dw_shadow_nova_560
+  - first:
+      213: -4194036322430860423
+    second: dw_shadow_nova_561
+  - first:
+      213: -3553259230529380743
+    second: dw_shadow_nova_562
+  - first:
+      213: -8389253182753359482
+    second: dw_shadow_nova_563
+  - first:
+      213: -1691857423057937191
+    second: dw_shadow_nova_564
+  - first:
+      213: 5258362226551289135
+    second: dw_shadow_nova_565
+  - first:
+      213: -8423259075672999941
+    second: dw_shadow_nova_566
+  - first:
+      213: -9139717273850432498
+    second: dw_shadow_nova_567
+  - first:
+      213: 9035110659503379344
+    second: dw_shadow_nova_568
+  - first:
+      213: 4952697407119159529
+    second: dw_shadow_nova_569
+  - first:
+      213: 8768239534160446704
+    second: dw_shadow_nova_570
+  - first:
+      213: -9025366948069895076
+    second: dw_shadow_nova_571
+  - first:
+      213: -4735806402634529764
+    second: dw_shadow_nova_572
+  - first:
+      213: -7893069989957861305
+    second: dw_shadow_nova_573
+  - first:
+      213: 8447844589556368162
+    second: dw_shadow_nova_574
+  - first:
+      213: 3077307381724368358
+    second: dw_shadow_nova_575
+  - first:
+      213: 8979165709591268888
+    second: dw_shadow_nova_576
+  - first:
+      213: 6169233966914403668
+    second: dw_shadow_nova_577
+  - first:
+      213: 973420508251459793
+    second: dw_shadow_nova_578
+  - first:
+      213: 2562312372724924293
+    second: dw_shadow_nova_579
+  - first:
+      213: -7454460844186059136
+    second: dw_shadow_nova_580
+  - first:
+      213: -3232813867839572982
+    second: dw_shadow_nova_581
+  - first:
+      213: -9137784072369182496
+    second: dw_shadow_nova_582
+  - first:
+      213: -2385328988128877088
+    second: dw_shadow_nova_583
+  - first:
+      213: 6948880666512854564
+    second: dw_shadow_nova_584
+  - first:
+      213: 4326775296412927951
+    second: dw_shadow_nova_585
+  - first:
+      213: -5972803937209312733
+    second: dw_shadow_nova_586
+  - first:
+      213: 5598181581571449270
+    second: dw_shadow_nova_587
+  - first:
+      213: -6963092967350283803
+    second: dw_shadow_nova_588
+  - first:
+      213: 6810011843555139994
+    second: dw_shadow_nova_589
+  - first:
+      213: 6824083042734555355
+    second: dw_shadow_nova_590
+  - first:
+      213: 7625388158179350417
+    second: dw_shadow_nova_591
+  - first:
+      213: -1769897182882592324
+    second: dw_shadow_nova_592
+  - first:
+      213: 6834724151297493868
+    second: dw_shadow_nova_593
+  - first:
+      213: -3086635554337212602
+    second: dw_shadow_nova_594
+  - first:
+      213: -1613338673319152318
+    second: dw_shadow_nova_595
+  - first:
+      213: -4964401253915862019
+    second: dw_shadow_nova_596
+  - first:
+      213: 6537303325198314925
+    second: dw_shadow_nova_597
+  - first:
+      213: -6314849935706862180
+    second: dw_shadow_nova_598
+  - first:
+      213: -4415494026737804312
+    second: dw_shadow_nova_599
+  - first:
+      213: 6135664606731818286
+    second: dw_shadow_nova_600
+  - first:
+      213: 4564571157029951722
+    second: dw_shadow_nova_601
+  - first:
+      213: 2480919920457063048
+    second: dw_shadow_nova_602
+  - first:
+      213: 5510759792167363048
+    second: dw_shadow_nova_603
+  - first:
+      213: 3148185527667882365
+    second: dw_shadow_nova_604
+  - first:
+      213: 2310356634683191928
+    second: dw_shadow_nova_605
+  - first:
+      213: 2701028345054813454
+    second: dw_shadow_nova_606
+  - first:
+      213: -2670376718828639724
+    second: dw_shadow_nova_607
+  - first:
+      213: -3830789837875035153
+    second: dw_shadow_nova_608
+  - first:
+      213: -8847759274619734116
+    second: dw_shadow_nova_609
+  - first:
+      213: -3690639763836823628
+    second: dw_shadow_nova_610
+  - first:
+      213: 2437292721127334166
+    second: dw_shadow_nova_611
+  - first:
+      213: -1895365492628344530
+    second: dw_shadow_nova_612
+  - first:
+      213: 6078835222807469669
+    second: dw_shadow_nova_613
+  - first:
+      213: 1556821090691359551
+    second: dw_shadow_nova_614
+  - first:
+      213: -3402215125040727629
+    second: dw_shadow_nova_615
+  - first:
+      213: -6717547611058267694
+    second: dw_shadow_nova_616
+  - first:
+      213: 8533261420287628096
+    second: dw_shadow_nova_617
+  - first:
+      213: 1545114156623358641
+    second: dw_shadow_nova_618
+  - first:
+      213: 7819005483495144935
+    second: dw_shadow_nova_619
+  - first:
+      213: -1960074368760589368
+    second: dw_shadow_nova_620
+  - first:
+      213: 1632800255242714275
+    second: dw_shadow_nova_621
+  - first:
+      213: -8920102734040757281
+    second: dw_shadow_nova_622
+  - first:
+      213: -6940721829423699551
+    second: dw_shadow_nova_623
+  - first:
+      213: 1541088252938458561
+    second: dw_shadow_nova_624
+  - first:
+      213: 7206480692162728018
+    second: dw_shadow_nova_625
+  - first:
+      213: -4545332044345073508
+    second: dw_shadow_nova_626
+  - first:
+      213: 3131778564892112613
+    second: dw_shadow_nova_627
+  - first:
+      213: -7802293610795788367
+    second: dw_shadow_nova_628
+  - first:
+      213: 7100601382927213946
+    second: dw_shadow_nova_629
+  - first:
+      213: 3309741657030618221
+    second: dw_shadow_nova_630
+  - first:
+      213: 6449238827686335165
+    second: dw_shadow_nova_631
+  - first:
+      213: 1832028840999818225
+    second: dw_shadow_nova_632
+  - first:
+      213: 9043582038927884323
+    second: dw_shadow_nova_633
+  - first:
+      213: 1742347780397179495
+    second: dw_shadow_nova_634
+  - first:
+      213: 7069892502865496465
+    second: dw_shadow_nova_635
+  - first:
+      213: 5575295083327115038
+    second: dw_shadow_nova_636
+  - first:
+      213: 5081460344365552704
+    second: dw_shadow_nova_637
+  - first:
+      213: 3183403367831443475
+    second: dw_shadow_nova_638
+  - first:
+      213: -7408221859998605288
+    second: dw_shadow_nova_639
+  - first:
+      213: -1170298705048091357
+    second: dw_shadow_nova_640
+  - first:
+      213: 6686041940471030783
+    second: dw_shadow_nova_641
+  - first:
+      213: 5450197497335306470
+    second: dw_shadow_nova_642
+  - first:
+      213: 6079041517172365122
+    second: dw_shadow_nova_643
+  - first:
+      213: 7807425920331942524
+    second: dw_shadow_nova_644
+  - first:
+      213: 9096656087908083796
+    second: dw_shadow_nova_645
+  - first:
+      213: 8463347151525365111
+    second: dw_shadow_nova_646
+  - first:
+      213: 2620208414901945986
+    second: dw_shadow_nova_647
+  - first:
+      213: 6743929116250593641
+    second: dw_shadow_nova_648
+  - first:
+      213: 3672754461127341013
+    second: dw_shadow_nova_649
+  - first:
+      213: 9011026757461370026
+    second: dw_shadow_nova_650
+  - first:
+      213: -2458559125597762120
+    second: dw_shadow_nova_651
+  - first:
+      213: 6732162641596298624
+    second: dw_shadow_nova_652
+  - first:
+      213: 6854756832079711667
+    second: dw_shadow_nova_653
+  - first:
+      213: 7874850651236685894
+    second: dw_shadow_nova_654
+  - first:
+      213: 1312421042985229544
+    second: dw_shadow_nova_655
+  - first:
+      213: -9160227060683699164
+    second: dw_shadow_nova_656
+  - first:
+      213: 1558250920435767779
+    second: dw_shadow_nova_657
+  - first:
+      213: -522782299065884944
+    second: dw_shadow_nova_658
+  - first:
+      213: 1895670947144513382
+    second: dw_shadow_nova_659
+  - first:
+      213: -538632720537617032
+    second: dw_shadow_nova_660
+  - first:
+      213: 8390539666289728173
+    second: dw_shadow_nova_661
+  - first:
+      213: 3668189207069515308
+    second: dw_shadow_nova_662
+  - first:
+      213: 1655388922530758663
+    second: dw_shadow_nova_663
+  - first:
+      213: 1031464772912185934
+    second: dw_shadow_nova_664
+  - first:
+      213: -6521369345466337977
+    second: dw_shadow_nova_665
+  - first:
+      213: 4260220686813843201
+    second: dw_shadow_nova_666
+  - first:
+      213: -5390574819094939104
+    second: dw_shadow_nova_667
+  - first:
+      213: 1007193880271621680
+    second: dw_shadow_nova_668
+  - first:
+      213: 4508008902568614505
+    second: dw_shadow_nova_669
+  - first:
+      213: -3500036784399232126
+    second: dw_shadow_nova_670
+  - first:
+      213: 678349896175715540
+    second: dw_shadow_nova_671
+  - first:
+      213: -6525061267871298760
+    second: dw_shadow_nova_672
+  - first:
+      213: 5049941365717489350
+    second: dw_shadow_nova_673
+  - first:
+      213: -6522821393024687143
+    second: dw_shadow_nova_674
+  - first:
+      213: -6775437262828583188
+    second: dw_shadow_nova_675
+  - first:
+      213: 4567331293252170075
+    second: dw_shadow_nova_676
+  - first:
+      213: 521341302589387570
+    second: dw_shadow_nova_677
+  - first:
+      213: 7580750911676514365
+    second: dw_shadow_nova_678
+  - first:
+      213: 1271822828864031581
+    second: dw_shadow_nova_679
+  - first:
+      213: -1845641203064166934
+    second: dw_shadow_nova_680
+  - first:
+      213: -9110623154568918762
+    second: dw_shadow_nova_681
+  - first:
+      213: 4395276225797292992
+    second: dw_shadow_nova_682
+  - first:
+      213: -4712525890408848267
+    second: dw_shadow_nova_683
+  - first:
+      213: 7392474526668764451
+    second: dw_shadow_nova_684
+  - first:
+      213: -6680697026396481967
+    second: dw_shadow_nova_685
+  - first:
+      213: -5180279568927039143
+    second: dw_shadow_nova_686
+  - first:
+      213: 7484362612913831184
+    second: dw_shadow_nova_687
+  - first:
+      213: -408356421028024824
+    second: dw_shadow_nova_688
+  - first:
+      213: -6936502497979192103
+    second: dw_shadow_nova_689
+  - first:
+      213: -7373082838318890407
+    second: dw_shadow_nova_690
+  - first:
+      213: 7214446118648009163
+    second: dw_shadow_nova_691
+  - first:
+      213: -784307252141769011
+    second: dw_shadow_nova_692
+  - first:
+      213: 1806348557900011890
+    second: dw_shadow_nova_693
+  - first:
+      213: -7638838614552579072
+    second: dw_shadow_nova_694
+  - first:
+      213: -7879890924652975719
+    second: dw_shadow_nova_695
+  - first:
+      213: 1182046244290057131
+    second: dw_shadow_nova_696
+  - first:
+      213: 6711073387249692557
+    second: dw_shadow_nova_697
+  - first:
+      213: -5485381121847558919
+    second: dw_shadow_nova_698
+  - first:
+      213: 2115142941560143448
+    second: dw_shadow_nova_699
+  - first:
+      213: -7805803077309331609
+    second: dw_shadow_nova_700
+  - first:
+      213: 2703054996659834574
+    second: dw_shadow_nova_701
+  - first:
+      213: -7654410088331695642
+    second: dw_shadow_nova_702
+  - first:
+      213: -2810210574494313679
+    second: dw_shadow_nova_703
+  - first:
+      213: -1248362625092953447
+    second: dw_shadow_nova_704
+  - first:
+      213: -319319400487150304
+    second: dw_shadow_nova_705
+  - first:
+      213: 6113842270994778302
+    second: dw_shadow_nova_706
+  - first:
+      213: 8695558511783212207
+    second: dw_shadow_nova_707
+  - first:
+      213: 6866659175779884027
+    second: dw_shadow_nova_708
+  - first:
+      213: -8838061779033451781
+    second: dw_shadow_nova_709
+  - first:
+      213: -99332257477379052
+    second: dw_shadow_nova_710
+  - first:
+      213: -1805011645226832408
+    second: dw_shadow_nova_711
+  - first:
+      213: 2240926229133870865
+    second: dw_shadow_nova_712
+  - first:
+      213: -6022948101754598517
+    second: dw_shadow_nova_713
+  - first:
+      213: 2741358590610974541
+    second: dw_shadow_nova_714
+  - first:
+      213: 4156341437370376099
+    second: dw_shadow_nova_715
+  - first:
+      213: -5891316455146721075
+    second: dw_shadow_nova_716
+  - first:
+      213: 5860119144009181421
+    second: dw_shadow_nova_717
+  - first:
+      213: 8348044352508800492
+    second: dw_shadow_nova_718
+  - first:
+      213: -8964261959380273506
+    second: dw_shadow_nova_719
+  - first:
+      213: 1888044249805503422
+    second: dw_shadow_nova_720
+  - first:
+      213: -4768451328266812814
+    second: dw_shadow_nova_721
+  - first:
+      213: -364605210987829189
+    second: dw_shadow_nova_722
+  - first:
+      213: -7137179654769133056
+    second: dw_shadow_nova_723
+  - first:
+      213: 3968251344122502090
+    second: dw_shadow_nova_724
+  - first:
+      213: -1618065609510770869
+    second: dw_shadow_nova_725
+  - first:
+      213: -7706950859928054798
+    second: dw_shadow_nova_726
+  - first:
+      213: 5365150841176766497
+    second: dw_shadow_nova_727
+  - first:
+      213: -8360890192789026626
+    second: dw_shadow_nova_728
+  - first:
+      213: -5240176068796190091
+    second: dw_shadow_nova_729
+  - first:
+      213: -460127887975953704
+    second: dw_shadow_nova_730
+  - first:
+      213: 422655729603466127
+    second: dw_shadow_nova_731
+  - first:
+      213: -7023817164382220821
+    second: dw_shadow_nova_732
+  - first:
+      213: -3768155909203282429
+    second: dw_shadow_nova_733
+  - first:
+      213: 5333216566426617601
+    second: dw_shadow_nova_734
+  - first:
+      213: -8904874866077463978
+    second: dw_shadow_nova_735
+  - first:
+      213: -6900854070816684075
+    second: dw_shadow_nova_736
+  - first:
+      213: 585712317805630343
+    second: dw_shadow_nova_737
+  - first:
+      213: -8774612276399037318
+    second: dw_shadow_nova_738
+  - first:
+      213: -2976266382962702945
+    second: dw_shadow_nova_739
+  - first:
+      213: 1948709737836955223
+    second: dw_shadow_nova_740
+  - first:
+      213: 1707243419736740773
+    second: dw_shadow_nova_741
+  - first:
+      213: -7957412653329670892
+    second: dw_shadow_nova_742
+  - first:
+      213: -5593412550939599990
+    second: dw_shadow_nova_743
+  - first:
+      213: 5586649176408445512
+    second: dw_shadow_nova_744
+  - first:
+      213: 5610931045784000420
+    second: dw_shadow_nova_745
+  - first:
+      213: 3296867675887026639
+    second: dw_shadow_nova_746
+  - first:
+      213: -2545409341015688424
+    second: dw_shadow_nova_747
+  - first:
+      213: -5143990687745685961
+    second: dw_shadow_nova_748
+  - first:
+      213: -4192612691486086836
+    second: dw_shadow_nova_749
+  - first:
+      213: 4480758596761753863
+    second: dw_shadow_nova_750
+  - first:
+      213: 6430751223144839524
+    second: dw_shadow_nova_751
+  - first:
+      213: -3497438630173041994
+    second: dw_shadow_nova_752
+  - first:
+      213: -1429569469046589891
+    second: dw_shadow_nova_753
+  - first:
+      213: -2288489172865596039
+    second: dw_shadow_nova_754
+  - first:
+      213: 7117842782827930515
+    second: dw_shadow_nova_755
+  - first:
+      213: -4993577886380477800
+    second: dw_shadow_nova_756
+  - first:
+      213: -8825623516197019817
+    second: dw_shadow_nova_757
+  - first:
+      213: -715659068450386692
+    second: dw_shadow_nova_758
+  - first:
+      213: 7528003859864917054
+    second: dw_shadow_nova_759
+  - first:
+      213: -6963920111344868613
+    second: dw_shadow_nova_760
+  - first:
+      213: -6952689617737642780
+    second: dw_shadow_nova_761
+  - first:
+      213: -2032494263124207200
+    second: dw_shadow_nova_762
+  - first:
+      213: -4671552970498085152
+    second: dw_shadow_nova_763
+  - first:
+      213: -1958263200794204875
+    second: dw_shadow_nova_764
+  - first:
+      213: 5754063150779899269
+    second: dw_shadow_nova_765
+  - first:
+      213: 2058567693575289933
+    second: dw_shadow_nova_766
+  - first:
+      213: -9083346377212561278
+    second: dw_shadow_nova_767
+  - first:
+      213: -18329187122628390
+    second: dw_shadow_nova_768
+  - first:
+      213: 6419162559067664137
+    second: dw_shadow_nova_769
+  - first:
+      213: -5038251056057302375
+    second: dw_shadow_nova_770
+  - first:
+      213: 8231659969536923980
+    second: dw_shadow_nova_771
+  - first:
+      213: -5447305996358709408
+    second: dw_shadow_nova_772
+  - first:
+      213: -7513855391773965335
+    second: dw_shadow_nova_773
+  - first:
+      213: -621811353743022322
+    second: dw_shadow_nova_774
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dw_shadow_nova_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9ef5bcb71d27ee47924ca0397e38aa5
+      internalID: 81686802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_001
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6798ec98307322843bc1051187f81e1a
+      internalID: -1602555149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_002
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1b4654eb28305147ad2db1a146107de
+      internalID: -878495566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_003
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 763a5163c3e1bc0499d97987cf06a626
+      internalID: 391811909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_004
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9550117c40b5f3946b9bb088fd449f0c
+      internalID: 1799954579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_005
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b509d64bdeeab664294d9abcd2f5346d
+      internalID: 948868591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_006
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d43a1cab0b257e4da0b3f849dd1e4f2
+      internalID: -1088436558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_007
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5af87f27000fc7f4f8f4fc3418226dfe
+      internalID: 461921056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_008
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0732169fded39d64db9d4de39e3c0cd3
+      internalID: -1053325851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_009
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b295e644385455b46a8f9e58e4daeb81
+      internalID: -1778314407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_010
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5e8d039b9cf43a48b64119c01617bab
+      internalID: -816865410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a58c864e202c0248a20b958cdc5cc5d
+      internalID: 290440004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_012
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0e23354a33eb8340a7cf4cb1a1164c8
+      internalID: 928804421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_013
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79ae39b48c5710e4da735bebf3c96010
+      internalID: -1330909341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_014
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c0eeea3ef034f14cae11b65cf8340fe
+      internalID: -2100040327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_015
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 923b80830b8f9ca42991a842e00625c4
+      internalID: 724512626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_016
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e26a3c863c1b7c4096c75ab456ffdc4
+      internalID: -354909191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_017
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfb3aca4234b3bb44867255af60e5fae
+      internalID: -1003318975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_018
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23af8548315d8a84b9a7b20391574f63
+      internalID: 716213827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_019
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f302edb06f00cc3469debd69fba9d5df
+      internalID: -1604370218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_020
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05d541cae7123b74c94b28141594108f
+      internalID: -778479876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_021
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91f27bd6e49c3c04db48885e32edd4e9
+      internalID: 790322433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 802d01f9bd12bf743be14fdb6c54577e
+      internalID: 580693588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_023
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 638b9171fb18af840ab0172efdc1f3b3
+      internalID: -189657644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_024
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b749227dd1dc511429a84276ab8de7d1
+      internalID: -650604757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_025
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0758edc566bb284f86da32caf9f43eb
+      internalID: -1866104564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_026
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 074ac3de5971da14097bdde198acc218
+      internalID: 1726908906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_027
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f221dd8511af50e42bc7b1c9d79f345f
+      internalID: 472073422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_028
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95d0547c30bb4074c81356c5ca4331b6
+      internalID: -1361155200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_029
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d72f0eced35ca9846ae908c500c77ea6
+      internalID: -1390818608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_030
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef010839a71732c448ba5f46edbf58a6
+      internalID: -971050689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_031
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3b31b8af5b112d42bb9fd767fbf9f57
+      internalID: -1595868519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_032
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7a1f7bd9c3e1774fb7c4020aaede508
+      internalID: 806528403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_033
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cb906d817afca7488f2ed4205aef357
+      internalID: -1249338592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_034
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81c27c3a98ccc9c45b5abb91bc70ead2
+      internalID: -1658033731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_035
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf02c632c8dbb944b9eb93aea054348a
+      internalID: 390349909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_036
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee1830fe63e05bd4f9446f6611ee39af
+      internalID: -1428094845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_037
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83818d12e4e6b0f44850455956c921c2
+      internalID: 1395617758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_038
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2a6b3664bda66a408885d1cb49081e9
+      internalID: 557161721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_039
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 914afe518ffc3804b96f73107ba8de2f
+      internalID: 922305852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_040
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bc02a94d1a44ea4abe816313c1be2a5
+      internalID: 793398726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_041
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c0bc33a57db9044486768a53a9cc878
+      internalID: 1219262555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_042
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57da140e5d6de52418cdc3ea53883f2b
+      internalID: 267343023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_043
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0997cc56e4bd59f4d8ae868f0eba7433
+      internalID: -1130417595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_044
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0692fc60dccf3c04ea67b3ce22eda144
+      internalID: 1274670453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_045
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8153e822aa0f24c48968915606cb7dbd
+      internalID: -1409190426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_046
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c2ab971c854401468394bcecd55c410
+      internalID: 720065265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_047
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa3075a7f5e56984b9e427f4f1ef748a
+      internalID: 638930348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_048
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41b08f8af1b5b2e4fb134204052a05c9
+      internalID: 1612574346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_049
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94e4176eead6d6f4d833ba36e09eeb75
+      internalID: 396217601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_050
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1181fe4ed14aa684a9da5cfa2ef9ed03
+      internalID: 392707723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_051
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22cd94edd8d9a984585c2d6a3b65b91b
+      internalID: -186663788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_052
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f1141144d7310a4f8b3d16cf70e0f9d
+      internalID: -2024535570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_053
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9f76f1fdb158ee4888d48a1d0229c25
+      internalID: 1230221255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_054
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab7e6eae90c01d84d9e75898040d6771
+      internalID: -631077483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65c1d7edaca45684b95972d4e888388d
+      internalID: 1085686874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_056
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69fa1f791331c0c44861705be5710d63
+      internalID: -472006314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_057
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4363acd277da3c440851368e09bcd707
+      internalID: 67557946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_058
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe24b94c914b7bc4394289add54b917d
+      internalID: -176958709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_059
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28dd5b52362fc674f8b9ad5947ca7118
+      internalID: -980141513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_060
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94252c91b30be6c41ac8202836dcd5cd
+      internalID: -1609206141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_061
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d93f2691fe359da42bd406958f042831
+      internalID: -1392888726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_062
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b998d90c47782ec45ab6431f371ac106
+      internalID: -1807339711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_063
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c84c8b073ea8d241a4381f0c54a1723
+      internalID: -338161380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_064
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40af2e8dc6ea43f469b3dbcb502ff256
+      internalID: -1081959338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_065
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4f2988dbca4bfa4e82401f3d512fbf0
+      internalID: -1327665922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd9f375c241b1634fa43edd62ace88d0
+      internalID: -329932815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_067
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bee8aed92b5abd48b7284dd8ae3fa3d
+      internalID: -1510247676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_068
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee1d9770412f51841991a15918af259b
+      internalID: -1190789607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_069
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad7dffb7fcf35594b8a10bc4322d4784
+      internalID: 25088015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_070
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac499ced1effa84abacea9025f878ec
+      internalID: 1076521344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_071
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eb2124c3c0d74c44a74fb8d57f3213d
+      internalID: -74432728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_072
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff7dff43f03891e4896a43a903bdd5c0
+      internalID: -532825667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_073
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a11776bf4c9a2042a248fdb670ec416
+      internalID: 361532550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_074
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e39afb3565a7cd941beb9d6c42805fd2
+      internalID: 1534089543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_075
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a6974ad592dcad4aba0ae6bb8e68bf1
+      internalID: 1611889480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_076
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb5a624fd8d2e1b429bf1a6052e50c66
+      internalID: -311499366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd98d7c27cdbb34b9eeab87d520e96b
+      internalID: 450108923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_078
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66211688683a6554095282d8b4f78a95
+      internalID: 2024806306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_079
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3678e210acac6fe4b9ebb57b5f90d6d4
+      internalID: -1289104096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_080
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ffd42f3618999a48a76383f06fffc03
+      internalID: 1833436953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_081
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4341ee19b9ecedc408387aefce4583a2
+      internalID: 1624444440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_082
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25ccbb9e50ff12143b4da4f480b94096
+      internalID: -146568247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_083
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5a773195f83d2d499774b431ca95105
+      internalID: 645266380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_084
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef26fbd424900264eb8196c72b564438
+      internalID: 1791958234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_085
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6474fd87972baf744854b09ed58d992e
+      internalID: 717904715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_086
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5b0c0c810506674385220dd0a2a568f
+      internalID: 6811650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_087
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5c414b0da8ec544a9206384d68dddcc
+      internalID: 710094044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f573b612d2e1ae46a109423fb3b1580
+      internalID: -930906114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_089
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b39e0660e3b1554ab92d44b7925a584
+      internalID: -690134470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_090
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ced935b61e3d7b4eb65bd03c5b812b8
+      internalID: 2136394756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_091
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d8d916a995fc554cae5b3261c4931ab
+      internalID: 331020796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_092
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f790a5f4da989469b68f7b3d7fa8bb
+      internalID: 799832314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_093
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaa471efc524ce543a975125f8742616
+      internalID: 1719021591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_094
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f23b1622f2eecb48889562a4866d1b7
+      internalID: -876726787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_095
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3140861b16434a84ab6392b9383c32c5
+      internalID: -1826814456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_096
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac33a48948238924da4015483b8034b3
+      internalID: -1657726008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_097
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f6667b614c54c147a5f7f6e59850728
+      internalID: 1356390580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_098
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c99e7307ec2dd748a0d77278678b1dd
+      internalID: -2016013656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_099
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dd746dda90dda34889c6ca0cc19efcb
+      internalID: 1761625965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_100
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b24253886137613449f3e22256c1a735
+      internalID: -3878476254150410543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_101
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 036ce2b219f43c149a249976b61c008b
+      internalID: -3239662681615326809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_102
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1326628d6b3ca3a4e8fc040db2aa27ca
+      internalID: -8517474686671505445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_103
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a17a4885354d0ef45a4cb87a868b9f77
+      internalID: -7638630601821603074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_104
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f9b384cb2fd0434e8d11d9a673b5ee6
+      internalID: -3377873578982314243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_105
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd07380e63d24624c86d4b86df7cbeef
+      internalID: 1195384399332377580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_106
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8a476b66e4068c40860b9b7d0b39abc
+      internalID: 4538358116506430810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_107
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15b05aebcb0175c4099613601e85bc9e
+      internalID: -5004799372862843616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_108
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b86a9f6433d75bb42b9c9e0c1dea0535
+      internalID: 3332534093555499591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_109
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f20cd605825ec54e8046b0d1039cee1
+      internalID: -7590786617840961356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4700d0181ea2ce34ab1dbbd64b958f8e
+      internalID: 2573776439998633345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_111
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47ca1bf67db208a47899bdf533608740
+      internalID: -8251611878348363788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_112
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d9943281bd4fc1448fc1a1e692de4f9
+      internalID: -7568500081831327745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_113
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f11833a8a6139994cae3e9bca4db63a6
+      internalID: -8183172414051418540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dw_shadow_nova_114
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fb49a1807465954bb7ea7b7fb3c27fa
+      internalID: -5417069559731256312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f73ac03556d9520489be529530046046
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dw_shadow_nova_0: 4741343762606779865
+      dw_shadow_nova_000: 81686802
+      dw_shadow_nova_001: -1602555149
+      dw_shadow_nova_002: -878495566
+      dw_shadow_nova_003: 391811909
+      dw_shadow_nova_004: 1799954579
+      dw_shadow_nova_005: 948868591
+      dw_shadow_nova_006: -1088436558
+      dw_shadow_nova_007: 461921056
+      dw_shadow_nova_008: -1053325851
+      dw_shadow_nova_009: -1778314407
+      dw_shadow_nova_010: -816865410
+      dw_shadow_nova_011: 290440004
+      dw_shadow_nova_012: 928804421
+      dw_shadow_nova_013: -1330909341
+      dw_shadow_nova_014: -2100040327
+      dw_shadow_nova_015: 724512626
+      dw_shadow_nova_016: -354909191
+      dw_shadow_nova_017: -1003318975
+      dw_shadow_nova_018: 716213827
+      dw_shadow_nova_019: -1604370218
+      dw_shadow_nova_020: -778479876
+      dw_shadow_nova_021: 790322433
+      dw_shadow_nova_022: 580693588
+      dw_shadow_nova_023: -189657644
+      dw_shadow_nova_024: -650604757
+      dw_shadow_nova_025: -1866104564
+      dw_shadow_nova_026: 1726908906
+      dw_shadow_nova_027: 472073422
+      dw_shadow_nova_028: -1361155200
+      dw_shadow_nova_029: -1390818608
+      dw_shadow_nova_030: -971050689
+      dw_shadow_nova_031: -1595868519
+      dw_shadow_nova_032: 806528403
+      dw_shadow_nova_033: -1249338592
+      dw_shadow_nova_034: -1658033731
+      dw_shadow_nova_035: 390349909
+      dw_shadow_nova_036: -1428094845
+      dw_shadow_nova_037: 1395617758
+      dw_shadow_nova_038: 557161721
+      dw_shadow_nova_039: 922305852
+      dw_shadow_nova_040: 793398726
+      dw_shadow_nova_041: 1219262555
+      dw_shadow_nova_042: 267343023
+      dw_shadow_nova_043: -1130417595
+      dw_shadow_nova_044: 1274670453
+      dw_shadow_nova_045: -1409190426
+      dw_shadow_nova_046: 720065265
+      dw_shadow_nova_047: 638930348
+      dw_shadow_nova_048: 1612574346
+      dw_shadow_nova_049: 396217601
+      dw_shadow_nova_050: 392707723
+      dw_shadow_nova_051: -186663788
+      dw_shadow_nova_052: -2024535570
+      dw_shadow_nova_053: 1230221255
+      dw_shadow_nova_054: -631077483
+      dw_shadow_nova_055: 1085686874
+      dw_shadow_nova_056: -472006314
+      dw_shadow_nova_057: 67557946
+      dw_shadow_nova_058: -176958709
+      dw_shadow_nova_059: -980141513
+      dw_shadow_nova_060: -1609206141
+      dw_shadow_nova_061: -1392888726
+      dw_shadow_nova_062: -1807339711
+      dw_shadow_nova_063: -338161380
+      dw_shadow_nova_064: -1081959338
+      dw_shadow_nova_065: -1327665922
+      dw_shadow_nova_066: -329932815
+      dw_shadow_nova_067: -1510247676
+      dw_shadow_nova_068: -1190789607
+      dw_shadow_nova_069: 25088015
+      dw_shadow_nova_070: 1076521344
+      dw_shadow_nova_071: -74432728
+      dw_shadow_nova_072: -532825667
+      dw_shadow_nova_073: 361532550
+      dw_shadow_nova_074: 1534089543
+      dw_shadow_nova_075: 1611889480
+      dw_shadow_nova_076: -311499366
+      dw_shadow_nova_077: 450108923
+      dw_shadow_nova_078: 2024806306
+      dw_shadow_nova_079: -1289104096
+      dw_shadow_nova_080: 1833436953
+      dw_shadow_nova_081: 1624444440
+      dw_shadow_nova_082: -146568247
+      dw_shadow_nova_083: 645266380
+      dw_shadow_nova_084: 1791958234
+      dw_shadow_nova_085: 717904715
+      dw_shadow_nova_086: 6811650
+      dw_shadow_nova_087: 710094044
+      dw_shadow_nova_088: -930906114
+      dw_shadow_nova_089: -690134470
+      dw_shadow_nova_090: 2136394756
+      dw_shadow_nova_091: 331020796
+      dw_shadow_nova_092: 799832314
+      dw_shadow_nova_093: 1719021591
+      dw_shadow_nova_094: -876726787
+      dw_shadow_nova_095: -1826814456
+      dw_shadow_nova_096: -1657726008
+      dw_shadow_nova_097: 1356390580
+      dw_shadow_nova_098: -2016013656
+      dw_shadow_nova_099: 1761625965
+      dw_shadow_nova_1: 3864466321857500729
+      dw_shadow_nova_10: -7443929295269381103
+      dw_shadow_nova_100: -3878476254150410543
+      dw_shadow_nova_101: -3239662681615326809
+      dw_shadow_nova_102: -8517474686671505445
+      dw_shadow_nova_103: -7638630601821603074
+      dw_shadow_nova_104: -3377873578982314243
+      dw_shadow_nova_105: 1195384399332377580
+      dw_shadow_nova_106: 4538358116506430810
+      dw_shadow_nova_107: -5004799372862843616
+      dw_shadow_nova_108: 3332534093555499591
+      dw_shadow_nova_109: -7590786617840961356
+      dw_shadow_nova_11: -3715380699391506525
+      dw_shadow_nova_110: 2573776439998633345
+      dw_shadow_nova_111: -8251611878348363788
+      dw_shadow_nova_112: -7568500081831327745
+      dw_shadow_nova_113: -8183172414051418540
+      dw_shadow_nova_114: -5417069559731256312
+      dw_shadow_nova_115: 6160661665418981625
+      dw_shadow_nova_116: 4547952756762890146
+      dw_shadow_nova_117: 8649818243421452180
+      dw_shadow_nova_118: 2447616950258471376
+      dw_shadow_nova_119: 6053788385108011947
+      dw_shadow_nova_12: -5027477664108200993
+      dw_shadow_nova_120: 7991512521419027665
+      dw_shadow_nova_121: -1923820041236947469
+      dw_shadow_nova_122: 7091670266357223287
+      dw_shadow_nova_123: -4774868569856757918
+      dw_shadow_nova_124: -1661184449238321717
+      dw_shadow_nova_125: 4945014787850771340
+      dw_shadow_nova_126: 9131655740219442540
+      dw_shadow_nova_127: -7606013764968836305
+      dw_shadow_nova_128: -1008380297241507508
+      dw_shadow_nova_129: -361765209736708801
+      dw_shadow_nova_13: 4798775997401387159
+      dw_shadow_nova_130: -6793497016258436462
+      dw_shadow_nova_131: -1501082969722475720
+      dw_shadow_nova_132: -2078134165045961280
+      dw_shadow_nova_133: 3182812875474139528
+      dw_shadow_nova_134: 8893380300773058263
+      dw_shadow_nova_135: -2924945630358192729
+      dw_shadow_nova_136: 8507189007190341502
+      dw_shadow_nova_137: -3115571932199607188
+      dw_shadow_nova_138: -7113254116499854524
+      dw_shadow_nova_139: -2118028914993245014
+      dw_shadow_nova_14: 1317469917449422804
+      dw_shadow_nova_140: 5793567970740722435
+      dw_shadow_nova_141: 8555019023214365608
+      dw_shadow_nova_142: -5094467638766727176
+      dw_shadow_nova_143: 926215190476925292
+      dw_shadow_nova_144: -4495239441449534565
+      dw_shadow_nova_145: -8595057372656954646
+      dw_shadow_nova_146: 3537916204963915685
+      dw_shadow_nova_147: 8648946008262888938
+      dw_shadow_nova_148: -5706974576033716956
+      dw_shadow_nova_149: -34346918694089808
+      dw_shadow_nova_15: 4727825520422477692
+      dw_shadow_nova_150: 7127583495102614655
+      dw_shadow_nova_151: 3810697321140718729
+      dw_shadow_nova_152: 3014652731349191953
+      dw_shadow_nova_153: 950747566789142142
+      dw_shadow_nova_154: -7993949347313579301
+      dw_shadow_nova_155: -6845509070125470379
+      dw_shadow_nova_156: 1553739756460758618
+      dw_shadow_nova_157: -7446948781176056628
+      dw_shadow_nova_158: -3476250182265072921
+      dw_shadow_nova_159: -8722166971378632485
+      dw_shadow_nova_16: 1149130581934299943
+      dw_shadow_nova_160: 4930518749681586966
+      dw_shadow_nova_161: -8334865319119232096
+      dw_shadow_nova_162: 733219967002745148
+      dw_shadow_nova_163: -1769388699548597208
+      dw_shadow_nova_164: 6138138686731381767
+      dw_shadow_nova_165: 6368647355735850595
+      dw_shadow_nova_166: 4117051397166545502
+      dw_shadow_nova_167: -2798214048038462736
+      dw_shadow_nova_168: 8969301014760058487
+      dw_shadow_nova_169: 3388099398119665538
+      dw_shadow_nova_17: -2172441230535766970
+      dw_shadow_nova_170: -5539530619790964763
+      dw_shadow_nova_171: -1650914019752863383
+      dw_shadow_nova_172: -2942200876516104245
+      dw_shadow_nova_173: -2370304432392329922
+      dw_shadow_nova_174: -5529904124610170562
+      dw_shadow_nova_175: -418304423384529721
+      dw_shadow_nova_176: -1690137608627573323
+      dw_shadow_nova_177: -216879163068860476
+      dw_shadow_nova_178: -5633499363373457778
+      dw_shadow_nova_179: -2433279246397349222
+      dw_shadow_nova_18: 1208641437104787634
+      dw_shadow_nova_180: 2463718385111416565
+      dw_shadow_nova_181: 5626709065782648363
+      dw_shadow_nova_182: -4981261502416342785
+      dw_shadow_nova_183: -1375143737151358920
+      dw_shadow_nova_184: -2763643465086758896
+      dw_shadow_nova_185: -1459922886681576561
+      dw_shadow_nova_186: 5189953199588428951
+      dw_shadow_nova_187: -4780614906952916799
+      dw_shadow_nova_188: 6990746566989483171
+      dw_shadow_nova_189: -7049373247518897580
+      dw_shadow_nova_19: -2324796095106620934
+      dw_shadow_nova_190: -5320966159112853616
+      dw_shadow_nova_191: -6797837982876403148
+      dw_shadow_nova_192: 108432642765115396
+      dw_shadow_nova_193: -5523951348826212465
+      dw_shadow_nova_194: 9062581351569144618
+      dw_shadow_nova_195: -232401259056562908
+      dw_shadow_nova_196: -2207291782434487954
+      dw_shadow_nova_197: 3328844268023427653
+      dw_shadow_nova_198: -8712675755860537558
+      dw_shadow_nova_199: -229301350637900308
+      dw_shadow_nova_2: 7038617467154503880
+      dw_shadow_nova_20: -5636058603173651329
+      dw_shadow_nova_200: 202129102031571069
+      dw_shadow_nova_201: -7272678744143641186
+      dw_shadow_nova_202: 5987586541367454241
+      dw_shadow_nova_203: -4165739763034254995
+      dw_shadow_nova_204: 3704264510182343416
+      dw_shadow_nova_205: -2928196925733561222
+      dw_shadow_nova_206: -4933004206724630703
+      dw_shadow_nova_207: 4765882062482305590
+      dw_shadow_nova_208: -7191962732127039444
+      dw_shadow_nova_209: -6005789510991322133
+      dw_shadow_nova_21: 1895549349587580397
+      dw_shadow_nova_210: 419842505283049481
+      dw_shadow_nova_211: 6426037948657724630
+      dw_shadow_nova_212: -2604797942926725743
+      dw_shadow_nova_213: -6134795555344925024
+      dw_shadow_nova_214: 2999647085323080103
+      dw_shadow_nova_215: 2585835480140047185
+      dw_shadow_nova_216: 9129956542207568122
+      dw_shadow_nova_217: -1555439829427230921
+      dw_shadow_nova_218: -3831189081170252191
+      dw_shadow_nova_219: 3942726811156797747
+      dw_shadow_nova_22: -2094836601610196675
+      dw_shadow_nova_220: -494373358680771431
+      dw_shadow_nova_221: -5537499425595734291
+      dw_shadow_nova_222: 7883882150097865141
+      dw_shadow_nova_223: 2220172422373506587
+      dw_shadow_nova_224: 144143455210555313
+      dw_shadow_nova_225: -8068355029431488631
+      dw_shadow_nova_226: 2544669726470579894
+      dw_shadow_nova_227: -1991811313074671365
+      dw_shadow_nova_228: -4959708307963547429
+      dw_shadow_nova_229: -3661979659630257392
+      dw_shadow_nova_23: -2749888385266247235
+      dw_shadow_nova_230: 5475807067523042872
+      dw_shadow_nova_231: -7421523629871081416
+      dw_shadow_nova_232: 9060673530128218191
+      dw_shadow_nova_233: 9111398780275961862
+      dw_shadow_nova_234: 446384083284199037
+      dw_shadow_nova_235: -5504037989069819576
+      dw_shadow_nova_236: 556730088358547319
+      dw_shadow_nova_237: -1115909733271655120
+      dw_shadow_nova_238: -4501520682753393298
+      dw_shadow_nova_239: 880294365335041364
+      dw_shadow_nova_24: 8709132026674464175
+      dw_shadow_nova_240: -2486048771611045862
+      dw_shadow_nova_241: 1654992415607490757
+      dw_shadow_nova_242: 51337752687692031
+      dw_shadow_nova_243: 6116552092364971190
+      dw_shadow_nova_244: -7386851570721885921
+      dw_shadow_nova_245: -1885385500413951500
+      dw_shadow_nova_246: -6202199032394023707
+      dw_shadow_nova_247: 1536436399090067593
+      dw_shadow_nova_248: 1157414022181504251
+      dw_shadow_nova_249: -6398559968466725261
+      dw_shadow_nova_25: -3033055669397117319
+      dw_shadow_nova_250: -203740609932957881
+      dw_shadow_nova_251: -3218561271628728041
+      dw_shadow_nova_252: -7885983802295276679
+      dw_shadow_nova_253: -8558154069342896971
+      dw_shadow_nova_254: 9103829564873638414
+      dw_shadow_nova_255: -1087065420860974724
+      dw_shadow_nova_256: 2436110058103332081
+      dw_shadow_nova_257: -876877973118691537
+      dw_shadow_nova_258: -6229338123219913917
+      dw_shadow_nova_259: 9187678655217289923
+      dw_shadow_nova_26: -4755319860500749306
+      dw_shadow_nova_260: 3233233051085898658
+      dw_shadow_nova_261: 5547568023365046448
+      dw_shadow_nova_262: -811354844304331395
+      dw_shadow_nova_263: -1135626481464826665
+      dw_shadow_nova_264: -8186949280798857883
+      dw_shadow_nova_265: -8315067932062318641
+      dw_shadow_nova_266: -5038493083869550997
+      dw_shadow_nova_267: -8779300424351215757
+      dw_shadow_nova_268: -8133718323061124263
+      dw_shadow_nova_269: -4450000796555223180
+      dw_shadow_nova_27: -8549505475613321015
+      dw_shadow_nova_270: -2161635478164735268
+      dw_shadow_nova_271: -6176614266518945554
+      dw_shadow_nova_272: -7150178286125059457
+      dw_shadow_nova_273: -5297769099105114460
+      dw_shadow_nova_274: 2714691411332041524
+      dw_shadow_nova_275: -8363709587958354707
+      dw_shadow_nova_276: -2127538073907820727
+      dw_shadow_nova_277: -3609560293614158411
+      dw_shadow_nova_278: -5352773578441717498
+      dw_shadow_nova_279: 3871026301609463299
+      dw_shadow_nova_28: -5948081568204518353
+      dw_shadow_nova_280: -8587218245213735209
+      dw_shadow_nova_281: -2641844633662897752
+      dw_shadow_nova_282: -1581625939399338148
+      dw_shadow_nova_283: -8100849622788109272
+      dw_shadow_nova_284: 1564778027186835297
+      dw_shadow_nova_285: -2925285623728353815
+      dw_shadow_nova_286: -8945529010469875062
+      dw_shadow_nova_287: 4155071418949211344
+      dw_shadow_nova_288: -8195742946319868043
+      dw_shadow_nova_289: -6887069720171229169
+      dw_shadow_nova_29: 7960358839454869599
+      dw_shadow_nova_290: -4474020252879106332
+      dw_shadow_nova_291: -1668837926646197409
+      dw_shadow_nova_292: 3833093325210413324
+      dw_shadow_nova_293: 241948952711599596
+      dw_shadow_nova_294: 8607359814945945447
+      dw_shadow_nova_295: -4949463339691041401
+      dw_shadow_nova_296: -8887780232286200254
+      dw_shadow_nova_297: 495123279589881498
+      dw_shadow_nova_298: 8853564502014517940
+      dw_shadow_nova_299: 7353468731995749742
+      dw_shadow_nova_3: -7024871285679213879
+      dw_shadow_nova_30: -8893671273813368327
+      dw_shadow_nova_300: 3336409322863896623
+      dw_shadow_nova_301: -1888497892649200963
+      dw_shadow_nova_302: -1862865001430167262
+      dw_shadow_nova_303: 950104761556831382
+      dw_shadow_nova_304: -9056550728220907988
+      dw_shadow_nova_305: -6929805810068396507
+      dw_shadow_nova_306: -3451972241950396988
+      dw_shadow_nova_307: -3803593434841855892
+      dw_shadow_nova_308: -3853318470580004528
+      dw_shadow_nova_309: -4375169422818065078
+      dw_shadow_nova_31: -1702651487657362230
+      dw_shadow_nova_310: -6573487894707991005
+      dw_shadow_nova_311: -6441987824441009426
+      dw_shadow_nova_312: 4705830585231847330
+      dw_shadow_nova_313: 6204869092151468122
+      dw_shadow_nova_314: 2689577821187640218
+      dw_shadow_nova_315: 5051542620104646767
+      dw_shadow_nova_316: 7925617596425919630
+      dw_shadow_nova_317: -1374247178796564782
+      dw_shadow_nova_318: -4735497882824547516
+      dw_shadow_nova_319: 3964949818795158234
+      dw_shadow_nova_32: 5790094436294854654
+      dw_shadow_nova_320: -318237240138454288
+      dw_shadow_nova_321: 292821384773417071
+      dw_shadow_nova_322: 8675319640737033140
+      dw_shadow_nova_323: -2898251332986781893
+      dw_shadow_nova_324: -5765321926536471792
+      dw_shadow_nova_325: -6841223628963308321
+      dw_shadow_nova_326: -7129987902988330702
+      dw_shadow_nova_327: 3114174099418514074
+      dw_shadow_nova_328: -7064480889511049277
+      dw_shadow_nova_329: -4825644414634492839
+      dw_shadow_nova_33: 3773137351780794908
+      dw_shadow_nova_330: -8712768379313823225
+      dw_shadow_nova_331: -3942693015672195349
+      dw_shadow_nova_332: -8618984190420996911
+      dw_shadow_nova_333: 8659474514137508630
+      dw_shadow_nova_334: -7714196137925228630
+      dw_shadow_nova_335: 8215681440282619275
+      dw_shadow_nova_336: -3340039844988275517
+      dw_shadow_nova_337: 2895071458636261276
+      dw_shadow_nova_338: -2116820696391924896
+      dw_shadow_nova_339: -3784736205419430576
+      dw_shadow_nova_34: 7158989274656225746
+      dw_shadow_nova_340: -6360720107821247422
+      dw_shadow_nova_341: -4414567523156359980
+      dw_shadow_nova_342: -1219929320341441060
+      dw_shadow_nova_343: 3141184230356380095
+      dw_shadow_nova_344: -7917701645000112526
+      dw_shadow_nova_345: -9176936440727382371
+      dw_shadow_nova_346: -4535464046805963433
+      dw_shadow_nova_347: -2473645536231178305
+      dw_shadow_nova_348: -900000891535303268
+      dw_shadow_nova_349: -426129199138568787
+      dw_shadow_nova_35: -8949749876663325945
+      dw_shadow_nova_350: 8617878646782182860
+      dw_shadow_nova_351: -7343444312786515472
+      dw_shadow_nova_352: -2720022207387378075
+      dw_shadow_nova_353: -5933020415219565036
+      dw_shadow_nova_354: -2548152993123779215
+      dw_shadow_nova_355: -778876890692569076
+      dw_shadow_nova_356: 4677772635102780388
+      dw_shadow_nova_357: -4129934593251506512
+      dw_shadow_nova_358: -8328802451468748801
+      dw_shadow_nova_359: -2059361351222504265
+      dw_shadow_nova_36: 905960097167991738
+      dw_shadow_nova_360: 6556351556829107854
+      dw_shadow_nova_361: -3695885983394262229
+      dw_shadow_nova_362: 5093437694425229816
+      dw_shadow_nova_363: -6202079079061855438
+      dw_shadow_nova_364: -6407407112331753162
+      dw_shadow_nova_365: -4670416005370575617
+      dw_shadow_nova_366: 4575423044901408016
+      dw_shadow_nova_367: 1762382067374265361
+      dw_shadow_nova_368: -2067732505571609165
+      dw_shadow_nova_369: -475709161713586604
+      dw_shadow_nova_37: 701207341644483406
+      dw_shadow_nova_370: -8637725882307882803
+      dw_shadow_nova_371: 7265328131896352058
+      dw_shadow_nova_372: 1937757169333931212
+      dw_shadow_nova_373: 5258885147828259436
+      dw_shadow_nova_374: -5188174728509201260
+      dw_shadow_nova_375: -5252016807592460866
+      dw_shadow_nova_376: -8445215069844542365
+      dw_shadow_nova_377: 3188637804016991763
+      dw_shadow_nova_378: 7347796881685046517
+      dw_shadow_nova_379: 1352714554598942412
+      dw_shadow_nova_38: 2516254060230013640
+      dw_shadow_nova_380: 2697720070797008017
+      dw_shadow_nova_381: -5167882126949784477
+      dw_shadow_nova_382: -8633121447660219761
+      dw_shadow_nova_383: 6841873192859147488
+      dw_shadow_nova_384: -7823755502089852792
+      dw_shadow_nova_385: 3755931309828693257
+      dw_shadow_nova_386: 3810589021901441167
+      dw_shadow_nova_387: -5613927945791303290
+      dw_shadow_nova_388: -4029300479905423015
+      dw_shadow_nova_389: 2517974653091093337
+      dw_shadow_nova_39: -3631378919802416596
+      dw_shadow_nova_390: -18347289495519252
+      dw_shadow_nova_391: 5213383942664016275
+      dw_shadow_nova_392: 5811265340165628245
+      dw_shadow_nova_393: 3758658560928098959
+      dw_shadow_nova_394: 5325849598519635825
+      dw_shadow_nova_395: -319284138869059226
+      dw_shadow_nova_396: 9127488547764466119
+      dw_shadow_nova_397: -1837833273255218321
+      dw_shadow_nova_398: 1385490149841895571
+      dw_shadow_nova_399: 8834853467626016033
+      dw_shadow_nova_4: -5407855573131555755
+      dw_shadow_nova_40: -6017960641878276503
+      dw_shadow_nova_400: -594060364821298779
+      dw_shadow_nova_401: -6682095913965201145
+      dw_shadow_nova_402: 3905349783126970480
+      dw_shadow_nova_403: 7998036271546522001
+      dw_shadow_nova_404: 1011355724013750977
+      dw_shadow_nova_405: 5107419834357175943
+      dw_shadow_nova_406: 8895907860465881412
+      dw_shadow_nova_407: -8686857696752402957
+      dw_shadow_nova_408: -2895742499209562360
+      dw_shadow_nova_409: -1325599087778068009
+      dw_shadow_nova_41: 1957304763773119525
+      dw_shadow_nova_410: 7801877812147969440
+      dw_shadow_nova_411: 1833036613203182482
+      dw_shadow_nova_412: 5811284288536194426
+      dw_shadow_nova_413: -8091360194808840319
+      dw_shadow_nova_414: 490579140474128062
+      dw_shadow_nova_415: 5829417429924410125
+      dw_shadow_nova_416: 6408789725967451682
+      dw_shadow_nova_417: 3185664018466274916
+      dw_shadow_nova_418: -6591790765159589511
+      dw_shadow_nova_419: 750104031487232687
+      dw_shadow_nova_42: 3911183967945985764
+      dw_shadow_nova_420: -6379662584905256580
+      dw_shadow_nova_421: -5938417246673325080
+      dw_shadow_nova_422: 1848731477043430161
+      dw_shadow_nova_423: 1921427243421339210
+      dw_shadow_nova_424: -9097215726364994961
+      dw_shadow_nova_425: -6060497556913300105
+      dw_shadow_nova_426: 8548480974135853702
+      dw_shadow_nova_427: 5122826555327477927
+      dw_shadow_nova_428: 3174995451314011653
+      dw_shadow_nova_429: -1797524541520161330
+      dw_shadow_nova_43: 5241739418816872810
+      dw_shadow_nova_430: -5516403264672785582
+      dw_shadow_nova_431: 2281948950490112520
+      dw_shadow_nova_432: 7345432605709153221
+      dw_shadow_nova_433: 478583340363174219
+      dw_shadow_nova_434: -2706284888468620610
+      dw_shadow_nova_435: -7356062976240515959
+      dw_shadow_nova_436: -3875358343326507482
+      dw_shadow_nova_437: -1017905142965912985
+      dw_shadow_nova_438: -6250757239331568437
+      dw_shadow_nova_439: -547358960572791137
+      dw_shadow_nova_44: 1938821996907783587
+      dw_shadow_nova_440: 5880887460522952218
+      dw_shadow_nova_441: 6587921675662938957
+      dw_shadow_nova_442: 30231675126969450
+      dw_shadow_nova_443: 691866472487452915
+      dw_shadow_nova_444: -6145170074293421265
+      dw_shadow_nova_445: 108614849578806886
+      dw_shadow_nova_446: 8214813200582819451
+      dw_shadow_nova_447: 7494471296990876238
+      dw_shadow_nova_448: 1000242806348071671
+      dw_shadow_nova_449: 1753440691494129535
+      dw_shadow_nova_45: -6632641615510506730
+      dw_shadow_nova_450: 4368264504484442019
+      dw_shadow_nova_451: -3442368760014877100
+      dw_shadow_nova_452: -970017955299177389
+      dw_shadow_nova_453: 6305292492331357845
+      dw_shadow_nova_454: 263001609469180446
+      dw_shadow_nova_455: 2366850375676084597
+      dw_shadow_nova_456: 6660307008557232122
+      dw_shadow_nova_457: -7955212707448617575
+      dw_shadow_nova_458: 2363049252218149344
+      dw_shadow_nova_459: 3707994731629098177
+      dw_shadow_nova_46: 7940086894885735825
+      dw_shadow_nova_460: -4322693107005774207
+      dw_shadow_nova_461: 4471944307407854499
+      dw_shadow_nova_462: -8325797583851460142
+      dw_shadow_nova_463: -941814183809861213
+      dw_shadow_nova_464: -6277585360516285132
+      dw_shadow_nova_465: -8963060534977542166
+      dw_shadow_nova_466: 2730177378260421978
+      dw_shadow_nova_467: 2626782241089621407
+      dw_shadow_nova_468: -6376835256092081252
+      dw_shadow_nova_469: 2302441421377624367
+      dw_shadow_nova_47: 1634374865542423931
+      dw_shadow_nova_470: 1439015717219125508
+      dw_shadow_nova_471: 8502860961860473932
+      dw_shadow_nova_472: -1189842830041626740
+      dw_shadow_nova_473: -746482673523322163
+      dw_shadow_nova_474: 732114868477568612
+      dw_shadow_nova_475: 5730194404080337958
+      dw_shadow_nova_476: -1181015021926940505
+      dw_shadow_nova_477: 8244600364490726086
+      dw_shadow_nova_478: 5656060972619506258
+      dw_shadow_nova_479: -8506016705782945907
+      dw_shadow_nova_48: -4277598639165210913
+      dw_shadow_nova_480: 8615689112780124922
+      dw_shadow_nova_481: 77043507692841351
+      dw_shadow_nova_482: 2033832757972206779
+      dw_shadow_nova_483: 3089583546182349512
+      dw_shadow_nova_484: -4982187304029789595
+      dw_shadow_nova_485: -8745489485164673793
+      dw_shadow_nova_486: -3712647310758854524
+      dw_shadow_nova_487: 8110252000274848945
+      dw_shadow_nova_488: 4422082862533056579
+      dw_shadow_nova_489: -5641168528638008490
+      dw_shadow_nova_49: -7990093306976206829
+      dw_shadow_nova_490: 622941585110658919
+      dw_shadow_nova_491: -8310897739600762440
+      dw_shadow_nova_492: -8462634165041379201
+      dw_shadow_nova_493: 7976002606363254627
+      dw_shadow_nova_494: 3189332601434871148
+      dw_shadow_nova_495: 2984872243095281081
+      dw_shadow_nova_496: 6023538151503787389
+      dw_shadow_nova_497: -3764562450350813612
+      dw_shadow_nova_498: 7005752848896813548
+      dw_shadow_nova_499: -7235672856021509648
+      dw_shadow_nova_5: -6785181952405633666
+      dw_shadow_nova_50: -9118402885113610360
+      dw_shadow_nova_500: -3944743827564349598
+      dw_shadow_nova_501: 6944708067207840373
+      dw_shadow_nova_502: -8781577276015168815
+      dw_shadow_nova_503: -9054144838424245704
+      dw_shadow_nova_504: 4856599588223418854
+      dw_shadow_nova_505: -541331659000166578
+      dw_shadow_nova_506: -1217356212934037215
+      dw_shadow_nova_507: 5569600259069837139
+      dw_shadow_nova_508: -3144678123741197785
+      dw_shadow_nova_509: -8401865323460265148
+      dw_shadow_nova_51: -7999001992606490310
+      dw_shadow_nova_510: -431707725305689344
+      dw_shadow_nova_511: 2296627836103494648
+      dw_shadow_nova_512: 7872411577025561953
+      dw_shadow_nova_513: 7023936729754343282
+      dw_shadow_nova_514: 674574432046923516
+      dw_shadow_nova_515: 8104396002014710172
+      dw_shadow_nova_516: 2025659188722265542
+      dw_shadow_nova_517: -2521355580968451948
+      dw_shadow_nova_518: -192153602548426923
+      dw_shadow_nova_519: 7518893362159532036
+      dw_shadow_nova_52: -2349352566677770922
+      dw_shadow_nova_520: 8355149989341751068
+      dw_shadow_nova_521: -5948388622560396212
+      dw_shadow_nova_522: -3109187779732688389
+      dw_shadow_nova_523: -3474680837222867687
+      dw_shadow_nova_524: -5550734619627689077
+      dw_shadow_nova_525: 6993987739766596620
+      dw_shadow_nova_526: 8340922262275473329
+      dw_shadow_nova_527: -924060444199103265
+      dw_shadow_nova_528: -6677378627551762825
+      dw_shadow_nova_529: -6868702810302639223
+      dw_shadow_nova_53: 4446894339468485434
+      dw_shadow_nova_530: -3751231113842438752
+      dw_shadow_nova_531: 6868049708963723554
+      dw_shadow_nova_532: -4065323000287562467
+      dw_shadow_nova_533: 8517769384046524472
+      dw_shadow_nova_534: 7870491134413392288
+      dw_shadow_nova_535: -4777244908549509473
+      dw_shadow_nova_536: -5972359461746664590
+      dw_shadow_nova_537: -3635808619868067427
+      dw_shadow_nova_538: 8049654672406926498
+      dw_shadow_nova_539: -5492452325337237352
+      dw_shadow_nova_54: -7995883257146055114
+      dw_shadow_nova_540: -2262919360947996963
+      dw_shadow_nova_541: -4145930142258281614
+      dw_shadow_nova_542: 7034346734184837772
+      dw_shadow_nova_543: 3330628551232540043
+      dw_shadow_nova_544: 8131188967228694200
+      dw_shadow_nova_545: 4024766809387033798
+      dw_shadow_nova_546: 6903517759425021795
+      dw_shadow_nova_547: 8488692795656732987
+      dw_shadow_nova_548: 194532862040171668
+      dw_shadow_nova_549: -6396428192645421922
+      dw_shadow_nova_55: -7735436637545905634
+      dw_shadow_nova_550: 3734231005990838767
+      dw_shadow_nova_551: 1651616911637256485
+      dw_shadow_nova_552: 5053308401131249752
+      dw_shadow_nova_553: 5940937704896909996
+      dw_shadow_nova_554: -1942407253851980903
+      dw_shadow_nova_555: 5559891351190786388
+      dw_shadow_nova_556: -5370776310569475053
+      dw_shadow_nova_557: 7372407145802096782
+      dw_shadow_nova_558: 6681705563839798022
+      dw_shadow_nova_559: -1741102571992253223
+      dw_shadow_nova_56: 1302785992660046364
+      dw_shadow_nova_560: -174281603353768586
+      dw_shadow_nova_561: -4194036322430860423
+      dw_shadow_nova_562: -3553259230529380743
+      dw_shadow_nova_563: -8389253182753359482
+      dw_shadow_nova_564: -1691857423057937191
+      dw_shadow_nova_565: 5258362226551289135
+      dw_shadow_nova_566: -8423259075672999941
+      dw_shadow_nova_567: -9139717273850432498
+      dw_shadow_nova_568: 9035110659503379344
+      dw_shadow_nova_569: 4952697407119159529
+      dw_shadow_nova_57: -8237813414864489252
+      dw_shadow_nova_570: 8768239534160446704
+      dw_shadow_nova_571: -9025366948069895076
+      dw_shadow_nova_572: -4735806402634529764
+      dw_shadow_nova_573: -7893069989957861305
+      dw_shadow_nova_574: 8447844589556368162
+      dw_shadow_nova_575: 3077307381724368358
+      dw_shadow_nova_576: 8979165709591268888
+      dw_shadow_nova_577: 6169233966914403668
+      dw_shadow_nova_578: 973420508251459793
+      dw_shadow_nova_579: 2562312372724924293
+      dw_shadow_nova_58: 1909087439356256629
+      dw_shadow_nova_580: -7454460844186059136
+      dw_shadow_nova_581: -3232813867839572982
+      dw_shadow_nova_582: -9137784072369182496
+      dw_shadow_nova_583: -2385328988128877088
+      dw_shadow_nova_584: 6948880666512854564
+      dw_shadow_nova_585: 4326775296412927951
+      dw_shadow_nova_586: -5972803937209312733
+      dw_shadow_nova_587: 5598181581571449270
+      dw_shadow_nova_588: -6963092967350283803
+      dw_shadow_nova_589: 6810011843555139994
+      dw_shadow_nova_59: 9037593465076520254
+      dw_shadow_nova_590: 6824083042734555355
+      dw_shadow_nova_591: 7625388158179350417
+      dw_shadow_nova_592: -1769897182882592324
+      dw_shadow_nova_593: 6834724151297493868
+      dw_shadow_nova_594: -3086635554337212602
+      dw_shadow_nova_595: -1613338673319152318
+      dw_shadow_nova_596: -4964401253915862019
+      dw_shadow_nova_597: 6537303325198314925
+      dw_shadow_nova_598: -6314849935706862180
+      dw_shadow_nova_599: -4415494026737804312
+      dw_shadow_nova_6: 3955792899654758314
+      dw_shadow_nova_60: -8841285124346129263
+      dw_shadow_nova_600: 6135664606731818286
+      dw_shadow_nova_601: 4564571157029951722
+      dw_shadow_nova_602: 2480919920457063048
+      dw_shadow_nova_603: 5510759792167363048
+      dw_shadow_nova_604: 3148185527667882365
+      dw_shadow_nova_605: 2310356634683191928
+      dw_shadow_nova_606: 2701028345054813454
+      dw_shadow_nova_607: -2670376718828639724
+      dw_shadow_nova_608: -3830789837875035153
+      dw_shadow_nova_609: -8847759274619734116
+      dw_shadow_nova_61: -5262722919621253741
+      dw_shadow_nova_610: -3690639763836823628
+      dw_shadow_nova_611: 2437292721127334166
+      dw_shadow_nova_612: -1895365492628344530
+      dw_shadow_nova_613: 6078835222807469669
+      dw_shadow_nova_614: 1556821090691359551
+      dw_shadow_nova_615: -3402215125040727629
+      dw_shadow_nova_616: -6717547611058267694
+      dw_shadow_nova_617: 8533261420287628096
+      dw_shadow_nova_618: 1545114156623358641
+      dw_shadow_nova_619: 7819005483495144935
+      dw_shadow_nova_62: -6258992265984079094
+      dw_shadow_nova_620: -1960074368760589368
+      dw_shadow_nova_621: 1632800255242714275
+      dw_shadow_nova_622: -8920102734040757281
+      dw_shadow_nova_623: -6940721829423699551
+      dw_shadow_nova_624: 1541088252938458561
+      dw_shadow_nova_625: 7206480692162728018
+      dw_shadow_nova_626: -4545332044345073508
+      dw_shadow_nova_627: 3131778564892112613
+      dw_shadow_nova_628: -7802293610795788367
+      dw_shadow_nova_629: 7100601382927213946
+      dw_shadow_nova_63: 1187408330367686751
+      dw_shadow_nova_630: 3309741657030618221
+      dw_shadow_nova_631: 6449238827686335165
+      dw_shadow_nova_632: 1832028840999818225
+      dw_shadow_nova_633: 9043582038927884323
+      dw_shadow_nova_634: 1742347780397179495
+      dw_shadow_nova_635: 7069892502865496465
+      dw_shadow_nova_636: 5575295083327115038
+      dw_shadow_nova_637: 5081460344365552704
+      dw_shadow_nova_638: 3183403367831443475
+      dw_shadow_nova_639: -7408221859998605288
+      dw_shadow_nova_64: -633855293484900093
+      dw_shadow_nova_640: -1170298705048091357
+      dw_shadow_nova_641: 6686041940471030783
+      dw_shadow_nova_642: 5450197497335306470
+      dw_shadow_nova_643: 6079041517172365122
+      dw_shadow_nova_644: 7807425920331942524
+      dw_shadow_nova_645: 9096656087908083796
+      dw_shadow_nova_646: 8463347151525365111
+      dw_shadow_nova_647: 2620208414901945986
+      dw_shadow_nova_648: 6743929116250593641
+      dw_shadow_nova_649: 3672754461127341013
+      dw_shadow_nova_65: -5127047530702425670
+      dw_shadow_nova_650: 9011026757461370026
+      dw_shadow_nova_651: -2458559125597762120
+      dw_shadow_nova_652: 6732162641596298624
+      dw_shadow_nova_653: 6854756832079711667
+      dw_shadow_nova_654: 7874850651236685894
+      dw_shadow_nova_655: 1312421042985229544
+      dw_shadow_nova_656: -9160227060683699164
+      dw_shadow_nova_657: 1558250920435767779
+      dw_shadow_nova_658: -522782299065884944
+      dw_shadow_nova_659: 1895670947144513382
+      dw_shadow_nova_66: -5377016113540881449
+      dw_shadow_nova_660: -538632720537617032
+      dw_shadow_nova_661: 8390539666289728173
+      dw_shadow_nova_662: 3668189207069515308
+      dw_shadow_nova_663: 1655388922530758663
+      dw_shadow_nova_664: 1031464772912185934
+      dw_shadow_nova_665: -6521369345466337977
+      dw_shadow_nova_666: 4260220686813843201
+      dw_shadow_nova_667: -5390574819094939104
+      dw_shadow_nova_668: 1007193880271621680
+      dw_shadow_nova_669: 4508008902568614505
+      dw_shadow_nova_67: 6048695221444650129
+      dw_shadow_nova_670: -3500036784399232126
+      dw_shadow_nova_671: 678349896175715540
+      dw_shadow_nova_672: -6525061267871298760
+      dw_shadow_nova_673: 5049941365717489350
+      dw_shadow_nova_674: -6522821393024687143
+      dw_shadow_nova_675: -6775437262828583188
+      dw_shadow_nova_676: 4567331293252170075
+      dw_shadow_nova_677: 521341302589387570
+      dw_shadow_nova_678: 7580750911676514365
+      dw_shadow_nova_679: 1271822828864031581
+      dw_shadow_nova_68: -8321033555894023234
+      dw_shadow_nova_680: -1845641203064166934
+      dw_shadow_nova_681: -9110623154568918762
+      dw_shadow_nova_682: 4395276225797292992
+      dw_shadow_nova_683: -4712525890408848267
+      dw_shadow_nova_684: 7392474526668764451
+      dw_shadow_nova_685: -6680697026396481967
+      dw_shadow_nova_686: -5180279568927039143
+      dw_shadow_nova_687: 7484362612913831184
+      dw_shadow_nova_688: -408356421028024824
+      dw_shadow_nova_689: -6936502497979192103
+      dw_shadow_nova_69: 1474340098874036751
+      dw_shadow_nova_690: -7373082838318890407
+      dw_shadow_nova_691: 7214446118648009163
+      dw_shadow_nova_692: -784307252141769011
+      dw_shadow_nova_693: 1806348557900011890
+      dw_shadow_nova_694: -7638838614552579072
+      dw_shadow_nova_695: -7879890924652975719
+      dw_shadow_nova_696: 1182046244290057131
+      dw_shadow_nova_697: 6711073387249692557
+      dw_shadow_nova_698: -5485381121847558919
+      dw_shadow_nova_699: 2115142941560143448
+      dw_shadow_nova_7: 7873617498405589849
+      dw_shadow_nova_70: -1443511837847707689
+      dw_shadow_nova_700: -7805803077309331609
+      dw_shadow_nova_701: 2703054996659834574
+      dw_shadow_nova_702: -7654410088331695642
+      dw_shadow_nova_703: -2810210574494313679
+      dw_shadow_nova_704: -1248362625092953447
+      dw_shadow_nova_705: -319319400487150304
+      dw_shadow_nova_706: 6113842270994778302
+      dw_shadow_nova_707: 8695558511783212207
+      dw_shadow_nova_708: 6866659175779884027
+      dw_shadow_nova_709: -8838061779033451781
+      dw_shadow_nova_71: 6041848452916417862
+      dw_shadow_nova_710: -99332257477379052
+      dw_shadow_nova_711: -1805011645226832408
+      dw_shadow_nova_712: 2240926229133870865
+      dw_shadow_nova_713: -6022948101754598517
+      dw_shadow_nova_714: 2741358590610974541
+      dw_shadow_nova_715: 4156341437370376099
+      dw_shadow_nova_716: -5891316455146721075
+      dw_shadow_nova_717: 5860119144009181421
+      dw_shadow_nova_718: 8348044352508800492
+      dw_shadow_nova_719: -8964261959380273506
+      dw_shadow_nova_72: 2994862860823775676
+      dw_shadow_nova_720: 1888044249805503422
+      dw_shadow_nova_721: -4768451328266812814
+      dw_shadow_nova_722: -364605210987829189
+      dw_shadow_nova_723: -7137179654769133056
+      dw_shadow_nova_724: 3968251344122502090
+      dw_shadow_nova_725: -1618065609510770869
+      dw_shadow_nova_726: -7706950859928054798
+      dw_shadow_nova_727: 5365150841176766497
+      dw_shadow_nova_728: -8360890192789026626
+      dw_shadow_nova_729: -5240176068796190091
+      dw_shadow_nova_73: -1981801429822876543
+      dw_shadow_nova_730: -460127887975953704
+      dw_shadow_nova_731: 422655729603466127
+      dw_shadow_nova_732: -7023817164382220821
+      dw_shadow_nova_733: -3768155909203282429
+      dw_shadow_nova_734: 5333216566426617601
+      dw_shadow_nova_735: -8904874866077463978
+      dw_shadow_nova_736: -6900854070816684075
+      dw_shadow_nova_737: 585712317805630343
+      dw_shadow_nova_738: -8774612276399037318
+      dw_shadow_nova_739: -2976266382962702945
+      dw_shadow_nova_74: 280342502787604367
+      dw_shadow_nova_740: 1948709737836955223
+      dw_shadow_nova_741: 1707243419736740773
+      dw_shadow_nova_742: -7957412653329670892
+      dw_shadow_nova_743: -5593412550939599990
+      dw_shadow_nova_744: 5586649176408445512
+      dw_shadow_nova_745: 5610931045784000420
+      dw_shadow_nova_746: 3296867675887026639
+      dw_shadow_nova_747: -2545409341015688424
+      dw_shadow_nova_748: -5143990687745685961
+      dw_shadow_nova_749: -4192612691486086836
+      dw_shadow_nova_75: -6274611939462521993
+      dw_shadow_nova_750: 4480758596761753863
+      dw_shadow_nova_751: 6430751223144839524
+      dw_shadow_nova_752: -3497438630173041994
+      dw_shadow_nova_753: -1429569469046589891
+      dw_shadow_nova_754: -2288489172865596039
+      dw_shadow_nova_755: 7117842782827930515
+      dw_shadow_nova_756: -4993577886380477800
+      dw_shadow_nova_757: -8825623516197019817
+      dw_shadow_nova_758: -715659068450386692
+      dw_shadow_nova_759: 7528003859864917054
+      dw_shadow_nova_76: -2244727331388326446
+      dw_shadow_nova_760: -6963920111344868613
+      dw_shadow_nova_761: -6952689617737642780
+      dw_shadow_nova_762: -2032494263124207200
+      dw_shadow_nova_763: -4671552970498085152
+      dw_shadow_nova_764: -1958263200794204875
+      dw_shadow_nova_765: 5754063150779899269
+      dw_shadow_nova_766: 2058567693575289933
+      dw_shadow_nova_767: -9083346377212561278
+      dw_shadow_nova_768: -18329187122628390
+      dw_shadow_nova_769: 6419162559067664137
+      dw_shadow_nova_77: 8075518000545682663
+      dw_shadow_nova_770: -5038251056057302375
+      dw_shadow_nova_771: 8231659969536923980
+      dw_shadow_nova_772: -5447305996358709408
+      dw_shadow_nova_773: -7513855391773965335
+      dw_shadow_nova_774: -621811353743022322
+      dw_shadow_nova_78: -1042098151310059378
+      dw_shadow_nova_79: -6448631640443864268
+      dw_shadow_nova_8: 6056865751431799380
+      dw_shadow_nova_80: -4650571126525807505
+      dw_shadow_nova_81: 5131084438082582819
+      dw_shadow_nova_82: 8397405468731438672
+      dw_shadow_nova_83: -3600944743087202171
+      dw_shadow_nova_84: 5064042521083483418
+      dw_shadow_nova_85: -3129231671254273694
+      dw_shadow_nova_86: 6103899841722131594
+      dw_shadow_nova_87: -2519983118781445165
+      dw_shadow_nova_88: 2478016944598069818
+      dw_shadow_nova_89: 9054692352382790198
+      dw_shadow_nova_9: 555405817035647903
+      dw_shadow_nova_90: -6659412360847643156
+      dw_shadow_nova_91: 3829034315492097928
+      dw_shadow_nova_92: -2524774421244924225
+      dw_shadow_nova_93: 3570545985809633095
+      dw_shadow_nova_94: -1108511063985410600
+      dw_shadow_nova_95: -1972030312827797227
+      dw_shadow_nova_96: -2823695036750552668
+      dw_shadow_nova_97: 5295740437273557444
+      dw_shadow_nova_98: 3867219973799109551
+      dw_shadow_nova_99: -3792301510830401130
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

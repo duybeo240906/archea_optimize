@@ -1,0 +1,3392 @@
+fileFormatVersion: 2
+guid: 1f50c8ad442817540a44b902d7fa3200
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2748258589614369455
+    second: eclipse_shadow_0
+  - first:
+      213: -5682823314249700011
+    second: eclipse_shadow_1
+  - first:
+      213: -1876072362968217725
+    second: eclipse_shadow_2
+  - first:
+      213: 8174551511545051460
+    second: eclipse_shadow_3
+  - first:
+      213: 1651395108930678725
+    second: eclipse_shadow_4
+  - first:
+      213: 6235450414466967937
+    second: eclipse_shadow_5
+  - first:
+      213: 7599207262088059910
+    second: eclipse_shadow_6
+  - first:
+      213: -5491489071084165819
+    second: eclipse_shadow_7
+  - first:
+      213: -6929487743959539173
+    second: eclipse_shadow_8
+  - first:
+      213: -9143891038728738791
+    second: eclipse_shadow_9
+  - first:
+      213: 2357766913498615269
+    second: eclipse_shadow_10
+  - first:
+      213: -5558224176770554725
+    second: eclipse_shadow_11
+  - first:
+      213: -1523107799235475361
+    second: eclipse_shadow_12
+  - first:
+      213: -15816281854779825
+    second: eclipse_shadow_13
+  - first:
+      213: 1461017493470294341
+    second: eclipse_shadow_14
+  - first:
+      213: -5859150651862010601
+    second: eclipse_shadow_15
+  - first:
+      213: 2861229327155382737
+    second: eclipse_shadow_16
+  - first:
+      213: 3354135589563178346
+    second: eclipse_shadow_17
+  - first:
+      213: 5171844221142925465
+    second: eclipse_shadow_18
+  - first:
+      213: 2990619619146017087
+    second: eclipse_shadow_19
+  - first:
+      213: -596397456605643578
+    second: eclipse_shadow_20
+  - first:
+      213: 3533063347886378486
+    second: eclipse_shadow_21
+  - first:
+      213: -7978270919322918751
+    second: eclipse_shadow_22
+  - first:
+      213: 2956477344795324441
+    second: eclipse_shadow_23
+  - first:
+      213: -8905848842260754052
+    second: eclipse_shadow_24
+  - first:
+      213: -6361513196678093943
+    second: eclipse_shadow_25
+  - first:
+      213: -5096667662641743779
+    second: eclipse_shadow_26
+  - first:
+      213: -3858410252593118951
+    second: eclipse_shadow_27
+  - first:
+      213: -4080181673098232769
+    second: eclipse_shadow_28
+  - first:
+      213: 1193257461224363719
+    second: eclipse_shadow_29
+  - first:
+      213: -6422319609527661561
+    second: eclipse_shadow_30
+  - first:
+      213: 6266876444783857471
+    second: eclipse_shadow_31
+  - first:
+      213: 5641799559842865063
+    second: eclipse_shadow_32
+  - first:
+      213: -7214011903603496736
+    second: eclipse_shadow_33
+  - first:
+      213: 5405079913675625773
+    second: eclipse_shadow_34
+  - first:
+      213: -1249139278720322639
+    second: eclipse_shadow_35
+  - first:
+      213: -6005367344545009006
+    second: eclipse_shadow_36
+  - first:
+      213: 7236420303791416673
+    second: eclipse_shadow_37
+  - first:
+      213: 6017092917511225760
+    second: eclipse_shadow_38
+  - first:
+      213: 6430916677807628904
+    second: eclipse_shadow_39
+  - first:
+      213: -4922944166398067472
+    second: eclipse_shadow_40
+  - first:
+      213: -3100115137103745250
+    second: eclipse_shadow_41
+  - first:
+      213: 265561813716182194
+    second: eclipse_shadow_42
+  - first:
+      213: 2970074691021274378
+    second: eclipse_shadow_43
+  - first:
+      213: -6110062317753736754
+    second: eclipse_shadow_44
+  - first:
+      213: -779645012739902276
+    second: eclipse_shadow_45
+  - first:
+      213: 3376255535803314615
+    second: eclipse_shadow_46
+  - first:
+      213: 7883711799433202268
+    second: eclipse_shadow_47
+  - first:
+      213: 8318994208896250060
+    second: eclipse_shadow_48
+  - first:
+      213: -6611286892663754287
+    second: eclipse_shadow_49
+  - first:
+      213: -6468124197281149279
+    second: eclipse_shadow_50
+  - first:
+      213: -8319668310687584463
+    second: eclipse_shadow_51
+  - first:
+      213: 4899418159685118382
+    second: eclipse_shadow_52
+  - first:
+      213: 4766861054676364878
+    second: eclipse_shadow_53
+  - first:
+      213: -5759653590668618820
+    second: eclipse_shadow_54
+  - first:
+      213: -4008568797868028654
+    second: eclipse_shadow_55
+  - first:
+      213: 2276984206744976598
+    second: eclipse_shadow_56
+  - first:
+      213: 4535036572188560661
+    second: eclipse_shadow_57
+  - first:
+      213: 5431019388119077162
+    second: eclipse_shadow_58
+  - first:
+      213: -6893738470531567996
+    second: eclipse_shadow_59
+  - first:
+      213: 3906827264586331258
+    second: eclipse_shadow_60
+  - first:
+      213: 3814639504584296608
+    second: eclipse_shadow_61
+  - first:
+      213: -6210328960950324336
+    second: eclipse_shadow_62
+  - first:
+      213: 6864662065426565119
+    second: eclipse_shadow_63
+  - first:
+      213: 6421213574523253039
+    second: eclipse_shadow_64
+  - first:
+      213: -507714777627178155
+    second: eclipse_shadow_65
+  - first:
+      213: -6929706794233340218
+    second: eclipse_shadow_66
+  - first:
+      213: -56114206798598147
+    second: eclipse_shadow_67
+  - first:
+      213: 8131440430903009806
+    second: eclipse_shadow_68
+  - first:
+      213: -1143102524754835742
+    second: eclipse_shadow_69
+  - first:
+      213: -3810021015385305591
+    second: eclipse_shadow_70
+  - first:
+      213: 525873492347997535
+    second: eclipse_shadow_71
+  - first:
+      213: -2090120222005141366
+    second: eclipse_shadow_72
+  - first:
+      213: 5231846284219907943
+    second: eclipse_shadow_73
+  - first:
+      213: -7005724655417408588
+    second: eclipse_shadow_74
+  - first:
+      213: -18974160736699246
+    second: eclipse_shadow_75
+  - first:
+      213: 2197457936879561144
+    second: eclipse_shadow_76
+  - first:
+      213: -8234382273711373719
+    second: eclipse_shadow_77
+  - first:
+      213: -3317152579419588518
+    second: eclipse_shadow_78
+  - first:
+      213: 3211059034499773478
+    second: eclipse_shadow_79
+  - first:
+      213: 8845530612215377353
+    second: eclipse_shadow_80
+  - first:
+      213: 2219751784711714283
+    second: eclipse_shadow_81
+  - first:
+      213: 8392905805272901565
+    second: eclipse_shadow_82
+  - first:
+      213: 6240474648900800970
+    second: eclipse_shadow_83
+  - first:
+      213: 2361247795449385087
+    second: eclipse_shadow_84
+  - first:
+      213: -763662241830921436
+    second: eclipse_shadow_85
+  - first:
+      213: -718270737794367369
+    second: eclipse_shadow_86
+  - first:
+      213: -7128165815512178878
+    second: eclipse_shadow_87
+  - first:
+      213: -2137842849185686951
+    second: eclipse_shadow_88
+  - first:
+      213: -8984785088149679034
+    second: eclipse_shadow_89
+  - first:
+      213: -4601361534850076541
+    second: eclipse_shadow_90
+  - first:
+      213: -1939922180659452548
+    second: eclipse_shadow_91
+  - first:
+      213: 8133917744536772745
+    second: eclipse_shadow_92
+  - first:
+      213: -4219743258164756845
+    second: eclipse_shadow_93
+  - first:
+      213: 5743490627884723160
+    second: eclipse_shadow_94
+  - first:
+      213: 8911115515462756741
+    second: eclipse_shadow_95
+  - first:
+      213: -8881271686340509279
+    second: eclipse_shadow_96
+  - first:
+      213: -7678520306938323513
+    second: eclipse_shadow_97
+  - first:
+      213: -4215611214025841806
+    second: eclipse_shadow_98
+  - first:
+      213: -7738304508793038686
+    second: eclipse_shadow_99
+  - first:
+      213: 7478807267856697586
+    second: eclipse_shadow_100
+  - first:
+      213: 489347809233832123
+    second: eclipse_shadow_101
+  - first:
+      213: -4682315487257643890
+    second: eclipse_shadow_102
+  - first:
+      213: 4623364274364317664
+    second: eclipse_shadow_103
+  - first:
+      213: 664124412637810575
+    second: eclipse_shadow_104
+  - first:
+      213: 3720262216127503069
+    second: eclipse_shadow_105
+  - first:
+      213: 8004539001345275279
+    second: eclipse_shadow_106
+  - first:
+      213: -635641538750445214
+    second: eclipse_shadow_107
+  - first:
+      213: -2929151243922901856
+    second: eclipse_shadow_108
+  - first:
+      213: 2135798088931177959
+    second: eclipse_shadow_109
+  - first:
+      213: 608842792857034247
+    second: eclipse_shadow_110
+  - first:
+      213: -6760956201156011921
+    second: eclipse_shadow_111
+  - first:
+      213: 6960816226285919456
+    second: eclipse_shadow_112
+  - first:
+      213: 4498177929887033986
+    second: eclipse_shadow_113
+  - first:
+      213: -1209606169934702380
+    second: eclipse_shadow_114
+  - first:
+      213: -614267099452721471
+    second: eclipse_shadow_115
+  - first:
+      213: 5638322135260827180
+    second: eclipse_shadow_116
+  - first:
+      213: 2551560470372119546
+    second: eclipse_shadow_117
+  - first:
+      213: -548693675412728014
+    second: eclipse_shadow_118
+  - first:
+      213: -5122014243888964459
+    second: eclipse_shadow_119
+  - first:
+      213: -1025981016556174855
+    second: eclipse_shadow_120
+  - first:
+      213: -8903664829427108662
+    second: eclipse_shadow_121
+  - first:
+      213: 5219469574128043397
+    second: eclipse_shadow_122
+  - first:
+      213: -7602044170720993703
+    second: eclipse_shadow_123
+  - first:
+      213: -1082822160404643212
+    second: eclipse_shadow_124
+  - first:
+      213: 8496594583976032617
+    second: eclipse_shadow_125
+  - first:
+      213: 3153737308031088908
+    second: eclipse_shadow_126
+  - first:
+      213: -5631431840491196714
+    second: eclipse_shadow_127
+  - first:
+      213: 3077782099251222170
+    second: eclipse_shadow_128
+  - first:
+      213: -6862699638458281957
+    second: eclipse_shadow_129
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: eclipse_shadow_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43e308be5975fa94d87989864225e798
+      internalID: -248036359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_001
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a19e7704aaaf6784eb23a81b80fd27a0
+      internalID: 1572183575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_002
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1440
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7670758a1dc25e4a90adf74a6fa0a2b
+      internalID: 2022559375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_003
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1440
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 694fbc4cd1448db4087a86c45e87a16b
+      internalID: 1063389758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_004
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1440
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62dd7d6a61e85324bac15de234018bd6
+      internalID: -1179530852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_005
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1440
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c822eebf859ea148a8f92db393a4221
+      internalID: 1506430439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_006
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1440
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2d7bba8358d6c643b53edbb6c16d825
+      internalID: -987019684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_007
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1440
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4769a8ffd8e66eb4f88e9ed4335ff17c
+      internalID: -2039817788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_008
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1440
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb4f2b326bac9fb41985374f37a8c876
+      internalID: -408525596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_009
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1440
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c3ca89047b9b2644a344ce0632a87cd
+      internalID: -1844274015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_010
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1440
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cb050bf5d1e6324cbc75ca379c2d031
+      internalID: 1205776676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1296
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4a55ac93ef3aa249bdd402734cbc93c
+      internalID: 1667826831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_012
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1296
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dd296a6eb75a7d4fa4cdef195a25323
+      internalID: -1278990705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_013
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1296
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3513f93fb0592b040ada15ec06bf221c
+      internalID: -836795429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_014
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1296
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9f3b0082e42e6d438bd4826525cddbf
+      internalID: -1004371027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_015
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1296
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d400f0b12c4afef4ea72bf668b2f9a9d
+      internalID: 301795414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_016
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1296
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8854361c8bdb8645978208840efe828
+      internalID: 1474726561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_017
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1296
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c09aa6eb07810724ab0d4de1a87f4177
+      internalID: 1888442204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_018
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1296
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07339a83d7215f8429e30455e06364e0
+      internalID: -1725168110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_019
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1296
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff2421f8086266c44b9f9ced2d563bbf
+      internalID: -1241638412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_020
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1296
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ad3f5e48a60ea1459f1c01b8640b15b
+      internalID: -2140339094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_021
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1296
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d54cdb48ae10514dad4433c5510a2be
+      internalID: -81670842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be33f3c13778d5140a26189b44d6094f
+      internalID: 138519503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_023
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1152
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1482142005d622f4b85763946756d815
+      internalID: 2127464707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_024
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1152
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5dd7dd58cdcbb54c958cd3e50c69eff
+      internalID: 2075336846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_025
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1152
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bb321f34c6e7704fa984abd43a27e0d
+      internalID: -517670803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_026
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1152
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cf27ef6c27d6dd44bff4bd6c538a60e
+      internalID: -663813110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_027
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1152
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3fbea21476b3bf4c90e9fc8ac5409f6
+      internalID: 1685415880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_028
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1152
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89b58d3c80319914e9828a4ed53b72f5
+      internalID: -266819823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_029
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1152
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 887dd96d749ac8b4e9d73f0b60456171
+      internalID: -1912810386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_030
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1152
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0756db27af614c944838a0635569986a
+      internalID: -258229684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_031
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1152
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da7a2e37d234f514991d52ca5b2a2a0b
+      internalID: 743169074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_032
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1152
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a852e7a02c272bc4f85ea4117ed653a0
+      internalID: 914206140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_033
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1008
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2931f61118f0ade428956e08499e13f6
+      internalID: 347749968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_034
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1008
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da992045f75b6be47884f23ae88ed5d8
+      internalID: -317869921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_035
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1008
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a61ab47f8222574cb2f8b032d587165
+      internalID: 1181409493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_036
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1008
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65549964e43a6004ebf31e45ac3a09f9
+      internalID: 230659184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_037
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1008
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eed75e0f871be441af974d7063ff1c8
+      internalID: 1965168158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_038
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1008
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a70467808dee184384adacd9c0084ec
+      internalID: 293008583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_039
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1008
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4be909b291f357940a10d35690602e9c
+      internalID: -1918882274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_040
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1008
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd20df0071b97894399103342e7ab62a
+      internalID: 1266884162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_041
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1008
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b40b432af38cab5439e2eab4e344259d
+      internalID: 1687505539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_042
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1008
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d80e4b17923968641a5732a4ee57807b
+      internalID: 631027241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_043
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1008
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 191c96143009feb409b2e0d70d85dcbd
+      internalID: 845223477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_044
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b748a526ee0ee4b905e6bb7d9db4f5
+      internalID: 383155118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_045
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 864
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6da35b5566484af4fb53dbdb50d5128d
+      internalID: 1639723926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_046
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 864
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 982a053ac84940843831f501eb7c8980
+      internalID: -2059785353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_047
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 864
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03d186a18d9ed1846b0559769261fde6
+      internalID: 2116374297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_048
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 864
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5b437196a5ffdb4d91ac676fddac12e
+      internalID: -673847416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_049
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 864
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59a4687ae316a7b4aba29e76191424a2
+      internalID: -1146730541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_050
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 864
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f2e923030d74dd4ca73b461917c3821
+      internalID: -710882261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_051
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 864
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab92e747d99aab04397b41f05519632c
+      internalID: 583017220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_052
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 864
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45714d733b97c484a98f446928e8abec
+      internalID: -1549799798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_053
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 864
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 782e70e442951cb4b9c18df96125186f
+      internalID: -2027783864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_054
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 864
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7dcc7cb3f634c6479e0bba9e5b460a4
+      internalID: -958577767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95c373d6791716e4eb598c7cdb3a9239
+      internalID: 772431853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_056
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 720
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13645e8f421ddb9408c56201929e34ac
+      internalID: 1369281420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_057
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 720
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e428dd49a9d10464aa34a15a8f794e13
+      internalID: 252915474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_058
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 720
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a9c186b8f47a4e4fb5266c3b47c11a4
+      internalID: -1403335795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_059
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 720
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c83f7fc32105cfa4da2e762f3f814116
+      internalID: -2002126647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_060
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 720
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ec18d4b0f61b6b45b2b7b39995b15b5
+      internalID: -310168102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_061
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 720
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51f28cc0165356344b03e85cb2202dbc
+      internalID: 1650986878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_062
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 720
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcb8913de73df704fae16b3d0c0d9a42
+      internalID: 53636525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_063
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 720
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94ad1703ea98cbc49b9c9840395a70b2
+      internalID: 1812731960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_064
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 720
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f1cd1f6f85ba9f47a2659674b4b9887
+      internalID: 838476804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_065
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 720
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b63f3100acfceac4e852d35ffbfc11cc
+      internalID: 1298952074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 461ac367b0cc27d4daeaf7fa63c7c20c
+      internalID: -480084065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_067
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 576
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65946336fe130e841aa774b9c07445b0
+      internalID: -788319953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_068
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 576
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8776aad220f5e494898473739cc0e50b
+      internalID: 1233922485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_069
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 576
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 673ff7c329412254f9d66cb8d4e8afb0
+      internalID: 779077387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_070
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 576
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70ba691c417bac245bb3f98d65c913cf
+      internalID: -1246027467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_071
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 576
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19ee803a71dc0ae4785b2f65a210325b
+      internalID: -664410439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_072
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 576
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b74e99c4b7145d14eb9485a4da2b486f
+      internalID: -1756014406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_073
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 576
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c8ca7774b185c4448379c1fa1c5e55a
+      internalID: -1573225597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_074
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 576
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d59fad5bdfcf5e544bef66e929c2b94e
+      internalID: -990737898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_075
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 576
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed4593e67f21b09408d81a3b00654311
+      internalID: -129259251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_076
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 576
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a4343c0596c6124686f4a73c298b9ab
+      internalID: 1976239790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80c2a578778c4ac4491dd50fafa30a02
+      internalID: -1777715149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_078
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 432
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 631ed0cfa1c3254469d2229b62c753b0
+      internalID: -1955716735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_079
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 432
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7b96e9e85b43f9499bc8f51001b0881
+      internalID: 2105607949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_080
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 432
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f77afbf56a6437747abb8bf6ff128b9d
+      internalID: -893795861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_081
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 432
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7124f9b6730e872418258df2a419fd7f
+      internalID: 949073878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_082
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 432
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8250d5de6e7d01a4f8aa4ba8163494d6
+      internalID: 1297379899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_083
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 432
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a4ae34ceeb9d264baf0445dee66d81a
+      internalID: 1388842275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_084
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 432
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9055844a6ccfced42a5a4ffff25c7296
+      internalID: -1372013986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_085
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 432
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40aea16233a13a340964189446e35cb7
+      internalID: 1885098547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_086
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 432
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de99918fabd029c4b8561e3e02f0f9f4
+      internalID: -1645364351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_087
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 432
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27fa5fb1ff2c70944bcbc24b74c6f26c
+      internalID: 2037945858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34b25fd5efd41ab42890b993beb16e80
+      internalID: 2022506212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_089
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 288
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fea8fc48c04ce24b84d93095e93ca18
+      internalID: -1726890526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_090
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 288
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c6a23c341c46e34ab64a219804e2dd9
+      internalID: 370081142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_091
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 288
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1369d4c17e18c5c4bb4b0fa14e3e5bc3
+      internalID: 74778501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_092
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 288
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6460c0ea015d68b4da3e21bd8ad65cee
+      internalID: -1332352572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_093
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 288
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4ebcce7f5ef5fa4da79e9a819be2c15
+      internalID: 1059858087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_094
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 288
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dacab97782865f4daa2c8beab104060
+      internalID: 1092264174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_095
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 288
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb121e560d080894ea1b953daf65243c
+      internalID: -1775184861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_096
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 288
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 560de7d2c3b88c34faa11d45dc0c2250
+      internalID: 2060662251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_097
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 288
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b06c5ae0445f1146bb66fea1138b99a
+      internalID: 974801244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_098
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 288
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 849f401bd35d3f84fa43931bc5859755
+      internalID: 392575063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_099
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 347a0aed8c53d4147bb44d1575126060
+      internalID: -2070868048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_100
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 144
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd3ed94127badfa46b0c390ef2bca02e
+      internalID: 7478807267856697586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_101
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 144
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fc642d152367dc41818ebbcc4ba4806
+      internalID: 489347809233832123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_102
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 144
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07710d1d5f62af346af68de3c1963399
+      internalID: -4682315487257643890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_103
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 144
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b04343375aba5c740a25fcfb39506d42
+      internalID: 4623364274364317664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_104
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 144
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aadd53fd8be4c445bc8db993acb2359
+      internalID: 664124412637810575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_105
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 144
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cecfb608a15a0124aae1fd13627ffa31
+      internalID: 3720262216127503069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_106
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 144
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f4e11fda9c9cff42bc5d27acaed3f89
+      internalID: 8004539001345275279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_107
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 144
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6e12260f1c3c37458cf2ec6fa0409fc
+      internalID: -635641538750445214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_108
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 144
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9b07c2df93d4bf42b8c028e48532a42
+      internalID: -2929151243922901856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_109
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 144
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 391d8adc1818ec1408a05782623db874
+      internalID: 2135798088931177959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb1b35b6ed81c91488932a536e0a4b0c
+      internalID: 608842792857034247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_111
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c297e43eeb0e02c4380cb3769391f085
+      internalID: -6760956201156011921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_112
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cc30e5c48604a645b995fb7cdd8630b
+      internalID: 6960816226285919456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_113
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5040996cac4d6f4383d8a4f3f5e5a35
+      internalID: 4498177929887033986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_114
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3130131e83d4c674b8db863106513e71
+      internalID: -1209606169934702380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_115
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11178a33839168048aece3d161de5cac
+      internalID: -614267099452721471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_116
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38e07b285653f8f48abf0668997c3fbc
+      internalID: 5638322135260827180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_117
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cac5575cf6b33b2469b5128a8bcd2408
+      internalID: 2551560470372119546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_118
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78beb80860acec3428e29ccef520508f
+      internalID: -548693675412728014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eclipse_shadow_119
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 160
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe20317389aae0d49921ac8f53fd3c5d
+      internalID: -5122014243888964459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bd73d4b01a6108d498d06e149472565d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      eclipse_shadow_0: -2748258589614369455
+      eclipse_shadow_000: -248036359
+      eclipse_shadow_001: 1572183575
+      eclipse_shadow_002: 2022559375
+      eclipse_shadow_003: 1063389758
+      eclipse_shadow_004: -1179530852
+      eclipse_shadow_005: 1506430439
+      eclipse_shadow_006: -987019684
+      eclipse_shadow_007: -2039817788
+      eclipse_shadow_008: -408525596
+      eclipse_shadow_009: -1844274015
+      eclipse_shadow_010: 1205776676
+      eclipse_shadow_011: 1667826831
+      eclipse_shadow_012: -1278990705
+      eclipse_shadow_013: -836795429
+      eclipse_shadow_014: -1004371027
+      eclipse_shadow_015: 301795414
+      eclipse_shadow_016: 1474726561
+      eclipse_shadow_017: 1888442204
+      eclipse_shadow_018: -1725168110
+      eclipse_shadow_019: -1241638412
+      eclipse_shadow_020: -2140339094
+      eclipse_shadow_021: -81670842
+      eclipse_shadow_022: 138519503
+      eclipse_shadow_023: 2127464707
+      eclipse_shadow_024: 2075336846
+      eclipse_shadow_025: -517670803
+      eclipse_shadow_026: -663813110
+      eclipse_shadow_027: 1685415880
+      eclipse_shadow_028: -266819823
+      eclipse_shadow_029: -1912810386
+      eclipse_shadow_030: -258229684
+      eclipse_shadow_031: 743169074
+      eclipse_shadow_032: 914206140
+      eclipse_shadow_033: 347749968
+      eclipse_shadow_034: -317869921
+      eclipse_shadow_035: 1181409493
+      eclipse_shadow_036: 230659184
+      eclipse_shadow_037: 1965168158
+      eclipse_shadow_038: 293008583
+      eclipse_shadow_039: -1918882274
+      eclipse_shadow_040: 1266884162
+      eclipse_shadow_041: 1687505539
+      eclipse_shadow_042: 631027241
+      eclipse_shadow_043: 845223477
+      eclipse_shadow_044: 383155118
+      eclipse_shadow_045: 1639723926
+      eclipse_shadow_046: -2059785353
+      eclipse_shadow_047: 2116374297
+      eclipse_shadow_048: -673847416
+      eclipse_shadow_049: -1146730541
+      eclipse_shadow_050: -710882261
+      eclipse_shadow_051: 583017220
+      eclipse_shadow_052: -1549799798
+      eclipse_shadow_053: -2027783864
+      eclipse_shadow_054: -958577767
+      eclipse_shadow_055: 772431853
+      eclipse_shadow_056: 1369281420
+      eclipse_shadow_057: 252915474
+      eclipse_shadow_058: -1403335795
+      eclipse_shadow_059: -2002126647
+      eclipse_shadow_060: -310168102
+      eclipse_shadow_061: 1650986878
+      eclipse_shadow_062: 53636525
+      eclipse_shadow_063: 1812731960
+      eclipse_shadow_064: 838476804
+      eclipse_shadow_065: 1298952074
+      eclipse_shadow_066: -480084065
+      eclipse_shadow_067: -788319953
+      eclipse_shadow_068: 1233922485
+      eclipse_shadow_069: 779077387
+      eclipse_shadow_070: -1246027467
+      eclipse_shadow_071: -664410439
+      eclipse_shadow_072: -1756014406
+      eclipse_shadow_073: -1573225597
+      eclipse_shadow_074: -990737898
+      eclipse_shadow_075: -129259251
+      eclipse_shadow_076: 1976239790
+      eclipse_shadow_077: -1777715149
+      eclipse_shadow_078: -1955716735
+      eclipse_shadow_079: 2105607949
+      eclipse_shadow_080: -893795861
+      eclipse_shadow_081: 949073878
+      eclipse_shadow_082: 1297379899
+      eclipse_shadow_083: 1388842275
+      eclipse_shadow_084: -1372013986
+      eclipse_shadow_085: 1885098547
+      eclipse_shadow_086: -1645364351
+      eclipse_shadow_087: 2037945858
+      eclipse_shadow_088: 2022506212
+      eclipse_shadow_089: -1726890526
+      eclipse_shadow_090: 370081142
+      eclipse_shadow_091: 74778501
+      eclipse_shadow_092: -1332352572
+      eclipse_shadow_093: 1059858087
+      eclipse_shadow_094: 1092264174
+      eclipse_shadow_095: -1775184861
+      eclipse_shadow_096: 2060662251
+      eclipse_shadow_097: 974801244
+      eclipse_shadow_098: 392575063
+      eclipse_shadow_099: -2070868048
+      eclipse_shadow_1: -5682823314249700011
+      eclipse_shadow_10: 2357766913498615269
+      eclipse_shadow_100: 7478807267856697586
+      eclipse_shadow_101: 489347809233832123
+      eclipse_shadow_102: -4682315487257643890
+      eclipse_shadow_103: 4623364274364317664
+      eclipse_shadow_104: 664124412637810575
+      eclipse_shadow_105: 3720262216127503069
+      eclipse_shadow_106: 8004539001345275279
+      eclipse_shadow_107: -635641538750445214
+      eclipse_shadow_108: -2929151243922901856
+      eclipse_shadow_109: 2135798088931177959
+      eclipse_shadow_11: -5558224176770554725
+      eclipse_shadow_110: 608842792857034247
+      eclipse_shadow_111: -6760956201156011921
+      eclipse_shadow_112: 6960816226285919456
+      eclipse_shadow_113: 4498177929887033986
+      eclipse_shadow_114: -1209606169934702380
+      eclipse_shadow_115: -614267099452721471
+      eclipse_shadow_116: 5638322135260827180
+      eclipse_shadow_117: 2551560470372119546
+      eclipse_shadow_118: -548693675412728014
+      eclipse_shadow_119: -5122014243888964459
+      eclipse_shadow_12: -1523107799235475361
+      eclipse_shadow_120: -1025981016556174855
+      eclipse_shadow_121: -8903664829427108662
+      eclipse_shadow_122: 5219469574128043397
+      eclipse_shadow_123: -7602044170720993703
+      eclipse_shadow_124: -1082822160404643212
+      eclipse_shadow_125: 8496594583976032617
+      eclipse_shadow_126: 3153737308031088908
+      eclipse_shadow_127: -5631431840491196714
+      eclipse_shadow_128: 3077782099251222170
+      eclipse_shadow_129: -6862699638458281957
+      eclipse_shadow_13: -15816281854779825
+      eclipse_shadow_14: 1461017493470294341
+      eclipse_shadow_15: -5859150651862010601
+      eclipse_shadow_16: 2861229327155382737
+      eclipse_shadow_17: 3354135589563178346
+      eclipse_shadow_18: 5171844221142925465
+      eclipse_shadow_19: 2990619619146017087
+      eclipse_shadow_2: -1876072362968217725
+      eclipse_shadow_20: -596397456605643578
+      eclipse_shadow_21: 3533063347886378486
+      eclipse_shadow_22: -7978270919322918751
+      eclipse_shadow_23: 2956477344795324441
+      eclipse_shadow_24: -8905848842260754052
+      eclipse_shadow_25: -6361513196678093943
+      eclipse_shadow_26: -5096667662641743779
+      eclipse_shadow_27: -3858410252593118951
+      eclipse_shadow_28: -4080181673098232769
+      eclipse_shadow_29: 1193257461224363719
+      eclipse_shadow_3: 8174551511545051460
+      eclipse_shadow_30: -6422319609527661561
+      eclipse_shadow_31: 6266876444783857471
+      eclipse_shadow_32: 5641799559842865063
+      eclipse_shadow_33: -7214011903603496736
+      eclipse_shadow_34: 5405079913675625773
+      eclipse_shadow_35: -1249139278720322639
+      eclipse_shadow_36: -6005367344545009006
+      eclipse_shadow_37: 7236420303791416673
+      eclipse_shadow_38: 6017092917511225760
+      eclipse_shadow_39: 6430916677807628904
+      eclipse_shadow_4: 1651395108930678725
+      eclipse_shadow_40: -4922944166398067472
+      eclipse_shadow_41: -3100115137103745250
+      eclipse_shadow_42: 265561813716182194
+      eclipse_shadow_43: 2970074691021274378
+      eclipse_shadow_44: -6110062317753736754
+      eclipse_shadow_45: -779645012739902276
+      eclipse_shadow_46: 3376255535803314615
+      eclipse_shadow_47: 7883711799433202268
+      eclipse_shadow_48: 8318994208896250060
+      eclipse_shadow_49: -6611286892663754287
+      eclipse_shadow_5: 6235450414466967937
+      eclipse_shadow_50: -6468124197281149279
+      eclipse_shadow_51: -8319668310687584463
+      eclipse_shadow_52: 4899418159685118382
+      eclipse_shadow_53: 4766861054676364878
+      eclipse_shadow_54: -5759653590668618820
+      eclipse_shadow_55: -4008568797868028654
+      eclipse_shadow_56: 2276984206744976598
+      eclipse_shadow_57: 4535036572188560661
+      eclipse_shadow_58: 5431019388119077162
+      eclipse_shadow_59: -6893738470531567996
+      eclipse_shadow_6: 7599207262088059910
+      eclipse_shadow_60: 3906827264586331258
+      eclipse_shadow_61: 3814639504584296608
+      eclipse_shadow_62: -6210328960950324336
+      eclipse_shadow_63: 6864662065426565119
+      eclipse_shadow_64: 6421213574523253039
+      eclipse_shadow_65: -507714777627178155
+      eclipse_shadow_66: -6929706794233340218
+      eclipse_shadow_67: -56114206798598147
+      eclipse_shadow_68: 8131440430903009806
+      eclipse_shadow_69: -1143102524754835742
+      eclipse_shadow_7: -5491489071084165819
+      eclipse_shadow_70: -3810021015385305591
+      eclipse_shadow_71: 525873492347997535
+      eclipse_shadow_72: -2090120222005141366
+      eclipse_shadow_73: 5231846284219907943
+      eclipse_shadow_74: -7005724655417408588
+      eclipse_shadow_75: -18974160736699246
+      eclipse_shadow_76: 2197457936879561144
+      eclipse_shadow_77: -8234382273711373719
+      eclipse_shadow_78: -3317152579419588518
+      eclipse_shadow_79: 3211059034499773478
+      eclipse_shadow_8: -6929487743959539173
+      eclipse_shadow_80: 8845530612215377353
+      eclipse_shadow_81: 2219751784711714283
+      eclipse_shadow_82: 8392905805272901565
+      eclipse_shadow_83: 6240474648900800970
+      eclipse_shadow_84: 2361247795449385087
+      eclipse_shadow_85: -763662241830921436
+      eclipse_shadow_86: -718270737794367369
+      eclipse_shadow_87: -7128165815512178878
+      eclipse_shadow_88: -2137842849185686951
+      eclipse_shadow_89: -8984785088149679034
+      eclipse_shadow_9: -9143891038728738791
+      eclipse_shadow_90: -4601361534850076541
+      eclipse_shadow_91: -1939922180659452548
+      eclipse_shadow_92: 8133917744536772745
+      eclipse_shadow_93: -4219743258164756845
+      eclipse_shadow_94: 5743490627884723160
+      eclipse_shadow_95: 8911115515462756741
+      eclipse_shadow_96: -8881271686340509279
+      eclipse_shadow_97: -7678520306938323513
+      eclipse_shadow_98: -4215611214025841806
+      eclipse_shadow_99: -7738304508793038686
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

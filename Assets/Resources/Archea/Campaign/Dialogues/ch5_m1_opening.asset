@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch5_m1_opening
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch5_m1_opening
+  entries:
+  - speakerName: "Anh H\xF9ng"
+    portrait: {fileID: 0}
+    side: 0
+    text: "Thi\xEAn Gi\u1EDBi... t\u1EA5t c\u1EA3 \u0111\xE3 \u0111\u1ED5 n\xE1t d\u01B0\u1EDBi b\u1EA7u tr\u1EDDi nh\u1EADt th\u1EF1c t\u1EEB l\xE2u r\u1ED3i. Kh\xF4ng c\xF2n gi\u1ECDng Uriel n\u1EEFa \u2014 ch\u1EC9 c\xF2n ti\u1EBFng chu\xF4ng thi\xEAn gi\u1EDBi ng\xE2n v\u1EE1."
+    commsDuration: 0
+  - speakerName: Fallen Seraph Sentinel
+    portrait: {fileID: 21300000, guid: 030203bd54199f440b849935b32b3e39, type: 3}
+    side: 0
+    text: "K\u1EBB ph\xE0m tr\u1EA7n to gan! Kh\xF4ng m\u1ED9t sinh linh n\xE0o mang \u1EA5n k\xFD b\u1ED1n M\u1EA3nh C\u1ED5 V\u1EADt \u0111\u01B0\u1EE3c ph\xE9p v\u01B0\u1EE3t qua B\u1EADc Th\u1EC1m Thi\xEAn Gi\u1EDBi!"
+    commsDuration: 0

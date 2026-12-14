@@ -1,0 +1,772 @@
+fileFormatVersion: 2
+guid: 919914ecc5c28044a92251d65d3371be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3216944541546628775
+    second: kitsune_lamhoa_wisp_0
+  - first:
+      213: 6354049459131370431
+    second: kitsune_lamhoa_wisp_1
+  - first:
+      213: 1592712416804903608
+    second: kitsune_lamhoa_wisp_2
+  - first:
+      213: -4124839196028616102
+    second: kitsune_lamhoa_wisp_3
+  - first:
+      213: 3497405267914613550
+    second: kitsune_lamhoa_wisp_4
+  - first:
+      213: -4548296014241646097
+    second: kitsune_lamhoa_wisp_5
+  - first:
+      213: 6789729436821345985
+    second: kitsune_lamhoa_wisp_6
+  - first:
+      213: -5529471888646324266
+    second: kitsune_lamhoa_wisp_7
+  - first:
+      213: 2008828107136191947
+    second: kitsune_lamhoa_wisp_8
+  - first:
+      213: 3718417185882057699
+    second: kitsune_lamhoa_wisp_9
+  - first:
+      213: 6110886565832801162
+    second: kitsune_lamhoa_wisp_10
+  - first:
+      213: 702584768595910621
+    second: kitsune_lamhoa_wisp_11
+  - first:
+      213: 4995295659111722684
+    second: kitsune_lamhoa_wisp_12
+  - first:
+      213: -4556595363627680444
+    second: kitsune_lamhoa_wisp_13
+  - first:
+      213: 4094556562281921934
+    second: kitsune_lamhoa_wisp_14
+  - first:
+      213: -8266055861603718570
+    second: kitsune_lamhoa_wisp_15
+  - first:
+      213: -7018368525039082712
+    second: kitsune_lamhoa_wisp_16
+  - first:
+      213: 2976845273621556518
+    second: kitsune_lamhoa_wisp_17
+  - first:
+      213: 1015005424844795155
+    second: kitsune_lamhoa_wisp_18
+  - first:
+      213: 7860022655474182874
+    second: kitsune_lamhoa_wisp_19
+  - first:
+      213: -5376264239823864400
+    second: kitsune_lamhoa_wisp_20
+  - first:
+      213: -7745313584656020775
+    second: kitsune_lamhoa_wisp_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 280
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e1e4eab6a7cf8c4491198e25bf3effc
+      internalID: -349380808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_001
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 280
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93695e130f73dd94a8f844a01e97a5e4
+      internalID: -1944627916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 280
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f1fe077593421e4796df6127c603532
+      internalID: 1802368262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_003
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 280
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2342144f76b26c749a3d9237ef3d83c6
+      internalID: 724180120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 851e190cb25a16d4c88bc156668ea435
+      internalID: 1228092345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_005
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 224
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a812ea42de86b6e488d95f3cffdfc664
+      internalID: -1037429597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_006
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 224
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a6d0b200088fd042aaea4a782c77330
+      internalID: -815930142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_007
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 224
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5f4173841b30ac46956d2b6bdc8e355
+      internalID: -375827029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2794ef560d4f58a4eae05084d3ffeef6
+      internalID: -2090414908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_009
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 168
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c631919b72bf1d241aa83db52c05a363
+      internalID: 1264722004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_010
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 168
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d2b6c51052402843856f358594345d6
+      internalID: 348962526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_011
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 168
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b64c93d225e1a9418737a6c8b4d86fc
+      internalID: -538740177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36d934a33a168124fa0cc859777addf1
+      internalID: 1257158813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_013
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 112
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b177ee8855279d458adec3ced63077f
+      internalID: 409256498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_014
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 112
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40b7934273c9d744bbc00bfb20f90573
+      internalID: -1627385651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_015
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 112
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 064fd98a0f6e0d54bacb74fba4578339
+      internalID: -1937231223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 56
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08db0cacfa12dfb4abaf26a67e6fa8ab
+      internalID: 1483181462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_017
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 56
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 428be8f6aa486614ab0af18b1c93de01
+      internalID: 388520069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_018
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 56
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c14b3408fb5f09478575a1ae8699046
+      internalID: -1170925303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_019
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 56
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e59939b8a7959fc4596b4061c0f69253
+      internalID: 815712192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd7c90ba6a16c354aa8ddbfc5125d461
+      internalID: 1340895937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_021
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 004c8da597022c1429a12c437235b08a
+      internalID: 140647815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_022
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbf51bdc4db610d48b2d1da6358bebac
+      internalID: 984810188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_lamhoa_wisp_023
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 109928e423c015c41b17bb53c9ce5053
+      internalID: 282687655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c899af20b34a019419edbd534371854a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kitsune_lamhoa_wisp_0: -3216944541546628775
+      kitsune_lamhoa_wisp_000: -349380808
+      kitsune_lamhoa_wisp_001: -1944627916
+      kitsune_lamhoa_wisp_002: 1802368262
+      kitsune_lamhoa_wisp_003: 724180120
+      kitsune_lamhoa_wisp_004: 1228092345
+      kitsune_lamhoa_wisp_005: -1037429597
+      kitsune_lamhoa_wisp_006: -815930142
+      kitsune_lamhoa_wisp_007: -375827029
+      kitsune_lamhoa_wisp_008: -2090414908
+      kitsune_lamhoa_wisp_009: 1264722004
+      kitsune_lamhoa_wisp_010: 348962526
+      kitsune_lamhoa_wisp_011: -538740177
+      kitsune_lamhoa_wisp_012: 1257158813
+      kitsune_lamhoa_wisp_013: 409256498
+      kitsune_lamhoa_wisp_014: -1627385651
+      kitsune_lamhoa_wisp_015: -1937231223
+      kitsune_lamhoa_wisp_016: 1483181462
+      kitsune_lamhoa_wisp_017: 388520069
+      kitsune_lamhoa_wisp_018: -1170925303
+      kitsune_lamhoa_wisp_019: 815712192
+      kitsune_lamhoa_wisp_020: 1340895937
+      kitsune_lamhoa_wisp_021: 140647815
+      kitsune_lamhoa_wisp_022: 984810188
+      kitsune_lamhoa_wisp_023: 282687655
+      kitsune_lamhoa_wisp_1: 6354049459131370431
+      kitsune_lamhoa_wisp_10: 6110886565832801162
+      kitsune_lamhoa_wisp_11: 702584768595910621
+      kitsune_lamhoa_wisp_12: 4995295659111722684
+      kitsune_lamhoa_wisp_13: -4556595363627680444
+      kitsune_lamhoa_wisp_14: 4094556562281921934
+      kitsune_lamhoa_wisp_15: -8266055861603718570
+      kitsune_lamhoa_wisp_16: -7018368525039082712
+      kitsune_lamhoa_wisp_17: 2976845273621556518
+      kitsune_lamhoa_wisp_18: 1015005424844795155
+      kitsune_lamhoa_wisp_19: 7860022655474182874
+      kitsune_lamhoa_wisp_2: 1592712416804903608
+      kitsune_lamhoa_wisp_20: -5376264239823864400
+      kitsune_lamhoa_wisp_21: -7745313584656020775
+      kitsune_lamhoa_wisp_3: -4124839196028616102
+      kitsune_lamhoa_wisp_4: 3497405267914613550
+      kitsune_lamhoa_wisp_5: -4548296014241646097
+      kitsune_lamhoa_wisp_6: 6789729436821345985
+      kitsune_lamhoa_wisp_7: -5529471888646324266
+      kitsune_lamhoa_wisp_8: 2008828107136191947
+      kitsune_lamhoa_wisp_9: 3718417185882057699
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

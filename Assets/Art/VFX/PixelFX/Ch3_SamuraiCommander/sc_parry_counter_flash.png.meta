@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 230190bf49d22ea45a1bab4a4161aa1f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6547211989025337432
+    second: sc_parry_counter_flash_0
+  - first:
+      213: 6914728543235914407
+    second: sc_parry_counter_flash_1
+  - first:
+      213: -3821612688272389884
+    second: sc_parry_counter_flash_2
+  - first:
+      213: 2325216567276999135
+    second: sc_parry_counter_flash_3
+  - first:
+      213: -9101720353678131824
+    second: sc_parry_counter_flash_4
+  - first:
+      213: 6407086795177202466
+    second: sc_parry_counter_flash_5
+  - first:
+      213: -7585542653864298531
+    second: sc_parry_counter_flash_6
+  - first:
+      213: -6735164340831641057
+    second: sc_parry_counter_flash_7
+  - first:
+      213: -5994841870021936621
+    second: sc_parry_counter_flash_8
+  - first:
+      213: 8738451379499386972
+    second: sc_parry_counter_flash_9
+  - first:
+      213: -2577957392356045482
+    second: sc_parry_counter_flash_10
+  - first:
+      213: 8220135368004643190
+    second: sc_parry_counter_flash_11
+  - first:
+      213: 309328704350412476
+    second: sc_parry_counter_flash_12
+  - first:
+      213: -296058063479087198
+    second: sc_parry_counter_flash_13
+  - first:
+      213: -3876376498651349410
+    second: sc_parry_counter_flash_14
+  - first:
+      213: -495503174565083053
+    second: sc_parry_counter_flash_15
+  - first:
+      213: 2835723795818709897
+    second: sc_parry_counter_flash_16
+  - first:
+      213: 6868590552668006553
+    second: sc_parry_counter_flash_17
+  - first:
+      213: 2925363899874919919
+    second: sc_parry_counter_flash_18
+  - first:
+      213: 5823397751080204756
+    second: sc_parry_counter_flash_19
+  - first:
+      213: -2151507802643584688
+    second: sc_parry_counter_flash_20
+  - first:
+      213: -5525785386201294799
+    second: sc_parry_counter_flash_21
+  - first:
+      213: -946720311582975899
+    second: sc_parry_counter_flash_22
+  - first:
+      213: -4509599622183875118
+    second: sc_parry_counter_flash_23
+  - first:
+      213: -7501079110808873690
+    second: sc_parry_counter_flash_24
+  - first:
+      213: -5956364566148567168
+    second: sc_parry_counter_flash_25
+  - first:
+      213: -6880430185344283641
+    second: sc_parry_counter_flash_26
+  - first:
+      213: -3172873542565658675
+    second: sc_parry_counter_flash_27
+  - first:
+      213: -2924822938843465229
+    second: sc_parry_counter_flash_28
+  - first:
+      213: 1949169911070631488
+    second: sc_parry_counter_flash_29
+  - first:
+      213: 5745382341319303543
+    second: sc_parry_counter_flash_30
+  - first:
+      213: -5661198214549515349
+    second: sc_parry_counter_flash_31
+  - first:
+      213: 5095351781965644141
+    second: sc_parry_counter_flash_32
+  - first:
+      213: 1025231043969698652
+    second: sc_parry_counter_flash_33
+  - first:
+      213: 2355022346355393431
+    second: sc_parry_counter_flash_34
+  - first:
+      213: -6072439218706721532
+    second: sc_parry_counter_flash_35
+  - first:
+      213: 5620041222318681726
+    second: sc_parry_counter_flash_36
+  - first:
+      213: 1227128781401049918
+    second: sc_parry_counter_flash_37
+  - first:
+      213: -5604587586220961098
+    second: sc_parry_counter_flash_38
+  - first:
+      213: 4086825544658461493
+    second: sc_parry_counter_flash_39
+  - first:
+      213: -3572330017667435803
+    second: sc_parry_counter_flash_40
+  - first:
+      213: -2864735070895645758
+    second: sc_parry_counter_flash_41
+  - first:
+      213: 2822850166873979859
+    second: sc_parry_counter_flash_42
+  - first:
+      213: 5583693545193748610
+    second: sc_parry_counter_flash_43
+  - first:
+      213: 6088280363365836327
+    second: sc_parry_counter_flash_44
+  - first:
+      213: -448132394418160524
+    second: sc_parry_counter_flash_45
+  - first:
+      213: -8362751355273014605
+    second: sc_parry_counter_flash_46
+  - first:
+      213: -5855056609422893917
+    second: sc_parry_counter_flash_47
+  - first:
+      213: 7851249699719006891
+    second: sc_parry_counter_flash_48
+  - first:
+      213: 3539193566144750360
+    second: sc_parry_counter_flash_49
+  - first:
+      213: -7954015326051768250
+    second: sc_parry_counter_flash_50
+  - first:
+      213: 4462609868699996275
+    second: sc_parry_counter_flash_51
+  - first:
+      213: -32581816943423234
+    second: sc_parry_counter_flash_52
+  - first:
+      213: -5680741078435490980
+    second: sc_parry_counter_flash_53
+  - first:
+      213: -4536757834759387783
+    second: sc_parry_counter_flash_54
+  - first:
+      213: -273155008231605729
+    second: sc_parry_counter_flash_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b40a1621cba74f4ca4330bc3225277b
+      internalID: 1713289098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_001
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fa16cc957978df458344787d3924b19
+      internalID: -411280577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_002
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c3cbdcd5df56524583e3fc29fde5240
+      internalID: 157023857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_003
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 295961918afb2d143a55eb247c170483
+      internalID: 394036578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 608a7b27b5773dc4e82f79614a042c81
+      internalID: 2126150839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_005
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0cd8b49d2e8fb24981166596ec39d84
+      internalID: 189685233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_006
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56e10f4e035428b438293dc39cbfccb3
+      internalID: -874742513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_007
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd7c2e4eb4a25ee4a8f9d9f986ec7a5f
+      internalID: 896553128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1926374c44ee49247867f7e353109515
+      internalID: -405575953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_009
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b3ecd0d740c1bf4f878328963e0d973
+      internalID: -492074203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_010
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eba0f35d4308b6943baf1332240f6667
+      internalID: 692310215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_011
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d10edbe057343f49afed036ee9c7447
+      internalID: 1213831428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6e78b1a052e11d4da2e53530f57e399
+      internalID: 1930212472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_013
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29b7cb5cbd7200e4bae2aae3756d4224
+      internalID: 1775572873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_014
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af0c62a1cb27c774c8bbd463c7555c1b
+      internalID: 98777998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_015
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d55bf02d6353b840998a967a85317a7
+      internalID: 1382667762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bf8eab29324d1344a7d95dfa749f785
+      internalID: 79929766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_017
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb69e3c51409aa246b628ac4b930265c
+      internalID: -2057833166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_parry_counter_flash_018
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f691701a8dd870248a5338fb85f82875
+      internalID: 979333491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f715a4b18577f594b972112e5a872523
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sc_parry_counter_flash_0: -6547211989025337432
+      sc_parry_counter_flash_000: 1713289098
+      sc_parry_counter_flash_001: -411280577
+      sc_parry_counter_flash_002: 157023857
+      sc_parry_counter_flash_003: 394036578
+      sc_parry_counter_flash_004: 2126150839
+      sc_parry_counter_flash_005: 189685233
+      sc_parry_counter_flash_006: -874742513
+      sc_parry_counter_flash_007: 896553128
+      sc_parry_counter_flash_008: -405575953
+      sc_parry_counter_flash_009: -492074203
+      sc_parry_counter_flash_010: 692310215
+      sc_parry_counter_flash_011: 1213831428
+      sc_parry_counter_flash_012: 1930212472
+      sc_parry_counter_flash_013: 1775572873
+      sc_parry_counter_flash_014: 98777998
+      sc_parry_counter_flash_015: 1382667762
+      sc_parry_counter_flash_016: 79929766
+      sc_parry_counter_flash_017: -2057833166
+      sc_parry_counter_flash_018: 979333491
+      sc_parry_counter_flash_1: 6914728543235914407
+      sc_parry_counter_flash_10: -2577957392356045482
+      sc_parry_counter_flash_11: 8220135368004643190
+      sc_parry_counter_flash_12: 309328704350412476
+      sc_parry_counter_flash_13: -296058063479087198
+      sc_parry_counter_flash_14: -3876376498651349410
+      sc_parry_counter_flash_15: -495503174565083053
+      sc_parry_counter_flash_16: 2835723795818709897
+      sc_parry_counter_flash_17: 6868590552668006553
+      sc_parry_counter_flash_18: 2925363899874919919
+      sc_parry_counter_flash_19: 5823397751080204756
+      sc_parry_counter_flash_2: -3821612688272389884
+      sc_parry_counter_flash_20: -2151507802643584688
+      sc_parry_counter_flash_21: -5525785386201294799
+      sc_parry_counter_flash_22: -946720311582975899
+      sc_parry_counter_flash_23: -4509599622183875118
+      sc_parry_counter_flash_24: -7501079110808873690
+      sc_parry_counter_flash_25: -5956364566148567168
+      sc_parry_counter_flash_26: -6880430185344283641
+      sc_parry_counter_flash_27: -3172873542565658675
+      sc_parry_counter_flash_28: -2924822938843465229
+      sc_parry_counter_flash_29: 1949169911070631488
+      sc_parry_counter_flash_3: 2325216567276999135
+      sc_parry_counter_flash_30: 5745382341319303543
+      sc_parry_counter_flash_31: -5661198214549515349
+      sc_parry_counter_flash_32: 5095351781965644141
+      sc_parry_counter_flash_33: 1025231043969698652
+      sc_parry_counter_flash_34: 2355022346355393431
+      sc_parry_counter_flash_35: -6072439218706721532
+      sc_parry_counter_flash_36: 5620041222318681726
+      sc_parry_counter_flash_37: 1227128781401049918
+      sc_parry_counter_flash_38: -5604587586220961098
+      sc_parry_counter_flash_39: 4086825544658461493
+      sc_parry_counter_flash_4: -9101720353678131824
+      sc_parry_counter_flash_40: -3572330017667435803
+      sc_parry_counter_flash_41: -2864735070895645758
+      sc_parry_counter_flash_42: 2822850166873979859
+      sc_parry_counter_flash_43: 5583693545193748610
+      sc_parry_counter_flash_44: 6088280363365836327
+      sc_parry_counter_flash_45: -448132394418160524
+      sc_parry_counter_flash_46: -8362751355273014605
+      sc_parry_counter_flash_47: -5855056609422893917
+      sc_parry_counter_flash_48: 7851249699719006891
+      sc_parry_counter_flash_49: 3539193566144750360
+      sc_parry_counter_flash_5: 6407086795177202466
+      sc_parry_counter_flash_50: -7954015326051768250
+      sc_parry_counter_flash_51: 4462609868699996275
+      sc_parry_counter_flash_52: -32581816943423234
+      sc_parry_counter_flash_53: -5680741078435490980
+      sc_parry_counter_flash_54: -4536757834759387783
+      sc_parry_counter_flash_55: -273155008231605729
+      sc_parry_counter_flash_6: -7585542653864298531
+      sc_parry_counter_flash_7: -6735164340831641057
+      sc_parry_counter_flash_8: -5994841870021936621
+      sc_parry_counter_flash_9: 8738451379499386972
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

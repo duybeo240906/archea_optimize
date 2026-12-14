@@ -1,0 +1,1108 @@
+fileFormatVersion: 2
+guid: 18acf5ad7b4e09e4f9d798f50121be5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4303255461269471931
+    second: heart-pickup_blood_0
+  - first:
+      213: -2157559366525995196
+    second: heart-pickup_blood_1
+  - first:
+      213: 820647307639209461
+    second: heart-pickup_blood_2
+  - first:
+      213: 2255051067827704669
+    second: heart-pickup_blood_3
+  - first:
+      213: 4423089657251355453
+    second: heart-pickup_blood_4
+  - first:
+      213: -6950514117959707244
+    second: heart-pickup_blood_5
+  - first:
+      213: -3033403816722963737
+    second: heart-pickup_blood_6
+  - first:
+      213: -4873517521612172219
+    second: heart-pickup_blood_7
+  - first:
+      213: -1545901259894172722
+    second: heart-pickup_blood_8
+  - first:
+      213: -2265742226357274801
+    second: heart-pickup_blood_9
+  - first:
+      213: -200838132410801956
+    second: heart-pickup_blood_10
+  - first:
+      213: 7301525273826120323
+    second: heart-pickup_blood_11
+  - first:
+      213: 3306838968654728425
+    second: heart-pickup_blood_12
+  - first:
+      213: 1341485698453058065
+    second: heart-pickup_blood_13
+  - first:
+      213: 190716896349234175
+    second: heart-pickup_blood_14
+  - first:
+      213: 2001784942948752477
+    second: heart-pickup_blood_15
+  - first:
+      213: 4116116308213676681
+    second: heart-pickup_blood_16
+  - first:
+      213: -2455973691396258569
+    second: heart-pickup_blood_17
+  - first:
+      213: -7050376234569904808
+    second: heart-pickup_blood_18
+  - first:
+      213: -47766798344573901
+    second: heart-pickup_blood_19
+  - first:
+      213: -4961125519063579317
+    second: heart-pickup_blood_20
+  - first:
+      213: -9074071248894298408
+    second: heart-pickup_blood_21
+  - first:
+      213: 5201074555321791735
+    second: heart-pickup_blood_22
+  - first:
+      213: -983776158769722239
+    second: heart-pickup_blood_23
+  - first:
+      213: 4367536924560321549
+    second: heart-pickup_blood_24
+  - first:
+      213: -6340142810277378324
+    second: heart-pickup_blood_25
+  - first:
+      213: -849260791805056730
+    second: heart-pickup_blood_26
+  - first:
+      213: -8038460718491149139
+    second: heart-pickup_blood_27
+  - first:
+      213: -1608327809123383276
+    second: heart-pickup_blood_28
+  - first:
+      213: 3754540424343298039
+    second: heart-pickup_blood_29
+  - first:
+      213: 9185451699157783120
+    second: heart-pickup_blood_30
+  - first:
+      213: 4630684492160525006
+    second: heart-pickup_blood_31
+  - first:
+      213: 3177084622543690399
+    second: heart-pickup_blood_32
+  - first:
+      213: 6047796277181914034
+    second: heart-pickup_blood_33
+  - first:
+      213: -8128094918891077479
+    second: heart-pickup_blood_34
+  - first:
+      213: 6059162912597503053
+    second: heart-pickup_blood_35
+  - first:
+      213: 9166225270828319395
+    second: heart-pickup_blood_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: heart-pickup_blood_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 249069b4b420d334ab36c5fa51076c1e
+      internalID: 1348696289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_001
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 300
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f06bab902e2aab4cb7bd871d1d4bf56
+      internalID: -1869593959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_002
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 300
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca38a816aee0dab4292a389a95da6d54
+      internalID: -474914896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_003
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 300
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49f8955ded0341d489a46b7ec55d9406
+      internalID: 655048130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_004
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 300
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b67a04da30cad1498b3900fbc69109f
+      internalID: -267985728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_005
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 300
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41457a4edccd21745bc5a8499561dce6
+      internalID: 1858467645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_006
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 300
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec4c725bf515e23469d30464179c3fe0
+      internalID: -573138424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4139333ddb1ca554682b63c9a4d21b92
+      internalID: -2063908028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_008
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 240
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af5c61514da16642941c843eb1c4353
+      internalID: -1622294157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_009
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 240
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e1400b720268b74c9368d158887331e
+      internalID: 161368466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_010
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 240
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fb7d7690c10acf4190562499a20ad49
+      internalID: 1217224152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_011
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 240
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d808b7b9ae01b704793f2dd42c2982e7
+      internalID: 1265819054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_012
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 240
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d77908f276e6f9746a0fe82561b6876a
+      internalID: -405978212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_013
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 240
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 459b472e89432f8459a3523f91643a02
+      internalID: 1532552428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 180
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c6c4edd32001e34cabc00822ed2ee9e
+      internalID: -1359420723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_015
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 180
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48540bacbb3301f4985e4bdc55b6b0d7
+      internalID: 1375568506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_016
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 180
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d11ef560d0976b64cbb170e52563c18c
+      internalID: -1691732855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_017
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 180
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd82a43e3f41c949aad771f3b4d90b0
+      internalID: -1698423847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_018
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 180
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3109e6914d9ba44085653b836898581
+      internalID: -151514128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_019
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 180
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a99aac29ba1dbbc4bbe6960155e2525b
+      internalID: 268475498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_020
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 180
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bf132ca23fd8e747b067b6daba8c49d
+      internalID: 338122682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee8c30bf45d83a140adffbe7b68ae08e
+      internalID: 1504129260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_022
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 120
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 468ca2bb5b8cb874fae4cfc68b173a39
+      internalID: -168369189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_023
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 120
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53a9293f4ac09bf4699766473ac2df00
+      internalID: 451696664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_024
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 120
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab27794e5f360ab4586687d689d98963
+      internalID: 1366068261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_025
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 120
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2654562ab27cd34f9f5ae7975661e5f
+      internalID: 506219263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_026
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 120
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a86b7a9b0b604a4ca2dc152965a1358
+      internalID: -1671146772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_027
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 120
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a422516c2c7604147af60ea714f8cb9b
+      internalID: -109376260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 60
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5bfbba090662ca43af224669250debe
+      internalID: 1835703018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_029
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 60
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57cadb2bf14a86e40ade4e2125b8e038
+      internalID: 1194686285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_030
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 60
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ca6b6ab61856c942a00350ce545bd2e
+      internalID: -1987129652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_031
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 60
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17a288884f2ec114da9ded8b4dbb3a5d
+      internalID: -673080019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_032
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 60
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 328ab3f1f56e17f4a9395897c7a46511
+      internalID: 666057763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_033
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 60
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4020ece382f012249a3926a734a6aec1
+      internalID: -646205408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_034
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 60
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 127acf2a065c93b458047e6df9eb9153
+      internalID: -132172475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pickup_blood_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 56
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1470564f1e98de54a986497f1428584f
+      internalID: 237850994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 16b842004f52cb0439e08d7f397f3c73
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      heart-pickup_blood_0: 4303255461269471931
+      heart-pickup_blood_000: 1348696289
+      heart-pickup_blood_001: -1869593959
+      heart-pickup_blood_002: -474914896
+      heart-pickup_blood_003: 655048130
+      heart-pickup_blood_004: -267985728
+      heart-pickup_blood_005: 1858467645
+      heart-pickup_blood_006: -573138424
+      heart-pickup_blood_007: -2063908028
+      heart-pickup_blood_008: -1622294157
+      heart-pickup_blood_009: 161368466
+      heart-pickup_blood_010: 1217224152
+      heart-pickup_blood_011: 1265819054
+      heart-pickup_blood_012: -405978212
+      heart-pickup_blood_013: 1532552428
+      heart-pickup_blood_014: -1359420723
+      heart-pickup_blood_015: 1375568506
+      heart-pickup_blood_016: -1691732855
+      heart-pickup_blood_017: -1698423847
+      heart-pickup_blood_018: -151514128
+      heart-pickup_blood_019: 268475498
+      heart-pickup_blood_020: 338122682
+      heart-pickup_blood_021: 1504129260
+      heart-pickup_blood_022: -168369189
+      heart-pickup_blood_023: 451696664
+      heart-pickup_blood_024: 1366068261
+      heart-pickup_blood_025: 506219263
+      heart-pickup_blood_026: -1671146772
+      heart-pickup_blood_027: -109376260
+      heart-pickup_blood_028: 1835703018
+      heart-pickup_blood_029: 1194686285
+      heart-pickup_blood_030: -1987129652
+      heart-pickup_blood_031: -673080019
+      heart-pickup_blood_032: 666057763
+      heart-pickup_blood_033: -646205408
+      heart-pickup_blood_034: -132172475
+      heart-pickup_blood_035: 237850994
+      heart-pickup_blood_1: -2157559366525995196
+      heart-pickup_blood_10: -200838132410801956
+      heart-pickup_blood_11: 7301525273826120323
+      heart-pickup_blood_12: 3306838968654728425
+      heart-pickup_blood_13: 1341485698453058065
+      heart-pickup_blood_14: 190716896349234175
+      heart-pickup_blood_15: 2001784942948752477
+      heart-pickup_blood_16: 4116116308213676681
+      heart-pickup_blood_17: -2455973691396258569
+      heart-pickup_blood_18: -7050376234569904808
+      heart-pickup_blood_19: -47766798344573901
+      heart-pickup_blood_2: 820647307639209461
+      heart-pickup_blood_20: -4961125519063579317
+      heart-pickup_blood_21: -9074071248894298408
+      heart-pickup_blood_22: 5201074555321791735
+      heart-pickup_blood_23: -983776158769722239
+      heart-pickup_blood_24: 4367536924560321549
+      heart-pickup_blood_25: -6340142810277378324
+      heart-pickup_blood_26: -849260791805056730
+      heart-pickup_blood_27: -8038460718491149139
+      heart-pickup_blood_28: -1608327809123383276
+      heart-pickup_blood_29: 3754540424343298039
+      heart-pickup_blood_3: 2255051067827704669
+      heart-pickup_blood_30: 9185451699157783120
+      heart-pickup_blood_31: 4630684492160525006
+      heart-pickup_blood_32: 3177084622543690399
+      heart-pickup_blood_33: 6047796277181914034
+      heart-pickup_blood_34: -8128094918891077479
+      heart-pickup_blood_35: 6059162912597503053
+      heart-pickup_blood_36: 9166225270828319395
+      heart-pickup_blood_4: 4423089657251355453
+      heart-pickup_blood_5: -6950514117959707244
+      heart-pickup_blood_6: -3033403816722963737
+      heart-pickup_blood_7: -4873517521612172219
+      heart-pickup_blood_8: -1545901259894172722
+      heart-pickup_blood_9: -2265742226357274801
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

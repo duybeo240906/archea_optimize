@@ -1,0 +1,960 @@
+fileFormatVersion: 2
+guid: bc17dc4b6cd988141be3fe9740f1546c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 27417109010394370
+    second: knight-earthbreaker_0
+  - first:
+      213: 1348078250436398115
+    second: knight-earthbreaker_1
+  - first:
+      213: 3395947496444199536
+    second: knight-earthbreaker_2
+  - first:
+      213: -5269764777121425156
+    second: knight-earthbreaker_3
+  - first:
+      213: 4392857702401740549
+    second: knight-earthbreaker_4
+  - first:
+      213: 436412921468727741
+    second: knight-earthbreaker_5
+  - first:
+      213: -7921366712202501556
+    second: knight-earthbreaker_6
+  - first:
+      213: -6816302641271085543
+    second: knight-earthbreaker_7
+  - first:
+      213: -3098115177500956515
+    second: knight-earthbreaker_8
+  - first:
+      213: 6493952675416271411
+    second: knight-earthbreaker_9
+  - first:
+      213: 5582214452128957997
+    second: knight-earthbreaker_10
+  - first:
+      213: -8219660428528619681
+    second: knight-earthbreaker_11
+  - first:
+      213: -325133365219274927
+    second: knight-earthbreaker_12
+  - first:
+      213: 5844480744227050584
+    second: knight-earthbreaker_13
+  - first:
+      213: 2923045945670276718
+    second: knight-earthbreaker_14
+  - first:
+      213: 2221645030171182586
+    second: knight-earthbreaker_15
+  - first:
+      213: 7346906989507728860
+    second: knight-earthbreaker_16
+  - first:
+      213: -4326941332875386094
+    second: knight-earthbreaker_17
+  - first:
+      213: 3688548248511632274
+    second: knight-earthbreaker_18
+  - first:
+      213: -7411005490623985465
+    second: knight-earthbreaker_19
+  - first:
+      213: 4733895494853556745
+    second: knight-earthbreaker_20
+  - first:
+      213: 725779670624839102
+    second: knight-earthbreaker_21
+  - first:
+      213: 8798007422568005432
+    second: knight-earthbreaker_22
+  - first:
+      213: -5179450933487231327
+    second: knight-earthbreaker_23
+  - first:
+      213: 2518260734826705925
+    second: knight-earthbreaker_24
+  - first:
+      213: -5757378944605160594
+    second: knight-earthbreaker_25
+  - first:
+      213: 4077413897983325381
+    second: knight-earthbreaker_26
+  - first:
+      213: 8772340701110579931
+    second: knight-earthbreaker_27
+  - first:
+      213: 1729271452846144505
+    second: knight-earthbreaker_28
+  - first:
+      213: -1908687647799041622
+    second: knight-earthbreaker_29
+  - first:
+      213: -5085910219074798234
+    second: knight-earthbreaker_30
+  - first:
+      213: -3723494545460594369
+    second: knight-earthbreaker_31
+  - first:
+      213: -6696331316649202442
+    second: knight-earthbreaker_32
+  - first:
+      213: 1741432074994847357
+    second: knight-earthbreaker_33
+  - first:
+      213: -6897331469240444640
+    second: knight-earthbreaker_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight-earthbreaker_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fefe020ecbb6dc04a809e57aef6b4b1a
+      internalID: 741497943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_001
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 576
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22d73a8f158ff4a4c9068593635a7965
+      internalID: -1295242089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_002
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 576
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 327a8cfd828d32e44ad27577247f8cc9
+      internalID: -1707222737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_003
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 576
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 124b46b3cbf01e14e884d689652aff5d
+      internalID: 2131779724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f07e69334a5d7794e8702aad82e28bb8
+      internalID: 1945960269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_005
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 480
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b04a6028fe1ff54c8fc7eac449aef65
+      internalID: -133783150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_006
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 480
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2c92ef0b597993419bb6c1cfdb1451f
+      internalID: -1979050105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_007
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 480
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48765f3a3cd8c9e429d3640c61322102
+      internalID: 1699969593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1590e223556ba12458ea869cd64cb45b
+      internalID: -836967204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_009
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 384
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8e38990cfa1aa94c833282518e42fa9
+      internalID: -1388244547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_010
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 384
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe0af154e6a8f7459e8a68ff5e34af5
+      internalID: -1942410167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_011
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 384
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509acb293fab98a41830637126780d81
+      internalID: -714984895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 738b7e6c4cd2c8c47ace3b69ef8f78d2
+      internalID: -1534941364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_013
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 288
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a70419465e7a7e548a019ac08cff093c
+      internalID: 751613901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_014
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 288
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6e041f7865272f458462a37ee21e7cb
+      internalID: 1634767951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_015
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 288
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea53de4faa95e584785357876d10a31f
+      internalID: 1610412956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dba94b3ecf9d3647ac92a1701e2cb04
+      internalID: -1217655565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_017
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 192
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5c0854cc2e14cc469970de3b4116441
+      internalID: 882022404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_018
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 192
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe48dfba6e8289e4883bac6fedfbda13
+      internalID: 985285504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_019
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 192
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 138218c8dcab1a042bcedd8cf2c30e49
+      internalID: 665186060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee7555449a5ab4141895cefd516552b1
+      internalID: 130299212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_021
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 96
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b861bbd1588e2214c93d36e96ab2b7bb
+      internalID: 257287269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_022
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 96
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a51a5d3f2bf5d54db2c8d89c3143a33
+      internalID: 1892799060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_023
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 96
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c230b63f03c00e941b3fa5b6634520c1
+      internalID: -1555698924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b21be814cd125c840bcc89c57f2878ef
+      internalID: 2101143788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_025
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80f15792bafb3894486ddbe3daf8373e
+      internalID: 754424001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-earthbreaker_026
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 184
+        height: 96
+      alignment: 9
+      pivot: {x: 0.17391305, y: 0.22916667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5f46b41e6f238841965108cdb219ea1
+      internalID: 714715466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 11a7902d5b52d7a4f833fe0e4cb7283a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight-earthbreaker_0: 27417109010394370
+      knight-earthbreaker_000: 741497943
+      knight-earthbreaker_001: -1295242089
+      knight-earthbreaker_002: -1707222737
+      knight-earthbreaker_003: 2131779724
+      knight-earthbreaker_004: 1945960269
+      knight-earthbreaker_005: -133783150
+      knight-earthbreaker_006: -1979050105
+      knight-earthbreaker_007: 1699969593
+      knight-earthbreaker_008: -836967204
+      knight-earthbreaker_009: -1388244547
+      knight-earthbreaker_010: -1942410167
+      knight-earthbreaker_011: -714984895
+      knight-earthbreaker_012: -1534941364
+      knight-earthbreaker_013: 751613901
+      knight-earthbreaker_014: 1634767951
+      knight-earthbreaker_015: 1610412956
+      knight-earthbreaker_016: -1217655565
+      knight-earthbreaker_017: 882022404
+      knight-earthbreaker_018: 985285504
+      knight-earthbreaker_019: 665186060
+      knight-earthbreaker_020: 130299212
+      knight-earthbreaker_021: 257287269
+      knight-earthbreaker_022: 1892799060
+      knight-earthbreaker_023: -1555698924
+      knight-earthbreaker_024: 2101143788
+      knight-earthbreaker_025: 754424001
+      knight-earthbreaker_026: 714715466
+      knight-earthbreaker_027: 382237955
+      knight-earthbreaker_028: -765310119
+      knight-earthbreaker_029: -577910758
+      knight-earthbreaker_030: 541999770
+      knight-earthbreaker_031: 2045558404
+      knight-earthbreaker_032: 2092904069
+      knight-earthbreaker_033: -1357501110
+      knight-earthbreaker_034: -1841180018
+      knight-earthbreaker_035: -1497118862
+      knight-earthbreaker_036: 593824218
+      knight-earthbreaker_037: 1243843495
+      knight-earthbreaker_038: 1042323357
+      knight-earthbreaker_039: 1263941920
+      knight-earthbreaker_040: 232019292
+      knight-earthbreaker_041: 1323589489
+      knight-earthbreaker_042: -1408749206
+      knight-earthbreaker_043: -440143306
+      knight-earthbreaker_044: 532183624
+      knight-earthbreaker_045: 1811565681
+      knight-earthbreaker_046: -1004833315
+      knight-earthbreaker_047: 1343574955
+      knight-earthbreaker_048: -981024942
+      knight-earthbreaker_049: -1548306048
+      knight-earthbreaker_050: 818926102
+      knight-earthbreaker_051: 643863364
+      knight-earthbreaker_052: -963826637
+      knight-earthbreaker_053: -1178227998
+      knight-earthbreaker_054: 1738012790
+      knight-earthbreaker_055: -1420883342
+      knight-earthbreaker_056: 985898672
+      knight-earthbreaker_057: 2144990949
+      knight-earthbreaker_058: 1899436915
+      knight-earthbreaker_059: -1881777091
+      knight-earthbreaker_060: 1336408291
+      knight-earthbreaker_061: 821763961
+      knight-earthbreaker_062: -1972260606
+      knight-earthbreaker_063: -45788185
+      knight-earthbreaker_064: -2001675367
+      knight-earthbreaker_065: 1627190488
+      knight-earthbreaker_066: 688097800
+      knight-earthbreaker_067: -1507805572
+      knight-earthbreaker_068: 87186769
+      knight-earthbreaker_069: -762148185
+      knight-earthbreaker_070: -1520999540
+      knight-earthbreaker_071: -1322698757
+      knight-earthbreaker_072: 1458053930
+      knight-earthbreaker_073: 2078011551
+      knight-earthbreaker_074: -1676207171
+      knight-earthbreaker_075: -456577364
+      knight-earthbreaker_076: -1457477546
+      knight-earthbreaker_077: -947007755
+      knight-earthbreaker_078: 574363203
+      knight-earthbreaker_079: 2023768176
+      knight-earthbreaker_080: -1570488566
+      knight-earthbreaker_081: -1903532662
+      knight-earthbreaker_082: 1210332200
+      knight-earthbreaker_083: 1898508616
+      knight-earthbreaker_084: 1627812365
+      knight-earthbreaker_085: 77775281
+      knight-earthbreaker_086: 2117465724
+      knight-earthbreaker_087: -783095975
+      knight-earthbreaker_088: 682473392
+      knight-earthbreaker_089: -1328557065
+      knight-earthbreaker_090: 745768743
+      knight-earthbreaker_091: 2014094359
+      knight-earthbreaker_092: 966701158
+      knight-earthbreaker_093: -1385892756
+      knight-earthbreaker_1: 1348078250436398115
+      knight-earthbreaker_10: 5582214452128957997
+      knight-earthbreaker_11: -8219660428528619681
+      knight-earthbreaker_12: -325133365219274927
+      knight-earthbreaker_13: 5844480744227050584
+      knight-earthbreaker_14: 2923045945670276718
+      knight-earthbreaker_15: 2221645030171182586
+      knight-earthbreaker_16: 7346906989507728860
+      knight-earthbreaker_17: -4326941332875386094
+      knight-earthbreaker_18: 3688548248511632274
+      knight-earthbreaker_19: -7411005490623985465
+      knight-earthbreaker_2: 3395947496444199536
+      knight-earthbreaker_20: 4733895494853556745
+      knight-earthbreaker_21: 725779670624839102
+      knight-earthbreaker_22: 8798007422568005432
+      knight-earthbreaker_23: -5179450933487231327
+      knight-earthbreaker_24: 2518260734826705925
+      knight-earthbreaker_25: -5757378944605160594
+      knight-earthbreaker_26: 4077413897983325381
+      knight-earthbreaker_27: 8772340701110579931
+      knight-earthbreaker_28: 1729271452846144505
+      knight-earthbreaker_29: -1908687647799041622
+      knight-earthbreaker_3: -5269764777121425156
+      knight-earthbreaker_30: -5085910219074798234
+      knight-earthbreaker_31: -3723494545460594369
+      knight-earthbreaker_32: -6696331316649202442
+      knight-earthbreaker_33: 1741432074994847357
+      knight-earthbreaker_34: -6897331469240444640
+      knight-earthbreaker_4: 4392857702401740549
+      knight-earthbreaker_5: 436412921468727741
+      knight-earthbreaker_6: -7921366712202501556
+      knight-earthbreaker_7: -6816302641271085543
+      knight-earthbreaker_8: -3098115177500956515
+      knight-earthbreaker_9: 6493952675416271411
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

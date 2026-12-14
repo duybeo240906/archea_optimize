@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf1ba729f8244c8479495510b8313916, type: 3}
+  m_Name: Job_Swordman
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.JobGrowthProfile
+  jobId: 1
+  parentClass: 0
+  displayName: "Hi\u1EC7p S\u0129 (Knight)"
+  isSecretJob: 0
+  summary: "\u01AFu ti\xEAn HP + PDF, ph\xF2ng th\u1EE7 ki\u1EBFm thu\u1EADt v\u1EEFng ch\u1EAFc."
+  accentColor: {r: 0.68, g: 0.88, b: 1, a: 1}
+  hpPerLevel: 24
+  adPerLevel: 3.6
+  apPerLevel: 1
+  pdfPerLevel: 4.6
+  mdfPerLevel: 2.4
+  agiPerLevel: 2
+  cdPerLevel: 2.4

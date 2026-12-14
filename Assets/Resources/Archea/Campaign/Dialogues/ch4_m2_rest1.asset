@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch4_m2_rest1
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch4_m2_rest1
+  entries:
+  - speakerName: Uriel
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 0
+    text: "\u0110\u1EE3t ti\u1EC1n qu\xE2n \u0111\xE3 b\u1ECB \u0111\u1EA9y l\xF9i! Ti\u1EBFng g\u1EA7m ba \u0111\u1EA7u v\u1ECDng l\u1EA1i t\u1EEB h\xE0nh lang dung nham \u2014 Cerberus \u0111ang d\u1EABn b\u1EA7y R\xF9a L\u1EEDa ti\u1EBFn c\xF4ng hai ph\xEDa!"
+    commsDuration: 0

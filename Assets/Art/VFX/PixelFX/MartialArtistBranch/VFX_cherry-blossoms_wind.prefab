@@ -1,0 +1,414 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1602601811575859176
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2113246612174449554}
+  - component: {fileID: 1413400391412744854}
+  - component: {fileID: 6686258840908747981}
+  m_Layer: 0
+  m_Name: VFX_cherry-blossoms_wind
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2113246612174449554
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1602601811575859176}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &1413400391412744854
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1602601811575859176}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 15
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 909117467, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 16, y: 9}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!114 &6686258840908747981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1602601811575859176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a3cd97fb69d534cbbf8e98ee5a5bec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.PixelFxPlayer
+  effectId: weather/cherry-blossoms
+  frames:
+  - {fileID: 909117467, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1528264122, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1095196513, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -677992424, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1525370332, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -2104877902, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -954279694, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1142080294, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -390791040, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -785494890, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1894339467, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1586006332, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -210344247, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1913796218, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1170210307, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1765578337, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 509061450, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -966856331, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 41406808, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -393855750, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 624539558, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -937241016, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 495721766, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 863001018, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 940288709, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -211047620, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1437107935, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 549127390, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1439699080, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -2085720209, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 539325596, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 611572012, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -47832986, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1893542864, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 604678646, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -972600585, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1843816476, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1757628941, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -689204226, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1871348897, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1667849522, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2063257049, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1078176163, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1689049739, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1796615868, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1785978926, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1990418821, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -819651292, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 327529010, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1128970349, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2042943141, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1961612405, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 970561704, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -679186516, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 526446383, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -156571111, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 643177978, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1044516754, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 966995043, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1580437287, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 559243213, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -759864879, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -928205841, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1427108399, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 802854373, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1035278380, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -858832891, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -223406057, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -526904074, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2141765946, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2108600272, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1523849325, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 311212576, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1432298987, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 312191768, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1809160053, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -2007782138, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1475351364, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1576873807, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 353795011, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1300540605, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -803444048, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1880631260, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1548488031, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -806426060, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1100835336, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -571247889, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -29677935, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -60236040, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1900108975, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1903452204, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -248731226, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1230887402, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1027158556, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1616576303, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -375391755, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1527046066, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2049353050, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1902540341, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 481106218, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1820531869, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 557191517, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1558553682, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2106434780, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1205714105, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1764888562, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 126719681, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -818580525, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 327733966, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1945100058, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1379179233, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1918333489, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 893613848, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1345110370, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -860266394, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 66901728, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -694752428, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -318046423, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1745539095, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1355411781, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1884870867, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 766507995, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 318739835, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 419794122, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1904472208, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -310196705, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 853985455, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 526499337, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1983612240, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1775287170, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 246664315, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1418234358, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -851585606, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1974109606, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -472038952, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1491915421, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1088670184, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2035236763, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 332788201, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -963239305, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1188388791, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1063478499, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -302479480, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 238703520, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -531279024, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -772157147, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1329618135, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 667670267, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 269919012, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1718937339, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1504068407, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -758841543, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1828282691, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1788463761, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -488029058, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 244958399, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1811645905, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1731419712, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1369241082, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 309430694, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -559559164, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1861498697, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1289802679, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1695486365, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 203447338, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1008881648, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -784746990, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1844733861, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 558400023, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -2138988582, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1364747935, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -946857011, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1176417363, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 963219991, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1277429319, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1385317371, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1923166935, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -2033261825, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -2010717787, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -2079379393, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 176683410, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1520419366, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -554422299, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -134175077, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -818102315, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1634478545, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2078657923, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1994778357, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1641033079, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 574869556, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1032258827, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1608233130, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1126031462, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1876194479, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1655264831, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1910495689, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -302689125, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1305102776, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1216263144, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 949614114, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1896000294, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1424936759, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -650758328, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1665715326, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2012539778, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1082332211, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1167559111, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1922656156, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 92378988, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1298314474, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -268175117, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1294580540, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1202374318, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2046896335, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 404189771, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1844223943, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -571792527, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1579826229, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -946722099, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -894125183, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1585102628, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -882368698, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -2100171908, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 698012734, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 9518486, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 767395829, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1475464448, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -183941554, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 391279940, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1188347286, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1177914086, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -178295868, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -2143077039, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 629901865, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1515564993, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 156629358, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1255034041, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -399245292, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2072703188, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -2063022711, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1404458403, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1144635006, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 887205217, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 864908060, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1408371097, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1794939451, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2103802251, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -216013642, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 881556510, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1584507380, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -873371821, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 991859111, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 693414649, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 129654391, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1577623589, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1735742043, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1517300955, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -16257349, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1598737068, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 506299916, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 57894716, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1843823175, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1872691973, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 87770259, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 421984294, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1318541397, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -615434421, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1100648848, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -609394744, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -745816154, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 437556771, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1885441343, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1276969225, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1375008706, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1132231007, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -765860397, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -31552665, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -515152904, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1177915044, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1233411831, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1685419394, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 96890040, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1553388885, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 155741287, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 547724596, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1865478574, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 261016860, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 800831738, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1686111260, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1228867272, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 2116934822, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 7414140, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: 1166859082, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -918895190, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1814465606, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1963193748, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -506531759, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -1056660509, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -758245550, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  - {fileID: -2147378606, guid: 978e96033329717409f66a1c62cf350d, type: 3}
+  fps: 30
+  loop: 1
+  autoDestroy: 0
+  maxLifetime: 0
+  enableImpactPop: 1

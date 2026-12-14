@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: uriel_hub_intro
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: uriel_hub_intro
+  entries:
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "Ch\xE0o m\u1EEBng \u0111\u1EBFn v\u1EDBi L\xE0ng C\u1ED5 Archea, h\u1EE1i Anh H\xF9ng c\u1EE7a l\u1EDDi c\u1EA7u nguy\u1EC7n. Ta l\xE0 Uriel \u2014 k\u1EBB g\xECn gi\u1EEF S\u1ED5 Bi\xEAn Ni\xEAn S\u1EED."
+    commsDuration: 0
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "H\xE3y c\xF9ng ta quay ng\u01B0\u1EE3c t\u1EEBng m\u1ED1c l\u1ECBch s\u1EED \u0111\u1EC3 thu h\u1ED3i \u0111\u1EE7 4 M\u1EA3nh C\u1ED5 V\u1EADt v\xE0 m\u1EDF C\u1ED5ng Thi\xEAn \u0110\u01B0\u1EDDng."
+    commsDuration: 0
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "M\u1ED1c \u0111\u1EA7u ti\xEAn l\xE0 \u0110\xEAm Th\u1EA5t Th\u1EE7 Th\xE0nh C\u1ED5 Archea (Ch\u01B0\u01A1ng 1 \u2014 M\u1ED1c 1). Ta s\u1EBD m\u1EDF S\u1ED5 Bi\xEAn Ni\xEAn S\u1EED ngay b\xE2y gi\u1EDD."
+    commsDuration: 0

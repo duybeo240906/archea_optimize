@@ -1,0 +1,920 @@
+fileFormatVersion: 2
+guid: 5b435f7eaee911240b5bb7ac8fa8020b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2891531134227726029
+    second: claw-swipe_blood_0
+  - first:
+      213: 1360411495116975896
+    second: claw-swipe_blood_1
+  - first:
+      213: -3529599779967770212
+    second: claw-swipe_blood_2
+  - first:
+      213: -8375629849642825966
+    second: claw-swipe_blood_3
+  - first:
+      213: 3174094504880175778
+    second: claw-swipe_blood_4
+  - first:
+      213: 6259525228351805310
+    second: claw-swipe_blood_5
+  - first:
+      213: -2040883977886750970
+    second: claw-swipe_blood_6
+  - first:
+      213: -3457470526065446098
+    second: claw-swipe_blood_7
+  - first:
+      213: 3375374796973794726
+    second: claw-swipe_blood_8
+  - first:
+      213: -8841475940957548088
+    second: claw-swipe_blood_9
+  - first:
+      213: 4396250882082340009
+    second: claw-swipe_blood_10
+  - first:
+      213: 2644774174589983348
+    second: claw-swipe_blood_11
+  - first:
+      213: 1052041474237455325
+    second: claw-swipe_blood_12
+  - first:
+      213: 2775089823123986648
+    second: claw-swipe_blood_13
+  - first:
+      213: 2773793116509220962
+    second: claw-swipe_blood_14
+  - first:
+      213: -8089586840727078458
+    second: claw-swipe_blood_15
+  - first:
+      213: -3907291603732507109
+    second: claw-swipe_blood_16
+  - first:
+      213: -7062497436550429218
+    second: claw-swipe_blood_17
+  - first:
+      213: 5465290297632682472
+    second: claw-swipe_blood_18
+  - first:
+      213: -1758987697548123969
+    second: claw-swipe_blood_19
+  - first:
+      213: -2936590168195122887
+    second: claw-swipe_blood_20
+  - first:
+      213: 8999148689503206715
+    second: claw-swipe_blood_21
+  - first:
+      213: 2560772117684935678
+    second: claw-swipe_blood_22
+  - first:
+      213: 2258155219179691208
+    second: claw-swipe_blood_23
+  - first:
+      213: 8405073713182986000
+    second: claw-swipe_blood_24
+  - first:
+      213: 5288157661810632968
+    second: claw-swipe_blood_25
+  - first:
+      213: -4324424263187236217
+    second: claw-swipe_blood_26
+  - first:
+      213: -1503628870529597354
+    second: claw-swipe_blood_27
+  - first:
+      213: 4221124611173274386
+    second: claw-swipe_blood_28
+  - first:
+      213: -4656567927846914286
+    second: claw-swipe_blood_29
+  - first:
+      213: -23846271862465628
+    second: claw-swipe_blood_30
+  - first:
+      213: 9178256805532064958
+    second: claw-swipe_blood_31
+  - first:
+      213: 3300409173582213040
+    second: claw-swipe_blood_32
+  - first:
+      213: 7710413724757779501
+    second: claw-swipe_blood_33
+  - first:
+      213: 6258288713863265296
+    second: claw-swipe_blood_34
+  - first:
+      213: 2781751763846794390
+    second: claw-swipe_blood_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: claw-swipe_blood_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58711bd69512d3949b294fb3fd979387
+      internalID: -16030459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_001
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74c7e42008c8d274c8024dfdb303220a
+      internalID: -867473607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_002
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6a8c8798e126d04b9eed1d92fc896a2
+      internalID: -1204425015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb676f20843f68b498a9f47edeff2387
+      internalID: -1670192397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_004
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1484620ed283124b8105641df50b11c
+      internalID: 107553731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c126e01fb9a9ef4ab772be60c9a238f
+      internalID: -660825080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_006
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4da3482b50890c0478c33a9bbdf73536
+      internalID: -731324563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_007
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 962ecbe66de9d0e458417159ea1f2df0
+      internalID: -223221024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_008
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a98c39367e180624d929a71cd7b63843
+      internalID: 1852500275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_009
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53024c76b5521bf41be3ff03a5c05c41
+      internalID: -1781377764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13801a9f92d846147a1f0a4631da86b1
+      internalID: -778184824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_011
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49af083b6a650474a9afafcb291112fa
+      internalID: 682630866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_012
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 672e6574682b838488dad146186dd6c4
+      internalID: -1496651809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_013
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22ca9fab72acf4640927dee2c9608a58
+      internalID: 1137039019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_014
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6791764ea4c9bd4f9588ee65a3d9e48
+      internalID: 1234035486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a1704ac34fd80f48944d9603ab091db
+      internalID: 1185042065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_016
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a63381977b76577459ebaabd00704aea
+      internalID: 1531785829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_017
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58e90099440e3d6418ad3f7e0e02ce64
+      internalID: -1335075949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_018
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8ee154f9ffb1ce46a348d4622906e42
+      internalID: 1135459541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_019
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3afea9b18e46f2b40ab61811981f2cd3
+      internalID: 44754874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d3fbe6d919355240a3e35f1064a2d9f
+      internalID: -449422479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_021
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6021656b8617d4a4a81df614caefe308
+      internalID: 1634397464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_022
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a49a5f8b19b5e614788d6c938647066a
+      internalID: -2016327626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_023
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0b40afcf4032cf49af6d3dee30a1155
+      internalID: 2016053685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_024
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dc042c82d6909e4a9b84eebf0385337
+      internalID: -585676746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e281ae186828093468a4e55647e9d575
+      internalID: 1122005225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_026
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a1c115812dfa504d98647a91200b058
+      internalID: 199467079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_blood_027
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76abff2a71ac75b4ba0549764596a321
+      internalID: 136897373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 18434fc4521903c45b93da7064a1ba38
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      claw-swipe_blood_0: -2891531134227726029
+      claw-swipe_blood_000: -16030459
+      claw-swipe_blood_001: -867473607
+      claw-swipe_blood_002: -1204425015
+      claw-swipe_blood_003: -1670192397
+      claw-swipe_blood_004: 107553731
+      claw-swipe_blood_005: -660825080
+      claw-swipe_blood_006: -731324563
+      claw-swipe_blood_007: -223221024
+      claw-swipe_blood_008: 1852500275
+      claw-swipe_blood_009: -1781377764
+      claw-swipe_blood_010: -778184824
+      claw-swipe_blood_011: 682630866
+      claw-swipe_blood_012: -1496651809
+      claw-swipe_blood_013: 1137039019
+      claw-swipe_blood_014: 1234035486
+      claw-swipe_blood_015: 1185042065
+      claw-swipe_blood_016: 1531785829
+      claw-swipe_blood_017: -1335075949
+      claw-swipe_blood_018: 1135459541
+      claw-swipe_blood_019: 44754874
+      claw-swipe_blood_020: -449422479
+      claw-swipe_blood_021: 1634397464
+      claw-swipe_blood_022: -2016327626
+      claw-swipe_blood_023: 2016053685
+      claw-swipe_blood_024: -585676746
+      claw-swipe_blood_025: 1122005225
+      claw-swipe_blood_026: 199467079
+      claw-swipe_blood_027: 136897373
+      claw-swipe_blood_1: 1360411495116975896
+      claw-swipe_blood_10: 4396250882082340009
+      claw-swipe_blood_11: 2644774174589983348
+      claw-swipe_blood_12: 1052041474237455325
+      claw-swipe_blood_13: 2775089823123986648
+      claw-swipe_blood_14: 2773793116509220962
+      claw-swipe_blood_15: -8089586840727078458
+      claw-swipe_blood_16: -3907291603732507109
+      claw-swipe_blood_17: -7062497436550429218
+      claw-swipe_blood_18: 5465290297632682472
+      claw-swipe_blood_19: -1758987697548123969
+      claw-swipe_blood_2: -3529599779967770212
+      claw-swipe_blood_20: -2936590168195122887
+      claw-swipe_blood_21: 8999148689503206715
+      claw-swipe_blood_22: 2560772117684935678
+      claw-swipe_blood_23: 2258155219179691208
+      claw-swipe_blood_24: 8405073713182986000
+      claw-swipe_blood_25: 5288157661810632968
+      claw-swipe_blood_26: -4324424263187236217
+      claw-swipe_blood_27: -1503628870529597354
+      claw-swipe_blood_28: 4221124611173274386
+      claw-swipe_blood_29: -4656567927846914286
+      claw-swipe_blood_3: -8375629849642825966
+      claw-swipe_blood_30: -23846271862465628
+      claw-swipe_blood_31: 9178256805532064958
+      claw-swipe_blood_32: 3300409173582213040
+      claw-swipe_blood_33: 7710413724757779501
+      claw-swipe_blood_34: 6258288713863265296
+      claw-swipe_blood_35: 2781751763846794390
+      claw-swipe_blood_4: 3174094504880175778
+      claw-swipe_blood_5: 6259525228351805310
+      claw-swipe_blood_6: -2040883977886750970
+      claw-swipe_blood_7: -3457470526065446098
+      claw-swipe_blood_8: 3375374796973794726
+      claw-swipe_blood_9: -8841475940957548088
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

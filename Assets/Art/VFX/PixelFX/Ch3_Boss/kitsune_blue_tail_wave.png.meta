@@ -1,0 +1,602 @@
+fileFormatVersion: 2
+guid: a14e1ffff0d4b9a4ba91a3de74cb0689
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9004039288945844434
+    second: kitsune_blue_tail_wave_0
+  - first:
+      213: 5651496229613580987
+    second: kitsune_blue_tail_wave_1
+  - first:
+      213: 4808290269391046866
+    second: kitsune_blue_tail_wave_2
+  - first:
+      213: -4794422065095321262
+    second: kitsune_blue_tail_wave_3
+  - first:
+      213: -1239170642243774245
+    second: kitsune_blue_tail_wave_4
+  - first:
+      213: -3185998316681499267
+    second: kitsune_blue_tail_wave_5
+  - first:
+      213: 560366149690219531
+    second: kitsune_blue_tail_wave_6
+  - first:
+      213: -7612533079003102853
+    second: kitsune_blue_tail_wave_7
+  - first:
+      213: -2872325775322714206
+    second: kitsune_blue_tail_wave_8
+  - first:
+      213: 7438858790768940859
+    second: kitsune_blue_tail_wave_9
+  - first:
+      213: 880310708341928484
+    second: kitsune_blue_tail_wave_10
+  - first:
+      213: -3870237042477676770
+    second: kitsune_blue_tail_wave_11
+  - first:
+      213: -3899841595260073583
+    second: kitsune_blue_tail_wave_12
+  - first:
+      213: -2583750082858767263
+    second: kitsune_blue_tail_wave_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c493b9ef021b4742a9463c30bafd6e9
+      internalID: -833253342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_001
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 384
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27ea157d2996fe047835066ab9de5af3
+      internalID: -868536977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_002
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 384
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55671b8b6518f6249b00cb754434b956
+      internalID: 971957447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_003
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 384
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f996bacbb675ef4985cfddc718b81d6
+      internalID: 1193290301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa457ba9fb4672141b5ac575544cb80c
+      internalID: -467288922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_005
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 288
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4089f63bee2fa9f4f8c6dbc191ccbc52
+      internalID: -1286780291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_006
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 288
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f995e25a8d68dd746be08c22f2ba31ba
+      internalID: 480009392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_007
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 288
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3022e460dce9c244f839afd520f5b427
+      internalID: -1734382744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6462e4cb04ed324bafb7fb91bbe5a6d
+      internalID: -242690251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_009
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 192
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b945c6321d1a244aa3fd57178c7f878
+      internalID: -1301089911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_010
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 192
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 534967521d8428048a2030fa17ae268f
+      internalID: -266758475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_011
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 192
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e296a6967bac525439f7586bc605d93d
+      internalID: 1716520419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f179144aa2af2a84e8837725934e45d4
+      internalID: -508067043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_013
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 96
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71aca965abe9c8143b0fdf5b41c248e2
+      internalID: -1509495300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_014
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 96
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5104f3df6b1d96742a07d0196ad8ecbe
+      internalID: 1516257549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_015
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 96
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3af58e03dc8faad449a94669aa0441bc
+      internalID: -1677797890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12ab2b6293fd18149b992804eb869ed0
+      internalID: -824057355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blue_tail_wave_017
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 164
+        height: 96
+      alignment: 9
+      pivot: {x: 0.73170733, y: 0.41666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8bc9a96d70d74c4b840df1f22227678
+      internalID: -1904349362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7357163bb0aa0364da223a816f6b9e71
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kitsune_blue_tail_wave_0: -9004039288945844434
+      kitsune_blue_tail_wave_000: -833253342
+      kitsune_blue_tail_wave_001: -868536977
+      kitsune_blue_tail_wave_002: 971957447
+      kitsune_blue_tail_wave_003: 1193290301
+      kitsune_blue_tail_wave_004: -467288922
+      kitsune_blue_tail_wave_005: -1286780291
+      kitsune_blue_tail_wave_006: 480009392
+      kitsune_blue_tail_wave_007: -1734382744
+      kitsune_blue_tail_wave_008: -242690251
+      kitsune_blue_tail_wave_009: -1301089911
+      kitsune_blue_tail_wave_010: -266758475
+      kitsune_blue_tail_wave_011: 1716520419
+      kitsune_blue_tail_wave_012: -508067043
+      kitsune_blue_tail_wave_013: -1509495300
+      kitsune_blue_tail_wave_014: 1516257549
+      kitsune_blue_tail_wave_015: -1677797890
+      kitsune_blue_tail_wave_016: -824057355
+      kitsune_blue_tail_wave_017: -1904349362
+      kitsune_blue_tail_wave_1: 5651496229613580987
+      kitsune_blue_tail_wave_10: 880310708341928484
+      kitsune_blue_tail_wave_11: -3870237042477676770
+      kitsune_blue_tail_wave_12: -3899841595260073583
+      kitsune_blue_tail_wave_13: -2583750082858767263
+      kitsune_blue_tail_wave_2: 4808290269391046866
+      kitsune_blue_tail_wave_3: -4794422065095321262
+      kitsune_blue_tail_wave_4: -1239170642243774245
+      kitsune_blue_tail_wave_5: -3185998316681499267
+      kitsune_blue_tail_wave_6: 560366149690219531
+      kitsune_blue_tail_wave_7: -7612533079003102853
+      kitsune_blue_tail_wave_8: -2872325775322714206
+      kitsune_blue_tail_wave_9: 7438858790768940859
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

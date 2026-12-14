@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: bloodmage_j08_lv55
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: bloodmage_j08_lv55
+  displayName: "Huy\u1EBFt Nh\u1EADn Li\xEAn X\u1EA1"
+  description: "T\u1ED1n 4% HP, g\xE2y 3.0 AP (3 huy\u1EBFt nh\u1EADn), t\u1EA7m 11.0m. Ng\u01B0ng t\u1EE5 3 l\u01B0\u1EE1i dao m\xE1u ph\xF3ng li\xEAn ho\xE0n c\u1EF1c nhanh, g\xE2y Ch\u1EA3y M\xE1u c\u1ED9ng d\u1ED3n."
+  icon: {fileID: 21300000, guid: ea5760966c21f0a4eba6313128a7a720, type: 3}
+  ownerClass: 2
+  ownerJob: 8
+  requiredLevel: 55
+  category: 0
+  baseCooldown: 8
+  adRatio: 0
+  apRatio: 3
+  damageType: 1
+  executionArchetype: 1
+  scalingPerLevel: 0.13
+  range: 11
+  vfxColor: {r: 0.92, g: 0.24, b: 0.38, a: 1}
+  vfxAssetId: projectiles/arrow
+  windup: 0.1
+  hitStop: 0
+  shake: 0.05
+  recovery: 0.16
+  allowAirCast: 1
+  requiresTargetPoint: 0

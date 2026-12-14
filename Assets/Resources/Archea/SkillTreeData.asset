@@ -1,0 +1,174 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 123555a1fd7c625438cfa7db11ea98d9, type: 3}
+  m_Name: SkillTreeData
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillTreeData
+  baseBranches:
+  - baseClass: 0
+    baseSkills:
+    - {fileID: 11400000, guid: ffc405786eea6604bb675fb2be6cba4f, type: 2}
+    - {fileID: 11400000, guid: 3e6f6fed8cb804a498dc1d98efaf2fa7, type: 2}
+    - {fileID: 11400000, guid: 530bd16475377724098c28e38d085533, type: 2}
+    - {fileID: 11400000, guid: 91135a1e8408cb040bc8436a53d28003, type: 2}
+  - baseClass: 1
+    baseSkills:
+    - {fileID: 11400000, guid: 202bbf21916517c49bf5f4d800a5ee51, type: 2}
+    - {fileID: 11400000, guid: aef4f23747c86c94cb337cfa0ffa5025, type: 2}
+    - {fileID: 11400000, guid: 2eea39a6b09ed7240b3bf2807d197d84, type: 2}
+    - {fileID: 11400000, guid: 20f03214486e1f14f8f8bb269a90d4d6, type: 2}
+  - baseClass: 2
+    baseSkills:
+    - {fileID: 11400000, guid: 2f0f71c8e33729447a747da4f1747906, type: 2}
+    - {fileID: 11400000, guid: 464ae37da86a72b45ac335c6f1e29d9c, type: 2}
+    - {fileID: 11400000, guid: c89455d04f52604459313a932b1fdc35, type: 2}
+    - {fileID: 11400000, guid: 5ce917253ba2e7f48b6a3a92275925d4, type: 2}
+  jobBranches:
+  - jobId: 1
+    parentClass: 0
+    jobSkills:
+    - {fileID: 11400000, guid: 3cb5ed1a89f5f6249b44a67bd32f5d35, type: 2}
+    - {fileID: 11400000, guid: a28124f2787e5da4e8ddc2cd2927bcaf, type: 2}
+    - {fileID: 11400000, guid: 700c8e52d653d1247835a086f502f938, type: 2}
+    - {fileID: 11400000, guid: 518202d07a0642341a42267e66ef8286, type: 2}
+    - {fileID: 11400000, guid: b36030e3568b31748a258eef36f95143, type: 2}
+    - {fileID: 11400000, guid: fc9f2aca41d3ffd4dbd4505d320650a4, type: 2}
+    - {fileID: 11400000, guid: 03d9ab333f64ac44aace86032720c6d0, type: 2}
+    - {fileID: 11400000, guid: c1206fb54b2b95b4aa92cd26a3afb319, type: 2}
+    - {fileID: 11400000, guid: 91ea9507fd618ea48a3e909831f8157d, type: 2}
+    - {fileID: 11400000, guid: b2a454b7b04deca4494eab9049955eee, type: 2}
+    - {fileID: 11400000, guid: 77291239448cde34dbd1e9144e9d2b94, type: 2}
+  - jobId: 2
+    parentClass: 0
+    jobSkills:
+    - {fileID: 11400000, guid: bb1bc617036fa42479d50664dee17b4b, type: 2}
+    - {fileID: 11400000, guid: 20e513e7f8bbdf74499874e493e1e0ea, type: 2}
+    - {fileID: 11400000, guid: d4c35b1b9f6367c46b7b982a0fcdda08, type: 2}
+    - {fileID: 11400000, guid: 8f1df8402edac0f41a65fd0ec5106bcd, type: 2}
+    - {fileID: 11400000, guid: 6a603ac97328c004bae062d3f18ed472, type: 2}
+    - {fileID: 11400000, guid: e4f3e0ef1099ba741aba5c82cb2777ea, type: 2}
+    - {fileID: 11400000, guid: 181a0193569bf21459fdb28a81663708, type: 2}
+    - {fileID: 11400000, guid: 1caa17124d176cb419a42da5e38a1eb0, type: 2}
+    - {fileID: 11400000, guid: 64127ba299df90c4396558618c787abe, type: 2}
+    - {fileID: 11400000, guid: 9121026dd43b08d44813080f3da88b15, type: 2}
+    - {fileID: 11400000, guid: 6b40252743021024e859c972cf7e390e, type: 2}
+  - jobId: 3
+    parentClass: 0
+    jobSkills:
+    - {fileID: 11400000, guid: 0ca44f0a88d8e7d40ba03a7b737cb1f9, type: 2}
+    - {fileID: 11400000, guid: b48ee71746bb27b4aae686836196e31d, type: 2}
+    - {fileID: 11400000, guid: 4671d4c0a56c38f4ab19cefde2ed1578, type: 2}
+    - {fileID: 11400000, guid: 940d63984ba4dcd44ac8db409c24cc89, type: 2}
+    - {fileID: 11400000, guid: 58cab3e4f6d96fc4aad920d7850dea8a, type: 2}
+    - {fileID: 11400000, guid: f3cdee51f87e7624eb5ec975d8f2b4de, type: 2}
+    - {fileID: 11400000, guid: a499c166e5ed1934eaf02ace8e804a21, type: 2}
+    - {fileID: 11400000, guid: 7f6db2c336ce57e4a81f5bee8e19cc86, type: 2}
+    - {fileID: 11400000, guid: 2f89abcf90fd4e54a802356d0bf118b3, type: 2}
+    - {fileID: 11400000, guid: 8f460659254c57145aaf5938f4ed6ad3, type: 2}
+    - {fileID: 11400000, guid: 7e4a429740e4daa448cf7fd82e151f8e, type: 2}
+  - jobId: 4
+    parentClass: 1
+    jobSkills:
+    - {fileID: 11400000, guid: 142b2c3505f65d944866a01f70b5426e, type: 2}
+    - {fileID: 11400000, guid: 64fc1d74705889541a05ac54141c71fb, type: 2}
+    - {fileID: 11400000, guid: 6cc5f7209d853864f98e26853cd9b986, type: 2}
+    - {fileID: 11400000, guid: f740a76595f934f4e9fc3d5253784c2c, type: 2}
+    - {fileID: 11400000, guid: 590abd993115a334e9ee7402a0b652f7, type: 2}
+    - {fileID: 11400000, guid: 3e964cfab6333ea46a74cdf01fd1df1f, type: 2}
+    - {fileID: 11400000, guid: 0948ae57f662f5745afe379a76051356, type: 2}
+    - {fileID: 11400000, guid: ca4e8aa567f2f174ea67fac50ea4877f, type: 2}
+    - {fileID: 11400000, guid: 622a8c8d64b65234ab4bce136f371a45, type: 2}
+    - {fileID: 11400000, guid: 5902f56779b432241ac05d13cdc75529, type: 2}
+    - {fileID: 11400000, guid: dbe34eb2deb7baa488f80b3d1ce1b0da, type: 2}
+  - jobId: 5
+    parentClass: 1
+    jobSkills:
+    - {fileID: 11400000, guid: f8c8473ebd25f754284d5cb796b4d574, type: 2}
+    - {fileID: 11400000, guid: bf9faa809122c0a4b8be551cd3c58f33, type: 2}
+    - {fileID: 11400000, guid: c07d8812c830ea94b976142548fc18de, type: 2}
+    - {fileID: 11400000, guid: c375fdb5123b6b840a789dc5633c9142, type: 2}
+    - {fileID: 11400000, guid: 049c91bc8310720458fc3d8eeace2631, type: 2}
+    - {fileID: 11400000, guid: d0ac97a0c7372e948803faddcb6b1641, type: 2}
+    - {fileID: 11400000, guid: 8c3790df96e908d4197fa25c46099ae3, type: 2}
+    - {fileID: 11400000, guid: 2541082073971334b8ebd50906e61f0c, type: 2}
+    - {fileID: 11400000, guid: a0821fa37facdfc4fa2e7472d387f2e4, type: 2}
+    - {fileID: 11400000, guid: 5447debef85c28f45b9410757f28d77e, type: 2}
+    - {fileID: 11400000, guid: f45a611d39e8afa4ea3b2f4758edce6e, type: 2}
+  - jobId: 6
+    parentClass: 1
+    jobSkills:
+    - {fileID: 11400000, guid: 2172d83036e1248468c9155dfe071de4, type: 2}
+    - {fileID: 11400000, guid: d89a6fac7dfd28d42b21e1090683a085, type: 2}
+    - {fileID: 11400000, guid: 84bb8448bec42384eb66f53fc5b9cf05, type: 2}
+    - {fileID: 11400000, guid: 5a605a159518a204a9ef3c8a216e79d9, type: 2}
+    - {fileID: 11400000, guid: 7b86023c5577f7843a10c740e933ead0, type: 2}
+    - {fileID: 11400000, guid: 7e088445b6fac5a468779ebaa5fcfec5, type: 2}
+    - {fileID: 11400000, guid: 6da04f315cfa7ff4d8f0d96aea0f2376, type: 2}
+    - {fileID: 11400000, guid: 6fbf5536d51f7434aac5683321283713, type: 2}
+    - {fileID: 11400000, guid: daad57cebfe65ec48b0bc913a75ee94b, type: 2}
+    - {fileID: 11400000, guid: 119c079e0449f4c42a4dab081fea7514, type: 2}
+    - {fileID: 11400000, guid: f151b8c1390346c4283a3db83b55ba2c, type: 2}
+  - jobId: 7
+    parentClass: 2
+    jobSkills:
+    - {fileID: 11400000, guid: d63002eafa57f4041b6579d1c992a083, type: 2}
+    - {fileID: 11400000, guid: eb09bf8916db9914b8a8386b0ee9585c, type: 2}
+    - {fileID: 11400000, guid: a3aa1fe2dcd1a3b40905e0f6e8bcc37f, type: 2}
+    - {fileID: 11400000, guid: 36483706784693445bcd84aa0002f080, type: 2}
+    - {fileID: 11400000, guid: 4e6843bf966b87c4395bae09ee47f710, type: 2}
+    - {fileID: 11400000, guid: 0c593a8696a9b5b49bb9e0f837cb1831, type: 2}
+    - {fileID: 11400000, guid: 3c99c498f1d03e940a31b7cb1fcb5f28, type: 2}
+    - {fileID: 11400000, guid: c611042c8c274604993404170fba398d, type: 2}
+    - {fileID: 11400000, guid: 07c0f089896b5c24384dea4ca08e75d3, type: 2}
+    - {fileID: 11400000, guid: 31fd243e68812ce4790efe7fe29efbc6, type: 2}
+    - {fileID: 11400000, guid: 01e17b3afe3b15547b326b6b89ca9516, type: 2}
+  - jobId: 8
+    parentClass: 2
+    jobSkills:
+    - {fileID: 11400000, guid: d81791e982abee845bf0a941ecddcb1e, type: 2}
+    - {fileID: 11400000, guid: 10704768ec59f2949b75916132292679, type: 2}
+    - {fileID: 11400000, guid: b7219db8bf39a514aa29670eba198aa7, type: 2}
+    - {fileID: 11400000, guid: d8bcd173df303a54a8110c22bc21c23d, type: 2}
+    - {fileID: 11400000, guid: a74ef8583e96dc64daed91207d0e15f8, type: 2}
+    - {fileID: 11400000, guid: 733e46c9463afa84cafb3b6fb5a5bc62, type: 2}
+    - {fileID: 11400000, guid: 3b632c559efa3504c8c4fc7e7cb02b8d, type: 2}
+    - {fileID: 11400000, guid: 8171e59321aaf54448c51cf078d48de0, type: 2}
+    - {fileID: 11400000, guid: a2576c2df42968c41963c6ca6c90e376, type: 2}
+    - {fileID: 11400000, guid: e5e0b682db6540a4193f6685b186f79c, type: 2}
+    - {fileID: 11400000, guid: 9a52b32578827ce4f8adcf12e7f7e1b5, type: 2}
+  - jobId: 9
+    parentClass: 2
+    jobSkills:
+    - {fileID: 11400000, guid: a158015bd573d2e469a2e299a4aee3ca, type: 2}
+    - {fileID: 11400000, guid: 75c40681eb1565348b635eb024e8693f, type: 2}
+    - {fileID: 11400000, guid: 8f3687a0c55eb3045a0c5fa93da9ddc6, type: 2}
+    - {fileID: 11400000, guid: 89b81b969611cd54bac6685a18cb8a5a, type: 2}
+    - {fileID: 11400000, guid: 620d5b48cbe60a84e875fed167722530, type: 2}
+    - {fileID: 11400000, guid: f7d4f1b50b59ac44aa23ecabca21b0b1, type: 2}
+    - {fileID: 11400000, guid: 2d68325cfd41d9e45bdb644016e8a18c, type: 2}
+    - {fileID: 11400000, guid: 71d420dfa5e91b24e827efe3d4cb1eac, type: 2}
+    - {fileID: 11400000, guid: dbbab5823aab73a49a762f90f9fe20c8, type: 2}
+    - {fileID: 11400000, guid: 257aa1d0ff5ceb9458fac7652758f793, type: 2}
+    - {fileID: 11400000, guid: 21a7b282377e2ed499f4f6f7863ac45a, type: 2}
+  - jobId: 10
+    parentClass: 2
+    jobSkills:
+    - {fileID: 11400000, guid: 30517c8141a732b4a9282150d57b9030, type: 2}
+    - {fileID: 11400000, guid: 34a205a672d8e9d4bb297160b59e40a5, type: 2}
+    - {fileID: 11400000, guid: 9c336b8ad880180439b5fb340c0a523c, type: 2}
+    - {fileID: 11400000, guid: dd9b51bdff1b0034fa3583a0f70f4c3b, type: 2}
+    - {fileID: 11400000, guid: 64c0c006a503ea84998180cfb673b1de, type: 2}
+    - {fileID: 11400000, guid: 55fe75192736f7449964834f5187f5aa, type: 2}
+    - {fileID: 11400000, guid: 15f0f8601de78e242b1e1f27b1e1f457, type: 2}
+    - {fileID: 11400000, guid: 27827948654812e48a44ebccccb16ee7, type: 2}
+    - {fileID: 11400000, guid: 6dcf9ff9f93bf1c47a01506554caf57e, type: 2}
+    - {fileID: 11400000, guid: b370f9dd43541df469b0ab5e643f0604, type: 2}
+    - {fileID: 11400000, guid: 8917ad2b19df0c34f82574e6d42ebb69, type: 2}

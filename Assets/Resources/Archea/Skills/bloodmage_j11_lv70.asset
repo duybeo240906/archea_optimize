@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: bloodmage_j11_lv70
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: bloodmage_j11_lv70
+  displayName: "Huy\u1EBFt H\u1EA3i Di\u1EC7t Th\u1EBF"
+  description: "T\u1ED1n 15% HP, g\xE2y 6.0 AP trong v\xF9ng 8.0m. Bay l\xEAn gi\u1EEFa c\u1ED9t m\xE1u, tr\xFAt m\u01B0a huy\u1EBFt c\u1EA7u v\xE0 k\xEDch n\u1ED5 to\xE0n b\u1ED9 m\u1EB7t \u0111\u1EA5t th\xE0nh bi\u1EC3n m\xE1u, h\u1ED3i l\u1EA1i 30% MaxHP."
+  icon: {fileID: 21300000, guid: 7182da19cc190454aaeb88fbc51cf4f2, type: 3}
+  ownerClass: 2
+  ownerJob: 8
+  requiredLevel: 70
+  category: 1
+  baseCooldown: 31
+  adRatio: 0
+  apRatio: 6
+  damageType: 1
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 8
+  vfxColor: {r: 0.92, g: 0.24, b: 0.38, a: 1}
+  vfxAssetId: arcane/star-fall
+  windup: 0.3
+  hitStop: 0.2
+  shake: 0.3
+  recovery: 0.34
+  allowAirCast: 0
+  requiresTargetPoint: 1

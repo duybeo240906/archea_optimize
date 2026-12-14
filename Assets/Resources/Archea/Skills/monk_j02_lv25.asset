@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: monk_j02_lv25
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: monk_j02_lv25
+  displayName: "Ph\u1EADt Ch\xE2u H\u1ED9 Ph\xE1p"
+  description: "1.5 AD + 0.9 AP, t\u1EA7m 9.0m. Ph\xF3ng 3 h\u1EA1t Ph\u1EADt ch\xE2u r\u1EF1c s\xE1ng bay xo\u1EAFn xuy\xEAn m\u1EE5c ti\xEAu r\u1ED3i quay nh\u1EB9 v\u1EC1."
+  icon: {fileID: 21300000, guid: f76a9741efa23a54c9080af9d4a2f7fc, type: 3}
+  ownerClass: 1
+  ownerJob: 4
+  requiredLevel: 25
+  category: 0
+  baseCooldown: 7.5
+  adRatio: 1.5
+  apRatio: 0.9
+  damageType: 2
+  executionArchetype: 1
+  scalingPerLevel: 0.13
+  range: 9
+  vfxColor: {r: 1, g: 0.78, b: 0.4, a: 1}
+  vfxAssetId: arcane/arcane-missiles
+  windup: 0.12
+  hitStop: 0.04
+  shake: 0.06
+  recovery: 0.16
+  allowAirCast: 0
+  requiresTargetPoint: 0

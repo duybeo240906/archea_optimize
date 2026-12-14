@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: ar_b3_ward
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: ar_b3_ward
+  displayName: "L\xE1 Ch\u1EAFn C\u1ED9ng H\u01B0\u1EDFng"
+  description: "T\u1EA1o khi\xEAn h\u1EA5p th\u1EE5 s\xE1t th\u01B0\u01A1ng theo 1.4 AP trong 5s + t\u0103ng +20% AP."
+  icon: {fileID: 21300000, guid: 070ee8638a9b12242be73aa7559f5860, type: 3}
+  ownerClass: 2
+  ownerJob: 0
+  requiredLevel: 12
+  category: 0
+  baseCooldown: 10
+  adRatio: 0
+  apRatio: 1.4
+  damageType: 3
+  executionArchetype: 4
+  scalingPerLevel: 0.12
+  range: 4.2
+  vfxColor: {r: 0.54, g: 0.98, b: 0.9, a: 1}
+  vfxAssetId: arcane/rune-circle
+  windup: 0.15
+  hitStop: 0
+  shake: 0
+  recovery: 0.15
+  allowAirCast: 0
+  requiresTargetPoint: 0

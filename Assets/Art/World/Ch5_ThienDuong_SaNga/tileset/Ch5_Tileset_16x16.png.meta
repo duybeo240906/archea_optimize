@@ -1,0 +1,3732 @@
+fileFormatVersion: 2
+guid: 63a51b41454c80645b6cedce0fadd2b0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5142160480613464460
+    second: Ch5_Tileset_16x16_0
+  - first:
+      213: -6075953402893403516
+    second: Ch5_Tileset_16x16_1
+  - first:
+      213: -7841763821038967132
+    second: Ch5_Tileset_16x16_2
+  - first:
+      213: -6851963893292328647
+    second: Ch5_Tileset_16x16_3
+  - first:
+      213: -3417777232875941820
+    second: Ch5_Tile_0_0
+  - first:
+      213: 3796041271641225909
+    second: Ch5_Tile_1_0
+  - first:
+      213: -4209287505424731625
+    second: Ch5_Tile_2_0
+  - first:
+      213: 3180154012022526097
+    second: Ch5_Tile_3_0
+  - first:
+      213: -1691227892620669176
+    second: Ch5_Tile_4_0
+  - first:
+      213: -6832115586951739233
+    second: Ch5_Tile_5_0
+  - first:
+      213: -5411730851177460946
+    second: Ch5_Tile_6_0
+  - first:
+      213: 326089361720788757
+    second: Ch5_Tile_7_0
+  - first:
+      213: 2528040302871427025
+    second: Ch5_Tile_8_0
+  - first:
+      213: -2558462391981398457
+    second: Ch5_Tile_9_0
+  - first:
+      213: 181862862852097181
+    second: Ch5_Tile_10_0
+  - first:
+      213: -543955094788024030
+    second: Ch5_Tile_11_0
+  - first:
+      213: 7135149559408628710
+    second: Ch5_Tile_12_0
+  - first:
+      213: -1976511100053754007
+    second: Ch5_Tile_13_0
+  - first:
+      213: 3197627102680227971
+    second: Ch5_Tile_14_0
+  - first:
+      213: -761893482117230226
+    second: Ch5_Tile_15_0
+  - first:
+      213: -9174936139815322611
+    second: Ch5_Tile_0_1
+  - first:
+      213: -1827573855646144192
+    second: Ch5_Tile_1_1
+  - first:
+      213: 2080103750109010557
+    second: Ch5_Tile_2_1
+  - first:
+      213: -1287688320727883649
+    second: Ch5_Tile_3_1
+  - first:
+      213: 9205647520900034849
+    second: Ch5_Tile_4_1
+  - first:
+      213: -2768887300635181033
+    second: Ch5_Tile_5_1
+  - first:
+      213: -3678980566860014861
+    second: Ch5_Tile_6_1
+  - first:
+      213: -4586601238595387792
+    second: Ch5_Tile_7_1
+  - first:
+      213: -3544191217788224945
+    second: Ch5_Tile_8_1
+  - first:
+      213: 7703928988384535003
+    second: Ch5_Tile_9_1
+  - first:
+      213: 4557206379550348515
+    second: Ch5_Tile_10_1
+  - first:
+      213: 1169538743218590773
+    second: Ch5_Tile_11_1
+  - first:
+      213: -1135505877528193616
+    second: Ch5_Tile_12_1
+  - first:
+      213: -192272064251014298
+    second: Ch5_Tile_13_1
+  - first:
+      213: 6095626849907558429
+    second: Ch5_Tile_14_1
+  - first:
+      213: -65173970372387185
+    second: Ch5_Tile_15_1
+  - first:
+      213: 5431859255317602106
+    second: Ch5_Tile_0_2
+  - first:
+      213: -5957810203292808220
+    second: Ch5_Tile_1_2
+  - first:
+      213: 4835031563400040454
+    second: Ch5_Tile_2_2
+  - first:
+      213: 2492402476014111347
+    second: Ch5_Tile_3_2
+  - first:
+      213: 1108650646712400859
+    second: Ch5_Tile_4_2
+  - first:
+      213: 4666180254971829664
+    second: Ch5_Tile_5_2
+  - first:
+      213: -2576953540797922404
+    second: Ch5_Tile_6_2
+  - first:
+      213: 5825528848312356205
+    second: Ch5_Tile_7_2
+  - first:
+      213: 7953943629805548925
+    second: Ch5_Tile_8_2
+  - first:
+      213: -3426152347348030164
+    second: Ch5_Tile_9_2
+  - first:
+      213: 8727142191715078464
+    second: Ch5_Tile_10_2
+  - first:
+      213: 3278135013678572919
+    second: Ch5_Tile_11_2
+  - first:
+      213: 1901763993447989257
+    second: Ch5_Tile_12_2
+  - first:
+      213: 3247676425015258980
+    second: Ch5_Tile_13_2
+  - first:
+      213: 5616093201474651415
+    second: Ch5_Tile_14_2
+  - first:
+      213: 7837042891697731101
+    second: Ch5_Tile_15_2
+  - first:
+      213: -9172981372815280111
+    second: Ch5_Tile_0_3
+  - first:
+      213: -5168473538996239784
+    second: Ch5_Tile_1_3
+  - first:
+      213: 7509077365836871021
+    second: Ch5_Tile_2_3
+  - first:
+      213: -8775253559459835925
+    second: Ch5_Tile_3_3
+  - first:
+      213: -6543530124107873925
+    second: Ch5_Tile_4_3
+  - first:
+      213: -3857734797570701327
+    second: Ch5_Tile_5_3
+  - first:
+      213: 8873676883414842897
+    second: Ch5_Tile_6_3
+  - first:
+      213: 8617982268063430411
+    second: Ch5_Tile_7_3
+  - first:
+      213: 4634390345818305412
+    second: Ch5_Tile_8_3
+  - first:
+      213: 3848594477725048928
+    second: Ch5_Tile_9_3
+  - first:
+      213: 5184784999770784520
+    second: Ch5_Tile_10_3
+  - first:
+      213: 528796712723779395
+    second: Ch5_Tile_11_3
+  - first:
+      213: 8404036372022982636
+    second: Ch5_Tile_12_3
+  - first:
+      213: 5131116273219645557
+    second: Ch5_Tile_13_3
+  - first:
+      213: 8905349258017257727
+    second: Ch5_Tile_14_3
+  - first:
+      213: -6464269276195817634
+    second: Ch5_Tile_15_3
+  - first:
+      213: 5292584064419491397
+    second: Ch5_Tile_0_4
+  - first:
+      213: 6013869541322897808
+    second: Ch5_Tile_1_4
+  - first:
+      213: -2039836005280331630
+    second: Ch5_Tile_2_4
+  - first:
+      213: 2090087163945154967
+    second: Ch5_Tile_3_4
+  - first:
+      213: 2375754768834683705
+    second: Ch5_Tile_4_4
+  - first:
+      213: -1979262026454519443
+    second: Ch5_Tile_5_4
+  - first:
+      213: 8984386011660852427
+    second: Ch5_Tile_6_4
+  - first:
+      213: 1226494814695924255
+    second: Ch5_Tile_7_4
+  - first:
+      213: -3188971070043821094
+    second: Ch5_Tile_8_4
+  - first:
+      213: 4838520568730656453
+    second: Ch5_Tile_9_4
+  - first:
+      213: -7723119104205252984
+    second: Ch5_Tile_10_4
+  - first:
+      213: -2666835884524691089
+    second: Ch5_Tile_11_4
+  - first:
+      213: -7049331922783999763
+    second: Ch5_Tile_12_4
+  - first:
+      213: -423775377061049601
+    second: Ch5_Tile_13_4
+  - first:
+      213: 7407447963938179671
+    second: Ch5_Tile_14_4
+  - first:
+      213: -8846504752518353600
+    second: Ch5_Tile_15_4
+  - first:
+      213: -2502895749785240995
+    second: Ch5_Tile_0_5
+  - first:
+      213: 1113832200192017935
+    second: Ch5_Tile_1_5
+  - first:
+      213: 4542062070612504675
+    second: Ch5_Tile_2_5
+  - first:
+      213: 3828802715388488167
+    second: Ch5_Tile_3_5
+  - first:
+      213: 8288601966776736585
+    second: Ch5_Tile_4_5
+  - first:
+      213: -8576823759212625316
+    second: Ch5_Tile_5_5
+  - first:
+      213: -5923540764305255843
+    second: Ch5_Tile_6_5
+  - first:
+      213: 5035051212665750732
+    second: Ch5_Tile_7_5
+  - first:
+      213: 3082430671666693509
+    second: Ch5_Tile_8_5
+  - first:
+      213: -4492232708169563037
+    second: Ch5_Tile_9_5
+  - first:
+      213: 6123369081105397506
+    second: Ch5_Tile_10_5
+  - first:
+      213: 528217079063298406
+    second: Ch5_Tile_11_5
+  - first:
+      213: 1642859128321680922
+    second: Ch5_Tile_12_5
+  - first:
+      213: -1226299952496867474
+    second: Ch5_Tile_13_5
+  - first:
+      213: 7267806194086199376
+    second: Ch5_Tile_14_5
+  - first:
+      213: 2041247144680746975
+    second: Ch5_Tile_15_5
+  - first:
+      213: -1354779162005782148
+    second: Ch5_Tile_0_6
+  - first:
+      213: -738691846191123186
+    second: Ch5_Tile_1_6
+  - first:
+      213: -7317826799574489486
+    second: Ch5_Tile_2_6
+  - first:
+      213: 8685609905841897548
+    second: Ch5_Tile_3_6
+  - first:
+      213: 7947789000429191169
+    second: Ch5_Tile_4_6
+  - first:
+      213: 3884487399534729483
+    second: Ch5_Tile_5_6
+  - first:
+      213: 7538621446109308029
+    second: Ch5_Tile_6_6
+  - first:
+      213: -1316269156178017413
+    second: Ch5_Tile_7_6
+  - first:
+      213: -149678241733787818
+    second: Ch5_Tile_8_6
+  - first:
+      213: 6225538941768403591
+    second: Ch5_Tile_9_6
+  - first:
+      213: 1911490226301224193
+    second: Ch5_Tile_10_6
+  - first:
+      213: 7961974224881168900
+    second: Ch5_Tile_11_6
+  - first:
+      213: 604626098359404616
+    second: Ch5_Tile_12_6
+  - first:
+      213: -4649305064678595160
+    second: Ch5_Tile_13_6
+  - first:
+      213: 8638084012827020053
+    second: Ch5_Tile_14_6
+  - first:
+      213: -7474161150174955106
+    second: Ch5_Tile_15_6
+  - first:
+      213: 3415212903016229008
+    second: Ch5_Tile_0_7
+  - first:
+      213: -1613508326599100498
+    second: Ch5_Tile_1_7
+  - first:
+      213: -3004194832171687458
+    second: Ch5_Tile_2_7
+  - first:
+      213: -1026542602405430495
+    second: Ch5_Tile_3_7
+  - first:
+      213: 305399832558625781
+    second: Ch5_Tile_4_7
+  - first:
+      213: -1230081718471015158
+    second: Ch5_Tile_5_7
+  - first:
+      213: 1613991221171081250
+    second: Ch5_Tile_6_7
+  - first:
+      213: -6468631355942975725
+    second: Ch5_Tile_7_7
+  - first:
+      213: 2672525271298270035
+    second: Ch5_Tile_8_7
+  - first:
+      213: -4029207784289717165
+    second: Ch5_Tile_9_7
+  - first:
+      213: 7872206663839806623
+    second: Ch5_Tile_10_7
+  - first:
+      213: -407317531118297719
+    second: Ch5_Tile_11_7
+  - first:
+      213: -4773680252525158348
+    second: Ch5_Tile_12_7
+  - first:
+      213: 169753319096288005
+    second: Ch5_Tile_13_7
+  - first:
+      213: -3156914507769843405
+    second: Ch5_Tile_14_7
+  - first:
+      213: -2591379832347659198
+    second: Ch5_Tile_15_7
+  - first:
+      213: 153586677570370638
+    second: Ch5Tile_0_0
+  - first:
+      213: 7944955005730909679
+    second: Ch5Tile_1_0
+  - first:
+      213: -2478431714462120956
+    second: Ch5Tile_2_0
+  - first:
+      213: -6899662498634829511
+    second: Ch5Tile_3_0
+  - first:
+      213: 9184378110625823792
+    second: Ch5Tile_4_0
+  - first:
+      213: -8514991331103939939
+    second: Ch5Tile_5_0
+  - first:
+      213: 5720428373247628389
+    second: Ch5Tile_6_0
+  - first:
+      213: 3921919709233226860
+    second: Ch5Tile_7_0
+  - first:
+      213: -8652523143257796848
+    second: Ch5Tile_0_1
+  - first:
+      213: -1855970327767291436
+    second: Ch5Tile_1_1
+  - first:
+      213: 6351387437343924753
+    second: Ch5Tile_2_1
+  - first:
+      213: 5833099165404535757
+    second: Ch5Tile_3_1
+  - first:
+      213: -3382678247770180447
+    second: Ch5Tile_4_1
+  - first:
+      213: -712945474281158738
+    second: Ch5Tile_5_1
+  - first:
+      213: -921652491752881749
+    second: Ch5Tile_6_1
+  - first:
+      213: 1533265151890505744
+    second: Ch5Tile_7_1
+  - first:
+      213: -5649996640454106376
+    second: Ch5Tile_0_2
+  - first:
+      213: 4901121798073915627
+    second: Ch5Tile_1_2
+  - first:
+      213: -7382592837602483680
+    second: Ch5Tile_2_2
+  - first:
+      213: 2749898417065860130
+    second: Ch5Tile_3_2
+  - first:
+      213: 1453204357170594753
+    second: Ch5Tile_4_2
+  - first:
+      213: 1922035046040767198
+    second: Ch5Tile_5_2
+  - first:
+      213: -8966290223957077704
+    second: Ch5Tile_6_2
+  - first:
+      213: -3639388853360432886
+    second: Ch5Tile_7_2
+  - first:
+      213: 7835795346202188007
+    second: Ch5Tile_0_3
+  - first:
+      213: 6100376614086947085
+    second: Ch5Tile_1_3
+  - first:
+      213: 5309217625428620743
+    second: Ch5Tile_2_3
+  - first:
+      213: -1520592444261997955
+    second: Ch5Tile_3_3
+  - first:
+      213: 904864592642060688
+    second: Ch5Tile_4_3
+  - first:
+      213: 6607311827615621536
+    second: Ch5Tile_5_3
+  - first:
+      213: 4832673437802000119
+    second: Ch5Tile_6_3
+  - first:
+      213: -3932254225801741945
+    second: Ch5Tile_7_3
+  - first:
+      213: -8930148210361080108
+    second: Ch5Tile_0_4
+  - first:
+      213: 3901501573446457073
+    second: Ch5Tile_1_4
+  - first:
+      213: -1149980401249886489
+    second: Ch5Tile_2_4
+  - first:
+      213: -3647305791397475298
+    second: Ch5Tile_3_4
+  - first:
+      213: 9113710244978487242
+    second: Ch5Tile_4_4
+  - first:
+      213: 2875616571845925711
+    second: Ch5Tile_5_4
+  - first:
+      213: -2184933916620696615
+    second: Ch5Tile_6_4
+  - first:
+      213: 8448889044809424340
+    second: Ch5Tile_7_4
+  - first:
+      213: 3621623699209980385
+    second: Ch5Tile_0_5
+  - first:
+      213: -719589267012897971
+    second: Ch5Tile_1_5
+  - first:
+      213: 1106241449216905477
+    second: Ch5Tile_2_5
+  - first:
+      213: 2811243879241843214
+    second: Ch5Tile_3_5
+  - first:
+      213: 7728727444294201951
+    second: Ch5Tile_4_5
+  - first:
+      213: 1103350131611548423
+    second: Ch5Tile_5_5
+  - first:
+      213: 9075160356539485529
+    second: Ch5Tile_6_5
+  - first:
+      213: 8954746244842500534
+    second: Ch5Tile_7_5
+  - first:
+      213: -8400115844273884100
+    second: Ch5Tile_0_6
+  - first:
+      213: 325065094246044101
+    second: Ch5Tile_1_6
+  - first:
+      213: 6491159103829049217
+    second: Ch5Tile_2_6
+  - first:
+      213: -3134467777131802601
+    second: Ch5Tile_3_6
+  - first:
+      213: 7818356911230942601
+    second: Ch5Tile_4_6
+  - first:
+      213: -7993059127179111020
+    second: Ch5Tile_5_6
+  - first:
+      213: 8171285113065200219
+    second: Ch5Tile_6_6
+  - first:
+      213: 2688835077160543146
+    second: Ch5Tile_7_6
+  - first:
+      213: -1089203846898076527
+    second: Ch5Tile_0_7
+  - first:
+      213: 5359650970724026609
+    second: Ch5Tile_1_7
+  - first:
+      213: 5901414431329810901
+    second: Ch5Tile_2_7
+  - first:
+      213: -2502181851692246785
+    second: Ch5Tile_3_7
+  - first:
+      213: -6531237354002009248
+    second: Ch5Tile_4_7
+  - first:
+      213: 4413632509499890055
+    second: Ch5Tile_5_7
+  - first:
+      213: 6418682554490440949
+    second: Ch5Tile_6_7
+  - first:
+      213: 3951716252886538665
+    second: Ch5Tile_7_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ch5_Tile_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440130107bd9190d0800000000000000
+      internalID: -3417777232875941820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_1_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bab5ec9c6f3ea430800000000000000
+      internalID: 3796041271641225909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_2_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7123ba9c05b9595c0800000000000000
+      internalID: -4209287505424731625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_3_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190d2a9893d222c20800000000000000
+      internalID: 3180154012022526097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_4_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fcc12313d8788e0800000000000000
+      internalID: -1691227892620669176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_5_0
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98055f52137f21a0800000000000000
+      internalID: -6832115586951739233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_6_0
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b8b83a67ba5e4b0800000000000000
+      internalID: -5411730851177460946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_7_0
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517c66afb80868400800000000000000
+      internalID: 326089361720788757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_8_0
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7b586e247651320800000000000000
+      internalID: 2528040302871427025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_9_0
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746a0c282048e7cd0800000000000000
+      internalID: -2558462391981398457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_10_0
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94822a6f4b168200800000000000000
+      internalID: 181862862852097181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_11_0
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229556929bb7378f0800000000000000
+      internalID: -543955094788024030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_12_0
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e316db78b4250360800000000000000
+      internalID: 7135149559408628710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_13_0
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96feda260a50294e0800000000000000
+      internalID: -1976511100053754007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_14_0
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380aa6b78e0406c20800000000000000
+      internalID: 3197627102680227971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_15_0
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6197b92ae53d65f0800000000000000
+      internalID: -761893482117230226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_0_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0cf96511341ca080800000000000000
+      internalID: -9174936139815322611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_1_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049ab6dd24723a6e0800000000000000
+      internalID: -1827573855646144192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a943107530edc10800000000000000
+      internalID: 2080103750109010557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_3_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7068957b46312ee0800000000000000
+      internalID: -1287688320727883649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_4_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121b3ba85a701cf70800000000000000
+      internalID: 9205647520900034849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_5_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710cc869bafe299d0800000000000000
+      internalID: -2768887300635181033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_6_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa5eb0aaa2a1fcc0800000000000000
+      internalID: -3678980566860014861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_7_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07eb72f697e1950c0800000000000000
+      internalID: -4586601238595387792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_8_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a7ca78dd080dec0800000000000000
+      internalID: -3544191217788224945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_9_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1ae77099ad9ea60800000000000000
+      internalID: 7703928988384535003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_10_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e41e3d9e037e3f30800000000000000
+      internalID: 4557206379550348515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_11_1
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534d99c5a490b3010800000000000000
+      internalID: 1169538743218590773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_12_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b55099ab6fdd30f0800000000000000
+      internalID: -1135505877528193616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_13_1
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66356168399e45df0800000000000000
+      internalID: -192272064251014298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_14_1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18c210f254089450800000000000000
+      internalID: 6095626849907558429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_15_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 16
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e1a578e94781ff0800000000000000
+      internalID: -65173970372387185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_0_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f9f17a637d16b40800000000000000
+      internalID: 5431859255317602106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_1_2
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebc8899f2b915da0800000000000000
+      internalID: -5957810203292808220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_2_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600d24ef69b791340800000000000000
+      internalID: 4835031563400040454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_3_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a002cb8dac69220800000000000000
+      internalID: 2492402476014111347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_4_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbbc49a3e7b26f00800000000000000
+      internalID: 1108650646712400859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_5_2
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad998b283a91c040800000000000000
+      internalID: 4666180254971829664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_6_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c930e0e6862dc3cd0800000000000000
+      internalID: -2576953540797922404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_7_2
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6dc2706f9f68d050800000000000000
+      internalID: 5825528848312356205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_8_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d757a0ae695126e60800000000000000
+      internalID: 7953943629805548925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_9_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d23f5b79cd370d0800000000000000
+      internalID: -3426152347348030164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_10_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0415081c5990d1970800000000000000
+      internalID: 8727142191715078464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_11_2
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775e4183d664e7d20800000000000000
+      internalID: 3278135013678572919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_12_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900881ca64c646a10800000000000000
+      internalID: 1901763993447989257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_13_2
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fe17a6080121d20800000000000000
+      internalID: 3247676425015258980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_14_2
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715026be20f50fd40800000000000000
+      internalID: 5616093201474651415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_15_2
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 32
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16b421dcf4c2cc60800000000000000
+      internalID: 7837042891697731101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_0_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118f11eba0603b080800000000000000
+      internalID: -9172981372815280111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_1_3
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8528f1533b4e548b0800000000000000
+      internalID: -5168473538996239784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_2_3
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65f1a5541a953860800000000000000
+      internalID: 7509077365836871021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_3_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef0a668169083680800000000000000
+      internalID: -8775253559459835925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_4_3
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b718b7f6506b035a0800000000000000
+      internalID: -6543530124107873925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_5_3
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7822904a2967ac0800000000000000
+      internalID: -3857734797570701327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_6_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e79875c12a52b70800000000000000
+      internalID: 8873676883414842897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_7_3
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0739887639399770800000000000000
+      internalID: 8617982268063430411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_8_3
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483fff82779a05040800000000000000
+      internalID: 4634390345818305412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_9_3
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060e4596944f86530800000000000000
+      internalID: 3848594477725048928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_10_3
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8038c14bc7e04f740800000000000000
+      internalID: 5184784999770784520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_11_3
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f8b4cfec9a65700800000000000000
+      internalID: 528796712723779395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_12_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce774e9cd8221a470800000000000000
+      internalID: 8404036372022982636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_13_3
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570bb7e8013653740800000000000000
+      internalID: 5131116273219645557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_14_3
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff838e4b7f7269b70800000000000000
+      internalID: 8905349258017257727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_15_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 48
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5770eba75d4a46a0800000000000000
+      internalID: -6464269276195817634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_0_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54eed9f4a29037940800000000000000
+      internalID: 5292584064419491397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_1_4
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099b7182c7e857350800000000000000
+      internalID: 6013869541322897808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_2_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298c631f5fb01b3e0800000000000000
+      internalID: -2039836005280331630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_3_4
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799fd8ca33b710d10800000000000000
+      internalID: 2090087163945154967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_4_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933e4ddff5068f020800000000000000
+      internalID: 2375754768834683705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_5_4
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6132cb6caf3884e0800000000000000
+      internalID: -1979262026454519443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_6_4
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc980ee973feac70800000000000000
+      internalID: 8984386011660852427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_7_4
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f122fc42982650110800000000000000
+      internalID: 1226494814695924255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_8_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb6a0b25bf7eb3d0800000000000000
+      internalID: -3188971070043821094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_9_4
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce9c9952d0e52340800000000000000
+      internalID: 4838520568730656453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_10_4
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88610d3f718f1d490800000000000000
+      internalID: -7723119104205252984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_11_4
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6124ac74ee7dfad0800000000000000
+      internalID: -2666835884524691089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_12_4
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de863a617fdbb2e90800000000000000
+      internalID: -7049331922783999763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_13_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa08b13a827e1af0800000000000000
+      internalID: -423775377061049601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_14_4
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ac9b64daa8cc660800000000000000
+      internalID: 7407447963938179671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_15_4
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04da6526cc6ea3580800000000000000
+      internalID: -8846504752518353600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_0_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a3734939de34dd0800000000000000
+      internalID: -2502895749785240995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_1_5
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0646d71c70257f00800000000000000
+      internalID: 1113832200192017935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_2_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36032aa6365a80f30800000000000000
+      internalID: 4542062070612504675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_3_5
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e928c5a8c3a22530800000000000000
+      internalID: 3828802715388488167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_4_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bd45ae297070370800000000000000
+      internalID: 8288601966776736585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_5_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c524003ab3009f880800000000000000
+      internalID: -8576823759212625316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_6_5
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d521a032f0b5bcda0800000000000000
+      internalID: -5923540764305255843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_7_5
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc487dca66810e540800000000000000
+      internalID: 5035051212665750732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_8_5
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585467d4d5ef6ca20800000000000000
+      internalID: 3082430671666693509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_9_5
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364892d172268a1c0800000000000000
+      internalID: -4492232708169563037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_10_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207b5eb7cb39af450800000000000000
+      internalID: 6123369081105397506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_11_5
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661ccd182aa945700800000000000000
+      internalID: 528217079063298406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_12_5
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a162f974cab9cc610800000000000000
+      internalID: 1642859128321680922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_13_5
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67885fb0be4bfee0800000000000000
+      internalID: -1226299952496867474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_14_5
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05044ee1a3f6cd460800000000000000
+      internalID: 7267806194086199376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_15_5
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 80
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfe97d8677f35c10800000000000000
+      internalID: 2041247144680746975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_0_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c714b83b78bd23de0800000000000000
+      internalID: -1354779162005782148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_1_6
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05fc4dfda3afb5f0800000000000000
+      internalID: -738691846191123186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_2_6
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276678b1c4bd17a90800000000000000
+      internalID: -7317826799574489486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_3_6
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c400257e03c798870800000000000000
+      internalID: 8685609905841897548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_4_6
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100c6589cf73c4e60800000000000000
+      internalID: 7947789000429191169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_5_6
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b099fbf75b878e530800000000000000
+      internalID: 3884487399534729483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_6_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74ac7f83409e9860800000000000000
+      internalID: 7538621446109308029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_7_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73c4352d2cabbde0800000000000000
+      internalID: -1316269156178017413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_8_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f3ad2ae6c3cedf0800000000000000
+      internalID: -149678241733787818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_9_6
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a8777eeae856650800000000000000
+      internalID: 6225538941768403591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_10_6
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105c05abb3af68a10800000000000000
+      internalID: 1911490226301224193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_11_6
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402bbd88f5d9e7e60800000000000000
+      internalID: 7961974224881168900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_12_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84884a6ab30146800800000000000000
+      internalID: 604626098359404616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_13_6
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5686f3da95a7fb0800000000000000
+      internalID: -4649305064678595160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_14_6
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b0984a4a3a0e770800000000000000
+      internalID: 8638084012827020053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_15_6
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 96
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99fbc1a802764890800000000000000
+      internalID: -7474161150174955106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_0_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098ec9c6a06456f20800000000000000
+      internalID: 3415212903016229008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_1_7
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7fce6c9baab99e0800000000000000
+      internalID: -1613508326599100498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_2_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1a75097b4fe46d0800000000000000
+      internalID: -3004194832171687458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_3_7
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bb1d421fcf0c1f0800000000000000
+      internalID: -1026542602405430495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_4_7
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3ee16978ffc3400800000000000000
+      internalID: 305399832558625781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_5_7
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0545ddb13fddeee0800000000000000
+      internalID: -1230081718471015158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_6_7
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2205080e67c066610800000000000000
+      internalID: 1613991221171081250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_7_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317c016dd0eca36a0800000000000000
+      internalID: -6468631355942975725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_8_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353ecf81397b61520800000000000000
+      internalID: 2672525271298270035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_9_7
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3543c2b2ed06518c0800000000000000
+      internalID: -4029207784289717165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_10_7
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9472a48042bf3d60800000000000000
+      internalID: 7872206663839806623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_11_7
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d97ee0ddae85af0800000000000000
+      internalID: -407317531118297719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_12_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430e0f43a1b70cdb0800000000000000
+      internalID: -4773680252525158348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_13_7
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5038d2c8eb51b5200800000000000000
+      internalID: 169753319096288005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_14_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331f9123bf26034d0800000000000000
+      internalID: -3156914507769843405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ch5_Tile_15_7
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 112
+        width: 16
+        height: 16
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2447ecea5c1990cd0800000000000000
+      internalID: -2591379832347659198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ch5Tile_0_0: 153586677570370638
+      Ch5Tile_0_1: -8652523143257796848
+      Ch5Tile_0_2: -5649996640454106376
+      Ch5Tile_0_3: 7835795346202188007
+      Ch5Tile_0_4: -8930148210361080108
+      Ch5Tile_0_5: 3621623699209980385
+      Ch5Tile_0_6: -8400115844273884100
+      Ch5Tile_0_7: -1089203846898076527
+      Ch5Tile_1_0: 7944955005730909679
+      Ch5Tile_1_1: -1855970327767291436
+      Ch5Tile_1_2: 4901121798073915627
+      Ch5Tile_1_3: 6100376614086947085
+      Ch5Tile_1_4: 3901501573446457073
+      Ch5Tile_1_5: -719589267012897971
+      Ch5Tile_1_6: 325065094246044101
+      Ch5Tile_1_7: 5359650970724026609
+      Ch5Tile_2_0: -2478431714462120956
+      Ch5Tile_2_1: 6351387437343924753
+      Ch5Tile_2_2: -7382592837602483680
+      Ch5Tile_2_3: 5309217625428620743
+      Ch5Tile_2_4: -1149980401249886489
+      Ch5Tile_2_5: 1106241449216905477
+      Ch5Tile_2_6: 6491159103829049217
+      Ch5Tile_2_7: 5901414431329810901
+      Ch5Tile_3_0: -6899662498634829511
+      Ch5Tile_3_1: 5833099165404535757
+      Ch5Tile_3_2: 2749898417065860130
+      Ch5Tile_3_3: -1520592444261997955
+      Ch5Tile_3_4: -3647305791397475298
+      Ch5Tile_3_5: 2811243879241843214
+      Ch5Tile_3_6: -3134467777131802601
+      Ch5Tile_3_7: -2502181851692246785
+      Ch5Tile_4_0: 9184378110625823792
+      Ch5Tile_4_1: -3382678247770180447
+      Ch5Tile_4_2: 1453204357170594753
+      Ch5Tile_4_3: 904864592642060688
+      Ch5Tile_4_4: 9113710244978487242
+      Ch5Tile_4_5: 7728727444294201951
+      Ch5Tile_4_6: 7818356911230942601
+      Ch5Tile_4_7: -6531237354002009248
+      Ch5Tile_5_0: -8514991331103939939
+      Ch5Tile_5_1: -712945474281158738
+      Ch5Tile_5_2: 1922035046040767198
+      Ch5Tile_5_3: 6607311827615621536
+      Ch5Tile_5_4: 2875616571845925711
+      Ch5Tile_5_5: 1103350131611548423
+      Ch5Tile_5_6: -7993059127179111020
+      Ch5Tile_5_7: 4413632509499890055
+      Ch5Tile_6_0: 5720428373247628389
+      Ch5Tile_6_1: -921652491752881749
+      Ch5Tile_6_2: -8966290223957077704
+      Ch5Tile_6_3: 4832673437802000119
+      Ch5Tile_6_4: -2184933916620696615
+      Ch5Tile_6_5: 9075160356539485529
+      Ch5Tile_6_6: 8171285113065200219
+      Ch5Tile_6_7: 6418682554490440949
+      Ch5Tile_7_0: 3921919709233226860
+      Ch5Tile_7_1: 1533265151890505744
+      Ch5Tile_7_2: -3639388853360432886
+      Ch5Tile_7_3: -3932254225801741945
+      Ch5Tile_7_4: 8448889044809424340
+      Ch5Tile_7_5: 8954746244842500534
+      Ch5Tile_7_6: 2688835077160543146
+      Ch5Tile_7_7: 3951716252886538665
+      Ch5_Tile_0_0: -3417777232875941820
+      Ch5_Tile_0_1: -9174936139815322611
+      Ch5_Tile_0_2: 5431859255317602106
+      Ch5_Tile_0_3: -9172981372815280111
+      Ch5_Tile_0_4: 5292584064419491397
+      Ch5_Tile_0_5: -2502895749785240995
+      Ch5_Tile_0_6: -1354779162005782148
+      Ch5_Tile_0_7: 3415212903016229008
+      Ch5_Tile_10_0: 181862862852097181
+      Ch5_Tile_10_1: 4557206379550348515
+      Ch5_Tile_10_2: 8727142191715078464
+      Ch5_Tile_10_3: 5184784999770784520
+      Ch5_Tile_10_4: -7723119104205252984
+      Ch5_Tile_10_5: 6123369081105397506
+      Ch5_Tile_10_6: 1911490226301224193
+      Ch5_Tile_10_7: 7872206663839806623
+      Ch5_Tile_11_0: -543955094788024030
+      Ch5_Tile_11_1: 1169538743218590773
+      Ch5_Tile_11_2: 3278135013678572919
+      Ch5_Tile_11_3: 528796712723779395
+      Ch5_Tile_11_4: -2666835884524691089
+      Ch5_Tile_11_5: 528217079063298406
+      Ch5_Tile_11_6: 7961974224881168900
+      Ch5_Tile_11_7: -407317531118297719
+      Ch5_Tile_12_0: 7135149559408628710
+      Ch5_Tile_12_1: -1135505877528193616
+      Ch5_Tile_12_2: 1901763993447989257
+      Ch5_Tile_12_3: 8404036372022982636
+      Ch5_Tile_12_4: -7049331922783999763
+      Ch5_Tile_12_5: 1642859128321680922
+      Ch5_Tile_12_6: 604626098359404616
+      Ch5_Tile_12_7: -4773680252525158348
+      Ch5_Tile_13_0: -1976511100053754007
+      Ch5_Tile_13_1: -192272064251014298
+      Ch5_Tile_13_2: 3247676425015258980
+      Ch5_Tile_13_3: 5131116273219645557
+      Ch5_Tile_13_4: -423775377061049601
+      Ch5_Tile_13_5: -1226299952496867474
+      Ch5_Tile_13_6: -4649305064678595160
+      Ch5_Tile_13_7: 169753319096288005
+      Ch5_Tile_14_0: 3197627102680227971
+      Ch5_Tile_14_1: 6095626849907558429
+      Ch5_Tile_14_2: 5616093201474651415
+      Ch5_Tile_14_3: 8905349258017257727
+      Ch5_Tile_14_4: 7407447963938179671
+      Ch5_Tile_14_5: 7267806194086199376
+      Ch5_Tile_14_6: 8638084012827020053
+      Ch5_Tile_14_7: -3156914507769843405
+      Ch5_Tile_15_0: -761893482117230226
+      Ch5_Tile_15_1: -65173970372387185
+      Ch5_Tile_15_2: 7837042891697731101
+      Ch5_Tile_15_3: -6464269276195817634
+      Ch5_Tile_15_4: -8846504752518353600
+      Ch5_Tile_15_5: 2041247144680746975
+      Ch5_Tile_15_6: -7474161150174955106
+      Ch5_Tile_15_7: -2591379832347659198
+      Ch5_Tile_1_0: 3796041271641225909
+      Ch5_Tile_1_1: -1827573855646144192
+      Ch5_Tile_1_2: -5957810203292808220
+      Ch5_Tile_1_3: -5168473538996239784
+      Ch5_Tile_1_4: 6013869541322897808
+      Ch5_Tile_1_5: 1113832200192017935
+      Ch5_Tile_1_6: -738691846191123186
+      Ch5_Tile_1_7: -1613508326599100498
+      Ch5_Tile_2_0: -4209287505424731625
+      Ch5_Tile_2_1: 2080103750109010557
+      Ch5_Tile_2_2: 4835031563400040454
+      Ch5_Tile_2_3: 7509077365836871021
+      Ch5_Tile_2_4: -2039836005280331630
+      Ch5_Tile_2_5: 4542062070612504675
+      Ch5_Tile_2_6: -7317826799574489486
+      Ch5_Tile_2_7: -3004194832171687458
+      Ch5_Tile_3_0: 3180154012022526097
+      Ch5_Tile_3_1: -1287688320727883649
+      Ch5_Tile_3_2: 2492402476014111347
+      Ch5_Tile_3_3: -8775253559459835925
+      Ch5_Tile_3_4: 2090087163945154967
+      Ch5_Tile_3_5: 3828802715388488167
+      Ch5_Tile_3_6: 8685609905841897548
+      Ch5_Tile_3_7: -1026542602405430495
+      Ch5_Tile_4_0: -1691227892620669176
+      Ch5_Tile_4_1: 9205647520900034849
+      Ch5_Tile_4_2: 1108650646712400859
+      Ch5_Tile_4_3: -6543530124107873925
+      Ch5_Tile_4_4: 2375754768834683705
+      Ch5_Tile_4_5: 8288601966776736585
+      Ch5_Tile_4_6: 7947789000429191169
+      Ch5_Tile_4_7: 305399832558625781
+      Ch5_Tile_5_0: -6832115586951739233
+      Ch5_Tile_5_1: -2768887300635181033
+      Ch5_Tile_5_2: 4666180254971829664
+      Ch5_Tile_5_3: -3857734797570701327
+      Ch5_Tile_5_4: -1979262026454519443
+      Ch5_Tile_5_5: -8576823759212625316
+      Ch5_Tile_5_6: 3884487399534729483
+      Ch5_Tile_5_7: -1230081718471015158
+      Ch5_Tile_6_0: -5411730851177460946
+      Ch5_Tile_6_1: -3678980566860014861
+      Ch5_Tile_6_2: -2576953540797922404
+      Ch5_Tile_6_3: 8873676883414842897
+      Ch5_Tile_6_4: 8984386011660852427
+      Ch5_Tile_6_5: -5923540764305255843
+      Ch5_Tile_6_6: 7538621446109308029
+      Ch5_Tile_6_7: 1613991221171081250
+      Ch5_Tile_7_0: 326089361720788757
+      Ch5_Tile_7_1: -4586601238595387792
+      Ch5_Tile_7_2: 5825528848312356205
+      Ch5_Tile_7_3: 8617982268063430411
+      Ch5_Tile_7_4: 1226494814695924255
+      Ch5_Tile_7_5: 5035051212665750732
+      Ch5_Tile_7_6: -1316269156178017413
+      Ch5_Tile_7_7: -6468631355942975725
+      Ch5_Tile_8_0: 2528040302871427025
+      Ch5_Tile_8_1: -3544191217788224945
+      Ch5_Tile_8_2: 7953943629805548925
+      Ch5_Tile_8_3: 4634390345818305412
+      Ch5_Tile_8_4: -3188971070043821094
+      Ch5_Tile_8_5: 3082430671666693509
+      Ch5_Tile_8_6: -149678241733787818
+      Ch5_Tile_8_7: 2672525271298270035
+      Ch5_Tile_9_0: -2558462391981398457
+      Ch5_Tile_9_1: 7703928988384535003
+      Ch5_Tile_9_2: -3426152347348030164
+      Ch5_Tile_9_3: 3848594477725048928
+      Ch5_Tile_9_4: 4838520568730656453
+      Ch5_Tile_9_5: -4492232708169563037
+      Ch5_Tile_9_6: 6225538941768403591
+      Ch5_Tile_9_7: -4029207784289717165
+      Ch5_Tileset_16x16_0: 5142160480613464460
+      Ch5_Tileset_16x16_1: -6075953402893403516
+      Ch5_Tileset_16x16_2: -7841763821038967132
+      Ch5_Tileset_16x16_3: -6851963893292328647
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb2c21d6f016b44d8437b48e66b136a, type: 3}
+  m_Name: Ch3_M2
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.HistoricalMissionData
+  missionId: Ch3_M2
+  chapterNumber: 3
+  missionIndexInChapter: 2
+  chapterTitle: "Ch\u01B0\u01A1ng 3 \u2014 C\u1ED5 Tr\u1EA5n & \u0110\u1EC1n Y\xEAu Ma"
+  missionTitle: "Con \u0110\u01B0\u1EDDng \u0110\u1EC1n Y\xEAu"
+  historicalDate: "R\u1EA1ng S\xE1ng 22/03/N\u0103m 418 K\u1EF7 Nguy\xEAn Tro T\xE0n"
+  historicalSubtitle: "Cu\u1ED9c \u0110\u1ED9t K\xEDch D\u1ED1c \u0110\u1EC1n Torii"
+  missionMode: 2
+  sceneName: Ch3_M2_DemonShrinePath
+  recommendedMinLevel: 35
+  recommendedMaxLevel: 40
+  rewardExp: 1950
+  rewardGold: 900
+  rewardRelicId: 
+  rewardRelicName: 
+  requiredMissionIds:
+  - Ch3_M1
+  requiredRelicCount: 0
+  storySummary: "Leo d\u1ED1c r\u1EEBng tr\xFAc qua chu\u1ED7i c\u1ED5ng Torii nhu\u1ED1m \u0111\u1ECF, truy t\xECm B\xF9a Gi\u1EA3i \u1EA4n Ch\xEDnh \u0110i\u1EC7n trong 1 trong 4 mi\u1EBFu nh\u1ECF v\xE0 tho\xE1t kh\u1ECFi v\xF2ng v\xE2y c\u1EE7a Samurai Commander."
+  preMissionDialogue: "Uriel: \"B\xF9a Gi\u1EA3i \u1EA4n \u0111\u01B0\u1EE3c gi\u1EA5u trong m\u1ED9t mi\u1EBFu c\u1ED5 d\u1ECDc d\u1ED1c \u0111\u1EC1n. \u0110o\u1EA1t l\u1EA5y n\xF3 v\xE0 r\xFAt qua c\u1ED5ng tho\xE1t!\""
+  postMissionDialogue: "Uriel: \"K\u1EBFt gi\u1EDBi Ch\xEDnh \u0110i\u1EC7n \u0111\xE3 m\u1EDF. Song Y\xEAu \u0111ang ch\u1EDD ph\xEDa sau c\xE1nh c\u1EEDa \u0111\u1ECF.\""

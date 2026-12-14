@@ -1,0 +1,4326 @@
+fileFormatVersion: 2
+guid: eb3e0fd2c9d34454ba2cf0b55a11c9a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6307646624720613995
+    second: summon-rise_shadow_0
+  - first:
+      213: -4071547176857657673
+    second: summon-rise_shadow_1
+  - first:
+      213: -943990138530083357
+    second: summon-rise_shadow_2
+  - first:
+      213: 3325585336442168270
+    second: summon-rise_shadow_3
+  - first:
+      213: -159613209015465845
+    second: summon-rise_shadow_4
+  - first:
+      213: 7694538321199578494
+    second: summon-rise_shadow_5
+  - first:
+      213: 5045988928376746260
+    second: summon-rise_shadow_6
+  - first:
+      213: -7456445504348468644
+    second: summon-rise_shadow_7
+  - first:
+      213: -8719145072198878883
+    second: summon-rise_shadow_8
+  - first:
+      213: 2064201126276684915
+    second: summon-rise_shadow_9
+  - first:
+      213: -8368980965293873950
+    second: summon-rise_shadow_10
+  - first:
+      213: 191785436802937476
+    second: summon-rise_shadow_11
+  - first:
+      213: -7923017756635131436
+    second: summon-rise_shadow_12
+  - first:
+      213: -1053263244750822225
+    second: summon-rise_shadow_13
+  - first:
+      213: -2212234486939948430
+    second: summon-rise_shadow_14
+  - first:
+      213: -5967550034016881627
+    second: summon-rise_shadow_15
+  - first:
+      213: 5711151685045116035
+    second: summon-rise_shadow_16
+  - first:
+      213: -2084485941976420465
+    second: summon-rise_shadow_17
+  - first:
+      213: -870441305894194034
+    second: summon-rise_shadow_18
+  - first:
+      213: -7249101402604337467
+    second: summon-rise_shadow_19
+  - first:
+      213: 8890815687469335923
+    second: summon-rise_shadow_20
+  - first:
+      213: -9114502461039676270
+    second: summon-rise_shadow_21
+  - first:
+      213: -3494529253134387996
+    second: summon-rise_shadow_22
+  - first:
+      213: 1126698145699573553
+    second: summon-rise_shadow_23
+  - first:
+      213: -2241056010188569459
+    second: summon-rise_shadow_24
+  - first:
+      213: 7664599312029572050
+    second: summon-rise_shadow_25
+  - first:
+      213: -2436126042691969904
+    second: summon-rise_shadow_26
+  - first:
+      213: 1863152798487537688
+    second: summon-rise_shadow_27
+  - first:
+      213: -866296380990416365
+    second: summon-rise_shadow_28
+  - first:
+      213: 6680758840833616972
+    second: summon-rise_shadow_29
+  - first:
+      213: 1116847408118002442
+    second: summon-rise_shadow_30
+  - first:
+      213: 7112306308793615976
+    second: summon-rise_shadow_31
+  - first:
+      213: 6506535331456070528
+    second: summon-rise_shadow_32
+  - first:
+      213: 1574001211560946026
+    second: summon-rise_shadow_33
+  - first:
+      213: -148450499555476970
+    second: summon-rise_shadow_34
+  - first:
+      213: -1148082145374278975
+    second: summon-rise_shadow_35
+  - first:
+      213: 8309249724786211470
+    second: summon-rise_shadow_36
+  - first:
+      213: -3486190198422058377
+    second: summon-rise_shadow_37
+  - first:
+      213: -8959560623849843807
+    second: summon-rise_shadow_38
+  - first:
+      213: -7190269442392454004
+    second: summon-rise_shadow_39
+  - first:
+      213: 9011961018918873739
+    second: summon-rise_shadow_40
+  - first:
+      213: 6275148003634484309
+    second: summon-rise_shadow_41
+  - first:
+      213: 6826150258469196497
+    second: summon-rise_shadow_42
+  - first:
+      213: 7432796225929263928
+    second: summon-rise_shadow_43
+  - first:
+      213: -7738843441694508017
+    second: summon-rise_shadow_44
+  - first:
+      213: 7819216775374067573
+    second: summon-rise_shadow_45
+  - first:
+      213: -5111762940938408557
+    second: summon-rise_shadow_46
+  - first:
+      213: 5285439506555170907
+    second: summon-rise_shadow_47
+  - first:
+      213: -4530036592277918442
+    second: summon-rise_shadow_48
+  - first:
+      213: -5010088630776728393
+    second: summon-rise_shadow_49
+  - first:
+      213: 8803671790443558680
+    second: summon-rise_shadow_50
+  - first:
+      213: 4502464529776503519
+    second: summon-rise_shadow_51
+  - first:
+      213: -3308280495481287322
+    second: summon-rise_shadow_52
+  - first:
+      213: -7390488013227725280
+    second: summon-rise_shadow_53
+  - first:
+      213: -1606881292497127409
+    second: summon-rise_shadow_54
+  - first:
+      213: -3108081985187027643
+    second: summon-rise_shadow_55
+  - first:
+      213: 8691842739546350390
+    second: summon-rise_shadow_56
+  - first:
+      213: 2920758882485540237
+    second: summon-rise_shadow_57
+  - first:
+      213: -4420106950261385592
+    second: summon-rise_shadow_58
+  - first:
+      213: -3766288525005824696
+    second: summon-rise_shadow_59
+  - first:
+      213: 8072460056415574738
+    second: summon-rise_shadow_60
+  - first:
+      213: -6633888818525897905
+    second: summon-rise_shadow_61
+  - first:
+      213: 8683225514242068757
+    second: summon-rise_shadow_62
+  - first:
+      213: 7416006419850778632
+    second: summon-rise_shadow_63
+  - first:
+      213: 8383822587543127910
+    second: summon-rise_shadow_64
+  - first:
+      213: 8975403691801218356
+    second: summon-rise_shadow_65
+  - first:
+      213: 2172025887581840828
+    second: summon-rise_shadow_66
+  - first:
+      213: -2041859476185279433
+    second: summon-rise_shadow_67
+  - first:
+      213: 3630144146500806783
+    second: summon-rise_shadow_68
+  - first:
+      213: 4689570128708950278
+    second: summon-rise_shadow_69
+  - first:
+      213: 5494395854460569635
+    second: summon-rise_shadow_70
+  - first:
+      213: -6581442116280606662
+    second: summon-rise_shadow_71
+  - first:
+      213: 516449591419079504
+    second: summon-rise_shadow_72
+  - first:
+      213: -2449103848374752004
+    second: summon-rise_shadow_73
+  - first:
+      213: -7177394661572030590
+    second: summon-rise_shadow_74
+  - first:
+      213: -5578794622143500453
+    second: summon-rise_shadow_75
+  - first:
+      213: 642339524404999619
+    second: summon-rise_shadow_76
+  - first:
+      213: 5479519400474145848
+    second: summon-rise_shadow_77
+  - first:
+      213: 1103701854086736891
+    second: summon-rise_shadow_78
+  - first:
+      213: 4403455916160727924
+    second: summon-rise_shadow_79
+  - first:
+      213: 4167750026325499716
+    second: summon-rise_shadow_80
+  - first:
+      213: 3977147388646461057
+    second: summon-rise_shadow_81
+  - first:
+      213: -3673664208284492291
+    second: summon-rise_shadow_82
+  - first:
+      213: 2854782384356789956
+    second: summon-rise_shadow_83
+  - first:
+      213: 4954932529826597041
+    second: summon-rise_shadow_84
+  - first:
+      213: -4222059337149526596
+    second: summon-rise_shadow_85
+  - first:
+      213: -1732499366342154862
+    second: summon-rise_shadow_86
+  - first:
+      213: -941453649637231858
+    second: summon-rise_shadow_87
+  - first:
+      213: 6095149359098338131
+    second: summon-rise_shadow_88
+  - first:
+      213: -3006280071128943219
+    second: summon-rise_shadow_89
+  - first:
+      213: -2803858508183477128
+    second: summon-rise_shadow_90
+  - first:
+      213: -7537850007861091676
+    second: summon-rise_shadow_91
+  - first:
+      213: 2381226987798112732
+    second: summon-rise_shadow_92
+  - first:
+      213: 763916163156748481
+    second: summon-rise_shadow_93
+  - first:
+      213: -5246138728856511599
+    second: summon-rise_shadow_94
+  - first:
+      213: -2347914654148396277
+    second: summon-rise_shadow_95
+  - first:
+      213: -3917211605450668170
+    second: summon-rise_shadow_96
+  - first:
+      213: 7918195058617642891
+    second: summon-rise_shadow_97
+  - first:
+      213: 5078932631324303125
+    second: summon-rise_shadow_98
+  - first:
+      213: 996382690788158797
+    second: summon-rise_shadow_99
+  - first:
+      213: -5504767720947958085
+    second: summon-rise_shadow_100
+  - first:
+      213: 6618362506443012770
+    second: summon-rise_shadow_101
+  - first:
+      213: 8934894673602725037
+    second: summon-rise_shadow_102
+  - first:
+      213: -3738390985797143430
+    second: summon-rise_shadow_103
+  - first:
+      213: -696205475580060079
+    second: summon-rise_shadow_104
+  - first:
+      213: 5618790392853670791
+    second: summon-rise_shadow_105
+  - first:
+      213: 3151749302305511521
+    second: summon-rise_shadow_106
+  - first:
+      213: -8266287832656103410
+    second: summon-rise_shadow_107
+  - first:
+      213: 5001710024076595572
+    second: summon-rise_shadow_108
+  - first:
+      213: 431696108449613440
+    second: summon-rise_shadow_109
+  - first:
+      213: -1147576452680991930
+    second: summon-rise_shadow_110
+  - first:
+      213: -8576640947628702685
+    second: summon-rise_shadow_111
+  - first:
+      213: -6800722550370917562
+    second: summon-rise_shadow_112
+  - first:
+      213: -5079555711161260721
+    second: summon-rise_shadow_113
+  - first:
+      213: -259228658193730393
+    second: summon-rise_shadow_114
+  - first:
+      213: 2904652750570627957
+    second: summon-rise_shadow_115
+  - first:
+      213: -4750467815198251332
+    second: summon-rise_shadow_116
+  - first:
+      213: -1494107848261953357
+    second: summon-rise_shadow_117
+  - first:
+      213: -5523644620930900547
+    second: summon-rise_shadow_118
+  - first:
+      213: -8474358313567604634
+    second: summon-rise_shadow_119
+  - first:
+      213: 7167875432953186509
+    second: summon-rise_shadow_120
+  - first:
+      213: -789996992124856464
+    second: summon-rise_shadow_121
+  - first:
+      213: 7859308524088822955
+    second: summon-rise_shadow_122
+  - first:
+      213: -3848825630690839843
+    second: summon-rise_shadow_123
+  - first:
+      213: -9201976360664374953
+    second: summon-rise_shadow_124
+  - first:
+      213: -6086423324534766127
+    second: summon-rise_shadow_125
+  - first:
+      213: 5822200347817513914
+    second: summon-rise_shadow_126
+  - first:
+      213: 4617758308354690840
+    second: summon-rise_shadow_127
+  - first:
+      213: -8681136423264078291
+    second: summon-rise_shadow_128
+  - first:
+      213: -5726827499429216814
+    second: summon-rise_shadow_129
+  - first:
+      213: 6996393299860118320
+    second: summon-rise_shadow_130
+  - first:
+      213: 7983581686564780240
+    second: summon-rise_shadow_131
+  - first:
+      213: -1041859170445411
+    second: summon-rise_shadow_132
+  - first:
+      213: -7157594790120148650
+    second: summon-rise_shadow_133
+  - first:
+      213: -1991013980392165400
+    second: summon-rise_shadow_134
+  - first:
+      213: -1011296013604406705
+    second: summon-rise_shadow_135
+  - first:
+      213: -715651213437333760
+    second: summon-rise_shadow_136
+  - first:
+      213: -2202835567392094223
+    second: summon-rise_shadow_137
+  - first:
+      213: 5349606212766453866
+    second: summon-rise_shadow_138
+  - first:
+      213: -7681669276979270248
+    second: summon-rise_shadow_139
+  - first:
+      213: -1848815290552055312
+    second: summon-rise_shadow_140
+  - first:
+      213: -4009315428811990744
+    second: summon-rise_shadow_141
+  - first:
+      213: 1270348263979475334
+    second: summon-rise_shadow_142
+  - first:
+      213: -96182677410853566
+    second: summon-rise_shadow_143
+  - first:
+      213: 6754522392777382375
+    second: summon-rise_shadow_144
+  - first:
+      213: -3641721109277809367
+    second: summon-rise_shadow_145
+  - first:
+      213: -5395757574657440010
+    second: summon-rise_shadow_146
+  - first:
+      213: -8637396152735614029
+    second: summon-rise_shadow_147
+  - first:
+      213: -8300899796470891317
+    second: summon-rise_shadow_148
+  - first:
+      213: -5097516729631545021
+    second: summon-rise_shadow_149
+  - first:
+      213: -9137992772436235976
+    second: summon-rise_shadow_150
+  - first:
+      213: -1498487750385823225
+    second: summon-rise_shadow_151
+  - first:
+      213: -5602822324134643146
+    second: summon-rise_shadow_152
+  - first:
+      213: -918578702395638022
+    second: summon-rise_shadow_153
+  - first:
+      213: -5907163004075748925
+    second: summon-rise_shadow_154
+  - first:
+      213: 1754649873867157899
+    second: summon-rise_shadow_155
+  - first:
+      213: 8985776539894186348
+    second: summon-rise_shadow_156
+  - first:
+      213: 6000154728931657
+    second: summon-rise_shadow_157
+  - first:
+      213: -7700102544938053678
+    second: summon-rise_shadow_158
+  - first:
+      213: -8391796291977889064
+    second: summon-rise_shadow_159
+  - first:
+      213: 8280692509273184047
+    second: summon-rise_shadow_160
+  - first:
+      213: 7794826690549959374
+    second: summon-rise_shadow_161
+  - first:
+      213: -608817783809347778
+    second: summon-rise_shadow_162
+  - first:
+      213: 216889270106587952
+    second: summon-rise_shadow_163
+  - first:
+      213: 5216231616429742094
+    second: summon-rise_shadow_164
+  - first:
+      213: 6545422995803365219
+    second: summon-rise_shadow_165
+  - first:
+      213: -7476268842936445433
+    second: summon-rise_shadow_166
+  - first:
+      213: -2771240396215637238
+    second: summon-rise_shadow_167
+  - first:
+      213: 3343765729339681313
+    second: summon-rise_shadow_168
+  - first:
+      213: 2085445323189494677
+    second: summon-rise_shadow_169
+  - first:
+      213: -8810876283545519439
+    second: summon-rise_shadow_170
+  - first:
+      213: -6525082938043720601
+    second: summon-rise_shadow_171
+  - first:
+      213: 8138458868215215452
+    second: summon-rise_shadow_172
+  - first:
+      213: 7958960092006164685
+    second: summon-rise_shadow_173
+  - first:
+      213: 516814385385465578
+    second: summon-rise_shadow_174
+  - first:
+      213: 5684817815777830363
+    second: summon-rise_shadow_175
+  - first:
+      213: 6369333527139820318
+    second: summon-rise_shadow_176
+  - first:
+      213: 8365053574356995528
+    second: summon-rise_shadow_177
+  - first:
+      213: -6457704768952421533
+    second: summon-rise_shadow_178
+  - first:
+      213: -1019655085972172387
+    second: summon-rise_shadow_179
+  - first:
+      213: -3095438208414356272
+    second: summon-rise_shadow_180
+  - first:
+      213: -6730106386665024422
+    second: summon-rise_shadow_181
+  - first:
+      213: 7549305951329635769
+    second: summon-rise_shadow_182
+  - first:
+      213: 409869692264809932
+    second: summon-rise_shadow_183
+  - first:
+      213: 7855991874770238271
+    second: summon-rise_shadow_184
+  - first:
+      213: 8515425597230610317
+    second: summon-rise_shadow_185
+  - first:
+      213: -5907761754756693928
+    second: summon-rise_shadow_186
+  - first:
+      213: 4308660851222930608
+    second: summon-rise_shadow_187
+  - first:
+      213: -6611898233596744330
+    second: summon-rise_shadow_188
+  - first:
+      213: 5212385115403235943
+    second: summon-rise_shadow_189
+  - first:
+      213: 4037960257846622580
+    second: summon-rise_shadow_190
+  - first:
+      213: 3504957575987203600
+    second: summon-rise_shadow_191
+  - first:
+      213: 3449606901225931435
+    second: summon-rise_shadow_192
+  - first:
+      213: -1825261193320651796
+    second: summon-rise_shadow_193
+  - first:
+      213: 7489686859806383328
+    second: summon-rise_shadow_194
+  - first:
+      213: 2398252550925106715
+    second: summon-rise_shadow_195
+  - first:
+      213: 3907099507269881666
+    second: summon-rise_shadow_196
+  - first:
+      213: 8219477724765684844
+    second: summon-rise_shadow_197
+  - first:
+      213: 8609813165501144908
+    second: summon-rise_shadow_198
+  - first:
+      213: 6252970008455447285
+    second: summon-rise_shadow_199
+  - first:
+      213: 5711926583714586730
+    second: summon-rise_shadow_200
+  - first:
+      213: -2694433646476592576
+    second: summon-rise_shadow_201
+  - first:
+      213: -1874613256354215541
+    second: summon-rise_shadow_202
+  - first:
+      213: -4215519732355898639
+    second: summon-rise_shadow_203
+  - first:
+      213: 7161916612238540284
+    second: summon-rise_shadow_204
+  - first:
+      213: 2003650762857676814
+    second: summon-rise_shadow_205
+  - first:
+      213: -2268450943380029651
+    second: summon-rise_shadow_206
+  - first:
+      213: -3029456533028564429
+    second: summon-rise_shadow_207
+  - first:
+      213: 170632224578644693
+    second: summon-rise_shadow_208
+  - first:
+      213: 6236094358806660188
+    second: summon-rise_shadow_209
+  - first:
+      213: 5902628160766256335
+    second: summon-rise_shadow_210
+  - first:
+      213: -5922719699052077141
+    second: summon-rise_shadow_211
+  - first:
+      213: 9153128919239327126
+    second: summon-rise_shadow_212
+  - first:
+      213: 9010884218298847209
+    second: summon-rise_shadow_213
+  - first:
+      213: 8179720314827483246
+    second: summon-rise_shadow_214
+  - first:
+      213: 3202993641592041989
+    second: summon-rise_shadow_215
+  - first:
+      213: -5790643834301128094
+    second: summon-rise_shadow_216
+  - first:
+      213: -2101771123377793725
+    second: summon-rise_shadow_217
+  - first:
+      213: -5663206889811133085
+    second: summon-rise_shadow_218
+  - first:
+      213: -6160854221930881586
+    second: summon-rise_shadow_219
+  - first:
+      213: -1297424660841687441
+    second: summon-rise_shadow_220
+  - first:
+      213: 381138697331421083
+    second: summon-rise_shadow_221
+  - first:
+      213: 8757881910857376245
+    second: summon-rise_shadow_222
+  - first:
+      213: -8559742901229494725
+    second: summon-rise_shadow_223
+  - first:
+      213: 5462798815344360980
+    second: summon-rise_shadow_224
+  - first:
+      213: -4041654392219468512
+    second: summon-rise_shadow_225
+  - first:
+      213: 6662761633533872601
+    second: summon-rise_shadow_226
+  - first:
+      213: 4930520345376566000
+    second: summon-rise_shadow_227
+  - first:
+      213: -1699122462738033491
+    second: summon-rise_shadow_228
+  - first:
+      213: 2658119906920705679
+    second: summon-rise_shadow_229
+  - first:
+      213: -8001826078841366608
+    second: summon-rise_shadow_230
+  - first:
+      213: -2390750953345432112
+    second: summon-rise_shadow_231
+  - first:
+      213: -5542276154612867086
+    second: summon-rise_shadow_232
+  - first:
+      213: -7404366313682156553
+    second: summon-rise_shadow_233
+  - first:
+      213: 2695463960142928405
+    second: summon-rise_shadow_234
+  - first:
+      213: 529089067227165368
+    second: summon-rise_shadow_235
+  - first:
+      213: 3358247960049188706
+    second: summon-rise_shadow_236
+  - first:
+      213: 8786174564289566003
+    second: summon-rise_shadow_237
+  - first:
+      213: 4761033734112114683
+    second: summon-rise_shadow_238
+  - first:
+      213: -980133476017851124
+    second: summon-rise_shadow_239
+  - first:
+      213: 3020843790531707526
+    second: summon-rise_shadow_240
+  - first:
+      213: 1053139064453466855
+    second: summon-rise_shadow_241
+  - first:
+      213: 4944862123001629019
+    second: summon-rise_shadow_242
+  - first:
+      213: 8031112988442750766
+    second: summon-rise_shadow_243
+  - first:
+      213: -4969523852783968730
+    second: summon-rise_shadow_244
+  - first:
+      213: -3950802640021508188
+    second: summon-rise_shadow_245
+  - first:
+      213: -8454400962253280143
+    second: summon-rise_shadow_246
+  - first:
+      213: 5078316473951417501
+    second: summon-rise_shadow_247
+  - first:
+      213: 7529500904155183536
+    second: summon-rise_shadow_248
+  - first:
+      213: 4167399751514551110
+    second: summon-rise_shadow_249
+  - first:
+      213: 3103869230431548669
+    second: summon-rise_shadow_250
+  - first:
+      213: -7904172450374812194
+    second: summon-rise_shadow_251
+  - first:
+      213: -2100881443152753441
+    second: summon-rise_shadow_252
+  - first:
+      213: -2574060242965108965
+    second: summon-rise_shadow_253
+  - first:
+      213: 4002185324779381994
+    second: summon-rise_shadow_254
+  - first:
+      213: -6194124653539097627
+    second: summon-rise_shadow_255
+  - first:
+      213: -2946038115333374163
+    second: summon-rise_shadow_256
+  - first:
+      213: 2039289791956080940
+    second: summon-rise_shadow_257
+  - first:
+      213: 2069501935825950783
+    second: summon-rise_shadow_258
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: summon-rise_shadow_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1508
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7b4abead4355b340b9ea446844628c6
+      internalID: 1370266163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_001
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1508
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fecb0d347e8f9d4189fe0a9c9ca9f23
+      internalID: 2043972622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_002
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1508
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44b690b92bd61b548abbb3cffe90977d
+      internalID: 791291871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_003
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1508
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4146ac3dabe63dc438add3d25c73f228
+      internalID: -696554330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_004
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1508
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f5927183bb06ca40a9da490814e973a
+      internalID: 271025270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_005
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1508
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe344d0b737e2c34697e78444ebc3bc9
+      internalID: 709607514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_006
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1508
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d468a58001b86c4b92148bc61ac4c41
+      internalID: -1408611411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_007
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1508
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf13e9737a4abc4cab7c7253e90bb98
+      internalID: 786314254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_008
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1508
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 633681d14efaca24fac923f8987606bb
+      internalID: -1520639041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_009
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 1508
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9760350ec92b18a47b486cf3339a7a81
+      internalID: 1509276201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1392
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63802d32bc3c8174298b0a74ec3dd41a
+      internalID: -443023412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_011
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1392
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a86b468314076034fa44e0da85296d26
+      internalID: -1157522740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_012
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1392
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a963a915c6b7da4890c99d648f86a10
+      internalID: 921735906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_013
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1392
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d42693ba09c73654d928cf23ce7d67ea
+      internalID: 1561743452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_014
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1392
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdfc77b81a4dbee419ea95a306430cc2
+      internalID: 1844770388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_015
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1392
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd23bcb4a7a12a640a4818deb88ebb94
+      internalID: 1989335050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_016
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1392
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0aae63cd0b19b54f8d6a51fa8d3c118
+      internalID: -174536346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_017
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1392
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1fbe2ae8345b4440a2d0d02f43e4f22
+      internalID: 259879757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_018
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1392
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60f624f1302db504db4a82e713c84f02
+      internalID: 1329734313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_019
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 1392
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2efd262a376ffcb44b68718cfa8ee9c0
+      internalID: 104980430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1276
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e98dcc05462a084c846d4a5b59b926b
+      internalID: -1633309445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_021
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1276
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c23400f56607c84ea623591770a96f8
+      internalID: 1688707238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_022
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1276
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e771a19f802468f49947ef79dff8bb2c
+      internalID: 1011594365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_023
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1276
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbf76212adf48d446a9873e406427912
+      internalID: -1688535350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_024
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1276
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b83bf6797cddbdb418ff768c7831c21c
+      internalID: 208965803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_025
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1276
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deb11daeb7597074eacc317536cf5af1
+      internalID: -497907848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_026
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1276
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eddc531e14657e94184f8a223e79a030
+      internalID: 253142853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_027
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1276
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d427c419f514e74e8a0b07806852c7c
+      internalID: 555282947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_028
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1276
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 199ad583e64af5e4da6561eb5debd29f
+      internalID: 1001821080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_029
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 1276
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15129a8f80d1f554991764ca7301f3cd
+      internalID: -1730580173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1160
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c402d83c8703d9b49a24121b132c704b
+      internalID: 1972984801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_031
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1160
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d0bea168ad5a2a4da744220f0c9b247
+      internalID: -1418037235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_032
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1160
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9601fa95b4bbef74280cf55bb82f2605
+      internalID: -1250849789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_033
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1160
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dc5ef19fcacbb44babe5959e8454a56
+      internalID: 948390590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_034
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1160
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9722634cb8eccba43b4c651de26d598e
+      internalID: 1638123020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_035
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1160
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05d7ed4a49bb6dd45927b557474e581f
+      internalID: -1014324708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_036
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1160
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b25b32ce3eadd2c448451ab2859d4890
+      internalID: -917382724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_037
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1160
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b6f457185678ea43a47362ab171f9bb
+      internalID: 170290749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_038
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1160
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2100b8a621ac1a64fa4c6c0ccf0cbef2
+      internalID: -705373029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_039
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 1160
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6872358375540a54d9a75a71bb66eec4
+      internalID: -302755128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1044
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d806e584248bc14dac84ab3985cdf81
+      internalID: 11894246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_041
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1044
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd1637e987d0974e979d4757a6a90bb
+      internalID: -1435988385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_042
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1044
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f09f068d7bbd9d4b83d80990bbe3a85
+      internalID: 525294228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_043
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1044
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1618e5e687122f245bde44acb6d27a2d
+      internalID: 48712990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_044
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1044
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4964cefbca0849a45848d2bbdc29177d
+      internalID: -1355341034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_045
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1044
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e8c400a925fff04f92ec029527043e9
+      internalID: -1759012983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_046
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1044
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1276b36d4c963454a8c26cf383d25216
+      internalID: 1494564309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_047
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1044
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3952cbd6a853d84daf9d87955b6bb10
+      internalID: 1043236341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_048
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1044
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 463461b27c257dd41b12d535763b04a4
+      internalID: -1269828849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_049
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 1044
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 131c088c1191c0f46983125cca0d1742
+      internalID: 863315503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fb37fc471fcffd46922874823cf01c0
+      internalID: 1311718564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_051
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 928
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 389aee771ab586245a485e9da74423f9
+      internalID: 640095350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_052
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 928
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30a0aa53a667e7f4aad8d9fa68f6017c
+      internalID: 148576796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_053
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 928
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b772920caf586584abf7100c4ab90125
+      internalID: 734280048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_054
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 928
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1812f10769ccea144a4e351092cb2896
+      internalID: -484613576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_055
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 928
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 525174a238963c14c8033a60e81ff7bd
+      internalID: 365268754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_056
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 928
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c4e22e1ffa524148adbdeb65b284960
+      internalID: 1270222972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_057
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 928
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ae8e3ac67a84504bb2ce075de02e48f
+      internalID: 2097370728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_058
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 928
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b896dfbe66e22c54bb22f833655fc2be
+      internalID: 1237182588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_059
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 928
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1636c53402e891b499c354a2f5b7ca54
+      internalID: -1045788958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 812
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6de106f3e2110494f8cefd06f5d21c71
+      internalID: -1924127535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_061
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 812
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81c0ee26693aa184b92d352951ff779e
+      internalID: -749859609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_062
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 812
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7b4cd40d97c995478d964328b6da718
+      internalID: -250292601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_063
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 812
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9786c7d9c574efd4caf8d620bf130353
+      internalID: -258014623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_064
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 812
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e74d3f260e7edb4489bcdd2d40821f0d
+      internalID: 1762084233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_065
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 812
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 482e2156f60d3f8499f44409ebe5e243
+      internalID: 96547633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_066
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 812
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d39d1f3dc16fb6249b4895382c3b17fd
+      internalID: 1943125095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_067
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 812
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cefb73889f0fd9f46b6dff853e03b3ff
+      internalID: 825321628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_068
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 812
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 439c4ef65dc32ea428ba4aeb6983249a
+      internalID: -2003835963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_069
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 812
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9be398de935049e42ae4b6081928a0ad
+      internalID: 1890062084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cec712c19952b843bfbcbee7faf0a92
+      internalID: -1333608391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_071
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 696
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61f7d26263e2eb240a10e42860c97b14
+      internalID: 1495216795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_072
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 696
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c17034814a89fc4c91ce84cd8fb1f99
+      internalID: -935408758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_073
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 696
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0ffbaadf7c4c9e4db39482e4f4a7a2a
+      internalID: -555324956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_074
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 696
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 380a2cf51642f3e438955cf1f46c9bc4
+      internalID: 1260979392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_075
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 696
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ebfa8cf05eaaa64fb873eff56ec1a32
+      internalID: 2046216706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_076
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 696
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88b729de41bac0045a89f8166dae4eb1
+      internalID: -1202084387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_077
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 696
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43aa558f8aea1ed4ea6176ec552ed64b
+      internalID: -218869550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_078
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 696
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3872f510956957c45935995ea2e87d7a
+      internalID: -1304684900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_079
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 696
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44c7552567986a84f94a0aca6db1c477
+      internalID: 666936180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffa464f322796de44a77459d2e4a6a18
+      internalID: -523517340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_081
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 580
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9d393492ca5dc4438f02a4f72c34bf5
+      internalID: -146124522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_082
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 580
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cf3e759ad7a1d14383a01687ff0e1bf
+      internalID: 569304310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_083
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 580
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a27d434e04d9bbf4284c884f12045711
+      internalID: 1737548438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_084
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 580
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef6ba78faa22ce140a3ec226367e9286
+      internalID: -1251402784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_085
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 580
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2a0e363215e5b444875d45e4d9050f5
+      internalID: 184821232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_086
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 580
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1fddbcce29e0d14d84623c649ebde41
+      internalID: -427956015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_087
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 580
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95b8aecb3dae94343965409d08c660c3
+      internalID: -214928621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_088
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 580
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69819994ea7cb8a4288503661c87c617
+      internalID: -1812632647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_089
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 580
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e737533bd857b554286fccc04720b582
+      internalID: 1396116739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c65f084a2ac702f45866356caacf575c
+      internalID: 1744142449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_091
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 464
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c28adbaf926301642b6059127669725a
+      internalID: -191889705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_092
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 464
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4940ccce6d31ffd4aa98a4109691dcf0
+      internalID: 1835179315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_093
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 464
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6547e431979025e4883d135e4abe12b4
+      internalID: -379759555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_094
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 464
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 087a72f53ca9eff44bc469131377e3dc
+      internalID: -1144776944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_095
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 464
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcafa1b24d7555245af73f0aea3fcdaf
+      internalID: -819288459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_096
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 464
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d8d7a7f4cbef4748a0d3e7bca5c868b
+      internalID: 415659284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_097
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 464
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93ed202c5c99c5942ab6d96dea50a7a8
+      internalID: 1646761273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_098
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 464
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e15df0467adf2740b4048651bea1fc4
+      internalID: 914503595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_099
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 464
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 664811160a248ad4cae343ae88c51ca4
+      internalID: -2136932232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27836027ec7dab4428ad7212cd36d71b
+      internalID: -5504767720947958085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_101
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 348
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e40dfb0d77f21b4d9569308e3481bdc
+      internalID: 6618362506443012770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_102
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 348
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d182df66fb6040f4a99d86a6349ca89f
+      internalID: 8934894673602725037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_103
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 348
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0a627a0a3c52694583f63b46326179c
+      internalID: -3738390985797143430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_104
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 348
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2da2ed54aa1f91e4aa600f9503d43813
+      internalID: -696205475580060079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_105
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 348
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21e5d0b2df33e3d41b20876b89acd93e
+      internalID: 5618790392853670791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_106
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 348
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3ecc04ef98e40a4c8e1cea89bf2fae3
+      internalID: 3151749302305511521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_107
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 348
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c60bcbb85c3aa924d96cb20e6a90fe19
+      internalID: -8266287832656103410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_108
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 348
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 676033949a1bc92499d8e30854ed4887
+      internalID: 5001710024076595572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_109
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 348
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e0152538e842484f80052a930f95eaf
+      internalID: 431696108449613440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14310fbf5dcd65d41a9c21fea5b2fed6
+      internalID: -1147576452680991930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_111
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 232
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f71c14994edf4614fb63c796c9c8e259
+      internalID: -8576640947628702685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_112
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 232
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3a43528a82183740acf39fd542e9d9f
+      internalID: -6800722550370917562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_113
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 232
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d283b1dd192cdb4b87f979d467f7f2d
+      internalID: -5079555711161260721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_114
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 232
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75333e6a60341fe4e8b6539a1fe0ef22
+      internalID: -259228658193730393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_115
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 232
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82a6ad9ddf478d94aa74cddca7890728
+      internalID: 2904652750570627957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_116
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 232
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b86f806cbade9c44182309bee28cbceb
+      internalID: -4750467815198251332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_117
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 232
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e86c7ef60258ec4c803327a8386973c
+      internalID: -1494107848261953357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_118
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 232
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cedaca4b672be01428b756b4a1f6366f
+      internalID: -5523644620930900547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_119
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 232
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36db21938c9f25842845b8a9840a9411
+      internalID: -8474358313567604634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d65ba3c5af19e2246bc54aa719bc33c6
+      internalID: 7167875432953186509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_121
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 116
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b05ceffd2b7f134c83b70c6d3d8b654
+      internalID: -789996992124856464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_122
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 116
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2ee11ea7b332f646accde5f0ff1ce97
+      internalID: 7859308524088822955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_123
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 116
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72d84a1c71957e34fa973f8e3453a80a
+      internalID: -3848825630690839843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_124
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 116
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e30e2615720767a4f9e34f9ac8fe9b5b
+      internalID: -9201976360664374953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_125
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 116
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 686798186cfebb149a1bc87ff93d1b7b
+      internalID: -6086423324534766127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_126
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 116
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64f39f8a6255f5e43896b3dcd8fea0df
+      internalID: 5822200347817513914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_127
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 116
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6b2c44d9d0ed5d448ae13e9edf925aa
+      internalID: 4617758308354690840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_128
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 116
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d813434955db6749a4d9427bbea2d6d
+      internalID: -8681136423264078291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_129
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 116
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86728290284b39e4399c126476e059d9
+      internalID: -5726827499429216814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_130
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 320af4f9b14f00049a570c3ada35268c
+      internalID: 6996393299860118320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_131
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb9fdb8bdc5e9854c8a70aaa1724db1a
+      internalID: 7983581686564780240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_132
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f59f19329c83e74c99c8001d06b65c5
+      internalID: -1041859170445411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_133
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b3d691586083e429b411db309be5aa
+      internalID: -7157594790120148650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_134
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df48d84260999fa479e1ca826a33a5db
+      internalID: -1991013980392165400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_135
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b3a9debbf0138f458fcbb203b90e0eb
+      internalID: -1011296013604406705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_136
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 0
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2354bc71267eca45a6483e62562e2b5
+      internalID: -715651213437333760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_137
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 0
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46c41e10f437aba4bbf98ffad56bacf6
+      internalID: -2202835567392094223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon-rise_shadow_138
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 176
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18965517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d96b4789cc0cb447886a4f615e2449a
+      internalID: 5349606212766453866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 78fe06f11ffcc1445916c35aa7b0e0dd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      summon-rise_shadow_0: -6307646624720613995
+      summon-rise_shadow_000: 1370266163
+      summon-rise_shadow_001: 2043972622
+      summon-rise_shadow_002: 791291871
+      summon-rise_shadow_003: -696554330
+      summon-rise_shadow_004: 271025270
+      summon-rise_shadow_005: 709607514
+      summon-rise_shadow_006: -1408611411
+      summon-rise_shadow_007: 786314254
+      summon-rise_shadow_008: -1520639041
+      summon-rise_shadow_009: 1509276201
+      summon-rise_shadow_010: -443023412
+      summon-rise_shadow_011: -1157522740
+      summon-rise_shadow_012: 921735906
+      summon-rise_shadow_013: 1561743452
+      summon-rise_shadow_014: 1844770388
+      summon-rise_shadow_015: 1989335050
+      summon-rise_shadow_016: -174536346
+      summon-rise_shadow_017: 259879757
+      summon-rise_shadow_018: 1329734313
+      summon-rise_shadow_019: 104980430
+      summon-rise_shadow_020: -1633309445
+      summon-rise_shadow_021: 1688707238
+      summon-rise_shadow_022: 1011594365
+      summon-rise_shadow_023: -1688535350
+      summon-rise_shadow_024: 208965803
+      summon-rise_shadow_025: -497907848
+      summon-rise_shadow_026: 253142853
+      summon-rise_shadow_027: 555282947
+      summon-rise_shadow_028: 1001821080
+      summon-rise_shadow_029: -1730580173
+      summon-rise_shadow_030: 1972984801
+      summon-rise_shadow_031: -1418037235
+      summon-rise_shadow_032: -1250849789
+      summon-rise_shadow_033: 948390590
+      summon-rise_shadow_034: 1638123020
+      summon-rise_shadow_035: -1014324708
+      summon-rise_shadow_036: -917382724
+      summon-rise_shadow_037: 170290749
+      summon-rise_shadow_038: -705373029
+      summon-rise_shadow_039: -302755128
+      summon-rise_shadow_040: 11894246
+      summon-rise_shadow_041: -1435988385
+      summon-rise_shadow_042: 525294228
+      summon-rise_shadow_043: 48712990
+      summon-rise_shadow_044: -1355341034
+      summon-rise_shadow_045: -1759012983
+      summon-rise_shadow_046: 1494564309
+      summon-rise_shadow_047: 1043236341
+      summon-rise_shadow_048: -1269828849
+      summon-rise_shadow_049: 863315503
+      summon-rise_shadow_050: 1311718564
+      summon-rise_shadow_051: 640095350
+      summon-rise_shadow_052: 148576796
+      summon-rise_shadow_053: 734280048
+      summon-rise_shadow_054: -484613576
+      summon-rise_shadow_055: 365268754
+      summon-rise_shadow_056: 1270222972
+      summon-rise_shadow_057: 2097370728
+      summon-rise_shadow_058: 1237182588
+      summon-rise_shadow_059: -1045788958
+      summon-rise_shadow_060: -1924127535
+      summon-rise_shadow_061: -749859609
+      summon-rise_shadow_062: -250292601
+      summon-rise_shadow_063: -258014623
+      summon-rise_shadow_064: 1762084233
+      summon-rise_shadow_065: 96547633
+      summon-rise_shadow_066: 1943125095
+      summon-rise_shadow_067: 825321628
+      summon-rise_shadow_068: -2003835963
+      summon-rise_shadow_069: 1890062084
+      summon-rise_shadow_070: -1333608391
+      summon-rise_shadow_071: 1495216795
+      summon-rise_shadow_072: -935408758
+      summon-rise_shadow_073: -555324956
+      summon-rise_shadow_074: 1260979392
+      summon-rise_shadow_075: 2046216706
+      summon-rise_shadow_076: -1202084387
+      summon-rise_shadow_077: -218869550
+      summon-rise_shadow_078: -1304684900
+      summon-rise_shadow_079: 666936180
+      summon-rise_shadow_080: -523517340
+      summon-rise_shadow_081: -146124522
+      summon-rise_shadow_082: 569304310
+      summon-rise_shadow_083: 1737548438
+      summon-rise_shadow_084: -1251402784
+      summon-rise_shadow_085: 184821232
+      summon-rise_shadow_086: -427956015
+      summon-rise_shadow_087: -214928621
+      summon-rise_shadow_088: -1812632647
+      summon-rise_shadow_089: 1396116739
+      summon-rise_shadow_090: 1744142449
+      summon-rise_shadow_091: -191889705
+      summon-rise_shadow_092: 1835179315
+      summon-rise_shadow_093: -379759555
+      summon-rise_shadow_094: -1144776944
+      summon-rise_shadow_095: -819288459
+      summon-rise_shadow_096: 415659284
+      summon-rise_shadow_097: 1646761273
+      summon-rise_shadow_098: 914503595
+      summon-rise_shadow_099: -2136932232
+      summon-rise_shadow_1: -4071547176857657673
+      summon-rise_shadow_10: -8368980965293873950
+      summon-rise_shadow_100: -5504767720947958085
+      summon-rise_shadow_101: 6618362506443012770
+      summon-rise_shadow_102: 8934894673602725037
+      summon-rise_shadow_103: -3738390985797143430
+      summon-rise_shadow_104: -696205475580060079
+      summon-rise_shadow_105: 5618790392853670791
+      summon-rise_shadow_106: 3151749302305511521
+      summon-rise_shadow_107: -8266287832656103410
+      summon-rise_shadow_108: 5001710024076595572
+      summon-rise_shadow_109: 431696108449613440
+      summon-rise_shadow_11: 191785436802937476
+      summon-rise_shadow_110: -1147576452680991930
+      summon-rise_shadow_111: -8576640947628702685
+      summon-rise_shadow_112: -6800722550370917562
+      summon-rise_shadow_113: -5079555711161260721
+      summon-rise_shadow_114: -259228658193730393
+      summon-rise_shadow_115: 2904652750570627957
+      summon-rise_shadow_116: -4750467815198251332
+      summon-rise_shadow_117: -1494107848261953357
+      summon-rise_shadow_118: -5523644620930900547
+      summon-rise_shadow_119: -8474358313567604634
+      summon-rise_shadow_12: -7923017756635131436
+      summon-rise_shadow_120: 7167875432953186509
+      summon-rise_shadow_121: -789996992124856464
+      summon-rise_shadow_122: 7859308524088822955
+      summon-rise_shadow_123: -3848825630690839843
+      summon-rise_shadow_124: -9201976360664374953
+      summon-rise_shadow_125: -6086423324534766127
+      summon-rise_shadow_126: 5822200347817513914
+      summon-rise_shadow_127: 4617758308354690840
+      summon-rise_shadow_128: -8681136423264078291
+      summon-rise_shadow_129: -5726827499429216814
+      summon-rise_shadow_13: -1053263244750822225
+      summon-rise_shadow_130: 6996393299860118320
+      summon-rise_shadow_131: 7983581686564780240
+      summon-rise_shadow_132: -1041859170445411
+      summon-rise_shadow_133: -7157594790120148650
+      summon-rise_shadow_134: -1991013980392165400
+      summon-rise_shadow_135: -1011296013604406705
+      summon-rise_shadow_136: -715651213437333760
+      summon-rise_shadow_137: -2202835567392094223
+      summon-rise_shadow_138: 5349606212766453866
+      summon-rise_shadow_139: -7681669276979270248
+      summon-rise_shadow_14: -2212234486939948430
+      summon-rise_shadow_140: -1848815290552055312
+      summon-rise_shadow_141: -4009315428811990744
+      summon-rise_shadow_142: 1270348263979475334
+      summon-rise_shadow_143: -96182677410853566
+      summon-rise_shadow_144: 6754522392777382375
+      summon-rise_shadow_145: -3641721109277809367
+      summon-rise_shadow_146: -5395757574657440010
+      summon-rise_shadow_147: -8637396152735614029
+      summon-rise_shadow_148: -8300899796470891317
+      summon-rise_shadow_149: -5097516729631545021
+      summon-rise_shadow_15: -5967550034016881627
+      summon-rise_shadow_150: -9137992772436235976
+      summon-rise_shadow_151: -1498487750385823225
+      summon-rise_shadow_152: -5602822324134643146
+      summon-rise_shadow_153: -918578702395638022
+      summon-rise_shadow_154: -5907163004075748925
+      summon-rise_shadow_155: 1754649873867157899
+      summon-rise_shadow_156: 8985776539894186348
+      summon-rise_shadow_157: 6000154728931657
+      summon-rise_shadow_158: -7700102544938053678
+      summon-rise_shadow_159: -8391796291977889064
+      summon-rise_shadow_16: 5711151685045116035
+      summon-rise_shadow_160: 8280692509273184047
+      summon-rise_shadow_161: 7794826690549959374
+      summon-rise_shadow_162: -608817783809347778
+      summon-rise_shadow_163: 216889270106587952
+      summon-rise_shadow_164: 5216231616429742094
+      summon-rise_shadow_165: 6545422995803365219
+      summon-rise_shadow_166: -7476268842936445433
+      summon-rise_shadow_167: -2771240396215637238
+      summon-rise_shadow_168: 3343765729339681313
+      summon-rise_shadow_169: 2085445323189494677
+      summon-rise_shadow_17: -2084485941976420465
+      summon-rise_shadow_170: -8810876283545519439
+      summon-rise_shadow_171: -6525082938043720601
+      summon-rise_shadow_172: 8138458868215215452
+      summon-rise_shadow_173: 7958960092006164685
+      summon-rise_shadow_174: 516814385385465578
+      summon-rise_shadow_175: 5684817815777830363
+      summon-rise_shadow_176: 6369333527139820318
+      summon-rise_shadow_177: 8365053574356995528
+      summon-rise_shadow_178: -6457704768952421533
+      summon-rise_shadow_179: -1019655085972172387
+      summon-rise_shadow_18: -870441305894194034
+      summon-rise_shadow_180: -3095438208414356272
+      summon-rise_shadow_181: -6730106386665024422
+      summon-rise_shadow_182: 7549305951329635769
+      summon-rise_shadow_183: 409869692264809932
+      summon-rise_shadow_184: 7855991874770238271
+      summon-rise_shadow_185: 8515425597230610317
+      summon-rise_shadow_186: -5907761754756693928
+      summon-rise_shadow_187: 4308660851222930608
+      summon-rise_shadow_188: -6611898233596744330
+      summon-rise_shadow_189: 5212385115403235943
+      summon-rise_shadow_19: -7249101402604337467
+      summon-rise_shadow_190: 4037960257846622580
+      summon-rise_shadow_191: 3504957575987203600
+      summon-rise_shadow_192: 3449606901225931435
+      summon-rise_shadow_193: -1825261193320651796
+      summon-rise_shadow_194: 7489686859806383328
+      summon-rise_shadow_195: 2398252550925106715
+      summon-rise_shadow_196: 3907099507269881666
+      summon-rise_shadow_197: 8219477724765684844
+      summon-rise_shadow_198: 8609813165501144908
+      summon-rise_shadow_199: 6252970008455447285
+      summon-rise_shadow_2: -943990138530083357
+      summon-rise_shadow_20: 8890815687469335923
+      summon-rise_shadow_200: 5711926583714586730
+      summon-rise_shadow_201: -2694433646476592576
+      summon-rise_shadow_202: -1874613256354215541
+      summon-rise_shadow_203: -4215519732355898639
+      summon-rise_shadow_204: 7161916612238540284
+      summon-rise_shadow_205: 2003650762857676814
+      summon-rise_shadow_206: -2268450943380029651
+      summon-rise_shadow_207: -3029456533028564429
+      summon-rise_shadow_208: 170632224578644693
+      summon-rise_shadow_209: 6236094358806660188
+      summon-rise_shadow_21: -9114502461039676270
+      summon-rise_shadow_210: 5902628160766256335
+      summon-rise_shadow_211: -5922719699052077141
+      summon-rise_shadow_212: 9153128919239327126
+      summon-rise_shadow_213: 9010884218298847209
+      summon-rise_shadow_214: 8179720314827483246
+      summon-rise_shadow_215: 3202993641592041989
+      summon-rise_shadow_216: -5790643834301128094
+      summon-rise_shadow_217: -2101771123377793725
+      summon-rise_shadow_218: -5663206889811133085
+      summon-rise_shadow_219: -6160854221930881586
+      summon-rise_shadow_22: -3494529253134387996
+      summon-rise_shadow_220: -1297424660841687441
+      summon-rise_shadow_221: 381138697331421083
+      summon-rise_shadow_222: 8757881910857376245
+      summon-rise_shadow_223: -8559742901229494725
+      summon-rise_shadow_224: 5462798815344360980
+      summon-rise_shadow_225: -4041654392219468512
+      summon-rise_shadow_226: 6662761633533872601
+      summon-rise_shadow_227: 4930520345376566000
+      summon-rise_shadow_228: -1699122462738033491
+      summon-rise_shadow_229: 2658119906920705679
+      summon-rise_shadow_23: 1126698145699573553
+      summon-rise_shadow_230: -8001826078841366608
+      summon-rise_shadow_231: -2390750953345432112
+      summon-rise_shadow_232: -5542276154612867086
+      summon-rise_shadow_233: -7404366313682156553
+      summon-rise_shadow_234: 2695463960142928405
+      summon-rise_shadow_235: 529089067227165368
+      summon-rise_shadow_236: 3358247960049188706
+      summon-rise_shadow_237: 8786174564289566003
+      summon-rise_shadow_238: 4761033734112114683
+      summon-rise_shadow_239: -980133476017851124
+      summon-rise_shadow_24: -2241056010188569459
+      summon-rise_shadow_240: 3020843790531707526
+      summon-rise_shadow_241: 1053139064453466855
+      summon-rise_shadow_242: 4944862123001629019
+      summon-rise_shadow_243: 8031112988442750766
+      summon-rise_shadow_244: -4969523852783968730
+      summon-rise_shadow_245: -3950802640021508188
+      summon-rise_shadow_246: -8454400962253280143
+      summon-rise_shadow_247: 5078316473951417501
+      summon-rise_shadow_248: 7529500904155183536
+      summon-rise_shadow_249: 4167399751514551110
+      summon-rise_shadow_25: 7664599312029572050
+      summon-rise_shadow_250: 3103869230431548669
+      summon-rise_shadow_251: -7904172450374812194
+      summon-rise_shadow_252: -2100881443152753441
+      summon-rise_shadow_253: -2574060242965108965
+      summon-rise_shadow_254: 4002185324779381994
+      summon-rise_shadow_255: -6194124653539097627
+      summon-rise_shadow_256: -2946038115333374163
+      summon-rise_shadow_257: 2039289791956080940
+      summon-rise_shadow_258: 2069501935825950783
+      summon-rise_shadow_26: -2436126042691969904
+      summon-rise_shadow_27: 1863152798487537688
+      summon-rise_shadow_28: -866296380990416365
+      summon-rise_shadow_29: 6680758840833616972
+      summon-rise_shadow_3: 3325585336442168270
+      summon-rise_shadow_30: 1116847408118002442
+      summon-rise_shadow_31: 7112306308793615976
+      summon-rise_shadow_32: 6506535331456070528
+      summon-rise_shadow_33: 1574001211560946026
+      summon-rise_shadow_34: -148450499555476970
+      summon-rise_shadow_35: -1148082145374278975
+      summon-rise_shadow_36: 8309249724786211470
+      summon-rise_shadow_37: -3486190198422058377
+      summon-rise_shadow_38: -8959560623849843807
+      summon-rise_shadow_39: -7190269442392454004
+      summon-rise_shadow_4: -159613209015465845
+      summon-rise_shadow_40: 9011961018918873739
+      summon-rise_shadow_41: 6275148003634484309
+      summon-rise_shadow_42: 6826150258469196497
+      summon-rise_shadow_43: 7432796225929263928
+      summon-rise_shadow_44: -7738843441694508017
+      summon-rise_shadow_45: 7819216775374067573
+      summon-rise_shadow_46: -5111762940938408557
+      summon-rise_shadow_47: 5285439506555170907
+      summon-rise_shadow_48: -4530036592277918442
+      summon-rise_shadow_49: -5010088630776728393
+      summon-rise_shadow_5: 7694538321199578494
+      summon-rise_shadow_50: 8803671790443558680
+      summon-rise_shadow_51: 4502464529776503519
+      summon-rise_shadow_52: -3308280495481287322
+      summon-rise_shadow_53: -7390488013227725280
+      summon-rise_shadow_54: -1606881292497127409
+      summon-rise_shadow_55: -3108081985187027643
+      summon-rise_shadow_56: 8691842739546350390
+      summon-rise_shadow_57: 2920758882485540237
+      summon-rise_shadow_58: -4420106950261385592
+      summon-rise_shadow_59: -3766288525005824696
+      summon-rise_shadow_6: 5045988928376746260
+      summon-rise_shadow_60: 8072460056415574738
+      summon-rise_shadow_61: -6633888818525897905
+      summon-rise_shadow_62: 8683225514242068757
+      summon-rise_shadow_63: 7416006419850778632
+      summon-rise_shadow_64: 8383822587543127910
+      summon-rise_shadow_65: 8975403691801218356
+      summon-rise_shadow_66: 2172025887581840828
+      summon-rise_shadow_67: -2041859476185279433
+      summon-rise_shadow_68: 3630144146500806783
+      summon-rise_shadow_69: 4689570128708950278
+      summon-rise_shadow_7: -7456445504348468644
+      summon-rise_shadow_70: 5494395854460569635
+      summon-rise_shadow_71: -6581442116280606662
+      summon-rise_shadow_72: 516449591419079504
+      summon-rise_shadow_73: -2449103848374752004
+      summon-rise_shadow_74: -7177394661572030590
+      summon-rise_shadow_75: -5578794622143500453
+      summon-rise_shadow_76: 642339524404999619
+      summon-rise_shadow_77: 5479519400474145848
+      summon-rise_shadow_78: 1103701854086736891
+      summon-rise_shadow_79: 4403455916160727924
+      summon-rise_shadow_8: -8719145072198878883
+      summon-rise_shadow_80: 4167750026325499716
+      summon-rise_shadow_81: 3977147388646461057
+      summon-rise_shadow_82: -3673664208284492291
+      summon-rise_shadow_83: 2854782384356789956
+      summon-rise_shadow_84: 4954932529826597041
+      summon-rise_shadow_85: -4222059337149526596
+      summon-rise_shadow_86: -1732499366342154862
+      summon-rise_shadow_87: -941453649637231858
+      summon-rise_shadow_88: 6095149359098338131
+      summon-rise_shadow_89: -3006280071128943219
+      summon-rise_shadow_9: 2064201126276684915
+      summon-rise_shadow_90: -2803858508183477128
+      summon-rise_shadow_91: -7537850007861091676
+      summon-rise_shadow_92: 2381226987798112732
+      summon-rise_shadow_93: 763916163156748481
+      summon-rise_shadow_94: -5246138728856511599
+      summon-rise_shadow_95: -2347914654148396277
+      summon-rise_shadow_96: -3917211605450668170
+      summon-rise_shadow_97: 7918195058617642891
+      summon-rise_shadow_98: 5078932631324303125
+      summon-rise_shadow_99: 996382690788158797
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

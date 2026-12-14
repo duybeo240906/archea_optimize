@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch3_m2_victory
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch3_m2_victory
+  entries:
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "K\u1EBFt gi\u1EDBi Ch\xEDnh \u0110i\u1EC7n \u0111\xE3 m\u1EDF. Thi\xEAn C\u1EA9u v\xE0 C\u1EEDu V\u0129 \u0111ang ch\u1EDD ph\xEDa sau c\xE1nh c\u1EEDa \u0111\u1ECF \u2014 ti\u1EBFn v\xE0o M\xE0n 3.3 th\xF4i!"
+    commsDuration: 4.2

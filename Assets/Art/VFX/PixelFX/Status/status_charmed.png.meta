@@ -1,0 +1,2256 @@
+fileFormatVersion: 2
+guid: cd58e49ff1f6c4849a46354e7700a855
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7840824628345715009
+    second: status_charmed_0
+  - first:
+      213: -6304879292886269855
+    second: status_charmed_1
+  - first:
+      213: 7053204148243495743
+    second: status_charmed_2
+  - first:
+      213: 7814057995994524079
+    second: status_charmed_3
+  - first:
+      213: 8925361325247202503
+    second: status_charmed_4
+  - first:
+      213: -9198315572313200925
+    second: status_charmed_5
+  - first:
+      213: -6072106272794549550
+    second: status_charmed_6
+  - first:
+      213: -2275804704045333421
+    second: status_charmed_7
+  - first:
+      213: 3001515456742356052
+    second: status_charmed_8
+  - first:
+      213: 3994406853607000263
+    second: status_charmed_9
+  - first:
+      213: 1708158199469876576
+    second: status_charmed_10
+  - first:
+      213: 2422362788604730640
+    second: status_charmed_11
+  - first:
+      213: 1946801773695671782
+    second: status_charmed_12
+  - first:
+      213: 2952724919065354858
+    second: status_charmed_13
+  - first:
+      213: -3392107439415499544
+    second: status_charmed_14
+  - first:
+      213: -6920821331710519174
+    second: status_charmed_15
+  - first:
+      213: 6806839658790339877
+    second: status_charmed_16
+  - first:
+      213: -2412913563061397886
+    second: status_charmed_17
+  - first:
+      213: -6151046508421885598
+    second: status_charmed_18
+  - first:
+      213: -734593258809575916
+    second: status_charmed_19
+  - first:
+      213: -3635176420891266751
+    second: status_charmed_20
+  - first:
+      213: 7539241565260991788
+    second: status_charmed_21
+  - first:
+      213: -1136640499879386806
+    second: status_charmed_22
+  - first:
+      213: -7213248601364934389
+    second: status_charmed_23
+  - first:
+      213: -6261704883398409485
+    second: status_charmed_24
+  - first:
+      213: -6128641344000217123
+    second: status_charmed_25
+  - first:
+      213: -1852207035095406677
+    second: status_charmed_26
+  - first:
+      213: -7672041136783646903
+    second: status_charmed_27
+  - first:
+      213: -6992782839843102567
+    second: status_charmed_28
+  - first:
+      213: -8448522439696844216
+    second: status_charmed_29
+  - first:
+      213: 395082871602220134
+    second: status_charmed_30
+  - first:
+      213: -8939957167590817418
+    second: status_charmed_31
+  - first:
+      213: 6412282973311703153
+    second: status_charmed_32
+  - first:
+      213: 4945868880377158098
+    second: status_charmed_33
+  - first:
+      213: -9130363083902978714
+    second: status_charmed_34
+  - first:
+      213: -5074102326590947950
+    second: status_charmed_35
+  - first:
+      213: 8583010972592381210
+    second: status_charmed_36
+  - first:
+      213: -5116973350730829022
+    second: status_charmed_37
+  - first:
+      213: -6287264809056633476
+    second: status_charmed_38
+  - first:
+      213: 5421932291501024085
+    second: status_charmed_39
+  - first:
+      213: -7300874533637382953
+    second: status_charmed_40
+  - first:
+      213: 4772557299705415952
+    second: status_charmed_41
+  - first:
+      213: -2959726788843016143
+    second: status_charmed_42
+  - first:
+      213: -3122659147335673153
+    second: status_charmed_43
+  - first:
+      213: -4012129088969824883
+    second: status_charmed_44
+  - first:
+      213: 4561395590874050629
+    second: status_charmed_45
+  - first:
+      213: 2937774014360681574
+    second: status_charmed_46
+  - first:
+      213: -8907011875295570452
+    second: status_charmed_47
+  - first:
+      213: 6960392337584815375
+    second: status_charmed_48
+  - first:
+      213: -7992443158367122355
+    second: status_charmed_49
+  - first:
+      213: 7812132055762903771
+    second: status_charmed_50
+  - first:
+      213: -5327559802668871256
+    second: status_charmed_51
+  - first:
+      213: -222006941858455386
+    second: status_charmed_52
+  - first:
+      213: -2700373003230162079
+    second: status_charmed_53
+  - first:
+      213: 7467307713554899418
+    second: status_charmed_54
+  - first:
+      213: -3848374003437412709
+    second: status_charmed_55
+  - first:
+      213: -2534431099433538758
+    second: status_charmed_56
+  - first:
+      213: -4410939987384435853
+    second: status_charmed_57
+  - first:
+      213: 8751554290139444599
+    second: status_charmed_58
+  - first:
+      213: 227393319664985514
+    second: status_charmed_59
+  - first:
+      213: 821607487617318228
+    second: status_charmed_60
+  - first:
+      213: 3466635293183629273
+    second: status_charmed_61
+  - first:
+      213: -1459347674567442863
+    second: status_charmed_62
+  - first:
+      213: -8745808149852538475
+    second: status_charmed_63
+  - first:
+      213: -7651763424286517823
+    second: status_charmed_64
+  - first:
+      213: -4799138294731361616
+    second: status_charmed_65
+  - first:
+      213: 1020462739468777306
+    second: status_charmed_66
+  - first:
+      213: -1074833372963245420
+    second: status_charmed_67
+  - first:
+      213: 4416445548026031022
+    second: status_charmed_68
+  - first:
+      213: -4387494083957931241
+    second: status_charmed_69
+  - first:
+      213: 6246209986686326370
+    second: status_charmed_70
+  - first:
+      213: -8104295459794684226
+    second: status_charmed_71
+  - first:
+      213: 1562759396598443801
+    second: status_charmed_72
+  - first:
+      213: 8508070165650303158
+    second: status_charmed_73
+  - first:
+      213: 8397956906616107555
+    second: status_charmed_74
+  - first:
+      213: 4859413185134089683
+    second: status_charmed_75
+  - first:
+      213: 8480320673409427478
+    second: status_charmed_76
+  - first:
+      213: -7064592965534326406
+    second: status_charmed_77
+  - first:
+      213: -3405820914319846640
+    second: status_charmed_78
+  - first:
+      213: -2521529167776419360
+    second: status_charmed_79
+  - first:
+      213: -3632638361309005297
+    second: status_charmed_80
+  - first:
+      213: -3266868395375502783
+    second: status_charmed_81
+  - first:
+      213: 2374145585470075653
+    second: status_charmed_82
+  - first:
+      213: 5659071914318116548
+    second: status_charmed_83
+  - first:
+      213: -6001569856298638301
+    second: status_charmed_84
+  - first:
+      213: -6872071204868099387
+    second: status_charmed_85
+  - first:
+      213: 3185728442882771671
+    second: status_charmed_86
+  - first:
+      213: -6404116398001848558
+    second: status_charmed_87
+  - first:
+      213: 6172852690609763426
+    second: status_charmed_88
+  - first:
+      213: 6120482169565803789
+    second: status_charmed_89
+  - first:
+      213: -4291990449651429085
+    second: status_charmed_90
+  - first:
+      213: -3960130370861655680
+    second: status_charmed_91
+  - first:
+      213: -5495793660574889555
+    second: status_charmed_92
+  - first:
+      213: -418005695688757190
+    second: status_charmed_93
+  - first:
+      213: 2662555203269804052
+    second: status_charmed_94
+  - first:
+      213: 1721442262558237015
+    second: status_charmed_95
+  - first:
+      213: 1754585664006333397
+    second: status_charmed_96
+  - first:
+      213: 419262351093448837
+    second: status_charmed_97
+  - first:
+      213: -7428960627954907273
+    second: status_charmed_98
+  - first:
+      213: 8227977843366209195
+    second: status_charmed_99
+  - first:
+      213: 359342776189643362
+    second: status_charmed_100
+  - first:
+      213: 6775650401575314177
+    second: status_charmed_101
+  - first:
+      213: -6938644265449286420
+    second: status_charmed_102
+  - first:
+      213: 3152978153104547041
+    second: status_charmed_103
+  - first:
+      213: 1952371194029016218
+    second: status_charmed_104
+  - first:
+      213: -5077784576518876126
+    second: status_charmed_105
+  - first:
+      213: -7720423131467325972
+    second: status_charmed_106
+  - first:
+      213: -4645499873548215689
+    second: status_charmed_107
+  - first:
+      213: -1517694382007018057
+    second: status_charmed_108
+  - first:
+      213: 5045022751334769690
+    second: status_charmed_109
+  - first:
+      213: 4503764728036088653
+    second: status_charmed_110
+  - first:
+      213: 8799665574155451206
+    second: status_charmed_111
+  - first:
+      213: -4776557351570927597
+    second: status_charmed_112
+  - first:
+      213: -1277526484149673438
+    second: status_charmed_113
+  - first:
+      213: -2577195840952874335
+    second: status_charmed_114
+  - first:
+      213: -227390905932399468
+    second: status_charmed_115
+  - first:
+      213: -489039630122581699
+    second: status_charmed_116
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: status_charmed_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 532
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97b15da7a75a4a64eaddf459717042bd
+      internalID: -1766896183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_001
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 532
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc01eb6d8375b5a44a51cb7ce062c912
+      internalID: -201416229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_002
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 532
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1910bb22409262148b659098f6cfb787
+      internalID: 1257167012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_003
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 532
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05e9877cd5a7e5a40b47197a2613fe39
+      internalID: -1388135180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_004
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 532
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29e039999e1d1494f99913888b1c867d
+      internalID: -1243159927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_005
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 532
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c3c7a8f9129eca4b962a9d1eb6cadd6
+      internalID: -320391378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_006
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 532
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6d90cecca778374c99bdb9230a2e7bc
+      internalID: -1883400649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_007
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 532
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01b6ac1054116e249a72c194741a1ea6
+      internalID: 631811289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_008
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 532
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2746d24d4ebe33645960bcfbb8dd4f52
+      internalID: -1567774059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_009
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 532
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb9e7ea59ee22e34fae5b8c11542f426
+      internalID: 2109489551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 456
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5d1df4b3f4607f4c84f503d1eb64cbf
+      internalID: 1843557636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_011
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 456
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f7260cf923812848a28f30fd0739160
+      internalID: -37485160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_012
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 456
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390c0d6dc0e6bf647937515d79214778
+      internalID: 1042219010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_013
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 456
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a2c95be171b780459fc4e603bcd252f
+      internalID: 1172285635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_014
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 456
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83a0c0742888a8c43b2dbc48dfbe05dd
+      internalID: 552207720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_015
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 456
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fdc9ca215ef4e141bcbb655344db356
+      internalID: 1557430112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_016
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 456
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fae147544639764a974919017ed3a04
+      internalID: 104481857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_017
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 456
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c89358e02b7cb4244b4e83fd9ec25d23
+      internalID: 1396249665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_018
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 456
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1450842593d33e242a416b7d2692fb4b
+      internalID: 1725349083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_019
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 456
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec8444f02b3c2e745883a26cc9e90db0
+      internalID: 197579127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 380
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 306ac16e8380b274e96988aa812b6639
+      internalID: 1708564377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_021
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 380
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 911a9eed8eca5c44fa66c5da971060f2
+      internalID: 897851174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_022
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 380
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ea26b48c31e67b41aa8284ac62b2c6c
+      internalID: -674766227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_023
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 380
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfeec86662f7f8440b6ec862bf250307
+      internalID: -1999802584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_024
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 380
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eb7483b77141e24c8ea3c0b384970d3
+      internalID: -1723015646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_025
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 380
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5623cfcb8f2ecf24dbb43ae83721787d
+      internalID: -4978350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_026
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 380
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 036f32eef73184841b45db8433db49a4
+      internalID: -2037442151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_027
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 380
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa04945ca4195644a8c97ab243c5591e
+      internalID: 544010011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_028
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 380
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97f819ae00f41c0449f1a82f184b7387
+      internalID: 1053761115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_029
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 380
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a73e1be070148434cadce92b698de84e
+      internalID: 1702611238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5cb5c0049025324eac7f1c3d25ea276
+      internalID: -68264733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_031
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 304
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24e658fd0fcd61947add585db24a5f07
+      internalID: -859186296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_032
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 304
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bdd29c8f6f3d324a8e9085182605833
+      internalID: -2087722896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_033
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 304
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 276cb8f02ba8cbb4781ddfa95b6b083f
+      internalID: 1545417613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_034
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 304
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3309022a803408349895e7698a519bcd
+      internalID: -1152572894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_035
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 304
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5baac69b88b73e6459d7a83c00895861
+      internalID: -491049302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_036
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 304
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9dc3ad8170f65941838a4567837438c
+      internalID: 1393552897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_037
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 304
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccbf0e6cd8dfa714aadc30a4b3be9335
+      internalID: -1464783758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_038
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 304
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ad299d5904a60a499192367f09a1586
+      internalID: -573102099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_039
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 304
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07898d41e871e2b46817894a1cf92881
+      internalID: 456396731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 228
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f19d866a9af6c834cab689a6019f8062
+      internalID: -1851985490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_041
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 228
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fdd93a915ede5044893175a2dde61cd
+      internalID: 1380461525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_042
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 228
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1923977353c2a2043bbf226df15ba2c0
+      internalID: -522012613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_043
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 228
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60f0e19360044ff4db98268aa230c9c0
+      internalID: -1871596792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_044
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 228
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 083ddd0e5c0f4fb4c8eb3faae6c3185c
+      internalID: 169025908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_045
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 228
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 044f480e9b9bbca4cbff7562e78f5186
+      internalID: 966318532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_046
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 228
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff36aabd412f0c24ab1307f9927fd89a
+      internalID: -1763948090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_047
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 228
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c653a35a20124ac479e15b6755f33666
+      internalID: 767782628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_048
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 228
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a45eb16495e6b4e4cac498aa47b446b8
+      internalID: -735523640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_049
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 228
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c75275a867b927c44bfa28b7e729f9d9
+      internalID: 933964274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb462fcf5871c804b9eec3999defc7ea
+      internalID: -422453120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_051
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 152
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f42a1df68ce7c5d41b19c4c97394359d
+      internalID: 1884694476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_052
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 152
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e8c4c587fca2a848ae69d6d6d145785
+      internalID: -73181621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_053
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 152
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b569e73d7bcf0324ea15563f698cae48
+      internalID: 482689978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_054
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 152
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 044fd773662c2864f8ebb2939fda59ad
+      internalID: 132915165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_055
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 152
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb81dd3db22f59d488f940aa23435fdc
+      internalID: 808291488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_056
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 152
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d69835a1fe42a014eaa3a21b4873ecbb
+      internalID: 368536937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_057
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 152
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 634d49e681041f54694e8c0b36eb5005
+      internalID: -955121959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_058
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 152
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d869f0029168324d96cb9505f70a43e
+      internalID: 2045056433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_059
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 152
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 848d7d23c48c2ae42a3ac6b6cd71c0dc
+      internalID: 306383097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e2a039d9269a9a4bb6916931a952e3a
+      internalID: 1633044625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_061
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 76
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51ba927b40dacb4498a059d1065ee579
+      internalID: 1240857548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_062
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 76
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fc01b97a279565449c72438398d6442
+      internalID: -1256770352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_063
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 76
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f5e633608441dd43ab21b6c5b557b20
+      internalID: -1248529535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_064
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 76
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5b99fa3c5829744998b20636de7f01c
+      internalID: -1517051517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_065
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 76
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc58ef5374f9df24e95921422479b5be
+      internalID: -368709112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_066
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 76
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bd4fb2feee7c8343ae65e78208b8016
+      internalID: -518449588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_067
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 76
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c3dd4a6ef9781a4d8ebd01e2922c5c1
+      internalID: -1959727517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_068
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 76
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04649b26ccb50504b80d1df5b7866f8e
+      internalID: -154707926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_069
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 76
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e61d7f7870120042ab572f4babd2a4d
+      internalID: -1199654660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fe34e80e36806447a3ec967cc4f2a55
+      internalID: 78840623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_charmed_071
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 0
+        width: 60
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e63a613ddb834ee40b1680a1e6239b3d
+      internalID: -412815458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0b3f5d3c97cb5bf49af22153b1542e16
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      status_charmed_0: 7840824628345715009
+      status_charmed_000: -1766896183
+      status_charmed_001: -201416229
+      status_charmed_002: 1257167012
+      status_charmed_003: -1388135180
+      status_charmed_004: -1243159927
+      status_charmed_005: -320391378
+      status_charmed_006: -1883400649
+      status_charmed_007: 631811289
+      status_charmed_008: -1567774059
+      status_charmed_009: 2109489551
+      status_charmed_010: 1843557636
+      status_charmed_011: -37485160
+      status_charmed_012: 1042219010
+      status_charmed_013: 1172285635
+      status_charmed_014: 552207720
+      status_charmed_015: 1557430112
+      status_charmed_016: 104481857
+      status_charmed_017: 1396249665
+      status_charmed_018: 1725349083
+      status_charmed_019: 197579127
+      status_charmed_020: 1708564377
+      status_charmed_021: 897851174
+      status_charmed_022: -674766227
+      status_charmed_023: -1999802584
+      status_charmed_024: -1723015646
+      status_charmed_025: -4978350
+      status_charmed_026: -2037442151
+      status_charmed_027: 544010011
+      status_charmed_028: 1053761115
+      status_charmed_029: 1702611238
+      status_charmed_030: -68264733
+      status_charmed_031: -859186296
+      status_charmed_032: -2087722896
+      status_charmed_033: 1545417613
+      status_charmed_034: -1152572894
+      status_charmed_035: -491049302
+      status_charmed_036: 1393552897
+      status_charmed_037: -1464783758
+      status_charmed_038: -573102099
+      status_charmed_039: 456396731
+      status_charmed_040: -1851985490
+      status_charmed_041: 1380461525
+      status_charmed_042: -522012613
+      status_charmed_043: -1871596792
+      status_charmed_044: 169025908
+      status_charmed_045: 966318532
+      status_charmed_046: -1763948090
+      status_charmed_047: 767782628
+      status_charmed_048: -735523640
+      status_charmed_049: 933964274
+      status_charmed_050: -422453120
+      status_charmed_051: 1884694476
+      status_charmed_052: -73181621
+      status_charmed_053: 482689978
+      status_charmed_054: 132915165
+      status_charmed_055: 808291488
+      status_charmed_056: 368536937
+      status_charmed_057: -955121959
+      status_charmed_058: 2045056433
+      status_charmed_059: 306383097
+      status_charmed_060: 1633044625
+      status_charmed_061: 1240857548
+      status_charmed_062: -1256770352
+      status_charmed_063: -1248529535
+      status_charmed_064: -1517051517
+      status_charmed_065: -368709112
+      status_charmed_066: -518449588
+      status_charmed_067: -1959727517
+      status_charmed_068: -154707926
+      status_charmed_069: -1199654660
+      status_charmed_070: 78840623
+      status_charmed_071: -412815458
+      status_charmed_1: -6304879292886269855
+      status_charmed_10: 1708158199469876576
+      status_charmed_100: 359342776189643362
+      status_charmed_101: 6775650401575314177
+      status_charmed_102: -6938644265449286420
+      status_charmed_103: 3152978153104547041
+      status_charmed_104: 1952371194029016218
+      status_charmed_105: -5077784576518876126
+      status_charmed_106: -7720423131467325972
+      status_charmed_107: -4645499873548215689
+      status_charmed_108: -1517694382007018057
+      status_charmed_109: 5045022751334769690
+      status_charmed_11: 2422362788604730640
+      status_charmed_110: 4503764728036088653
+      status_charmed_111: 8799665574155451206
+      status_charmed_112: -4776557351570927597
+      status_charmed_113: -1277526484149673438
+      status_charmed_114: -2577195840952874335
+      status_charmed_115: -227390905932399468
+      status_charmed_116: -489039630122581699
+      status_charmed_12: 1946801773695671782
+      status_charmed_13: 2952724919065354858
+      status_charmed_14: -3392107439415499544
+      status_charmed_15: -6920821331710519174
+      status_charmed_16: 6806839658790339877
+      status_charmed_17: -2412913563061397886
+      status_charmed_18: -6151046508421885598
+      status_charmed_19: -734593258809575916
+      status_charmed_2: 7053204148243495743
+      status_charmed_20: -3635176420891266751
+      status_charmed_21: 7539241565260991788
+      status_charmed_22: -1136640499879386806
+      status_charmed_23: -7213248601364934389
+      status_charmed_24: -6261704883398409485
+      status_charmed_25: -6128641344000217123
+      status_charmed_26: -1852207035095406677
+      status_charmed_27: -7672041136783646903
+      status_charmed_28: -6992782839843102567
+      status_charmed_29: -8448522439696844216
+      status_charmed_3: 7814057995994524079
+      status_charmed_30: 395082871602220134
+      status_charmed_31: -8939957167590817418
+      status_charmed_32: 6412282973311703153
+      status_charmed_33: 4945868880377158098
+      status_charmed_34: -9130363083902978714
+      status_charmed_35: -5074102326590947950
+      status_charmed_36: 8583010972592381210
+      status_charmed_37: -5116973350730829022
+      status_charmed_38: -6287264809056633476
+      status_charmed_39: 5421932291501024085
+      status_charmed_4: 8925361325247202503
+      status_charmed_40: -7300874533637382953
+      status_charmed_41: 4772557299705415952
+      status_charmed_42: -2959726788843016143
+      status_charmed_43: -3122659147335673153
+      status_charmed_44: -4012129088969824883
+      status_charmed_45: 4561395590874050629
+      status_charmed_46: 2937774014360681574
+      status_charmed_47: -8907011875295570452
+      status_charmed_48: 6960392337584815375
+      status_charmed_49: -7992443158367122355
+      status_charmed_5: -9198315572313200925
+      status_charmed_50: 7812132055762903771
+      status_charmed_51: -5327559802668871256
+      status_charmed_52: -222006941858455386
+      status_charmed_53: -2700373003230162079
+      status_charmed_54: 7467307713554899418
+      status_charmed_55: -3848374003437412709
+      status_charmed_56: -2534431099433538758
+      status_charmed_57: -4410939987384435853
+      status_charmed_58: 8751554290139444599
+      status_charmed_59: 227393319664985514
+      status_charmed_6: -6072106272794549550
+      status_charmed_60: 821607487617318228
+      status_charmed_61: 3466635293183629273
+      status_charmed_62: -1459347674567442863
+      status_charmed_63: -8745808149852538475
+      status_charmed_64: -7651763424286517823
+      status_charmed_65: -4799138294731361616
+      status_charmed_66: 1020462739468777306
+      status_charmed_67: -1074833372963245420
+      status_charmed_68: 4416445548026031022
+      status_charmed_69: -4387494083957931241
+      status_charmed_7: -2275804704045333421
+      status_charmed_70: 6246209986686326370
+      status_charmed_71: -8104295459794684226
+      status_charmed_72: 1562759396598443801
+      status_charmed_73: 8508070165650303158
+      status_charmed_74: 8397956906616107555
+      status_charmed_75: 4859413185134089683
+      status_charmed_76: 8480320673409427478
+      status_charmed_77: -7064592965534326406
+      status_charmed_78: -3405820914319846640
+      status_charmed_79: -2521529167776419360
+      status_charmed_8: 3001515456742356052
+      status_charmed_80: -3632638361309005297
+      status_charmed_81: -3266868395375502783
+      status_charmed_82: 2374145585470075653
+      status_charmed_83: 5659071914318116548
+      status_charmed_84: -6001569856298638301
+      status_charmed_85: -6872071204868099387
+      status_charmed_86: 3185728442882771671
+      status_charmed_87: -6404116398001848558
+      status_charmed_88: 6172852690609763426
+      status_charmed_89: 6120482169565803789
+      status_charmed_9: 3994406853607000263
+      status_charmed_90: -4291990449651429085
+      status_charmed_91: -3960130370861655680
+      status_charmed_92: -5495793660574889555
+      status_charmed_93: -418005695688757190
+      status_charmed_94: 2662555203269804052
+      status_charmed_95: 1721442262558237015
+      status_charmed_96: 1754585664006333397
+      status_charmed_97: 419262351093448837
+      status_charmed_98: -7428960627954907273
+      status_charmed_99: 8227977843366209195
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

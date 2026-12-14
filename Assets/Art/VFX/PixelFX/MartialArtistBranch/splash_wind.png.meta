@@ -1,0 +1,2208 @@
+fileFormatVersion: 2
+guid: d61137050270e7646aec7b27fd8213c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6083071595994461609
+    second: splash_wind_0
+  - first:
+      213: -2406128980388319600
+    second: splash_wind_1
+  - first:
+      213: -7082068061917202993
+    second: splash_wind_2
+  - first:
+      213: -1370533149702015927
+    second: splash_wind_3
+  - first:
+      213: -6490342522824077562
+    second: splash_wind_4
+  - first:
+      213: -5113206376209094762
+    second: splash_wind_5
+  - first:
+      213: 6849799168871705478
+    second: splash_wind_6
+  - first:
+      213: -183017402450847421
+    second: splash_wind_7
+  - first:
+      213: 1347730853382690619
+    second: splash_wind_8
+  - first:
+      213: -6403236649667557512
+    second: splash_wind_9
+  - first:
+      213: -3712875475282569296
+    second: splash_wind_10
+  - first:
+      213: 7863808667830739586
+    second: splash_wind_11
+  - first:
+      213: -702169210467902919
+    second: splash_wind_12
+  - first:
+      213: -6149383152299769069
+    second: splash_wind_13
+  - first:
+      213: -928168408164045132
+    second: splash_wind_14
+  - first:
+      213: 1266479448979326575
+    second: splash_wind_15
+  - first:
+      213: 3192359727863775761
+    second: splash_wind_16
+  - first:
+      213: 2544864764034089644
+    second: splash_wind_17
+  - first:
+      213: -310800052081752245
+    second: splash_wind_18
+  - first:
+      213: 7810449982133310311
+    second: splash_wind_19
+  - first:
+      213: -3250472867551630123
+    second: splash_wind_20
+  - first:
+      213: 4513041309444725566
+    second: splash_wind_21
+  - first:
+      213: 6257888084283261260
+    second: splash_wind_22
+  - first:
+      213: 3861299162892275916
+    second: splash_wind_23
+  - first:
+      213: -7203351022005639981
+    second: splash_wind_24
+  - first:
+      213: 2187997494803630893
+    second: splash_wind_25
+  - first:
+      213: -3503843948567505947
+    second: splash_wind_26
+  - first:
+      213: 587105906777298466
+    second: splash_wind_27
+  - first:
+      213: -624722126226938554
+    second: splash_wind_28
+  - first:
+      213: 1419551608899941041
+    second: splash_wind_29
+  - first:
+      213: -8942013093832764585
+    second: splash_wind_30
+  - first:
+      213: 7706052180980825850
+    second: splash_wind_31
+  - first:
+      213: -8489576229812845930
+    second: splash_wind_32
+  - first:
+      213: -8645520014773585795
+    second: splash_wind_33
+  - first:
+      213: -7226056100078487272
+    second: splash_wind_34
+  - first:
+      213: -2519564462233513789
+    second: splash_wind_35
+  - first:
+      213: -2676919244954102401
+    second: splash_wind_36
+  - first:
+      213: 903436927661100451
+    second: splash_wind_37
+  - first:
+      213: 715539800973685433
+    second: splash_wind_38
+  - first:
+      213: 5144906747861627811
+    second: splash_wind_39
+  - first:
+      213: 371633025088948489
+    second: splash_wind_40
+  - first:
+      213: 8907465656861804275
+    second: splash_wind_41
+  - first:
+      213: 6486089047974481343
+    second: splash_wind_42
+  - first:
+      213: 3169466918858040667
+    second: splash_wind_43
+  - first:
+      213: 8639364895064880277
+    second: splash_wind_44
+  - first:
+      213: 1989610414339558521
+    second: splash_wind_45
+  - first:
+      213: -8930868406317619087
+    second: splash_wind_46
+  - first:
+      213: 4489336018161911861
+    second: splash_wind_47
+  - first:
+      213: -3465451262948065183
+    second: splash_wind_48
+  - first:
+      213: -5706642764098684575
+    second: splash_wind_49
+  - first:
+      213: -8026766442851351967
+    second: splash_wind_50
+  - first:
+      213: -4713653544180006981
+    second: splash_wind_51
+  - first:
+      213: -8397047642767721521
+    second: splash_wind_52
+  - first:
+      213: -2237892763846797159
+    second: splash_wind_53
+  - first:
+      213: -6374731056914313369
+    second: splash_wind_54
+  - first:
+      213: -7677418001022350310
+    second: splash_wind_55
+  - first:
+      213: 6554616760088824105
+    second: splash_wind_56
+  - first:
+      213: 188856362953264706
+    second: splash_wind_57
+  - first:
+      213: -7674001781544027754
+    second: splash_wind_58
+  - first:
+      213: 2407229789932389828
+    second: splash_wind_59
+  - first:
+      213: 2501432679082292364
+    second: splash_wind_60
+  - first:
+      213: -346973402025543904
+    second: splash_wind_61
+  - first:
+      213: -2698831037464099249
+    second: splash_wind_62
+  - first:
+      213: -4262838721265458512
+    second: splash_wind_63
+  - first:
+      213: -1024798263729884372
+    second: splash_wind_64
+  - first:
+      213: -5226390983055219222
+    second: splash_wind_65
+  - first:
+      213: 1628774980188500050
+    second: splash_wind_66
+  - first:
+      213: 2782592805670507356
+    second: splash_wind_67
+  - first:
+      213: -5401616171608104448
+    second: splash_wind_68
+  - first:
+      213: -7967927724646384755
+    second: splash_wind_69
+  - first:
+      213: -6315083613002018639
+    second: splash_wind_70
+  - first:
+      213: 4192608827198333885
+    second: splash_wind_71
+  - first:
+      213: 8702491604575815958
+    second: splash_wind_72
+  - first:
+      213: -2331179443721547675
+    second: splash_wind_73
+  - first:
+      213: -8601830349149006131
+    second: splash_wind_74
+  - first:
+      213: -8884572407644017528
+    second: splash_wind_75
+  - first:
+      213: 7891735067807683600
+    second: splash_wind_76
+  - first:
+      213: 5687736480700217355
+    second: splash_wind_77
+  - first:
+      213: -4088057338835155261
+    second: splash_wind_78
+  - first:
+      213: -279777423216842995
+    second: splash_wind_79
+  - first:
+      213: 1382891424679499906
+    second: splash_wind_80
+  - first:
+      213: 6661527963118743470
+    second: splash_wind_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: splash_wind_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e75cf836093d9a14997779a39d1c0ccf
+      internalID: -2038544106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_001
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3880290e8678b254397e46239fbe39d4
+      internalID: 744275303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_002
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef70329b2d894e84a8f05dbdd04082c1
+      internalID: 87145422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_003
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2ff25aed90d104419bd349b8d5335a9
+      internalID: 523036502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_004
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4034ef69f1366de468492eff20ef63e1
+      internalID: 1557547939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_005
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3e7ddc804351e64ab626fc81beba44d
+      internalID: 1537821213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_006
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8b565c9dfd7aa84592450c2119acccf
+      internalID: 647809707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffc32c3176708fc41965717ba5d9365c
+      internalID: 1215467481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_008
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46e07d09b6a8a1a4bae6c3d60d63d0f2
+      internalID: -100474762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_009
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9605f0586406d7546ac4f3e6388adb66
+      internalID: 1180670535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_010
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ccfbc17b3e21aa498dff4f8f8b9ff0f
+      internalID: -365073162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_011
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75c505390301b124fafaca4d71f44380
+      internalID: 613369982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_012
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9b74375b1f158840b758c95f8202d4a
+      internalID: 1104666433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_013
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2162d44482804954c8c1a8c8ccaae3ea
+      internalID: -517414911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5ac8dad156b244499f579266cb3847b
+      internalID: 1844425721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_015
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6c97b22badcd4042995653009da3552
+      internalID: -1161631086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_016
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e38c7e3e78567c4382a271181e45694
+      internalID: 1682869777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_017
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 804f6d9965d1d794cb2bed6dc2e03499
+      internalID: 2115286893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_018
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 885de8e36debc834788ecd5c86de20e3
+      internalID: -1050030078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_019
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a75f43ea67d72c445b3c4ac304e26501
+      internalID: -1075677538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_020
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d13b315ebc4634349b2345d2b019d85a
+      internalID: -1586442075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf1779dec9479594f8f43f4793014db1
+      internalID: -258524730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_022
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0141a93eedd7704d94fee0c74ef9df3
+      internalID: -2070711410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_023
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aed5a87d81e29041bb18b21b784ade2
+      internalID: -188362900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_024
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 789f03a3774e6a54db645005beb3c36b
+      internalID: 335576287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_025
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 103509e9bab35ae4e988e6a15f801150
+      internalID: -220902195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_026
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b0c15154900fee4b93e38c669306e96
+      internalID: 1440365399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_027
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28925b017af8cb04ebd487b15feb43ed
+      internalID: -1010228361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0018d976f3e870145a73343493706d0f
+      internalID: 1503646685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_029
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8b31e9774b603247b098378169ed0a9
+      internalID: 925553942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_030
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ed9774851316a84bb774e8c15ef92d7
+      internalID: -1702917450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_031
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 210cd86bfd88aa544ac63472533b0b68
+      internalID: -1374631422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_032
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da0d0b5c84c48534da2091bcb2e814ce
+      internalID: 81426078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_033
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e796591be7f8e7d4fa879e850eb1bc70
+      internalID: -1544892741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_034
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6b3c4a5469c50a4d9eb0efaaea94490
+      internalID: -752425892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b45de963d3628740a5871abfb15844c
+      internalID: -1744943370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_036
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86a86002bd6b1c841af69b4737c716cf
+      internalID: -14806782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_037
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0e13dc147b16b24bb35747fa03137da
+      internalID: 1003618036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_038
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80f1c7e104b8ba24cbe7b350f6593a7a
+      internalID: -921485951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_039
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dc937f82f80bc0418b58fd6c4af45f6
+      internalID: 806708528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_040
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 215727d72e78b3e4b81dd0c53c245bde
+      internalID: 636018696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_041
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 449e69ae60c3d574895f615dffdfaa52
+      internalID: 558569827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b1cc7c94d274d64486445891828ceb0
+      internalID: 524242221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_043
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36919a34254368b489958daeb1875a0c
+      internalID: -1764651128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_044
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a438067378322304797c494d9dcf54b5
+      internalID: -1605736578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_045
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa31ab3b9e2f4c64d971dd5fcccc8362
+      internalID: -435651526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_046
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 912d8f03501568e47bba3ea5ddc968eb
+      internalID: -1469443583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_047
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81f7586fa70df1a4fa7980af1fbbe081
+      internalID: 1091193622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_048
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fce00f1a78cffa04f898a389759c062c
+      internalID: -1967845400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aa590b34b28a5e4da581bfe377a971c
+      internalID: 2082161412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_050
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14bcb82bad2abbe4cbd5e4114c403360
+      internalID: 1841631313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_051
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f59fde95e512ea745bb4941c7f0ce89d
+      internalID: -82174113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_052
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14807fff1c1ee354caaddffdf050440f
+      internalID: -166761569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_053
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88b547a8b0d29934d91143efdfae540e
+      internalID: 1471227002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_054
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8375f3a29d3db04b85726a7619353a3
+      internalID: 310196449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_055
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ff5e734bd8bef24bac6a576744df8f0
+      internalID: 51463991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 012796ac6bcd6e04595ab9543fef114c
+      internalID: 1651065936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_057
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b50bb4523a8cac04c8a48b50bb11965f
+      internalID: 801848808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_058
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 375d5a62770be2e48b894769678893f9
+      internalID: 1597100546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_059
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11383ce042ccdee40817f50f82e7bc1a
+      internalID: -1194886722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_060
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cea031513552e740933601543909531
+      internalID: 1601118715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_061
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d5fd5807f963b34694416f726667699
+      internalID: -826073719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_062
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26c42e4ccab8e494e8657b2c77ca8952
+      internalID: -949600848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b06fe5b4359ddb428a27b41fb7b7a24
+      internalID: -874581046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_064
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 877dcfb01a1d86d4eae72c5b5caf71c6
+      internalID: -1207067176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_065
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 641ad77a3dac224418134c19d69a3684
+      internalID: 1249516206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_066
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4559b84e07666774f82fda2ec92744bd
+      internalID: -557690845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_067
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5ecee21b26b4704785d541dc7d80e8e
+      internalID: -20123303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_068
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec7b8694b186b5d449887bade9785cbe
+      internalID: 433353449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_069
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aa9eb7a586c3e648995a00b9492abbb
+      internalID: 205408156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa420d1083d61e048bb4994a63400d61
+      internalID: -1766366250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_071
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a256bfd343ff4854682c920a3c6159f2
+      internalID: -48577206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_072
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1b3fd4d3dd43434fb0b690039d73ca3
+      internalID: 2141364375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_073
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21de828a32a1cd24b997c8d1f378726f
+      internalID: 614502151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_074
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 214cea23fcf8f9641ac159b0cd6034b5
+      internalID: 185216542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: splash_wind_075
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24c7c3163c0b04245b79143f5061871b
+      internalID: 1313538302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e6e8cbdc267e5e246930eb89c7dd0887
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      splash_wind_0: 6083071595994461609
+      splash_wind_000: -2038544106
+      splash_wind_001: 744275303
+      splash_wind_002: 87145422
+      splash_wind_003: 523036502
+      splash_wind_004: 1557547939
+      splash_wind_005: 1537821213
+      splash_wind_006: 647809707
+      splash_wind_007: 1215467481
+      splash_wind_008: -100474762
+      splash_wind_009: 1180670535
+      splash_wind_010: -365073162
+      splash_wind_011: 613369982
+      splash_wind_012: 1104666433
+      splash_wind_013: -517414911
+      splash_wind_014: 1844425721
+      splash_wind_015: -1161631086
+      splash_wind_016: 1682869777
+      splash_wind_017: 2115286893
+      splash_wind_018: -1050030078
+      splash_wind_019: -1075677538
+      splash_wind_020: -1586442075
+      splash_wind_021: -258524730
+      splash_wind_022: -2070711410
+      splash_wind_023: -188362900
+      splash_wind_024: 335576287
+      splash_wind_025: -220902195
+      splash_wind_026: 1440365399
+      splash_wind_027: -1010228361
+      splash_wind_028: 1503646685
+      splash_wind_029: 925553942
+      splash_wind_030: -1702917450
+      splash_wind_031: -1374631422
+      splash_wind_032: 81426078
+      splash_wind_033: -1544892741
+      splash_wind_034: -752425892
+      splash_wind_035: -1744943370
+      splash_wind_036: -14806782
+      splash_wind_037: 1003618036
+      splash_wind_038: -921485951
+      splash_wind_039: 806708528
+      splash_wind_040: 636018696
+      splash_wind_041: 558569827
+      splash_wind_042: 524242221
+      splash_wind_043: -1764651128
+      splash_wind_044: -1605736578
+      splash_wind_045: -435651526
+      splash_wind_046: -1469443583
+      splash_wind_047: 1091193622
+      splash_wind_048: -1967845400
+      splash_wind_049: 2082161412
+      splash_wind_050: 1841631313
+      splash_wind_051: -82174113
+      splash_wind_052: -166761569
+      splash_wind_053: 1471227002
+      splash_wind_054: 310196449
+      splash_wind_055: 51463991
+      splash_wind_056: 1651065936
+      splash_wind_057: 801848808
+      splash_wind_058: 1597100546
+      splash_wind_059: -1194886722
+      splash_wind_060: 1601118715
+      splash_wind_061: -826073719
+      splash_wind_062: -949600848
+      splash_wind_063: -874581046
+      splash_wind_064: -1207067176
+      splash_wind_065: 1249516206
+      splash_wind_066: -557690845
+      splash_wind_067: -20123303
+      splash_wind_068: 433353449
+      splash_wind_069: 205408156
+      splash_wind_070: -1766366250
+      splash_wind_071: -48577206
+      splash_wind_072: 2141364375
+      splash_wind_073: 614502151
+      splash_wind_074: 185216542
+      splash_wind_075: 1313538302
+      splash_wind_1: -2406128980388319600
+      splash_wind_10: -3712875475282569296
+      splash_wind_11: 7863808667830739586
+      splash_wind_12: -702169210467902919
+      splash_wind_13: -6149383152299769069
+      splash_wind_14: -928168408164045132
+      splash_wind_15: 1266479448979326575
+      splash_wind_16: 3192359727863775761
+      splash_wind_17: 2544864764034089644
+      splash_wind_18: -310800052081752245
+      splash_wind_19: 7810449982133310311
+      splash_wind_2: -7082068061917202993
+      splash_wind_20: -3250472867551630123
+      splash_wind_21: 4513041309444725566
+      splash_wind_22: 6257888084283261260
+      splash_wind_23: 3861299162892275916
+      splash_wind_24: -7203351022005639981
+      splash_wind_25: 2187997494803630893
+      splash_wind_26: -3503843948567505947
+      splash_wind_27: 587105906777298466
+      splash_wind_28: -624722126226938554
+      splash_wind_29: 1419551608899941041
+      splash_wind_3: -1370533149702015927
+      splash_wind_30: -8942013093832764585
+      splash_wind_31: 7706052180980825850
+      splash_wind_32: -8489576229812845930
+      splash_wind_33: -8645520014773585795
+      splash_wind_34: -7226056100078487272
+      splash_wind_35: -2519564462233513789
+      splash_wind_36: -2676919244954102401
+      splash_wind_37: 903436927661100451
+      splash_wind_38: 715539800973685433
+      splash_wind_39: 5144906747861627811
+      splash_wind_4: -6490342522824077562
+      splash_wind_40: 371633025088948489
+      splash_wind_41: 8907465656861804275
+      splash_wind_42: 6486089047974481343
+      splash_wind_43: 3169466918858040667
+      splash_wind_44: 8639364895064880277
+      splash_wind_45: 1989610414339558521
+      splash_wind_46: -8930868406317619087
+      splash_wind_47: 4489336018161911861
+      splash_wind_48: -3465451262948065183
+      splash_wind_49: -5706642764098684575
+      splash_wind_5: -5113206376209094762
+      splash_wind_50: -8026766442851351967
+      splash_wind_51: -4713653544180006981
+      splash_wind_52: -8397047642767721521
+      splash_wind_53: -2237892763846797159
+      splash_wind_54: -6374731056914313369
+      splash_wind_55: -7677418001022350310
+      splash_wind_56: 6554616760088824105
+      splash_wind_57: 188856362953264706
+      splash_wind_58: -7674001781544027754
+      splash_wind_59: 2407229789932389828
+      splash_wind_6: 6849799168871705478
+      splash_wind_60: 2501432679082292364
+      splash_wind_61: -346973402025543904
+      splash_wind_62: -2698831037464099249
+      splash_wind_63: -4262838721265458512
+      splash_wind_64: -1024798263729884372
+      splash_wind_65: -5226390983055219222
+      splash_wind_66: 1628774980188500050
+      splash_wind_67: 2782592805670507356
+      splash_wind_68: -5401616171608104448
+      splash_wind_69: -7967927724646384755
+      splash_wind_7: -183017402450847421
+      splash_wind_70: -6315083613002018639
+      splash_wind_71: 4192608827198333885
+      splash_wind_72: 8702491604575815958
+      splash_wind_73: -2331179443721547675
+      splash_wind_74: -8601830349149006131
+      splash_wind_75: -8884572407644017528
+      splash_wind_76: 7891735067807683600
+      splash_wind_77: 5687736480700217355
+      splash_wind_78: -4088057338835155261
+      splash_wind_79: -279777423216842995
+      splash_wind_8: 1347730853382690619
+      splash_wind_80: 1382891424679499906
+      splash_wind_81: 6661527963118743470
+      splash_wind_9: -6403236649667557512
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

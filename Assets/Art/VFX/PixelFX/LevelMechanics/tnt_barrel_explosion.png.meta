@@ -1,0 +1,584 @@
+fileFormatVersion: 2
+guid: a814670329bd61d4ab67edd2a2675d6d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2179151674555156052
+    second: tnt_barrel_explosion_0
+  - first:
+      213: 683583335986423046
+    second: tnt_barrel_explosion_1
+  - first:
+      213: 8779788284920104450
+    second: tnt_barrel_explosion_2
+  - first:
+      213: 181221691913853258
+    second: tnt_barrel_explosion_3
+  - first:
+      213: -3097619326918756338
+    second: tnt_barrel_explosion_4
+  - first:
+      213: 4831287121453342406
+    second: tnt_barrel_explosion_5
+  - first:
+      213: -3592809147042158435
+    second: tnt_barrel_explosion_6
+  - first:
+      213: 3221148544008645993
+    second: tnt_barrel_explosion_7
+  - first:
+      213: 3474663836365908691
+    second: tnt_barrel_explosion_8
+  - first:
+      213: 718041872025875095
+    second: tnt_barrel_explosion_9
+  - first:
+      213: 2344602728224556715
+    second: tnt_barrel_explosion_10
+  - first:
+      213: -6984435981422232681
+    second: tnt_barrel_explosion_11
+  - first:
+      213: -864163525443663887
+    second: tnt_barrel_explosion_12
+  - first:
+      213: -7191241397323550270
+    second: tnt_barrel_explosion_13
+  - first:
+      213: -5892243759929206923
+    second: tnt_barrel_explosion_14
+  - first:
+      213: 2947172212877832503
+    second: tnt_barrel_explosion_15
+  - first:
+      213: -4065410633783275803
+    second: tnt_barrel_explosion_16
+  - first:
+      213: -5773857222769810389
+    second: tnt_barrel_explosion_17
+  - first:
+      213: 2583872156803017825
+    second: tnt_barrel_explosion_18
+  - first:
+      213: -8118945164330327172
+    second: tnt_barrel_explosion_19
+  - first:
+      213: 5082109194213972011
+    second: tnt_barrel_explosion_20
+  - first:
+      213: 8781836668191726512
+    second: tnt_barrel_explosion_21
+  - first:
+      213: -6844115324938794295
+    second: tnt_barrel_explosion_22
+  - first:
+      213: -3837669898275504741
+    second: tnt_barrel_explosion_23
+  - first:
+      213: -8521405751573032655
+    second: tnt_barrel_explosion_24
+  - first:
+      213: 8451204621224619583
+    second: tnt_barrel_explosion_25
+  - first:
+      213: -1083040581193559797
+    second: tnt_barrel_explosion_26
+  - first:
+      213: -2852383725751682843
+    second: tnt_barrel_explosion_27
+  - first:
+      213: 654224556870546881
+    second: tnt_barrel_explosion_28
+  - first:
+      213: -729466692764731949
+    second: tnt_barrel_explosion_29
+  - first:
+      213: -4199410611486863829
+    second: tnt_barrel_explosion_30
+  - first:
+      213: 3623635290966995651
+    second: tnt_barrel_explosion_31
+  - first:
+      213: -72146260736833339
+    second: tnt_barrel_explosion_32
+  - first:
+      213: 564564100928220569
+    second: tnt_barrel_explosion_33
+  - first:
+      213: 6306164571248235545
+    second: tnt_barrel_explosion_34
+  - first:
+      213: -32472920158093389
+    second: tnt_barrel_explosion_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7b098815b82b2a4485fcb66df860814
+      internalID: -2179151674555156052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d32df2d940386f4b9e78c9ea96ac73c
+      internalID: 683583335986423046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4182ab200172c1244ae343db0d81b59c
+      internalID: 8779788284920104450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 904c098810722874d84a33beff1aa42f
+      internalID: 181221691913853258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 716f6de268e693744a00799ee037574c
+      internalID: -3097619326918756338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 020c9084b3612994a882a97d5a0feb7f
+      internalID: 4831287121453342406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4292aebc90c807b4cb53e45aa4e0f57f
+      internalID: -3592809147042158435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6af20dd16a06ae4b8574832c9c12115
+      internalID: 3221148544008645993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 716795312e827ad43b5e769b25956dd2
+      internalID: 3474663836365908691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c957f6d0b6a78474587ea6e8c82e6fbe
+      internalID: 718041872025875095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cf94c1e914e56f40bf0f2015757f90f
+      internalID: 2344602728224556715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af70fcaf70e75c3498d7d88a39a94b58
+      internalID: -6984435981422232681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3075738ce4ab02439df952135fefe82
+      internalID: -864163525443663887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tnt_barrel_explosion_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2854a925cf8f66d4b99b0a8bf51a02e1
+      internalID: -7191241397323550270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d6cb24edf6b2c6d41991db44ac76c444
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tnt_barrel_explosion_0: -2179151674555156052
+      tnt_barrel_explosion_1: 683583335986423046
+      tnt_barrel_explosion_10: 2344602728224556715
+      tnt_barrel_explosion_11: -6984435981422232681
+      tnt_barrel_explosion_12: -864163525443663887
+      tnt_barrel_explosion_13: -7191241397323550270
+      tnt_barrel_explosion_14: -5892243759929206923
+      tnt_barrel_explosion_15: 2947172212877832503
+      tnt_barrel_explosion_16: -4065410633783275803
+      tnt_barrel_explosion_17: -5773857222769810389
+      tnt_barrel_explosion_18: 2583872156803017825
+      tnt_barrel_explosion_19: -8118945164330327172
+      tnt_barrel_explosion_2: 8779788284920104450
+      tnt_barrel_explosion_20: 5082109194213972011
+      tnt_barrel_explosion_21: 8781836668191726512
+      tnt_barrel_explosion_22: -6844115324938794295
+      tnt_barrel_explosion_23: -3837669898275504741
+      tnt_barrel_explosion_24: -8521405751573032655
+      tnt_barrel_explosion_25: 8451204621224619583
+      tnt_barrel_explosion_26: -1083040581193559797
+      tnt_barrel_explosion_27: -2852383725751682843
+      tnt_barrel_explosion_28: 654224556870546881
+      tnt_barrel_explosion_29: -729466692764731949
+      tnt_barrel_explosion_3: 181221691913853258
+      tnt_barrel_explosion_30: -4199410611486863829
+      tnt_barrel_explosion_31: 3623635290966995651
+      tnt_barrel_explosion_32: -72146260736833339
+      tnt_barrel_explosion_33: 564564100928220569
+      tnt_barrel_explosion_34: 6306164571248235545
+      tnt_barrel_explosion_35: -32472920158093389
+      tnt_barrel_explosion_4: -3097619326918756338
+      tnt_barrel_explosion_5: 4831287121453342406
+      tnt_barrel_explosion_6: -3592809147042158435
+      tnt_barrel_explosion_7: 3221148544008645993
+      tnt_barrel_explosion_8: 3474663836365908691
+      tnt_barrel_explosion_9: 718041872025875095
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

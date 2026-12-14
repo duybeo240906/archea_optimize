@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: bard_j06_lv45
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: bard_j06_lv45
+  displayName: "Kh\xFAc H\xE1t M\xEA Ho\u1EB7c"
+  description: "1.9 AP, v\xF9ng 5.2m ph\xEDa tr\u01B0\u1EDBc. G\u1EA3y giai \u0111i\u1EC7u d\u1ECBu ng\u1ECDt khi\u1EBFn k\u1EBB \u0111\u1ECBch b\u1ECB M\xEA Ho\u1EB7c (ng\u01B0ng t\u1EA5n c\xF4ng, \u0111i ch\u1EADm 50%) trong 2.0s."
+  icon: {fileID: 21300000, guid: 1fc3295857b635b45be201c80c470aec, type: 3}
+  ownerClass: 2
+  ownerJob: 10
+  requiredLevel: 45
+  category: 0
+  baseCooldown: 11.5
+  adRatio: 0
+  apRatio: 1.9
+  damageType: 1
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 5.2
+  vfxColor: {r: 0.98, g: 0.72, b: 1, a: 1}
+  vfxAssetId: status/charmed
+  windup: 0.14
+  hitStop: 0.05
+  shake: 0.06
+  recovery: 0.16
+  allowAirCast: 0
+  requiresTargetPoint: 0

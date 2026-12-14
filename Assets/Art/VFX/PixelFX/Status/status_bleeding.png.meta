@@ -1,0 +1,1556 @@
+fileFormatVersion: 2
+guid: 0b2234cbee720444cbe973ac00c412d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2413473548560594991
+    second: status_bleeding_0
+  - first:
+      213: 4358062534163281765
+    second: status_bleeding_1
+  - first:
+      213: 2803974784317879532
+    second: status_bleeding_2
+  - first:
+      213: 7406150338395044512
+    second: status_bleeding_3
+  - first:
+      213: -2140157010976728792
+    second: status_bleeding_4
+  - first:
+      213: -1049258968148438003
+    second: status_bleeding_5
+  - first:
+      213: -5503570574976826422
+    second: status_bleeding_6
+  - first:
+      213: -5705164196881742387
+    second: status_bleeding_7
+  - first:
+      213: 1345082780262431006
+    second: status_bleeding_8
+  - first:
+      213: -1847424370910605341
+    second: status_bleeding_9
+  - first:
+      213: 6077911522603863599
+    second: status_bleeding_10
+  - first:
+      213: 459349850488133836
+    second: status_bleeding_11
+  - first:
+      213: 5766073669859079359
+    second: status_bleeding_12
+  - first:
+      213: -829881183841891599
+    second: status_bleeding_13
+  - first:
+      213: 6915012879443828798
+    second: status_bleeding_14
+  - first:
+      213: -4585868952157620316
+    second: status_bleeding_15
+  - first:
+      213: -1007610666919167504
+    second: status_bleeding_16
+  - first:
+      213: 4474688505030747682
+    second: status_bleeding_17
+  - first:
+      213: 8096762286282414477
+    second: status_bleeding_18
+  - first:
+      213: 4453769713507593138
+    second: status_bleeding_19
+  - first:
+      213: -5535125995467652810
+    second: status_bleeding_20
+  - first:
+      213: -126885744254758743
+    second: status_bleeding_21
+  - first:
+      213: -5297739675974020827
+    second: status_bleeding_22
+  - first:
+      213: -3481859933012471030
+    second: status_bleeding_23
+  - first:
+      213: 1048419277176718388
+    second: status_bleeding_24
+  - first:
+      213: -2057241654656749858
+    second: status_bleeding_25
+  - first:
+      213: -2087168298373418692
+    second: status_bleeding_26
+  - first:
+      213: -404549579461517514
+    second: status_bleeding_27
+  - first:
+      213: 5652304089289029857
+    second: status_bleeding_28
+  - first:
+      213: 3861732903731761814
+    second: status_bleeding_29
+  - first:
+      213: -6611768674987676472
+    second: status_bleeding_30
+  - first:
+      213: -52627078427692960
+    second: status_bleeding_31
+  - first:
+      213: -9068262856756252517
+    second: status_bleeding_32
+  - first:
+      213: 5680283944402650998
+    second: status_bleeding_33
+  - first:
+      213: 595646481360094175
+    second: status_bleeding_34
+  - first:
+      213: 3720221513859567252
+    second: status_bleeding_35
+  - first:
+      213: -965059269291834992
+    second: status_bleeding_36
+  - first:
+      213: 8535953274693929343
+    second: status_bleeding_37
+  - first:
+      213: 8709559172141536518
+    second: status_bleeding_38
+  - first:
+      213: -3023035426913021896
+    second: status_bleeding_39
+  - first:
+      213: 8667693223364902373
+    second: status_bleeding_40
+  - first:
+      213: -6885004491565909725
+    second: status_bleeding_41
+  - first:
+      213: 5570126166405433929
+    second: status_bleeding_42
+  - first:
+      213: -3932328730828810663
+    second: status_bleeding_43
+  - first:
+      213: 5060140824755465599
+    second: status_bleeding_44
+  - first:
+      213: 7332346165434350763
+    second: status_bleeding_45
+  - first:
+      213: 1953675727617133008
+    second: status_bleeding_46
+  - first:
+      213: -4881684576344025934
+    second: status_bleeding_47
+  - first:
+      213: -8307353367252440111
+    second: status_bleeding_48
+  - first:
+      213: 2395058511598229077
+    second: status_bleeding_49
+  - first:
+      213: 6237115858174474396
+    second: status_bleeding_50
+  - first:
+      213: -9127220001915119288
+    second: status_bleeding_51
+  - first:
+      213: -6607625136604721504
+    second: status_bleeding_52
+  - first:
+      213: 2425587305231315973
+    second: status_bleeding_53
+  - first:
+      213: -5622407592009234610
+    second: status_bleeding_54
+  - first:
+      213: -341253731464887727
+    second: status_bleeding_55
+  - first:
+      213: -6050858293069819496
+    second: status_bleeding_56
+  - first:
+      213: 4535674234575427078
+    second: status_bleeding_57
+  - first:
+      213: -7904683672851124028
+    second: status_bleeding_58
+  - first:
+      213: 8704998793204235091
+    second: status_bleeding_59
+  - first:
+      213: -8509203220727147974
+    second: status_bleeding_60
+  - first:
+      213: -3009592384894870913
+    second: status_bleeding_61
+  - first:
+      213: 2747177034287273560
+    second: status_bleeding_62
+  - first:
+      213: 1870981260572241612
+    second: status_bleeding_63
+  - first:
+      213: 8992830870596601833
+    second: status_bleeding_64
+  - first:
+      213: 4848678361884046903
+    second: status_bleeding_65
+  - first:
+      213: 5662247539196365272
+    second: status_bleeding_66
+  - first:
+      213: 7666252709391844984
+    second: status_bleeding_67
+  - first:
+      213: 8808181393976374976
+    second: status_bleeding_68
+  - first:
+      213: 5376536713913889898
+    second: status_bleeding_69
+  - first:
+      213: -270626990441505266
+    second: status_bleeding_70
+  - first:
+      213: -7157174132528033367
+    second: status_bleeding_71
+  - first:
+      213: -7642004962222153319
+    second: status_bleeding_72
+  - first:
+      213: 1065225314112987055
+    second: status_bleeding_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: status_bleeding_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 922c8ca4046a24845be6e36e98622ccd
+      internalID: 1853111922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_001
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 440
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 324c99570378a474fbc861fe04c6a7db
+      internalID: -2011155417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_002
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 440
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c89a1a301fe569244b5b98a397f1140c
+      internalID: -1114039409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_003
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 440
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b7abd0727ed6d047a4f3cec94c4a6a8
+      internalID: -2035023588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_004
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 440
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3439068602beb4a4dbf5467bfa5b8034
+      internalID: -1091714589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_005
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 440
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d36cd35b91ba6b248b73db4843c618a1
+      internalID: 1999952998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_006
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 440
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb8dd8df074aaa74c9b0fde8d5ab91a4
+      internalID: -2024578760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_007
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 440
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1f3906b83bc1764ebb9576c485baa70
+      internalID: 1206837606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 923e9cb1c9a8c954b83ed5eb8c661125
+      internalID: 2127411242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_009
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 352
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3dacd7ef16ea2245bfcc06ff0598c71
+      internalID: 375015061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_010
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 352
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2847c194206fdf4f9673a3988acd88d
+      internalID: -31699438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_011
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 352
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 018cef1d4666921419c592b418f64963
+      internalID: 789595086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_012
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 352
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77be9f231f4a04340b2d2a8b747cddac
+      internalID: 871399155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_013
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 352
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c67bf0f19dcd1ff4ea2ba79f69f687b9
+      internalID: -482365266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_014
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 352
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8d97e0523410f74fbb012b7900465d7
+      internalID: -1038710268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_015
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 352
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3b4000a6253e2b41bff24370b39a7e6
+      internalID: 1299733356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 264
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7dba0d1b007f7742827a44169aa813f
+      internalID: -487822364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_017
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 264
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92bb85857da5ffe4a997a8403b8ea804
+      internalID: 1825015773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_018
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 264
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50383eab814e77b4f9bfc203790cfdb3
+      internalID: -1742776827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_019
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 264
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c3c6c5af5267d743a8294bfd6d60cae
+      internalID: 959263137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_020
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 264
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c786c24cc67e8d4e99e9cae32e56b0f
+      internalID: 729643844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_021
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 264
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 661e7cc6e5562c04ca0c0f401c197a37
+      internalID: 1132674061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_022
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 264
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc1239161529e8f438732d53a6fe1534
+      internalID: 2138310277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_023
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 264
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 193f97ac414fb7d46b829563696dc08b
+      internalID: 1933822728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f251d61a48c67e4995506fdebc433b5
+      internalID: -2023043491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_025
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 176
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d7534d74f0a01b4db0a64653bd897e3
+      internalID: -1467356633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_026
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 176
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb7f8beb88b2a0048868306e36a42e2a
+      internalID: -22814863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_027
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 176
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8120125182f4c548924a0098bf474de
+      internalID: -88580560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_028
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 176
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff16ad52eb6fb74fa57ac544d52b23b
+      internalID: 2113176986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_029
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 176
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d694fb3f69d7d404dac5519e2b3b8222
+      internalID: -2004541463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_030
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 176
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76ffebdf7a407234d99be2e8db5071a5
+      internalID: -1737109877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_031
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 176
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 311a4fc88ceadcc4eba66085257c0cb1
+      internalID: 767785380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 88
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e15b505f467c972428e3274734e0c373
+      internalID: 1824494389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_033
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 88
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88ce59ee7aba895408638e3543f9681d
+      internalID: -1292477076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_034
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 88
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0331846627eb8f479b927404a1f1e34
+      internalID: 673091108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_035
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 88
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bcd309101a30124dabd6982713a46a9
+      internalID: -396544140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_036
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 88
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffc661b5b58d69540bfef7964efa6b7e
+      internalID: 950781658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_037
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 88
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d27acae5cd47b8941aed83d34339608a
+      internalID: -76882927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_038
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 88
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b5f27ab88d426544bc64b9dd8d7f06c
+      internalID: -954847594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_039
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 88
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 265605f8bf8ad9a4aa74e42d1d24c1d7
+      internalID: 1685665007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11114ad9d297087458782cb1d3431260
+      internalID: -15606494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_041
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 0
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd8a72749cebf047abc25048e462fbd
+      internalID: 1750646574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_042
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3779319c1d0ace244a1b4be9fcce5a04
+      internalID: 1086986580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_043
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 0
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 292a46cee9d50ef469d157a349e7f19f
+      internalID: 1292096979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_044
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56d37291e7b45ee408917433151d5826
+      internalID: -1407006109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_045
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5889083d53e64cb41829180a2a53943d
+      internalID: -1845582088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_046
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 165bfcfdae47e5f47bb9f1accc787e9b
+      internalID: -1227396976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_bleeding_047
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 0
+        width: 72
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11363637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8de1738c2834d043b612d43d20bab5b
+      internalID: 1184881847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4089314fd3ea043498675679baa54222
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      status_bleeding_0: 2413473548560594991
+      status_bleeding_000: 1853111922
+      status_bleeding_001: -2011155417
+      status_bleeding_002: -1114039409
+      status_bleeding_003: -2035023588
+      status_bleeding_004: -1091714589
+      status_bleeding_005: 1999952998
+      status_bleeding_006: -2024578760
+      status_bleeding_007: 1206837606
+      status_bleeding_008: 2127411242
+      status_bleeding_009: 375015061
+      status_bleeding_010: -31699438
+      status_bleeding_011: 789595086
+      status_bleeding_012: 871399155
+      status_bleeding_013: -482365266
+      status_bleeding_014: -1038710268
+      status_bleeding_015: 1299733356
+      status_bleeding_016: -487822364
+      status_bleeding_017: 1825015773
+      status_bleeding_018: -1742776827
+      status_bleeding_019: 959263137
+      status_bleeding_020: 729643844
+      status_bleeding_021: 1132674061
+      status_bleeding_022: 2138310277
+      status_bleeding_023: 1933822728
+      status_bleeding_024: -2023043491
+      status_bleeding_025: -1467356633
+      status_bleeding_026: -22814863
+      status_bleeding_027: -88580560
+      status_bleeding_028: 2113176986
+      status_bleeding_029: -2004541463
+      status_bleeding_030: -1737109877
+      status_bleeding_031: 767785380
+      status_bleeding_032: 1824494389
+      status_bleeding_033: -1292477076
+      status_bleeding_034: 673091108
+      status_bleeding_035: -396544140
+      status_bleeding_036: 950781658
+      status_bleeding_037: -76882927
+      status_bleeding_038: -954847594
+      status_bleeding_039: 1685665007
+      status_bleeding_040: -15606494
+      status_bleeding_041: 1750646574
+      status_bleeding_042: 1086986580
+      status_bleeding_043: 1292096979
+      status_bleeding_044: -1407006109
+      status_bleeding_045: -1845582088
+      status_bleeding_046: -1227396976
+      status_bleeding_047: 1184881847
+      status_bleeding_048: 1710640661
+      status_bleeding_049: 161196665
+      status_bleeding_050: 1302215710
+      status_bleeding_051: -1684953752
+      status_bleeding_052: -2066930915
+      status_bleeding_053: -311928565
+      status_bleeding_054: 795208035
+      status_bleeding_055: 257730021
+      status_bleeding_056: -46461766
+      status_bleeding_057: 36777842
+      status_bleeding_058: 1062307496
+      status_bleeding_059: -1648556326
+      status_bleeding_060: -1338055216
+      status_bleeding_061: -1690924511
+      status_bleeding_062: -396923615
+      status_bleeding_063: -295616746
+      status_bleeding_064: 1508477769
+      status_bleeding_065: 498471923
+      status_bleeding_066: -785462985
+      status_bleeding_067: 549064450
+      status_bleeding_068: -1837007
+      status_bleeding_069: 2042854188
+      status_bleeding_070: -1103104362
+      status_bleeding_071: 1288035951
+      status_bleeding_1: 4358062534163281765
+      status_bleeding_10: 6077911522603863599
+      status_bleeding_11: 459349850488133836
+      status_bleeding_12: 5766073669859079359
+      status_bleeding_13: -829881183841891599
+      status_bleeding_14: 6915012879443828798
+      status_bleeding_15: -4585868952157620316
+      status_bleeding_16: -1007610666919167504
+      status_bleeding_17: 4474688505030747682
+      status_bleeding_18: 8096762286282414477
+      status_bleeding_19: 4453769713507593138
+      status_bleeding_2: 2803974784317879532
+      status_bleeding_20: -5535125995467652810
+      status_bleeding_21: -126885744254758743
+      status_bleeding_22: -5297739675974020827
+      status_bleeding_23: -3481859933012471030
+      status_bleeding_24: 1048419277176718388
+      status_bleeding_25: -2057241654656749858
+      status_bleeding_26: -2087168298373418692
+      status_bleeding_27: -404549579461517514
+      status_bleeding_28: 5652304089289029857
+      status_bleeding_29: 3861732903731761814
+      status_bleeding_3: 7406150338395044512
+      status_bleeding_30: -6611768674987676472
+      status_bleeding_31: -52627078427692960
+      status_bleeding_32: -9068262856756252517
+      status_bleeding_33: 5680283944402650998
+      status_bleeding_34: 595646481360094175
+      status_bleeding_35: 3720221513859567252
+      status_bleeding_36: -965059269291834992
+      status_bleeding_37: 8535953274693929343
+      status_bleeding_38: 8709559172141536518
+      status_bleeding_39: -3023035426913021896
+      status_bleeding_4: -2140157010976728792
+      status_bleeding_40: 8667693223364902373
+      status_bleeding_41: -6885004491565909725
+      status_bleeding_42: 5570126166405433929
+      status_bleeding_43: -3932328730828810663
+      status_bleeding_44: 5060140824755465599
+      status_bleeding_45: 7332346165434350763
+      status_bleeding_46: 1953675727617133008
+      status_bleeding_47: -4881684576344025934
+      status_bleeding_48: -8307353367252440111
+      status_bleeding_49: 2395058511598229077
+      status_bleeding_5: -1049258968148438003
+      status_bleeding_50: 6237115858174474396
+      status_bleeding_51: -9127220001915119288
+      status_bleeding_52: -6607625136604721504
+      status_bleeding_53: 2425587305231315973
+      status_bleeding_54: -5622407592009234610
+      status_bleeding_55: -341253731464887727
+      status_bleeding_56: -6050858293069819496
+      status_bleeding_57: 4535674234575427078
+      status_bleeding_58: -7904683672851124028
+      status_bleeding_59: 8704998793204235091
+      status_bleeding_6: -5503570574976826422
+      status_bleeding_60: -8509203220727147974
+      status_bleeding_61: -3009592384894870913
+      status_bleeding_62: 2747177034287273560
+      status_bleeding_63: 1870981260572241612
+      status_bleeding_64: 8992830870596601833
+      status_bleeding_65: 4848678361884046903
+      status_bleeding_66: 5662247539196365272
+      status_bleeding_67: 7666252709391844984
+      status_bleeding_68: 8808181393976374976
+      status_bleeding_69: 5376536713913889898
+      status_bleeding_7: -5705164196881742387
+      status_bleeding_70: -270626990441505266
+      status_bleeding_71: -7157174132528033367
+      status_bleeding_72: -7642004962222153319
+      status_bleeding_73: 1065225314112987055
+      status_bleeding_8: 1345082780262431006
+      status_bleeding_9: -1847424370910605341
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb2c21d6f016b44d8437b48e66b136a, type: 3}
+  m_Name: Ch5_M3
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.HistoricalMissionData
+  missionId: Ch5_M3
+  chapterNumber: 5
+  missionIndexInChapter: 3
+  chapterTitle: "Ch\u01B0\u01A1ng 5 \u2014 Thi\xEAn \u0110\u01B0\u1EDDng Sa Ng\xE3"
+  missionTitle: "Ngai V\xE0ng Tr\u1ED1ng"
+  historicalDate: "\u0110i\u1EC3m Cu\u1ED1i D\xF2ng Th\u1EDDi Gian \u2014 Ngai V\xE0ng Tr\u1ED1ng C\u1EE7a Archea"
+  historicalSubtitle: "Tr\u1EADn Quy\u1EBFt Chi\u1EBFn Cu\u1ED1i C\xF9ng: Lucifer (3 Giai \u0110o\u1EA1n) & H\u1ED3i Sinh Archea"
+  missionMode: 3
+  sceneName: Ch5_M3_EmptyThrone
+  recommendedMinLevel: 66
+  recommendedMaxLevel: 70
+  rewardExp: 6500
+  rewardGold: 3600
+  rewardRelicId: 
+  rewardRelicName: 
+  requiredMissionIds:
+  - Ch5_M2
+  requiredRelicCount: 0
+  storySummary: "V\u01B0\u1EE3t qua v\u1EF1c s\xE2u gi\u1EEFa Thi\xEAn Gi\u1EDBi tr\xEAn 4 \u0111\u1EA3o \u0111\xE1 n\u1ED5i \u0111\u1EC3 ti\u1EBFn l\xEAn Ngai V\xE0ng Tr\u1ED1ng, \u0111\xE1nh b\u1EA1i Lucifer \u2014 Ma V\u01B0\u01A1ng B\u1EA5t T\u1EED (3 giai \u0111o\u1EA1n) \u0111\u1EC3 \u0111\u1EADp tan v\xF2ng l\u1EB7p tr\u0103m ki\u1EBFp v\xE0 mang b\xECnh minh tr\u1EDF l\u1EA1i Archea."
+  preMissionDialogue: "Lucifer: \"Tr\u0103m l\u1EA7n th\u1EA5t b\u1EA1i, tr\u0103m l\u1EA7n h\u1ED3i sinh... \u0110\xE2y l\xE0 l\u1EA7n \u0111\u1EA7u ti\xEAn c\xE1c ng\u01B0\u01A1i v\u01B0\u1EE3t qua c\u1EA3 Uriel \u0111\u1EC3 \u0111\u1EE9ng tr\u01B0\u1EDBc Ngai V\xE0ng c\u1EE7a ta. H\xE3y xem v\u1EDF k\u1ECBch cu\u1ED1i c\xF9ng n\xE0y th\xFA v\u1ECB t\u1EDBi \u0111\xE2u!\""
+  postMissionDialogue: "Lucifer tan bi\u1EBFn th\xE0nh t\xE0n l\u1EEDa \u0111\u1ECF. B\u1EA7u tr\u1EDDi Nh\u1EADt Th\u1EF1c n\u1EE9t v\u1EE1 th\xE0nh \xE1nh b\xECnh minh v\xE0ng r\u1EF1c, m\u1EDF ra k\u1EF7 nguy\xEAn t\u1EF1 do m\u1EDBi cho Archea."

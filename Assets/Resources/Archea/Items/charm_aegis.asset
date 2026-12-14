@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 989aecbaf6d06db45a57f1169ed70012, type: 3}
+  m_Name: charm_aegis
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.ConsumableItemData
+  itemId: charm_aegis
+  displayName: "B\xF9a H\u1ED9 M\u1EC7nh"
+  category: 2
+  shortTag: "Gi\xE1p 30%"
+  description: "T\u1EA1o Gi\xE1p \u1EA3o (Shield) b\u1EB1ng 30% Max HP trong 12s."
+  icon: {fileID: 21300000, guid: ba530051de86e6a4081da28e974816d7, type: 3}
+  worldPickupSprite: {fileID: 21300000, guid: ba530051de86e6a4081da28e974816d7, type: 3}
+  vfxTint: {r: 0.45, g: 0.76, b: 1, a: 1}
+  goldPrice: 320
+  sellPrice: 160
+  maxStashStack: 10
+  unlockRunTier: 2
+  effectType: 8
+  primaryValue: 0.3
+  secondaryValue: 0
+  durationSeconds: 12
+  cooldownSeconds: 25
+  cooldownGroup: 4
+  allowInPvP: 1

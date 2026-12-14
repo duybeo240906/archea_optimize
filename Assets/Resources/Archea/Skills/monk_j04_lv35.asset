@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: monk_j04_lv35
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: monk_j04_lv35
+  displayName: "B\xE1t Nh\xE3 Ch\u1EA5n Ch\u01B0\u1EDFng"
+  description: "2.1 AD + 0.5 AP, l\u01B0\u1EDBt 5.2m. L\u01B0\u1EDBt nhanh \xE1p s\xE1t \u0111i\u1EC3m huy\u1EC7t v\xE0o ng\u1EF1c m\u1EE5c ti\xEAu, xuy\xEAn 30% PDF."
+  icon: {fileID: 21300000, guid: 3a574b1ddb1da4d448aadcfa51ede6ea, type: 3}
+  ownerClass: 1
+  ownerJob: 4
+  requiredLevel: 35
+  category: 0
+  baseCooldown: 8.5
+  adRatio: 2.1
+  apRatio: 0.5
+  damageType: 0
+  executionArchetype: 2
+  scalingPerLevel: 0.13
+  range: 5.2
+  vfxColor: {r: 1, g: 0.78, b: 0.4, a: 1}
+  vfxAssetId: melee/thrust
+  windup: 0.1
+  hitStop: 0.09
+  shake: 0.13
+  recovery: 0.18
+  allowAirCast: 0
+  requiresTargetPoint: 0

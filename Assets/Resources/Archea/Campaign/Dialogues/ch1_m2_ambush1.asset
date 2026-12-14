@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch1_m2_ambush1
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch1_m2_ambush1
+  entries:
+  - speakerName: "H\u1ECDc Gi\u1EA3 C\u1ED5 Ng\u1EEF"
+    portrait: {fileID: 21300000, guid: 8926159a1367017419352b2ee9d8a3a3, type: 3}
+    side: 0
+    text: "C\u1EA9n th\u1EADn! Phong \u1EA5n gai t\u1ED1i \u0111ang kh\xF3a hai \u0111\u1EA7u C\u1EA7u \u0110\xE1! Ta s\u1EBD n\u1EA5p v\xE0o v\xF2m \u0111\xE1 \u2014 h\xE3y d\u1ECDn s\u1EA1ch b\u1EA7y s\xF3i g\u1ECDng k\xECm!"
+    commsDuration: 4

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 989aecbaf6d06db45a57f1169ed70012, type: 3}
+  m_Name: pot_regen_herb
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.ConsumableItemData
+  itemId: pot_regen_herb
+  displayName: "L\u1ECD Nh\u1EF1a Sinh M\u1EC7nh"
+  category: 0
+  shortTag: HoT 60%
+  description: "H\u1ED3i t\u1EEB t\u1EEB 60% Max HP trong 10s (6%/s), t\u1ED1i \u01B0u kh\xE1m ph\xE1 map d\xE0i."
+  icon: {fileID: 21300000, guid: 7be35b7894cdec9419fa28349f821009, type: 3}
+  worldPickupSprite: {fileID: 21300000, guid: 7be35b7894cdec9419fa28349f821009, type: 3}
+  vfxTint: {r: 0.32, g: 0.85, b: 0.48, a: 1}
+  goldPrice: 220
+  sellPrice: 110
+  maxStashStack: 10
+  unlockRunTier: 1
+  effectType: 1
+  primaryValue: 0.6
+  secondaryValue: 0
+  durationSeconds: 10
+  cooldownSeconds: 20
+  cooldownGroup: 1
+  allowInPvP: 1

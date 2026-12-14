@@ -1,0 +1,518 @@
+fileFormatVersion: 2
+guid: 33727d6a63469534ab11c4763e12e1fb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6781112355947094711
+    second: crescent_wave_0
+  - first:
+      213: -7231069212521678294
+    second: crescent_wave_1
+  - first:
+      213: 8152059054421943159
+    second: crescent_wave_2
+  - first:
+      213: -7822734632678874790
+    second: crescent_wave_3
+  - first:
+      213: 2351386539247948293
+    second: crescent_wave_4
+  - first:
+      213: 5117612911905886331
+    second: crescent_wave_5
+  - first:
+      213: -1933854886620736731
+    second: crescent_wave_6
+  - first:
+      213: 8815988295857947325
+    second: crescent_wave_7
+  - first:
+      213: -7210650327098088493
+    second: crescent_wave_8
+  - first:
+      213: 6794073735019894925
+    second: crescent_wave_9
+  - first:
+      213: 192865391176635646
+    second: crescent_wave_10
+  - first:
+      213: -4471159068792308214
+    second: crescent_wave_11
+  - first:
+      213: -5525307896904216623
+    second: crescent_wave_12
+  - first:
+      213: -1672812265178806856
+    second: crescent_wave_13
+  - first:
+      213: -1582756774540660235
+    second: crescent_wave_14
+  - first:
+      213: -8532446364053176827
+    second: crescent_wave_15
+  - first:
+      213: 6622434593842836039
+    second: crescent_wave_16
+  - first:
+      213: 6409094276545156600
+    second: crescent_wave_17
+  - first:
+      213: -407614335699427679
+    second: crescent_wave_18
+  - first:
+      213: -7331003900999291115
+    second: crescent_wave_19
+  - first:
+      213: -3563288578331697138
+    second: crescent_wave_20
+  - first:
+      213: -8423355743350673841
+    second: crescent_wave_21
+  - first:
+      213: -5987993377742670113
+    second: crescent_wave_22
+  - first:
+      213: 7695058362806872688
+    second: crescent_wave_23
+  - first:
+      213: -2032744520008504109
+    second: crescent_wave_24
+  - first:
+      213: 8774220995413643132
+    second: crescent_wave_25
+  - first:
+      213: -83980743478248550
+    second: crescent_wave_26
+  - first:
+      213: -5089252084849111538
+    second: crescent_wave_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crescent_wave_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 116
+        height: 72
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 357224549d0f14a47975a82b854d70c2
+      internalID: -726090869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crescent_wave_01
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 216
+        width: 116
+        height: 72
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c7244d027efbfc4b9a850f233405456
+      internalID: 1449511262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crescent_wave_02
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 216
+        width: 116
+        height: 72
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 749c7672dea79be4eabd4f3b58b818e2
+      internalID: 1216763997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crescent_wave_03
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 116
+        height: 72
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3f7591db3f23cd43a5e410b25e1571a
+      internalID: 459302821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crescent_wave_04
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 144
+        width: 116
+        height: 72
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50bc5cbe502093b4b8990b5af1ed2c9f
+      internalID: 358603617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crescent_wave_05
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 144
+        width: 116
+        height: 72
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84505195508920a4687a0a5cc10dae7f
+      internalID: -1968455586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crescent_wave_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 116
+        height: 72
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fd8ac5163ee69846951cf40d81cb25d
+      internalID: 748785047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crescent_wave_07
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 72
+        width: 116
+        height: 72
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff2535faea5547241b2959b963b4d369
+      internalID: -1158912367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crescent_wave_08
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 72
+        width: 116
+        height: 72
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8288efef525d15b4281e291533f82d88
+      internalID: 1234199967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crescent_wave_09
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 116
+        height: 72
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1520ab3a510a14449a6a67a7e41755b9
+      internalID: -1349738518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crescent_wave_10
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 0
+        width: 116
+        height: 72
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb52dc088f76456448450001ebb72f17
+      internalID: 192865391176635646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crescent_wave_11
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 0
+        width: 116
+        height: 72
+      alignment: 9
+      pivot: {x: 0.6896552, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f09b6c3ea8048d94088e6794b2226eef
+      internalID: -4471159068792308214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2d7becba765300f44979df1f6e82c433
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      crescent_wave_0: 6781112355947094711
+      crescent_wave_00: -726090869
+      crescent_wave_01: 1449511262
+      crescent_wave_02: 1216763997
+      crescent_wave_03: 459302821
+      crescent_wave_04: 358603617
+      crescent_wave_05: -1968455586
+      crescent_wave_06: 748785047
+      crescent_wave_07: -1158912367
+      crescent_wave_08: 1234199967
+      crescent_wave_09: -1349738518
+      crescent_wave_1: -7231069212521678294
+      crescent_wave_10: 192865391176635646
+      crescent_wave_11: -4471159068792308214
+      crescent_wave_12: -5525307896904216623
+      crescent_wave_13: -1672812265178806856
+      crescent_wave_14: -1582756774540660235
+      crescent_wave_15: -8532446364053176827
+      crescent_wave_16: 6622434593842836039
+      crescent_wave_17: 6409094276545156600
+      crescent_wave_18: -407614335699427679
+      crescent_wave_19: -7331003900999291115
+      crescent_wave_2: 8152059054421943159
+      crescent_wave_20: -3563288578331697138
+      crescent_wave_21: -8423355743350673841
+      crescent_wave_22: -5987993377742670113
+      crescent_wave_23: 7695058362806872688
+      crescent_wave_24: -2032744520008504109
+      crescent_wave_25: 8774220995413643132
+      crescent_wave_26: -83980743478248550
+      crescent_wave_27: -5089252084849111538
+      crescent_wave_3: -7822734632678874790
+      crescent_wave_4: 2351386539247948293
+      crescent_wave_5: 5117612911905886331
+      crescent_wave_6: -1933854886620736731
+      crescent_wave_7: 8815988295857947325
+      crescent_wave_8: -7210650327098088493
+      crescent_wave_9: 6794073735019894925
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

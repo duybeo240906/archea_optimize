@@ -1,0 +1,841 @@
+fileFormatVersion: 2
+guid: 8b3e56ec64cc7e74698328c5f7e86381
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2972307877725196350
+    second: sc_iai_dash_slash_0
+  - first:
+      213: 5190505876425842688
+    second: sc_iai_dash_slash_1
+  - first:
+      213: 3035599096922698240
+    second: sc_iai_dash_slash_2
+  - first:
+      213: -1106338160053376208
+    second: sc_iai_dash_slash_3
+  - first:
+      213: 2040692179233796657
+    second: sc_iai_dash_slash_4
+  - first:
+      213: -1739797652755861081
+    second: sc_iai_dash_slash_5
+  - first:
+      213: -8803230169380852469
+    second: sc_iai_dash_slash_6
+  - first:
+      213: 5498086980284580381
+    second: sc_iai_dash_slash_7
+  - first:
+      213: 612913188277063747
+    second: sc_iai_dash_slash_8
+  - first:
+      213: 8746453823541632642
+    second: sc_iai_dash_slash_9
+  - first:
+      213: -8455689933191328075
+    second: sc_iai_dash_slash_10
+  - first:
+      213: -7360689505861592416
+    second: sc_iai_dash_slash_11
+  - first:
+      213: -3652103521439074320
+    second: sc_iai_dash_slash_12
+  - first:
+      213: -3211466643920527324
+    second: sc_iai_dash_slash_13
+  - first:
+      213: -5108760965925742470
+    second: sc_iai_dash_slash_14
+  - first:
+      213: 4039747350257131943
+    second: sc_iai_dash_slash_15
+  - first:
+      213: 9196726529960961890
+    second: sc_iai_dash_slash_16
+  - first:
+      213: 8746847354927458341
+    second: sc_iai_dash_slash_17
+  - first:
+      213: -2800709839892555437
+    second: sc_iai_dash_slash_18
+  - first:
+      213: -1899229149969300941
+    second: sc_iai_dash_slash_19
+  - first:
+      213: 5073101276475718184
+    second: sc_iai_dash_slash_20
+  - first:
+      213: 1709455853743569310
+    second: sc_iai_dash_slash_21
+  - first:
+      213: -1243815271667141250
+    second: sc_iai_dash_slash_22
+  - first:
+      213: -8392096145147038261
+    second: sc_iai_dash_slash_23
+  - first:
+      213: -1783398068828536885
+    second: sc_iai_dash_slash_24
+  - first:
+      213: -8211364661865391004
+    second: sc_iai_dash_slash_25
+  - first:
+      213: 7350599284370646149
+    second: sc_iai_dash_slash_26
+  - first:
+      213: -3126132129750909075
+    second: sc_iai_dash_slash_27
+  - first:
+      213: 7258567858377881863
+    second: sc_iai_dash_slash_28
+  - first:
+      213: -634170396253676738
+    second: sc_iai_dash_slash_29
+  - first:
+      213: 8489541135810890274
+    second: sc_iai_dash_slash_30
+  - first:
+      213: -20124300377381222
+    second: sc_iai_dash_slash_31
+  - first:
+      213: 3949931321934477291
+    second: sc_iai_dash_slash_32
+  - first:
+      213: -9047539073138378635
+    second: sc_iai_dash_slash_33
+  - first:
+      213: 1475025023107660230
+    second: sc_iai_dash_slash_34
+  - first:
+      213: 6546006821554188923
+    second: sc_iai_dash_slash_35
+  - first:
+      213: -5582248635524931439
+    second: sc_iai_dash_slash_36
+  - first:
+      213: -8897289652110558762
+    second: sc_iai_dash_slash_37
+  - first:
+      213: -5420082249006114689
+    second: sc_iai_dash_slash_38
+  - first:
+      213: -1907595929083036626
+    second: sc_iai_dash_slash_39
+  - first:
+      213: 706764535918479545
+    second: sc_iai_dash_slash_40
+  - first:
+      213: -3106142053029042174
+    second: sc_iai_dash_slash_41
+  - first:
+      213: 1302928474023487941
+    second: sc_iai_dash_slash_42
+  - first:
+      213: 863349923520930937
+    second: sc_iai_dash_slash_43
+  - first:
+      213: -6354833258423872736
+    second: sc_iai_dash_slash_44
+  - first:
+      213: 6535066080051704924
+    second: sc_iai_dash_slash_45
+  - first:
+      213: -3589185986368225532
+    second: sc_iai_dash_slash_46
+  - first:
+      213: -7205947062396873966
+    second: sc_iai_dash_slash_47
+  - first:
+      213: 871276913955100382
+    second: sc_iai_dash_slash_48
+  - first:
+      213: -5228327743733708046
+    second: sc_iai_dash_slash_49
+  - first:
+      213: 4754868288084300644
+    second: sc_iai_dash_slash_50
+  - first:
+      213: 4648763636422371757
+    second: sc_iai_dash_slash_51
+  - first:
+      213: 1424103513649385119
+    second: sc_iai_dash_slash_52
+  - first:
+      213: -1061047385394941156
+    second: sc_iai_dash_slash_53
+  - first:
+      213: 202091596925495153
+    second: sc_iai_dash_slash_54
+  - first:
+      213: -2495791245640770572
+    second: sc_iai_dash_slash_55
+  - first:
+      213: 6843375645978291359
+    second: sc_iai_dash_slash_56
+  - first:
+      213: -6582052599444969867
+    second: sc_iai_dash_slash_57
+  - first:
+      213: 8069850883011066249
+    second: sc_iai_dash_slash_58
+  - first:
+      213: 1799748960571673425
+    second: sc_iai_dash_slash_59
+  - first:
+      213: 2719402100461807202
+    second: sc_iai_dash_slash_60
+  - first:
+      213: 8712618452243669252
+    second: sc_iai_dash_slash_61
+  - first:
+      213: -2935376830493015058
+    second: sc_iai_dash_slash_62
+  - first:
+      213: 7601794450660761031
+    second: sc_iai_dash_slash_63
+  - first:
+      213: 7536095219972989855
+    second: sc_iai_dash_slash_64
+  - first:
+      213: -4043944537966002798
+    second: sc_iai_dash_slash_65
+  - first:
+      213: -6557012296098107949
+    second: sc_iai_dash_slash_66
+  - first:
+      213: -4996489559757864954
+    second: sc_iai_dash_slash_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 496
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f72b9934910f58c45ae898d0acc5ef13
+      internalID: 10266833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 496
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99006bb4f1cffdf46b1cf461f4a909ce
+      internalID: 1148671643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 496
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8265ebf52a41a04e83a6524029f81f2
+      internalID: 418213504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 496
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd04b425699017b45a63e444eb9ce166
+      internalID: 402157290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 372
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd89b14af978e6e458a6d701efa88171
+      internalID: -912611845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_005
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 372
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9409f9d5a683264f84b4531c6e18ed7
+      internalID: -590135208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_006
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 372
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 005de5f9a14076d46b5bd80ca973f3a0
+      internalID: 429984270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_007
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 372
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a883cc905dade6e409c1162741e8e862
+      internalID: -922435541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 498d64609d852d34db0299ba7009013d
+      internalID: 1615731123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_009
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 248
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4c670bd333872b4f93a072f7b1c7283
+      internalID: 1177911345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_010
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 248
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da182cf160a87e54cabd8bc02793fcad
+      internalID: 229168017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_011
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 248
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38f34bc6350e2f745937326d7f200329
+      internalID: -925109302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 124
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c36709c4059d33840baa0058c3f5b566
+      internalID: 2097453648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_013
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 124
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd7916ad377c30c4089ba49051936fef
+      internalID: -783693022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_014
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 124
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcedaad6671f59742bbcefd9ebc47649
+      internalID: 911252053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_015
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 124
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 377e87188c8f45f48a06c94ab719bc7d
+      internalID: -453900540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 044c29eba08876f4c86aba52a26b7fe9
+      internalID: -1368405540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_017
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba23971b50c7b9c43ae386c1e6a32333
+      internalID: 734978147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_iai_dash_slash_018
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 124
+      alignment: 9
+      pivot: {x: 0.23076923, y: 0.16129032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 554563d3a1f6e924ebae38ff2f572d64
+      internalID: 1538573007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 20a8dae0ee9969547b2a9445340b73c7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sc_iai_dash_slash_0: 2972307877725196350
+      sc_iai_dash_slash_000: 10266833
+      sc_iai_dash_slash_001: 1148671643
+      sc_iai_dash_slash_002: 418213504
+      sc_iai_dash_slash_003: 402157290
+      sc_iai_dash_slash_004: -912611845
+      sc_iai_dash_slash_005: -590135208
+      sc_iai_dash_slash_006: 429984270
+      sc_iai_dash_slash_007: -922435541
+      sc_iai_dash_slash_008: 1615731123
+      sc_iai_dash_slash_009: 1177911345
+      sc_iai_dash_slash_010: 229168017
+      sc_iai_dash_slash_011: -925109302
+      sc_iai_dash_slash_012: 2097453648
+      sc_iai_dash_slash_013: -783693022
+      sc_iai_dash_slash_014: 911252053
+      sc_iai_dash_slash_015: -453900540
+      sc_iai_dash_slash_016: -1368405540
+      sc_iai_dash_slash_017: 734978147
+      sc_iai_dash_slash_018: 1538573007
+      sc_iai_dash_slash_1: 5190505876425842688
+      sc_iai_dash_slash_10: -8455689933191328075
+      sc_iai_dash_slash_11: -7360689505861592416
+      sc_iai_dash_slash_12: -3652103521439074320
+      sc_iai_dash_slash_13: -3211466643920527324
+      sc_iai_dash_slash_14: -5108760965925742470
+      sc_iai_dash_slash_15: 4039747350257131943
+      sc_iai_dash_slash_16: 9196726529960961890
+      sc_iai_dash_slash_17: 8746847354927458341
+      sc_iai_dash_slash_18: -2800709839892555437
+      sc_iai_dash_slash_19: -1899229149969300941
+      sc_iai_dash_slash_2: 3035599096922698240
+      sc_iai_dash_slash_20: 5073101276475718184
+      sc_iai_dash_slash_21: 1709455853743569310
+      sc_iai_dash_slash_22: -1243815271667141250
+      sc_iai_dash_slash_23: -8392096145147038261
+      sc_iai_dash_slash_24: -1783398068828536885
+      sc_iai_dash_slash_25: -8211364661865391004
+      sc_iai_dash_slash_26: 7350599284370646149
+      sc_iai_dash_slash_27: -3126132129750909075
+      sc_iai_dash_slash_28: 7258567858377881863
+      sc_iai_dash_slash_29: -634170396253676738
+      sc_iai_dash_slash_3: -1106338160053376208
+      sc_iai_dash_slash_30: 8489541135810890274
+      sc_iai_dash_slash_31: -20124300377381222
+      sc_iai_dash_slash_32: 3949931321934477291
+      sc_iai_dash_slash_33: -9047539073138378635
+      sc_iai_dash_slash_34: 1475025023107660230
+      sc_iai_dash_slash_35: 6546006821554188923
+      sc_iai_dash_slash_36: -5582248635524931439
+      sc_iai_dash_slash_37: -8897289652110558762
+      sc_iai_dash_slash_38: -5420082249006114689
+      sc_iai_dash_slash_39: -1907595929083036626
+      sc_iai_dash_slash_4: 2040692179233796657
+      sc_iai_dash_slash_40: 706764535918479545
+      sc_iai_dash_slash_41: -3106142053029042174
+      sc_iai_dash_slash_42: 1302928474023487941
+      sc_iai_dash_slash_43: 863349923520930937
+      sc_iai_dash_slash_44: -6354833258423872736
+      sc_iai_dash_slash_45: 6535066080051704924
+      sc_iai_dash_slash_46: -3589185986368225532
+      sc_iai_dash_slash_47: -7205947062396873966
+      sc_iai_dash_slash_48: 871276913955100382
+      sc_iai_dash_slash_49: -5228327743733708046
+      sc_iai_dash_slash_5: -1739797652755861081
+      sc_iai_dash_slash_50: 4754868288084300644
+      sc_iai_dash_slash_51: 4648763636422371757
+      sc_iai_dash_slash_52: 1424103513649385119
+      sc_iai_dash_slash_53: -1061047385394941156
+      sc_iai_dash_slash_54: 202091596925495153
+      sc_iai_dash_slash_55: -2495791245640770572
+      sc_iai_dash_slash_56: 6843375645978291359
+      sc_iai_dash_slash_57: -6582052599444969867
+      sc_iai_dash_slash_58: 8069850883011066249
+      sc_iai_dash_slash_59: 1799748960571673425
+      sc_iai_dash_slash_6: -8803230169380852469
+      sc_iai_dash_slash_60: 2719402100461807202
+      sc_iai_dash_slash_61: 8712618452243669252
+      sc_iai_dash_slash_62: -2935376830493015058
+      sc_iai_dash_slash_63: 7601794450660761031
+      sc_iai_dash_slash_64: 7536095219972989855
+      sc_iai_dash_slash_65: -4043944537966002798
+      sc_iai_dash_slash_66: -6557012296098107949
+      sc_iai_dash_slash_67: -4996489559757864954
+      sc_iai_dash_slash_7: 5498086980284580381
+      sc_iai_dash_slash_8: 612913188277063747
+      sc_iai_dash_slash_9: 8746453823541632642
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

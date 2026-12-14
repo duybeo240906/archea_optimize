@@ -1,0 +1,3756 @@
+fileFormatVersion: 2
+guid: 62a6b30be3dbf1f48a2f51f0c039e86b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1982635826045314115
+    second: magic-circle-cast_arcane_0
+  - first:
+      213: -466311537585637175
+    second: magic-circle-cast_arcane_1
+  - first:
+      213: -3370832781719194349
+    second: magic-circle-cast_arcane_2
+  - first:
+      213: 6430956923117972380
+    second: magic-circle-cast_arcane_3
+  - first:
+      213: 6983337053065650405
+    second: magic-circle-cast_arcane_4
+  - first:
+      213: 2550356789387663700
+    second: magic-circle-cast_arcane_5
+  - first:
+      213: -5259115515750115026
+    second: magic-circle-cast_arcane_6
+  - first:
+      213: -8579987987009461547
+    second: magic-circle-cast_arcane_7
+  - first:
+      213: 7083567749935125355
+    second: magic-circle-cast_arcane_8
+  - first:
+      213: 2069855461984022959
+    second: magic-circle-cast_arcane_9
+  - first:
+      213: 513223620047201351
+    second: magic-circle-cast_arcane_10
+  - first:
+      213: 1132799264432275824
+    second: magic-circle-cast_arcane_11
+  - first:
+      213: -7078659476688933407
+    second: magic-circle-cast_arcane_12
+  - first:
+      213: -4248156328267442087
+    second: magic-circle-cast_arcane_13
+  - first:
+      213: 34097022881508873
+    second: magic-circle-cast_arcane_14
+  - first:
+      213: 4962171023536699752
+    second: magic-circle-cast_arcane_15
+  - first:
+      213: 6839101058419008168
+    second: magic-circle-cast_arcane_16
+  - first:
+      213: -3231810487339113246
+    second: magic-circle-cast_arcane_17
+  - first:
+      213: 4662493547802461888
+    second: magic-circle-cast_arcane_18
+  - first:
+      213: 4884376971232988139
+    second: magic-circle-cast_arcane_19
+  - first:
+      213: 4594936640472670434
+    second: magic-circle-cast_arcane_20
+  - first:
+      213: -137007780063518506
+    second: magic-circle-cast_arcane_21
+  - first:
+      213: -3497355705483425810
+    second: magic-circle-cast_arcane_22
+  - first:
+      213: -917096889102213113
+    second: magic-circle-cast_arcane_23
+  - first:
+      213: -499295786509644054
+    second: magic-circle-cast_arcane_24
+  - first:
+      213: -50029199181915292
+    second: magic-circle-cast_arcane_25
+  - first:
+      213: 4953919718291173569
+    second: magic-circle-cast_arcane_26
+  - first:
+      213: 2538129467800661928
+    second: magic-circle-cast_arcane_27
+  - first:
+      213: -7955143241699899449
+    second: magic-circle-cast_arcane_28
+  - first:
+      213: -7064147569272512203
+    second: magic-circle-cast_arcane_29
+  - first:
+      213: 745357970722253145
+    second: magic-circle-cast_arcane_30
+  - first:
+      213: 159797144858536210
+    second: magic-circle-cast_arcane_31
+  - first:
+      213: 990976007083003593
+    second: magic-circle-cast_arcane_32
+  - first:
+      213: -5711210570737387957
+    second: magic-circle-cast_arcane_33
+  - first:
+      213: -4209184657267113615
+    second: magic-circle-cast_arcane_34
+  - first:
+      213: 4936837075316302875
+    second: magic-circle-cast_arcane_35
+  - first:
+      213: -2260832327394944186
+    second: magic-circle-cast_arcane_36
+  - first:
+      213: -5688450896663849818
+    second: magic-circle-cast_arcane_37
+  - first:
+      213: 7285877737690945513
+    second: magic-circle-cast_arcane_38
+  - first:
+      213: 2560152424170453047
+    second: magic-circle-cast_arcane_39
+  - first:
+      213: 7706917360501070908
+    second: magic-circle-cast_arcane_40
+  - first:
+      213: -4216523189643413967
+    second: magic-circle-cast_arcane_41
+  - first:
+      213: -7703096600391242349
+    second: magic-circle-cast_arcane_42
+  - first:
+      213: -4417359830096955941
+    second: magic-circle-cast_arcane_43
+  - first:
+      213: 1191248554048313027
+    second: magic-circle-cast_arcane_44
+  - first:
+      213: -3520845120625622164
+    second: magic-circle-cast_arcane_45
+  - first:
+      213: -3983307979894817346
+    second: magic-circle-cast_arcane_46
+  - first:
+      213: 7135990814365788590
+    second: magic-circle-cast_arcane_47
+  - first:
+      213: -7309072070048317296
+    second: magic-circle-cast_arcane_48
+  - first:
+      213: -3427383064213520997
+    second: magic-circle-cast_arcane_49
+  - first:
+      213: -6435268091202251684
+    second: magic-circle-cast_arcane_50
+  - first:
+      213: 4276702116826004246
+    second: magic-circle-cast_arcane_51
+  - first:
+      213: 1932474864714232203
+    second: magic-circle-cast_arcane_52
+  - first:
+      213: 5106494082022946412
+    second: magic-circle-cast_arcane_53
+  - first:
+      213: 5202391688807635339
+    second: magic-circle-cast_arcane_54
+  - first:
+      213: -4047304764140683380
+    second: magic-circle-cast_arcane_55
+  - first:
+      213: -8006476462205416546
+    second: magic-circle-cast_arcane_56
+  - first:
+      213: 270086848457845121
+    second: magic-circle-cast_arcane_57
+  - first:
+      213: 9036551822740750467
+    second: magic-circle-cast_arcane_58
+  - first:
+      213: 8547484395908395060
+    second: magic-circle-cast_arcane_59
+  - first:
+      213: 6999241923452143230
+    second: magic-circle-cast_arcane_60
+  - first:
+      213: 7911959940927461956
+    second: magic-circle-cast_arcane_61
+  - first:
+      213: 4998912525708856265
+    second: magic-circle-cast_arcane_62
+  - first:
+      213: 5374396949396681635
+    second: magic-circle-cast_arcane_63
+  - first:
+      213: -8067122023794623555
+    second: magic-circle-cast_arcane_64
+  - first:
+      213: 8675176150518102508
+    second: magic-circle-cast_arcane_65
+  - first:
+      213: -1325184532449227838
+    second: magic-circle-cast_arcane_66
+  - first:
+      213: 1501049306065594453
+    second: magic-circle-cast_arcane_67
+  - first:
+      213: -7897568861401506410
+    second: magic-circle-cast_arcane_68
+  - first:
+      213: 5010732768373365759
+    second: magic-circle-cast_arcane_69
+  - first:
+      213: 6265452835980445095
+    second: magic-circle-cast_arcane_70
+  - first:
+      213: -1875446337512123559
+    second: magic-circle-cast_arcane_71
+  - first:
+      213: -6570938488496218923
+    second: magic-circle-cast_arcane_72
+  - first:
+      213: 8612934687411816263
+    second: magic-circle-cast_arcane_73
+  - first:
+      213: 640829711327653179
+    second: magic-circle-cast_arcane_74
+  - first:
+      213: 1013360872545786593
+    second: magic-circle-cast_arcane_75
+  - first:
+      213: -5469596952163418884
+    second: magic-circle-cast_arcane_76
+  - first:
+      213: 1165977304980505951
+    second: magic-circle-cast_arcane_77
+  - first:
+      213: 5167691321888029829
+    second: magic-circle-cast_arcane_78
+  - first:
+      213: -2575303986158187816
+    second: magic-circle-cast_arcane_79
+  - first:
+      213: -6666856263374904225
+    second: magic-circle-cast_arcane_80
+  - first:
+      213: -1854940057413126656
+    second: magic-circle-cast_arcane_81
+  - first:
+      213: -8721240062694867363
+    second: magic-circle-cast_arcane_82
+  - first:
+      213: 1094999531438406380
+    second: magic-circle-cast_arcane_83
+  - first:
+      213: -4898511573117836244
+    second: magic-circle-cast_arcane_84
+  - first:
+      213: 4525604743705986839
+    second: magic-circle-cast_arcane_85
+  - first:
+      213: 5631168900227536002
+    second: magic-circle-cast_arcane_86
+  - first:
+      213: 3690464537065782895
+    second: magic-circle-cast_arcane_87
+  - first:
+      213: -6626166709119602041
+    second: magic-circle-cast_arcane_88
+  - first:
+      213: 4879697712373456792
+    second: magic-circle-cast_arcane_89
+  - first:
+      213: -4140593304303057929
+    second: magic-circle-cast_arcane_90
+  - first:
+      213: 6351701896672985349
+    second: magic-circle-cast_arcane_91
+  - first:
+      213: -2236066445176079356
+    second: magic-circle-cast_arcane_92
+  - first:
+      213: 8647093005805008114
+    second: magic-circle-cast_arcane_93
+  - first:
+      213: -174292896620201943
+    second: magic-circle-cast_arcane_94
+  - first:
+      213: 7695185114304114542
+    second: magic-circle-cast_arcane_95
+  - first:
+      213: -6851632829319821874
+    second: magic-circle-cast_arcane_96
+  - first:
+      213: 4078194359368714246
+    second: magic-circle-cast_arcane_97
+  - first:
+      213: 6574246938676145147
+    second: magic-circle-cast_arcane_98
+  - first:
+      213: -5638054231594908278
+    second: magic-circle-cast_arcane_99
+  - first:
+      213: -5721866779387926970
+    second: magic-circle-cast_arcane_100
+  - first:
+      213: 5285104285757134874
+    second: magic-circle-cast_arcane_101
+  - first:
+      213: 2362612686829524557
+    second: magic-circle-cast_arcane_102
+  - first:
+      213: -5302257187066456205
+    second: magic-circle-cast_arcane_103
+  - first:
+      213: 5823263935987399065
+    second: magic-circle-cast_arcane_104
+  - first:
+      213: 2064379590700819356
+    second: magic-circle-cast_arcane_105
+  - first:
+      213: -4586457191062525314
+    second: magic-circle-cast_arcane_106
+  - first:
+      213: -174486350917999456
+    second: magic-circle-cast_arcane_107
+  - first:
+      213: -5984922492031387947
+    second: magic-circle-cast_arcane_108
+  - first:
+      213: -5692605296112062500
+    second: magic-circle-cast_arcane_109
+  - first:
+      213: 7085893937745205056
+    second: magic-circle-cast_arcane_110
+  - first:
+      213: 5690549108328885453
+    second: magic-circle-cast_arcane_111
+  - first:
+      213: 1143731776829426432
+    second: magic-circle-cast_arcane_112
+  - first:
+      213: 2289784754336133866
+    second: magic-circle-cast_arcane_113
+  - first:
+      213: 4155725753301450095
+    second: magic-circle-cast_arcane_114
+  - first:
+      213: -3981326260858977421
+    second: magic-circle-cast_arcane_115
+  - first:
+      213: 4776611777409255410
+    second: magic-circle-cast_arcane_116
+  - first:
+      213: 2289164956656796726
+    second: magic-circle-cast_arcane_117
+  - first:
+      213: 3815343054793471029
+    second: magic-circle-cast_arcane_118
+  - first:
+      213: 2087851899952918982
+    second: magic-circle-cast_arcane_119
+  - first:
+      213: 5666585347121645835
+    second: magic-circle-cast_arcane_120
+  - first:
+      213: 6821027710084323712
+    second: magic-circle-cast_arcane_121
+  - first:
+      213: -8455352733681985533
+    second: magic-circle-cast_arcane_122
+  - first:
+      213: 5807881681354749085
+    second: magic-circle-cast_arcane_123
+  - first:
+      213: -8955028539933750741
+    second: magic-circle-cast_arcane_124
+  - first:
+      213: -4685246796507344491
+    second: magic-circle-cast_arcane_125
+  - first:
+      213: -2042010022943216981
+    second: magic-circle-cast_arcane_126
+  - first:
+      213: -5833635378289051192
+    second: magic-circle-cast_arcane_127
+  - first:
+      213: 5821315002492532631
+    second: magic-circle-cast_arcane_128
+  - first:
+      213: -1357266275004089761
+    second: magic-circle-cast_arcane_129
+  - first:
+      213: 5998207028040617264
+    second: magic-circle-cast_arcane_130
+  - first:
+      213: -6501042431341441726
+    second: magic-circle-cast_arcane_131
+  - first:
+      213: -1603101249049256594
+    second: magic-circle-cast_arcane_132
+  - first:
+      213: -9026852830452423848
+    second: magic-circle-cast_arcane_133
+  - first:
+      213: 7275368171112828848
+    second: magic-circle-cast_arcane_134
+  - first:
+      213: -7301145929010767318
+    second: magic-circle-cast_arcane_135
+  - first:
+      213: -8796736788534882462
+    second: magic-circle-cast_arcane_136
+  - first:
+      213: -6591692665503787661
+    second: magic-circle-cast_arcane_137
+  - first:
+      213: -3731975446196238514
+    second: magic-circle-cast_arcane_138
+  - first:
+      213: -8066424850739615625
+    second: magic-circle-cast_arcane_139
+  - first:
+      213: 9052711721529161937
+    second: magic-circle-cast_arcane_140
+  - first:
+      213: 3208649446754253479
+    second: magic-circle-cast_arcane_141
+  - first:
+      213: -1051202679925471051
+    second: magic-circle-cast_arcane_142
+  - first:
+      213: 8251845811170122564
+    second: magic-circle-cast_arcane_143
+  - first:
+      213: -168581819509424595
+    second: magic-circle-cast_arcane_144
+  - first:
+      213: 314542340393784449
+    second: magic-circle-cast_arcane_145
+  - first:
+      213: -4076565723961953798
+    second: magic-circle-cast_arcane_146
+  - first:
+      213: 2018633074348440379
+    second: magic-circle-cast_arcane_147
+  - first:
+      213: -4173200082111361413
+    second: magic-circle-cast_arcane_148
+  - first:
+      213: 706732840361612479
+    second: magic-circle-cast_arcane_149
+  - first:
+      213: -6955785658725019520
+    second: magic-circle-cast_arcane_150
+  - first:
+      213: 1910291023674862487
+    second: magic-circle-cast_arcane_151
+  - first:
+      213: 2590310126256444141
+    second: magic-circle-cast_arcane_152
+  - first:
+      213: -8808742986044403804
+    second: magic-circle-cast_arcane_153
+  - first:
+      213: -3028020510449243563
+    second: magic-circle-cast_arcane_154
+  - first:
+      213: -1220237448343402379
+    second: magic-circle-cast_arcane_155
+  - first:
+      213: -1302623782299226890
+    second: magic-circle-cast_arcane_156
+  - first:
+      213: 8030834377469808823
+    second: magic-circle-cast_arcane_157
+  - first:
+      213: 8304632004081832718
+    second: magic-circle-cast_arcane_158
+  - first:
+      213: 4010511319261579483
+    second: magic-circle-cast_arcane_159
+  - first:
+      213: -8377504299289738808
+    second: magic-circle-cast_arcane_160
+  - first:
+      213: 5432991205944615219
+    second: magic-circle-cast_arcane_161
+  - first:
+      213: 6912725215889850555
+    second: magic-circle-cast_arcane_162
+  - first:
+      213: 167795888766082792
+    second: magic-circle-cast_arcane_163
+  - first:
+      213: -3996137184097390076
+    second: magic-circle-cast_arcane_164
+  - first:
+      213: 787465251989962973
+    second: magic-circle-cast_arcane_165
+  - first:
+      213: 8998332480746303262
+    second: magic-circle-cast_arcane_166
+  - first:
+      213: 1184978493505231076
+    second: magic-circle-cast_arcane_167
+  - first:
+      213: -5699534859295823185
+    second: magic-circle-cast_arcane_168
+  - first:
+      213: -1387008414922008449
+    second: magic-circle-cast_arcane_169
+  - first:
+      213: 9207272181842742150
+    second: magic-circle-cast_arcane_170
+  - first:
+      213: 6675024351212543412
+    second: magic-circle-cast_arcane_171
+  - first:
+      213: -4227938303321007983
+    second: magic-circle-cast_arcane_172
+  - first:
+      213: 3790736155377715945
+    second: magic-circle-cast_arcane_173
+  - first:
+      213: 1201007571894603306
+    second: magic-circle-cast_arcane_174
+  - first:
+      213: -1344115536514899212
+    second: magic-circle-cast_arcane_175
+  - first:
+      213: 8759129496640762779
+    second: magic-circle-cast_arcane_176
+  - first:
+      213: 3013599647729276289
+    second: magic-circle-cast_arcane_177
+  - first:
+      213: -711121409965559641
+    second: magic-circle-cast_arcane_178
+  - first:
+      213: -4888599857421993144
+    second: magic-circle-cast_arcane_179
+  - first:
+      213: 7583729770109991926
+    second: magic-circle-cast_arcane_180
+  - first:
+      213: 2650580965278589541
+    second: magic-circle-cast_arcane_181
+  - first:
+      213: -6247027005046830297
+    second: magic-circle-cast_arcane_182
+  - first:
+      213: 3622921923226115033
+    second: magic-circle-cast_arcane_183
+  - first:
+      213: -2164979002742390920
+    second: magic-circle-cast_arcane_184
+  - first:
+      213: -2462620494089917856
+    second: magic-circle-cast_arcane_185
+  - first:
+      213: -2557458546023314533
+    second: magic-circle-cast_arcane_186
+  - first:
+      213: -6488867549125457613
+    second: magic-circle-cast_arcane_187
+  - first:
+      213: -1682028884116939392
+    second: magic-circle-cast_arcane_188
+  - first:
+      213: 2797576147593801306
+    second: magic-circle-cast_arcane_189
+  - first:
+      213: -5519596819575015411
+    second: magic-circle-cast_arcane_190
+  - first:
+      213: 1033073349561877664
+    second: magic-circle-cast_arcane_191
+  - first:
+      213: -3227692383229194008
+    second: magic-circle-cast_arcane_192
+  - first:
+      213: -8187095937761017625
+    second: magic-circle-cast_arcane_193
+  - first:
+      213: 7233223566345938544
+    second: magic-circle-cast_arcane_194
+  - first:
+      213: 7446911144108405096
+    second: magic-circle-cast_arcane_195
+  - first:
+      213: -9073220315111153342
+    second: magic-circle-cast_arcane_196
+  - first:
+      213: -101689212044673319
+    second: magic-circle-cast_arcane_197
+  - first:
+      213: -8611663227052605924
+    second: magic-circle-cast_arcane_198
+  - first:
+      213: -3441503564624665156
+    second: magic-circle-cast_arcane_199
+  - first:
+      213: 4381692608373750561
+    second: magic-circle-cast_arcane_200
+  - first:
+      213: 1151151752144735988
+    second: magic-circle-cast_arcane_201
+  - first:
+      213: 7439237374934978714
+    second: magic-circle-cast_arcane_202
+  - first:
+      213: -2141176519731408031
+    second: magic-circle-cast_arcane_203
+  - first:
+      213: -2390373839756409780
+    second: magic-circle-cast_arcane_204
+  - first:
+      213: 8110886844928544349
+    second: magic-circle-cast_arcane_205
+  - first:
+      213: 1044429986038770298
+    second: magic-circle-cast_arcane_206
+  - first:
+      213: 3489449207179499169
+    second: magic-circle-cast_arcane_207
+  - first:
+      213: -1405304662556990925
+    second: magic-circle-cast_arcane_208
+  - first:
+      213: 3705394144203475173
+    second: magic-circle-cast_arcane_209
+  - first:
+      213: 2455786474743718566
+    second: magic-circle-cast_arcane_210
+  - first:
+      213: 5010764868851367027
+    second: magic-circle-cast_arcane_211
+  - first:
+      213: -1619476428569643658
+    second: magic-circle-cast_arcane_212
+  - first:
+      213: -537152222105589713
+    second: magic-circle-cast_arcane_213
+  - first:
+      213: -961842517097732514
+    second: magic-circle-cast_arcane_214
+  - first:
+      213: -5817060946576756674
+    second: magic-circle-cast_arcane_215
+  - first:
+      213: 7255024868468766768
+    second: magic-circle-cast_arcane_216
+  - first:
+      213: -38610326538447402
+    second: magic-circle-cast_arcane_217
+  - first:
+      213: -6413797112106415557
+    second: magic-circle-cast_arcane_218
+  - first:
+      213: -8249835320719920795
+    second: magic-circle-cast_arcane_219
+  - first:
+      213: -4378700736651610624
+    second: magic-circle-cast_arcane_220
+  - first:
+      213: -3041140744103643699
+    second: magic-circle-cast_arcane_221
+  - first:
+      213: -3549216855447840534
+    second: magic-circle-cast_arcane_222
+  - first:
+      213: -1729706042725398991
+    second: magic-circle-cast_arcane_223
+  - first:
+      213: 6355264402015233627
+    second: magic-circle-cast_arcane_224
+  - first:
+      213: 4559523598667203345
+    second: magic-circle-cast_arcane_225
+  - first:
+      213: -1113436067043071908
+    second: magic-circle-cast_arcane_226
+  - first:
+      213: -4379190254194428251
+    second: magic-circle-cast_arcane_227
+  - first:
+      213: 4517723518235902352
+    second: magic-circle-cast_arcane_228
+  - first:
+      213: -5454720722482294962
+    second: magic-circle-cast_arcane_229
+  - first:
+      213: 4464871621855303985
+    second: magic-circle-cast_arcane_230
+  - first:
+      213: -656815208739512808
+    second: magic-circle-cast_arcane_231
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0935507f953c8224dad2993c5ed6027d
+      internalID: 896451591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_001
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 387a321cfa7820c43a8454f1d5cef355
+      internalID: -1000514432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_002
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dba118e804b74574da1604fddb62644e
+      internalID: 1633822978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_003
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a29f57f1448bd34d992af8e1abbd1f7
+      internalID: -1603888595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_004
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd7f28fa06f343f48a555f124b1fc044
+      internalID: -1203742870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_005
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db8774d8a4f0a3848ad608dc84947f36
+      internalID: -428456946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_006
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c96a7089255564428c6a821f88e8e06
+      internalID: 1575898439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_007
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51b47ae9e7f1a1947b2ea569df0a6c9e
+      internalID: 3427917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_008
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 423ddc47970dbaa4b92d14b54118f701
+      internalID: 522548348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_009
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ef4fcef5dec4d46bbfa9a810ca2e03
+      internalID: 357509871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_010
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02c86758de4cf7746a927b94c3078e95
+      internalID: 1440613591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_011
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c02c95f7ba34014b9917738910b5d5e
+      internalID: 1996645996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfb6f893c930be242b5c2f906aa50336
+      internalID: 449227240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_013
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4651cbf87e83a4d43bc6ed33d92b271c
+      internalID: -1773020687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_014
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f174a7c1ae1b381489cb6a4f1a561272
+      internalID: 1534857353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_015
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5196893184096da418e7b09f7df7e69c
+      internalID: -1285444435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_016
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a578efbd321d79c4c923fa6515d3e44a
+      internalID: -1266465951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_017
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e0e25df7b0ba44396dff063a2d4755
+      internalID: -1479207948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_018
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 690bd50aad6f7e141bc5adb1f54352d6
+      internalID: -1892590857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_019
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9911e88353f6e114ca8816de956c1b08
+      internalID: 1769569703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_020
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ef229d24c0b1904b93c22088aadb5ce
+      internalID: -1483137505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_021
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73305b2412e33334490067a0a275dc50
+      internalID: -219145510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_022
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 273238bdd71211a45b1d780cb944cabf
+      internalID: 1092049881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_023
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d42ab57e4c20d642805fdd421cfdc6e
+      internalID: 1180533006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e3449fb0bb044d4aadf36ed62fe9950
+      internalID: -427411817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_025
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34d7319557b65cf44903689b90e4695e
+      internalID: 1243810710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_026
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 743952542a8a45c4a9164ab840e36ca0
+      internalID: -608461339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_027
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 421f268800ff3ef41be693f1904c31b1
+      internalID: -846560804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_028
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf6768a5f2bb70a43ac230e41d0eb8d7
+      internalID: -910507342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_029
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b97db7249d7690248a65e830a3640f21
+      internalID: -1450771584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_030
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1027f39b7166bf448672763a74a13c6
+      internalID: -685623878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_031
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c830edceb8f40642a3b7579f9705382
+      internalID: 1451300579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_032
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e44a52f45dd45c9449e6f6f6a6256c1d
+      internalID: -1038605587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_033
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0eebe3e7c770264791261e8fab948dd
+      internalID: 579165480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_034
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ccd1896d66fbf443b02f0098b2a97ef
+      internalID: 1878947913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_035
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6d30fd5fe22e1d4dab94f68b2219e64
+      internalID: 589653044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0f31c5bf64a4b045b822e13b8db4f7e
+      internalID: -887713022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_037
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 032c8ba7d0f3d6147a6badab15081c59
+      internalID: 1869755080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_038
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d0f1018522a3a9469c143969d583189
+      internalID: -1852123780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_039
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d897933924af6d746a3a961ea3d3e4b2
+      internalID: 1859728820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_040
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ba784754edb0d438858123446c4354
+      internalID: -471259491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_041
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 919ab89f72b893745a25a50631b2505c
+      internalID: 160605107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_042
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a011a30c334d38479269c9648c8bcd1
+      internalID: -1865536626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_043
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43b4cc0fb169b7e4cb929f645a762779
+      internalID: 358575990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_044
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a6c0d3f20e7b7a4cb369ea3ff2d1cc7
+      internalID: 840151534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_045
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87f5a9d4b2f301a489c425cfce08211a
+      internalID: -1259354176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_046
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6330a9c8584475d47b6ff49ca3224656
+      internalID: 1675799822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_047
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4d9933ba6b42ef4281457328dc346cc
+      internalID: 1139346553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34fed5bee9be43345b90494a6e8f23c8
+      internalID: -1249273681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_049
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64243ae4cd0beaa498d38cde29da3f98
+      internalID: 165294188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_050
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e6c600777942f14baa006667e8af0a1
+      internalID: -636786103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_051
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77b9d45a328029246a8f15d339881617
+      internalID: 1884237027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_052
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24528dd4624583644901734e58d5389d
+      internalID: 1448421859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_053
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12bd6d0ac17fede499d45c95e23ca792
+      internalID: -3378014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_054
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e0f49f1b263ea74485455fd427b6198
+      internalID: -836422399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_055
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c084cd42038ab1c47b9020061a4dc7f9
+      internalID: 732118151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_056
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68a1d9c2cdf482147843ccad32bc7f6f
+      internalID: 864766472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_057
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7cdf40e5256d6c45b401e1cf21ba21d
+      internalID: 84190474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_058
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97f2d2f304d104e42a1ec2c5143b43d2
+      internalID: -1449054012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_059
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af80c783317e8d24b9da39bf70b98af4
+      internalID: -976951914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 979bb7d17a9f610429ae815645847207
+      internalID: 1686496582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_061
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3753e135ac2d46141bc470a27152088b
+      internalID: 1337101252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_062
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f3530743e2ee194e9e8c2aa7fe8da22
+      internalID: -2000387323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_063
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c85e2f1639094eb44ae9b8392c05395e
+      internalID: 491390929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_064
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ee57878c5372fc43a7824fb6155f7b8
+      internalID: -327587054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_065
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24fe3db8eb0dd1648bf62927d732c079
+      internalID: 131617043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_066
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d89ead0f88301b47889bf3ab1aef8f0
+      internalID: 1396045051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_067
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a216e112a66a8694bb74d9175dd51987
+      internalID: 864060921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_068
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b9e93d3496fee24c995fe3f3810ced9
+      internalID: -1254573604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_069
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f993312b1619534409b806c3f065e44f
+      internalID: 9312001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_070
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d8ddc349eb6167429199c1483122976
+      internalID: 637872128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_071
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f090021540f6324fb3eb3cfd4f12d27
+      internalID: -2049798921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1477b135e15e6fa438df5beaabe78a1d
+      internalID: -1002441435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_073
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 463b6cc582efee84890b5cfe814d1ce4
+      internalID: 1068352754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_074
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d969071cbaf536b46a9e3a77ab2521ef
+      internalID: 418184914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_075
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 478168d1287706b4c9d26a88f915a6b0
+      internalID: -1897659526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_076
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0cf8c6edeb72e147a17ceec8bd2be40
+      internalID: 2037430776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_077
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20986da64d4457246977f92ce50531f8
+      internalID: -467983828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_078
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c2b3a12849731f498a9be64d8c24903
+      internalID: -1433756755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_079
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 288e053260701534cb4565aa591013d7
+      internalID: 526255345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_080
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f0c7b30fb7e3244aa0d7d9518670624
+      internalID: -1382181455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_081
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e598164aa02b439419149af8adaf4e74
+      internalID: 220763689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_082
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6238efe5bfd59b744ad254a3ca881cf5
+      internalID: -1492906198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_083
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56fe511c52afc7e4d9fb331c521ef00e
+      internalID: 2064188031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f16fe244f4001bd4bb75f01ff82eb0d9
+      internalID: 1202962156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_085
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 524ff62d2d1ab6c40893f9ecf1a2c77f
+      internalID: 1638934646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_086
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0266464d48c6554d96eb28183d1cce6
+      internalID: -2048683293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_087
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33584c544d1288e4ba8e09a7d5432bab
+      internalID: -342273850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_088
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4db75a7b6f5e28a48ab690658d23350e
+      internalID: 568186445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_089
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74068b465cc70ba4d91e419862f1de30
+      internalID: -815820045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_090
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e2308047b55b3e45b79f107fff37683
+      internalID: 339398800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_091
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b637b49dcd6151419a8ecdfc7e169f8
+      internalID: 162634890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_092
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99c7eae5dcd753546b960f2399acb963
+      internalID: -1466469876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_093
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01f9bb75f2bb753449e15a44ec848dc8
+      internalID: 883137736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_094
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a366c61dc329d07468c77e7edd7f9814
+      internalID: 998433712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_095
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d49c73f65b680b47901eb1278a5951e
+      internalID: 271168402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_096
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c366899fc161e4d94dd9e397598aba
+      internalID: -85597746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_097
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a4014edc7a80a1469f8f17fa16c9fff
+      internalID: 1696484341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_098
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff69a3c066580064a9e6b2b7cab1bfdc
+      internalID: -2078143321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_099
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecf93d5f92ff3a34d83fbdd7b60d13b9
+      internalID: 898268705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_100
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83a13e0666df07f428f3744bee60e867
+      internalID: -5721866779387926970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_101
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1636a87b443724749875339cc4ff22d8
+      internalID: 5285104285757134874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_102
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3632f24a6d6093145bc6ac795c7c3038
+      internalID: 2362612686829524557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_103
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2c4eaee8f9a8c9498421d8b5bb44907
+      internalID: -5302257187066456205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_104
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2501942397634b541b1a3eb12a1b22ce
+      internalID: 5823263935987399065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_105
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2f145084e2f0584db4b91b46d00d8fd
+      internalID: 2064379590700819356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_106
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61d6cc0fde99e3a49b6bdefdcc377499
+      internalID: -4586457191062525314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_107
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 965db340bbcacb04590d1608b469aeb1
+      internalID: -174486350917999456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8bdda72527c30c42ad813f3439f3e85
+      internalID: -5984922492031387947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_109
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf07c4bc1fd62c84cae0fa7cf9906f12
+      internalID: -5692605296112062500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_110
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 450bee4a0351bfd4bb686520217d0dee
+      internalID: 7085893937745205056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_111
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 105435c0eee82404f8a02bf98bdaefcd
+      internalID: 5690549108328885453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_112
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3cca71d90d67234ab0f00bcd211f9e7
+      internalID: 1143731776829426432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_113
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e77fe093ac6297141a17ea94446f58e5
+      internalID: 2289784754336133866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_114
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b5c23965473ff44fba5c6242016e8f3
+      internalID: 4155725753301450095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_115
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3d99c5898167b8418a6ff7817fcb0c8
+      internalID: -3981326260858977421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_116
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5e0572353f17934b8f2137f79e5b992
+      internalID: 4776611777409255410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic-circle-cast_arcane_117
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c1d9ccdf43a6b94aab6f00213ddebb5
+      internalID: 2289164956656796726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e913ebffde6493e4086d73269541d635
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      magic-circle-cast_arcane_0: -1982635826045314115
+      magic-circle-cast_arcane_000: 896451591
+      magic-circle-cast_arcane_001: -1000514432
+      magic-circle-cast_arcane_002: 1633822978
+      magic-circle-cast_arcane_003: -1603888595
+      magic-circle-cast_arcane_004: -1203742870
+      magic-circle-cast_arcane_005: -428456946
+      magic-circle-cast_arcane_006: 1575898439
+      magic-circle-cast_arcane_007: 3427917
+      magic-circle-cast_arcane_008: 522548348
+      magic-circle-cast_arcane_009: 357509871
+      magic-circle-cast_arcane_010: 1440613591
+      magic-circle-cast_arcane_011: 1996645996
+      magic-circle-cast_arcane_012: 449227240
+      magic-circle-cast_arcane_013: -1773020687
+      magic-circle-cast_arcane_014: 1534857353
+      magic-circle-cast_arcane_015: -1285444435
+      magic-circle-cast_arcane_016: -1266465951
+      magic-circle-cast_arcane_017: -1479207948
+      magic-circle-cast_arcane_018: -1892590857
+      magic-circle-cast_arcane_019: 1769569703
+      magic-circle-cast_arcane_020: -1483137505
+      magic-circle-cast_arcane_021: -219145510
+      magic-circle-cast_arcane_022: 1092049881
+      magic-circle-cast_arcane_023: 1180533006
+      magic-circle-cast_arcane_024: -427411817
+      magic-circle-cast_arcane_025: 1243810710
+      magic-circle-cast_arcane_026: -608461339
+      magic-circle-cast_arcane_027: -846560804
+      magic-circle-cast_arcane_028: -910507342
+      magic-circle-cast_arcane_029: -1450771584
+      magic-circle-cast_arcane_030: -685623878
+      magic-circle-cast_arcane_031: 1451300579
+      magic-circle-cast_arcane_032: -1038605587
+      magic-circle-cast_arcane_033: 579165480
+      magic-circle-cast_arcane_034: 1878947913
+      magic-circle-cast_arcane_035: 589653044
+      magic-circle-cast_arcane_036: -887713022
+      magic-circle-cast_arcane_037: 1869755080
+      magic-circle-cast_arcane_038: -1852123780
+      magic-circle-cast_arcane_039: 1859728820
+      magic-circle-cast_arcane_040: -471259491
+      magic-circle-cast_arcane_041: 160605107
+      magic-circle-cast_arcane_042: -1865536626
+      magic-circle-cast_arcane_043: 358575990
+      magic-circle-cast_arcane_044: 840151534
+      magic-circle-cast_arcane_045: -1259354176
+      magic-circle-cast_arcane_046: 1675799822
+      magic-circle-cast_arcane_047: 1139346553
+      magic-circle-cast_arcane_048: -1249273681
+      magic-circle-cast_arcane_049: 165294188
+      magic-circle-cast_arcane_050: -636786103
+      magic-circle-cast_arcane_051: 1884237027
+      magic-circle-cast_arcane_052: 1448421859
+      magic-circle-cast_arcane_053: -3378014
+      magic-circle-cast_arcane_054: -836422399
+      magic-circle-cast_arcane_055: 732118151
+      magic-circle-cast_arcane_056: 864766472
+      magic-circle-cast_arcane_057: 84190474
+      magic-circle-cast_arcane_058: -1449054012
+      magic-circle-cast_arcane_059: -976951914
+      magic-circle-cast_arcane_060: 1686496582
+      magic-circle-cast_arcane_061: 1337101252
+      magic-circle-cast_arcane_062: -2000387323
+      magic-circle-cast_arcane_063: 491390929
+      magic-circle-cast_arcane_064: -327587054
+      magic-circle-cast_arcane_065: 131617043
+      magic-circle-cast_arcane_066: 1396045051
+      magic-circle-cast_arcane_067: 864060921
+      magic-circle-cast_arcane_068: -1254573604
+      magic-circle-cast_arcane_069: 9312001
+      magic-circle-cast_arcane_070: 637872128
+      magic-circle-cast_arcane_071: -2049798921
+      magic-circle-cast_arcane_072: -1002441435
+      magic-circle-cast_arcane_073: 1068352754
+      magic-circle-cast_arcane_074: 418184914
+      magic-circle-cast_arcane_075: -1897659526
+      magic-circle-cast_arcane_076: 2037430776
+      magic-circle-cast_arcane_077: -467983828
+      magic-circle-cast_arcane_078: -1433756755
+      magic-circle-cast_arcane_079: 526255345
+      magic-circle-cast_arcane_080: -1382181455
+      magic-circle-cast_arcane_081: 220763689
+      magic-circle-cast_arcane_082: -1492906198
+      magic-circle-cast_arcane_083: 2064188031
+      magic-circle-cast_arcane_084: 1202962156
+      magic-circle-cast_arcane_085: 1638934646
+      magic-circle-cast_arcane_086: -2048683293
+      magic-circle-cast_arcane_087: -342273850
+      magic-circle-cast_arcane_088: 568186445
+      magic-circle-cast_arcane_089: -815820045
+      magic-circle-cast_arcane_090: 339398800
+      magic-circle-cast_arcane_091: 162634890
+      magic-circle-cast_arcane_092: -1466469876
+      magic-circle-cast_arcane_093: 883137736
+      magic-circle-cast_arcane_094: 998433712
+      magic-circle-cast_arcane_095: 271168402
+      magic-circle-cast_arcane_096: -85597746
+      magic-circle-cast_arcane_097: 1696484341
+      magic-circle-cast_arcane_098: -2078143321
+      magic-circle-cast_arcane_099: 898268705
+      magic-circle-cast_arcane_1: -466311537585637175
+      magic-circle-cast_arcane_10: 513223620047201351
+      magic-circle-cast_arcane_100: -5721866779387926970
+      magic-circle-cast_arcane_101: 5285104285757134874
+      magic-circle-cast_arcane_102: 2362612686829524557
+      magic-circle-cast_arcane_103: -5302257187066456205
+      magic-circle-cast_arcane_104: 5823263935987399065
+      magic-circle-cast_arcane_105: 2064379590700819356
+      magic-circle-cast_arcane_106: -4586457191062525314
+      magic-circle-cast_arcane_107: -174486350917999456
+      magic-circle-cast_arcane_108: -5984922492031387947
+      magic-circle-cast_arcane_109: -5692605296112062500
+      magic-circle-cast_arcane_11: 1132799264432275824
+      magic-circle-cast_arcane_110: 7085893937745205056
+      magic-circle-cast_arcane_111: 5690549108328885453
+      magic-circle-cast_arcane_112: 1143731776829426432
+      magic-circle-cast_arcane_113: 2289784754336133866
+      magic-circle-cast_arcane_114: 4155725753301450095
+      magic-circle-cast_arcane_115: -3981326260858977421
+      magic-circle-cast_arcane_116: 4776611777409255410
+      magic-circle-cast_arcane_117: 2289164956656796726
+      magic-circle-cast_arcane_118: 3815343054793471029
+      magic-circle-cast_arcane_119: 2087851899952918982
+      magic-circle-cast_arcane_12: -7078659476688933407
+      magic-circle-cast_arcane_120: 5666585347121645835
+      magic-circle-cast_arcane_121: 6821027710084323712
+      magic-circle-cast_arcane_122: -8455352733681985533
+      magic-circle-cast_arcane_123: 5807881681354749085
+      magic-circle-cast_arcane_124: -8955028539933750741
+      magic-circle-cast_arcane_125: -4685246796507344491
+      magic-circle-cast_arcane_126: -2042010022943216981
+      magic-circle-cast_arcane_127: -5833635378289051192
+      magic-circle-cast_arcane_128: 5821315002492532631
+      magic-circle-cast_arcane_129: -1357266275004089761
+      magic-circle-cast_arcane_13: -4248156328267442087
+      magic-circle-cast_arcane_130: 5998207028040617264
+      magic-circle-cast_arcane_131: -6501042431341441726
+      magic-circle-cast_arcane_132: -1603101249049256594
+      magic-circle-cast_arcane_133: -9026852830452423848
+      magic-circle-cast_arcane_134: 7275368171112828848
+      magic-circle-cast_arcane_135: -7301145929010767318
+      magic-circle-cast_arcane_136: -8796736788534882462
+      magic-circle-cast_arcane_137: -6591692665503787661
+      magic-circle-cast_arcane_138: -3731975446196238514
+      magic-circle-cast_arcane_139: -8066424850739615625
+      magic-circle-cast_arcane_14: 34097022881508873
+      magic-circle-cast_arcane_140: 9052711721529161937
+      magic-circle-cast_arcane_141: 3208649446754253479
+      magic-circle-cast_arcane_142: -1051202679925471051
+      magic-circle-cast_arcane_143: 8251845811170122564
+      magic-circle-cast_arcane_144: -168581819509424595
+      magic-circle-cast_arcane_145: 314542340393784449
+      magic-circle-cast_arcane_146: -4076565723961953798
+      magic-circle-cast_arcane_147: 2018633074348440379
+      magic-circle-cast_arcane_148: -4173200082111361413
+      magic-circle-cast_arcane_149: 706732840361612479
+      magic-circle-cast_arcane_15: 4962171023536699752
+      magic-circle-cast_arcane_150: -6955785658725019520
+      magic-circle-cast_arcane_151: 1910291023674862487
+      magic-circle-cast_arcane_152: 2590310126256444141
+      magic-circle-cast_arcane_153: -8808742986044403804
+      magic-circle-cast_arcane_154: -3028020510449243563
+      magic-circle-cast_arcane_155: -1220237448343402379
+      magic-circle-cast_arcane_156: -1302623782299226890
+      magic-circle-cast_arcane_157: 8030834377469808823
+      magic-circle-cast_arcane_158: 8304632004081832718
+      magic-circle-cast_arcane_159: 4010511319261579483
+      magic-circle-cast_arcane_16: 6839101058419008168
+      magic-circle-cast_arcane_160: -8377504299289738808
+      magic-circle-cast_arcane_161: 5432991205944615219
+      magic-circle-cast_arcane_162: 6912725215889850555
+      magic-circle-cast_arcane_163: 167795888766082792
+      magic-circle-cast_arcane_164: -3996137184097390076
+      magic-circle-cast_arcane_165: 787465251989962973
+      magic-circle-cast_arcane_166: 8998332480746303262
+      magic-circle-cast_arcane_167: 1184978493505231076
+      magic-circle-cast_arcane_168: -5699534859295823185
+      magic-circle-cast_arcane_169: -1387008414922008449
+      magic-circle-cast_arcane_17: -3231810487339113246
+      magic-circle-cast_arcane_170: 9207272181842742150
+      magic-circle-cast_arcane_171: 6675024351212543412
+      magic-circle-cast_arcane_172: -4227938303321007983
+      magic-circle-cast_arcane_173: 3790736155377715945
+      magic-circle-cast_arcane_174: 1201007571894603306
+      magic-circle-cast_arcane_175: -1344115536514899212
+      magic-circle-cast_arcane_176: 8759129496640762779
+      magic-circle-cast_arcane_177: 3013599647729276289
+      magic-circle-cast_arcane_178: -711121409965559641
+      magic-circle-cast_arcane_179: -4888599857421993144
+      magic-circle-cast_arcane_18: 4662493547802461888
+      magic-circle-cast_arcane_180: 7583729770109991926
+      magic-circle-cast_arcane_181: 2650580965278589541
+      magic-circle-cast_arcane_182: -6247027005046830297
+      magic-circle-cast_arcane_183: 3622921923226115033
+      magic-circle-cast_arcane_184: -2164979002742390920
+      magic-circle-cast_arcane_185: -2462620494089917856
+      magic-circle-cast_arcane_186: -2557458546023314533
+      magic-circle-cast_arcane_187: -6488867549125457613
+      magic-circle-cast_arcane_188: -1682028884116939392
+      magic-circle-cast_arcane_189: 2797576147593801306
+      magic-circle-cast_arcane_19: 4884376971232988139
+      magic-circle-cast_arcane_190: -5519596819575015411
+      magic-circle-cast_arcane_191: 1033073349561877664
+      magic-circle-cast_arcane_192: -3227692383229194008
+      magic-circle-cast_arcane_193: -8187095937761017625
+      magic-circle-cast_arcane_194: 7233223566345938544
+      magic-circle-cast_arcane_195: 7446911144108405096
+      magic-circle-cast_arcane_196: -9073220315111153342
+      magic-circle-cast_arcane_197: -101689212044673319
+      magic-circle-cast_arcane_198: -8611663227052605924
+      magic-circle-cast_arcane_199: -3441503564624665156
+      magic-circle-cast_arcane_2: -3370832781719194349
+      magic-circle-cast_arcane_20: 4594936640472670434
+      magic-circle-cast_arcane_200: 4381692608373750561
+      magic-circle-cast_arcane_201: 1151151752144735988
+      magic-circle-cast_arcane_202: 7439237374934978714
+      magic-circle-cast_arcane_203: -2141176519731408031
+      magic-circle-cast_arcane_204: -2390373839756409780
+      magic-circle-cast_arcane_205: 8110886844928544349
+      magic-circle-cast_arcane_206: 1044429986038770298
+      magic-circle-cast_arcane_207: 3489449207179499169
+      magic-circle-cast_arcane_208: -1405304662556990925
+      magic-circle-cast_arcane_209: 3705394144203475173
+      magic-circle-cast_arcane_21: -137007780063518506
+      magic-circle-cast_arcane_210: 2455786474743718566
+      magic-circle-cast_arcane_211: 5010764868851367027
+      magic-circle-cast_arcane_212: -1619476428569643658
+      magic-circle-cast_arcane_213: -537152222105589713
+      magic-circle-cast_arcane_214: -961842517097732514
+      magic-circle-cast_arcane_215: -5817060946576756674
+      magic-circle-cast_arcane_216: 7255024868468766768
+      magic-circle-cast_arcane_217: -38610326538447402
+      magic-circle-cast_arcane_218: -6413797112106415557
+      magic-circle-cast_arcane_219: -8249835320719920795
+      magic-circle-cast_arcane_22: -3497355705483425810
+      magic-circle-cast_arcane_220: -4378700736651610624
+      magic-circle-cast_arcane_221: -3041140744103643699
+      magic-circle-cast_arcane_222: -3549216855447840534
+      magic-circle-cast_arcane_223: -1729706042725398991
+      magic-circle-cast_arcane_224: 6355264402015233627
+      magic-circle-cast_arcane_225: 4559523598667203345
+      magic-circle-cast_arcane_226: -1113436067043071908
+      magic-circle-cast_arcane_227: -4379190254194428251
+      magic-circle-cast_arcane_228: 4517723518235902352
+      magic-circle-cast_arcane_229: -5454720722482294962
+      magic-circle-cast_arcane_23: -917096889102213113
+      magic-circle-cast_arcane_230: 4464871621855303985
+      magic-circle-cast_arcane_231: -656815208739512808
+      magic-circle-cast_arcane_24: -499295786509644054
+      magic-circle-cast_arcane_25: -50029199181915292
+      magic-circle-cast_arcane_26: 4953919718291173569
+      magic-circle-cast_arcane_27: 2538129467800661928
+      magic-circle-cast_arcane_28: -7955143241699899449
+      magic-circle-cast_arcane_29: -7064147569272512203
+      magic-circle-cast_arcane_3: 6430956923117972380
+      magic-circle-cast_arcane_30: 745357970722253145
+      magic-circle-cast_arcane_31: 159797144858536210
+      magic-circle-cast_arcane_32: 990976007083003593
+      magic-circle-cast_arcane_33: -5711210570737387957
+      magic-circle-cast_arcane_34: -4209184657267113615
+      magic-circle-cast_arcane_35: 4936837075316302875
+      magic-circle-cast_arcane_36: -2260832327394944186
+      magic-circle-cast_arcane_37: -5688450896663849818
+      magic-circle-cast_arcane_38: 7285877737690945513
+      magic-circle-cast_arcane_39: 2560152424170453047
+      magic-circle-cast_arcane_4: 6983337053065650405
+      magic-circle-cast_arcane_40: 7706917360501070908
+      magic-circle-cast_arcane_41: -4216523189643413967
+      magic-circle-cast_arcane_42: -7703096600391242349
+      magic-circle-cast_arcane_43: -4417359830096955941
+      magic-circle-cast_arcane_44: 1191248554048313027
+      magic-circle-cast_arcane_45: -3520845120625622164
+      magic-circle-cast_arcane_46: -3983307979894817346
+      magic-circle-cast_arcane_47: 7135990814365788590
+      magic-circle-cast_arcane_48: -7309072070048317296
+      magic-circle-cast_arcane_49: -3427383064213520997
+      magic-circle-cast_arcane_5: 2550356789387663700
+      magic-circle-cast_arcane_50: -6435268091202251684
+      magic-circle-cast_arcane_51: 4276702116826004246
+      magic-circle-cast_arcane_52: 1932474864714232203
+      magic-circle-cast_arcane_53: 5106494082022946412
+      magic-circle-cast_arcane_54: 5202391688807635339
+      magic-circle-cast_arcane_55: -4047304764140683380
+      magic-circle-cast_arcane_56: -8006476462205416546
+      magic-circle-cast_arcane_57: 270086848457845121
+      magic-circle-cast_arcane_58: 9036551822740750467
+      magic-circle-cast_arcane_59: 8547484395908395060
+      magic-circle-cast_arcane_6: -5259115515750115026
+      magic-circle-cast_arcane_60: 6999241923452143230
+      magic-circle-cast_arcane_61: 7911959940927461956
+      magic-circle-cast_arcane_62: 4998912525708856265
+      magic-circle-cast_arcane_63: 5374396949396681635
+      magic-circle-cast_arcane_64: -8067122023794623555
+      magic-circle-cast_arcane_65: 8675176150518102508
+      magic-circle-cast_arcane_66: -1325184532449227838
+      magic-circle-cast_arcane_67: 1501049306065594453
+      magic-circle-cast_arcane_68: -7897568861401506410
+      magic-circle-cast_arcane_69: 5010732768373365759
+      magic-circle-cast_arcane_7: -8579987987009461547
+      magic-circle-cast_arcane_70: 6265452835980445095
+      magic-circle-cast_arcane_71: -1875446337512123559
+      magic-circle-cast_arcane_72: -6570938488496218923
+      magic-circle-cast_arcane_73: 8612934687411816263
+      magic-circle-cast_arcane_74: 640829711327653179
+      magic-circle-cast_arcane_75: 1013360872545786593
+      magic-circle-cast_arcane_76: -5469596952163418884
+      magic-circle-cast_arcane_77: 1165977304980505951
+      magic-circle-cast_arcane_78: 5167691321888029829
+      magic-circle-cast_arcane_79: -2575303986158187816
+      magic-circle-cast_arcane_8: 7083567749935125355
+      magic-circle-cast_arcane_80: -6666856263374904225
+      magic-circle-cast_arcane_81: -1854940057413126656
+      magic-circle-cast_arcane_82: -8721240062694867363
+      magic-circle-cast_arcane_83: 1094999531438406380
+      magic-circle-cast_arcane_84: -4898511573117836244
+      magic-circle-cast_arcane_85: 4525604743705986839
+      magic-circle-cast_arcane_86: 5631168900227536002
+      magic-circle-cast_arcane_87: 3690464537065782895
+      magic-circle-cast_arcane_88: -6626166709119602041
+      magic-circle-cast_arcane_89: 4879697712373456792
+      magic-circle-cast_arcane_9: 2069855461984022959
+      magic-circle-cast_arcane_90: -4140593304303057929
+      magic-circle-cast_arcane_91: 6351701896672985349
+      magic-circle-cast_arcane_92: -2236066445176079356
+      magic-circle-cast_arcane_93: 8647093005805008114
+      magic-circle-cast_arcane_94: -174292896620201943
+      magic-circle-cast_arcane_95: 7695185114304114542
+      magic-circle-cast_arcane_96: -6851632829319821874
+      magic-circle-cast_arcane_97: 4078194359368714246
+      magic-circle-cast_arcane_98: 6574246938676145147
+      magic-circle-cast_arcane_99: -5638054231594908278
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

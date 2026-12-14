@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: monk_j07_lv50
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: monk_j07_lv50
+  displayName: "H\xE0ng Ma Ph\u1EADt \u1EA4n"
+  description: "3.0 AD + 2.0 AP, b\xE1n k\xEDnh 5.8m. Tri\u1EC7u h\u1ED3i \u0110\u1EA1i Ph\u1EADt \u1EA4n t\u1EEB tr\xEAn cao \xE9p xu\u1ED1ng l\xE0m cho\xE1ng to\xE0n b\u1ED9 k\u1EBB \u0111\u1ECBch 1.5s."
+  icon: {fileID: 21300000, guid: 3b9f93a67575d4e4c9ff813d74324a58, type: 3}
+  ownerClass: 1
+  ownerJob: 4
+  requiredLevel: 50
+  category: 1
+  baseCooldown: 24
+  adRatio: 3
+  apRatio: 2
+  damageType: 2
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 5.8
+  vfxColor: {r: 1, g: 0.78, b: 0.4, a: 1}
+  vfxAssetId: holy/smite
+  windup: 0.24
+  hitStop: 0.15
+  shake: 0.24
+  recovery: 0.3
+  allowAirCast: 0
+  requiresTargetPoint: 1

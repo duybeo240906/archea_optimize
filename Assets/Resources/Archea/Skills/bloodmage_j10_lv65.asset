@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: bloodmage_j10_lv65
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: bloodmage_j10_lv65
+  displayName: "Giao \u01AF\u1EDBc Tr\xE1i Tim"
+  description: "Hi\u1EBFn t\u1EBF 12% HP hi\u1EC7n t\u1EA1i \u0111\u1EC3 nh\u1EADn +40% AP, +25% h\xFAt m\xE1u ph\xE9p v\xE0 gi\u1EA3m 20% CD trong 6s (kh\xF4ng th\u1EC3 l\xE0m b\u1EA3n th\xE2n ch\u1EBFt)."
+  icon: {fileID: 21300000, guid: e65157914d8b0774698bf263d977006a, type: 3}
+  ownerClass: 2
+  ownerJob: 8
+  requiredLevel: 65
+  category: 0
+  baseCooldown: 16
+  adRatio: 0
+  apRatio: 0
+  damageType: 3
+  executionArchetype: 4
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 0.92, g: 0.24, b: 0.38, a: 1}
+  vfxAssetId: pickups/heart-pickup
+  windup: 0.16
+  hitStop: 0
+  shake: 0
+  recovery: 0.16
+  allowAirCast: 0
+  requiresTargetPoint: 0

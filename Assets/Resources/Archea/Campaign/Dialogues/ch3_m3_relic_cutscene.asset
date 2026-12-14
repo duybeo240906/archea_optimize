@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch3_m3_relic_cutscene
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch3_m3_relic_cutscene
+  entries:
+  - speakerName: "M\u1EA3nh K\xFD \u1EE8c Y\xEAu \u1EA4n (3/4)"
+    portrait: {fileID: 0}
+    side: 0
+    text: "\xC1nh h\u1ED3 h\u1ECFa tan d\u1EA7n, \u0111\u1EC3 l\u1ED9 M\u1EA3nh C\u1ED5 V\u1EADt th\u1EE9 ba l\u01A1 l\u1EEDng gi\u1EEFa Ch\xEDnh \u0110i\u1EC7n. Trong kho\u1EA3nh kh\u1EAFc ch\u1EA1m tay, h\xECnh \u1EA3nh m\u1ED9t Thi\xEAn Th\u1EA7n s\xE1u c\xE1nh t\u1EF1 tay b\u1EBB g\xE3y phong \u1EA5n \xF9a v\u1EC1..."
+    commsDuration: 5
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "Ba ph\u1EA7n t\u01B0 phong \u1EA5n \u0111\xE3 m\u1EDF. Ch\u1EC9 c\xF2n M\u1EA3nh C\u1ED5 V\u1EADt cu\u1ED1i c\xF9ng d\u01B0\u1EDBi V\u1EF1c \u0110\u1ECBa Ng\u1EE5c \u2014 Ch\u01B0\u01A1ng 4 \u0111\xE3 m\u1EDF kh\xF3a. Mau quay v\u1EC1 Hub!"
+    commsDuration: 4.8

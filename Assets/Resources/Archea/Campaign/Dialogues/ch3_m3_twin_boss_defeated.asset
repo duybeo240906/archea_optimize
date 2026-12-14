@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch3_m3_twin_boss_defeated
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch3_m3_twin_boss_defeated
+  entries:
+  - speakerName: "C\u1EEDu V\u0129 H\u1ED3"
+    portrait: {fileID: 21300000, guid: ecf9b1142c7e0d84a89bd1c09b7870fe, type: 3}
+    side: 0
+    text: "Kh\u1EE5... Khi m\u1EA3nh th\u1EE9 t\u01B0 v\u1EE1 n\xE1t... ch\xEDnh c\xE1c ng\u01B0\u01A1i s\u1EBD ch\u1EE9ng ki\u1EBFn b\u1ED9 m\u1EB7t th\u1EADt sau \u0111\xF4i c\xE1nh v\xE0ng kia..."
+    commsDuration: 4.6
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "Im \u0111i, l\u0169 y\xEAu th\xFA. Ba m\u1EA3nh \u0111\xE3 v\u1EC1 tay... Nh\u1EA5n [E] thu nh\u1EADn M\u1EA3nh C\u1ED5 V\u1EADt 3/4 ngay!"
+    commsDuration: 4.2

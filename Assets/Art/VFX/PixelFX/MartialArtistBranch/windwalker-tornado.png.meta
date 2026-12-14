@@ -1,0 +1,800 @@
+fileFormatVersion: 2
+guid: 109c8dbfa3b81b544bfbe76a3644287c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8796212069423574508
+    second: windwalker-tornado_0
+  - first:
+      213: 7264070852418726013
+    second: windwalker-tornado_1
+  - first:
+      213: -281433650633343698
+    second: windwalker-tornado_2
+  - first:
+      213: -7789524098074623459
+    second: windwalker-tornado_3
+  - first:
+      213: -6371504939150284478
+    second: windwalker-tornado_4
+  - first:
+      213: 1730456252493024271
+    second: windwalker-tornado_5
+  - first:
+      213: 8797953192248126099
+    second: windwalker-tornado_6
+  - first:
+      213: 7950739350776392086
+    second: windwalker-tornado_7
+  - first:
+      213: 3710472218123842675
+    second: windwalker-tornado_8
+  - first:
+      213: 3307616301341531730
+    second: windwalker-tornado_9
+  - first:
+      213: 3394926260425632539
+    second: windwalker-tornado_10
+  - first:
+      213: 7846797781214881450
+    second: windwalker-tornado_11
+  - first:
+      213: -7782923289282110155
+    second: windwalker-tornado_12
+  - first:
+      213: 689817902037154905
+    second: windwalker-tornado_13
+  - first:
+      213: -8025109438712450659
+    second: windwalker-tornado_14
+  - first:
+      213: -3163482535744056613
+    second: windwalker-tornado_15
+  - first:
+      213: 7922646408629722718
+    second: windwalker-tornado_16
+  - first:
+      213: -1923139755914746576
+    second: windwalker-tornado_17
+  - first:
+      213: -7089343423909864688
+    second: windwalker-tornado_18
+  - first:
+      213: -3336382047519629263
+    second: windwalker-tornado_19
+  - first:
+      213: 3634405581913417609
+    second: windwalker-tornado_20
+  - first:
+      213: 1757842687350852638
+    second: windwalker-tornado_21
+  - first:
+      213: -3818911069986005204
+    second: windwalker-tornado_22
+  - first:
+      213: -4079983217770229058
+    second: windwalker-tornado_23
+  - first:
+      213: 4777593298520439288
+    second: windwalker-tornado_24
+  - first:
+      213: 8825375188226441901
+    second: windwalker-tornado_25
+  - first:
+      213: 7204669427811641170
+    second: windwalker-tornado_26
+  - first:
+      213: 2874579800905512134
+    second: windwalker-tornado_27
+  - first:
+      213: -8173026666145235832
+    second: windwalker-tornado_28
+  - first:
+      213: 6311560771239050146
+    second: windwalker-tornado_29
+  - first:
+      213: 5262053527987858691
+    second: windwalker-tornado_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: windwalker-tornado_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f06f000bf6a58d64799809047286f229
+      internalID: -828729300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_001
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 544
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d38c40231c6a904d8f178880a69b761
+      internalID: 891650786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_002
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 544
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 087bf05ba21af8e408817f0984ee4ec8
+      internalID: 931869405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_003
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 544
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fae075db12be9448a3634ec44f91a21
+      internalID: -1379218296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_004
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 544
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48f7d91af57b59b4d9e558e1943057bc
+      internalID: 899362147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 289fc619812ea814cad187d7f7149f02
+      internalID: -1819408786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_006
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 408
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f50e76c379ac83246941f520b8e8a103
+      internalID: 1852574094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_007
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 408
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a11b4c56384849d42b9d248e93d4ea0f
+      internalID: 405465319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_008
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 408
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bc257c5e4629ab4fb07b7255d39d86c
+      internalID: -1839886003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_009
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 408
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 806c068c3b0b79e4f9ab4d66b66c18ff
+      internalID: 705164230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f8e9983acf98fd408242ef65c662a9b
+      internalID: 404487247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_011
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 272
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc859dcf16ffe984d85efd222d493b53
+      internalID: -1844733476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_012
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 272
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d39c6773703a6234a99aa31db3cb5753
+      internalID: 1995453215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_013
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 272
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d901787a2d99f4342adf1fec500ffbbf
+      internalID: -1926512804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_014
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 272
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 121d6080b64119d45bbae00ff4996157
+      internalID: 1627775333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2d39f82a56bc14488d8a925b04c533b
+      internalID: 615280770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_016
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 136
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97890eaebe0822f4a8722de0d8ea3274
+      internalID: 1034953915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_017
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 136
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ff67465a13d6df42a7bc15fa9240952
+      internalID: -1877686035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_018
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 136
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bf70c4f43907124a826e2fdc4471e81
+      internalID: 1287075991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_019
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 136
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 756e3cb7b0ffa2241bbe160709978926
+      internalID: 308404053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69cabf1bc5f0de44788941d3d32c0523
+      internalID: 855275197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-tornado_021
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 0
+        width: 132
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a548d6acbec3fe4fbd121bf1be6c244
+      internalID: 697318078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7ffcb33a7706eda4394c7c9bf6b424e6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      windwalker-tornado_0: -8796212069423574508
+      windwalker-tornado_000: -828729300
+      windwalker-tornado_001: 891650786
+      windwalker-tornado_002: 931869405
+      windwalker-tornado_003: -1379218296
+      windwalker-tornado_004: 899362147
+      windwalker-tornado_005: -1819408786
+      windwalker-tornado_006: 1852574094
+      windwalker-tornado_007: 405465319
+      windwalker-tornado_008: -1839886003
+      windwalker-tornado_009: 705164230
+      windwalker-tornado_010: 404487247
+      windwalker-tornado_011: -1844733476
+      windwalker-tornado_012: 1995453215
+      windwalker-tornado_013: -1926512804
+      windwalker-tornado_014: 1627775333
+      windwalker-tornado_015: 615280770
+      windwalker-tornado_016: 1034953915
+      windwalker-tornado_017: -1877686035
+      windwalker-tornado_018: 1287075991
+      windwalker-tornado_019: 308404053
+      windwalker-tornado_020: 855275197
+      windwalker-tornado_021: 697318078
+      windwalker-tornado_022: -1573109611
+      windwalker-tornado_023: -1614790963
+      windwalker-tornado_024: -434347075
+      windwalker-tornado_025: -871137669
+      windwalker-tornado_026: -614409380
+      windwalker-tornado_027: -1015838625
+      windwalker-tornado_028: -2048103013
+      windwalker-tornado_029: 826644892
+      windwalker-tornado_030: -1865890833
+      windwalker-tornado_031: -1070598675
+      windwalker-tornado_032: -165034522
+      windwalker-tornado_033: 423357165
+      windwalker-tornado_034: 379414659
+      windwalker-tornado_035: -1887185957
+      windwalker-tornado_036: -527561628
+      windwalker-tornado_037: -1116038871
+      windwalker-tornado_038: 1469939325
+      windwalker-tornado_039: -376347914
+      windwalker-tornado_040: -1774245795
+      windwalker-tornado_041: 865376938
+      windwalker-tornado_042: 2003566422
+      windwalker-tornado_043: 1857640097
+      windwalker-tornado_044: 32688136
+      windwalker-tornado_045: 2036791138
+      windwalker-tornado_046: 712624812
+      windwalker-tornado_047: 1762789176
+      windwalker-tornado_048: 1982278174
+      windwalker-tornado_049: -1445905660
+      windwalker-tornado_050: 698923746
+      windwalker-tornado_051: 1921596286
+      windwalker-tornado_052: 314466724
+      windwalker-tornado_053: -1838121585
+      windwalker-tornado_054: -413590488
+      windwalker-tornado_055: -1770345572
+      windwalker-tornado_056: -757734872
+      windwalker-tornado_057: 1908728049
+      windwalker-tornado_058: 761711566
+      windwalker-tornado_059: -1478624900
+      windwalker-tornado_1: 7264070852418726013
+      windwalker-tornado_10: 3394926260425632539
+      windwalker-tornado_11: 7846797781214881450
+      windwalker-tornado_12: -7782923289282110155
+      windwalker-tornado_13: 689817902037154905
+      windwalker-tornado_14: -8025109438712450659
+      windwalker-tornado_15: -3163482535744056613
+      windwalker-tornado_16: 7922646408629722718
+      windwalker-tornado_17: -1923139755914746576
+      windwalker-tornado_18: -7089343423909864688
+      windwalker-tornado_19: -3336382047519629263
+      windwalker-tornado_2: -281433650633343698
+      windwalker-tornado_20: 3634405581913417609
+      windwalker-tornado_21: 1757842687350852638
+      windwalker-tornado_22: -3818911069986005204
+      windwalker-tornado_23: -4079983217770229058
+      windwalker-tornado_24: 4777593298520439288
+      windwalker-tornado_25: 8825375188226441901
+      windwalker-tornado_26: 7204669427811641170
+      windwalker-tornado_27: 2874579800905512134
+      windwalker-tornado_28: -8173026666145235832
+      windwalker-tornado_29: 6311560771239050146
+      windwalker-tornado_3: -7789524098074623459
+      windwalker-tornado_30: 5262053527987858691
+      windwalker-tornado_4: -6371504939150284478
+      windwalker-tornado_5: 1730456252493024271
+      windwalker-tornado_6: 8797953192248126099
+      windwalker-tornado_7: 7950739350776392086
+      windwalker-tornado_8: 3710472218123842675
+      windwalker-tornado_9: 3307616301341531730
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

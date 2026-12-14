@@ -1,0 +1,4187 @@
+fileFormatVersion: 2
+guid: f27d3fbb9668eb649a41a82d09c41c72
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5150015740417369587
+    second: ground-slam_gold_0
+  - first:
+      213: 3652588769542898239
+    second: ground-slam_gold_1
+  - first:
+      213: 6299780024707797265
+    second: ground-slam_gold_2
+  - first:
+      213: -1905184906406419254
+    second: ground-slam_gold_3
+  - first:
+      213: 6933022195652499255
+    second: ground-slam_gold_4
+  - first:
+      213: -7663979678658049335
+    second: ground-slam_gold_5
+  - first:
+      213: -8250475381117690801
+    second: ground-slam_gold_6
+  - first:
+      213: 4712172543785292253
+    second: ground-slam_gold_7
+  - first:
+      213: 7951414045242351974
+    second: ground-slam_gold_8
+  - first:
+      213: -8578546038493675189
+    second: ground-slam_gold_9
+  - first:
+      213: -156587393650326395
+    second: ground-slam_gold_10
+  - first:
+      213: -4170351508294409438
+    second: ground-slam_gold_11
+  - first:
+      213: -4875749159552199670
+    second: ground-slam_gold_12
+  - first:
+      213: 3095903017339719944
+    second: ground-slam_gold_13
+  - first:
+      213: 622594282066291296
+    second: ground-slam_gold_14
+  - first:
+      213: -4037082799215654880
+    second: ground-slam_gold_15
+  - first:
+      213: 4243345819325622297
+    second: ground-slam_gold_16
+  - first:
+      213: -4203824413107154612
+    second: ground-slam_gold_17
+  - first:
+      213: 9089612176281896834
+    second: ground-slam_gold_18
+  - first:
+      213: 7688340588279404961
+    second: ground-slam_gold_19
+  - first:
+      213: -5303551472329971268
+    second: ground-slam_gold_20
+  - first:
+      213: 6625242645557459325
+    second: ground-slam_gold_21
+  - first:
+      213: 3561451719377186000
+    second: ground-slam_gold_22
+  - first:
+      213: -2710613375849022333
+    second: ground-slam_gold_23
+  - first:
+      213: -6394878031873949477
+    second: ground-slam_gold_24
+  - first:
+      213: -6458064257073992552
+    second: ground-slam_gold_25
+  - first:
+      213: -847679993104848135
+    second: ground-slam_gold_26
+  - first:
+      213: 6241926282803020840
+    second: ground-slam_gold_27
+  - first:
+      213: -113700108607188017
+    second: ground-slam_gold_28
+  - first:
+      213: -7186231669753470485
+    second: ground-slam_gold_29
+  - first:
+      213: -5556994966135617951
+    second: ground-slam_gold_30
+  - first:
+      213: 7429951405155358354
+    second: ground-slam_gold_31
+  - first:
+      213: 5872137189430622024
+    second: ground-slam_gold_32
+  - first:
+      213: -5176339949335056222
+    second: ground-slam_gold_33
+  - first:
+      213: 7198480129079820873
+    second: ground-slam_gold_34
+  - first:
+      213: 1969726392040797042
+    second: ground-slam_gold_35
+  - first:
+      213: 1897083140058094779
+    second: ground-slam_gold_36
+  - first:
+      213: -6087830794943789681
+    second: ground-slam_gold_37
+  - first:
+      213: -2524438685644597480
+    second: ground-slam_gold_38
+  - first:
+      213: 6837570738175185246
+    second: ground-slam_gold_39
+  - first:
+      213: 322916666795187941
+    second: ground-slam_gold_40
+  - first:
+      213: -8414636719649089772
+    second: ground-slam_gold_41
+  - first:
+      213: 4274949869969533704
+    second: ground-slam_gold_42
+  - first:
+      213: -4655185298206007428
+    second: ground-slam_gold_43
+  - first:
+      213: 109502241492562464
+    second: ground-slam_gold_44
+  - first:
+      213: 5433620782266359024
+    second: ground-slam_gold_45
+  - first:
+      213: -6288439829126722866
+    second: ground-slam_gold_46
+  - first:
+      213: -8264182940446127077
+    second: ground-slam_gold_47
+  - first:
+      213: -5530192386383625544
+    second: ground-slam_gold_48
+  - first:
+      213: -6709554436591535258
+    second: ground-slam_gold_49
+  - first:
+      213: -6819042488653331565
+    second: ground-slam_gold_50
+  - first:
+      213: -12559067452922667
+    second: ground-slam_gold_51
+  - first:
+      213: 6866226554458263314
+    second: ground-slam_gold_52
+  - first:
+      213: -1027837189856183767
+    second: ground-slam_gold_53
+  - first:
+      213: 5495573546209828951
+    second: ground-slam_gold_54
+  - first:
+      213: -1339360207653400906
+    second: ground-slam_gold_55
+  - first:
+      213: -6682817115390542760
+    second: ground-slam_gold_56
+  - first:
+      213: -7855335111494720008
+    second: ground-slam_gold_57
+  - first:
+      213: 8236207373559571874
+    second: ground-slam_gold_58
+  - first:
+      213: -3174404404822177448
+    second: ground-slam_gold_59
+  - first:
+      213: -6918939649726450102
+    second: ground-slam_gold_60
+  - first:
+      213: -8227753716469648648
+    second: ground-slam_gold_61
+  - first:
+      213: -6676367078531848305
+    second: ground-slam_gold_62
+  - first:
+      213: -2156185754376016553
+    second: ground-slam_gold_63
+  - first:
+      213: -4154399115325109164
+    second: ground-slam_gold_64
+  - first:
+      213: 4641739011264353873
+    second: ground-slam_gold_65
+  - first:
+      213: 2419590861615463016
+    second: ground-slam_gold_66
+  - first:
+      213: 6061116443967932546
+    second: ground-slam_gold_67
+  - first:
+      213: -4807166617074168661
+    second: ground-slam_gold_68
+  - first:
+      213: -1437134501660668979
+    second: ground-slam_gold_69
+  - first:
+      213: -6280940615554421875
+    second: ground-slam_gold_70
+  - first:
+      213: -4464586321542982784
+    second: ground-slam_gold_71
+  - first:
+      213: 1639719163759446703
+    second: ground-slam_gold_72
+  - first:
+      213: -3615711392368928578
+    second: ground-slam_gold_73
+  - first:
+      213: -4761503703554792544
+    second: ground-slam_gold_74
+  - first:
+      213: -1222283771514220125
+    second: ground-slam_gold_75
+  - first:
+      213: -1082552016079413730
+    second: ground-slam_gold_76
+  - first:
+      213: -4542677037834955151
+    second: ground-slam_gold_77
+  - first:
+      213: -1427343697961075752
+    second: ground-slam_gold_78
+  - first:
+      213: -731561049178263077
+    second: ground-slam_gold_79
+  - first:
+      213: 217559493109601064
+    second: ground-slam_gold_80
+  - first:
+      213: -1439095047760179883
+    second: ground-slam_gold_81
+  - first:
+      213: 4507711163769554325
+    second: ground-slam_gold_82
+  - first:
+      213: -2380244386044338354
+    second: ground-slam_gold_83
+  - first:
+      213: 8160996513966809220
+    second: ground-slam_gold_84
+  - first:
+      213: 2729557469239812650
+    second: ground-slam_gold_85
+  - first:
+      213: 1956966367316430752
+    second: ground-slam_gold_86
+  - first:
+      213: 6450702303368366608
+    second: ground-slam_gold_87
+  - first:
+      213: -7216563723354728723
+    second: ground-slam_gold_88
+  - first:
+      213: 2605203780930985209
+    second: ground-slam_gold_89
+  - first:
+      213: 3320212699065816701
+    second: ground-slam_gold_90
+  - first:
+      213: 6105481574366417563
+    second: ground-slam_gold_91
+  - first:
+      213: 9112397175780483844
+    second: ground-slam_gold_92
+  - first:
+      213: 2095140834244337201
+    second: ground-slam_gold_93
+  - first:
+      213: -8302441073373243056
+    second: ground-slam_gold_94
+  - first:
+      213: 4129543441577765326
+    second: ground-slam_gold_95
+  - first:
+      213: -2264555850780524524
+    second: ground-slam_gold_96
+  - first:
+      213: -2388079983040304231
+    second: ground-slam_gold_97
+  - first:
+      213: 5312060382846439392
+    second: ground-slam_gold_98
+  - first:
+      213: -4187026276845604860
+    second: ground-slam_gold_99
+  - first:
+      213: 7466382355371599411
+    second: ground-slam_gold_100
+  - first:
+      213: -8165707339750718794
+    second: ground-slam_gold_101
+  - first:
+      213: 8426994163513279957
+    second: ground-slam_gold_102
+  - first:
+      213: -1383149961463229990
+    second: ground-slam_gold_103
+  - first:
+      213: -5942484670538202111
+    second: ground-slam_gold_104
+  - first:
+      213: 5517731371417147717
+    second: ground-slam_gold_105
+  - first:
+      213: -8796043180759089476
+    second: ground-slam_gold_106
+  - first:
+      213: 492761256695966828
+    second: ground-slam_gold_107
+  - first:
+      213: 4241357113429819317
+    second: ground-slam_gold_108
+  - first:
+      213: 4712217912954988529
+    second: ground-slam_gold_109
+  - first:
+      213: -611879243766474757
+    second: ground-slam_gold_110
+  - first:
+      213: -5451178030759142402
+    second: ground-slam_gold_111
+  - first:
+      213: 4566570151907584184
+    second: ground-slam_gold_112
+  - first:
+      213: 5643721688311646712
+    second: ground-slam_gold_113
+  - first:
+      213: -5015263351468627777
+    second: ground-slam_gold_114
+  - first:
+      213: -101712989624425385
+    second: ground-slam_gold_115
+  - first:
+      213: -8673522251594736841
+    second: ground-slam_gold_116
+  - first:
+      213: -4114564245913922010
+    second: ground-slam_gold_117
+  - first:
+      213: 5904505369501671794
+    second: ground-slam_gold_118
+  - first:
+      213: -6979867540056253817
+    second: ground-slam_gold_119
+  - first:
+      213: 3876436343626964942
+    second: ground-slam_gold_120
+  - first:
+      213: -5627655509522021173
+    second: ground-slam_gold_121
+  - first:
+      213: 2997691833935815256
+    second: ground-slam_gold_122
+  - first:
+      213: -5978944447292406186
+    second: ground-slam_gold_123
+  - first:
+      213: -2785897341999268101
+    second: ground-slam_gold_124
+  - first:
+      213: -371706959651585983
+    second: ground-slam_gold_125
+  - first:
+      213: 1449128500256100785
+    second: ground-slam_gold_126
+  - first:
+      213: 5338923469096835310
+    second: ground-slam_gold_127
+  - first:
+      213: -381950038539852481
+    second: ground-slam_gold_128
+  - first:
+      213: 1579680380137754058
+    second: ground-slam_gold_129
+  - first:
+      213: 3301014762443243885
+    second: ground-slam_gold_130
+  - first:
+      213: 242574316303228255
+    second: ground-slam_gold_131
+  - first:
+      213: -3016655749676895237
+    second: ground-slam_gold_132
+  - first:
+      213: 2984084104472332623
+    second: ground-slam_gold_133
+  - first:
+      213: 8064467783266477068
+    second: ground-slam_gold_134
+  - first:
+      213: -5499014133992589285
+    second: ground-slam_gold_135
+  - first:
+      213: 2607162709027228351
+    second: ground-slam_gold_136
+  - first:
+      213: 4553458730591145919
+    second: ground-slam_gold_137
+  - first:
+      213: -2823990373503258298
+    second: ground-slam_gold_138
+  - first:
+      213: -8373977416788501616
+    second: ground-slam_gold_139
+  - first:
+      213: 3953605253761725582
+    second: ground-slam_gold_140
+  - first:
+      213: 6672208074840038183
+    second: ground-slam_gold_141
+  - first:
+      213: -5336422310093232347
+    second: ground-slam_gold_142
+  - first:
+      213: 4361520143143789109
+    second: ground-slam_gold_143
+  - first:
+      213: -235577177241416973
+    second: ground-slam_gold_144
+  - first:
+      213: 7831162108941870314
+    second: ground-slam_gold_145
+  - first:
+      213: -1723876463449528307
+    second: ground-slam_gold_146
+  - first:
+      213: -2567469481473602231
+    second: ground-slam_gold_147
+  - first:
+      213: -6863616019765000128
+    second: ground-slam_gold_148
+  - first:
+      213: 3136240237322746252
+    second: ground-slam_gold_149
+  - first:
+      213: -1021174958266961106
+    second: ground-slam_gold_150
+  - first:
+      213: -5181287796656870486
+    second: ground-slam_gold_151
+  - first:
+      213: -6294045292553688918
+    second: ground-slam_gold_152
+  - first:
+      213: -1702322903319859246
+    second: ground-slam_gold_153
+  - first:
+      213: 3430172835494026621
+    second: ground-slam_gold_154
+  - first:
+      213: -8794807482675909691
+    second: ground-slam_gold_155
+  - first:
+      213: -788521416663984613
+    second: ground-slam_gold_156
+  - first:
+      213: -3122783815915246648
+    second: ground-slam_gold_157
+  - first:
+      213: -767717158727574282
+    second: ground-slam_gold_158
+  - first:
+      213: -6223157684084320520
+    second: ground-slam_gold_159
+  - first:
+      213: -742038675019877716
+    second: ground-slam_gold_160
+  - first:
+      213: 4677402529021912548
+    second: ground-slam_gold_161
+  - first:
+      213: -851474905810493178
+    second: ground-slam_gold_162
+  - first:
+      213: 7661177305812814743
+    second: ground-slam_gold_163
+  - first:
+      213: -2497150071795485144
+    second: ground-slam_gold_164
+  - first:
+      213: 6920796021055151469
+    second: ground-slam_gold_165
+  - first:
+      213: 1115174598537607740
+    second: ground-slam_gold_166
+  - first:
+      213: 5485383820020446529
+    second: ground-slam_gold_167
+  - first:
+      213: -7443775543403305764
+    second: ground-slam_gold_168
+  - first:
+      213: 8802821922606796213
+    second: ground-slam_gold_169
+  - first:
+      213: -8872842992392779888
+    second: ground-slam_gold_170
+  - first:
+      213: 275246179667295518
+    second: ground-slam_gold_171
+  - first:
+      213: -4832950608595567637
+    second: ground-slam_gold_172
+  - first:
+      213: 8703510524278181883
+    second: ground-slam_gold_173
+  - first:
+      213: 8379057296369580714
+    second: ground-slam_gold_174
+  - first:
+      213: 5392112847612765819
+    second: ground-slam_gold_175
+  - first:
+      213: 970160539601525099
+    second: ground-slam_gold_176
+  - first:
+      213: -6117993140709090936
+    second: ground-slam_gold_177
+  - first:
+      213: -9079191099570762449
+    second: ground-slam_gold_178
+  - first:
+      213: 2885630475604843089
+    second: ground-slam_gold_179
+  - first:
+      213: -2445320559909833187
+    second: ground-slam_gold_180
+  - first:
+      213: -7492583200031020007
+    second: ground-slam_gold_181
+  - first:
+      213: 588747330486022527
+    second: ground-slam_gold_182
+  - first:
+      213: 8195288779491796220
+    second: ground-slam_gold_183
+  - first:
+      213: -4530659954275887576
+    second: ground-slam_gold_184
+  - first:
+      213: -5181056032895909867
+    second: ground-slam_gold_185
+  - first:
+      213: -3609351730806655272
+    second: ground-slam_gold_186
+  - first:
+      213: 84155570531971837
+    second: ground-slam_gold_187
+  - first:
+      213: 3646884054012073419
+    second: ground-slam_gold_188
+  - first:
+      213: -5003606420806543795
+    second: ground-slam_gold_189
+  - first:
+      213: 7026244001037521530
+    second: ground-slam_gold_190
+  - first:
+      213: -4367277831245261743
+    second: ground-slam_gold_191
+  - first:
+      213: -6737160610904266079
+    second: ground-slam_gold_192
+  - first:
+      213: -1862624721009298340
+    second: ground-slam_gold_193
+  - first:
+      213: 5564749586466382320
+    second: ground-slam_gold_194
+  - first:
+      213: 3972547281340838827
+    second: ground-slam_gold_195
+  - first:
+      213: -907209508575837366
+    second: ground-slam_gold_196
+  - first:
+      213: 2836040116335075446
+    second: ground-slam_gold_197
+  - first:
+      213: 7808176174810236639
+    second: ground-slam_gold_198
+  - first:
+      213: -3884190460518665184
+    second: ground-slam_gold_199
+  - first:
+      213: 11815565187300724
+    second: ground-slam_gold_200
+  - first:
+      213: 4254447858753695486
+    second: ground-slam_gold_201
+  - first:
+      213: 6222076721713207000
+    second: ground-slam_gold_202
+  - first:
+      213: 5796456944589012502
+    second: ground-slam_gold_203
+  - first:
+      213: 5433868998315721809
+    second: ground-slam_gold_204
+  - first:
+      213: 754131331621114957
+    second: ground-slam_gold_205
+  - first:
+      213: -417240202759591854
+    second: ground-slam_gold_206
+  - first:
+      213: -3490432067670636901
+    second: ground-slam_gold_207
+  - first:
+      213: 7352162281191524935
+    second: ground-slam_gold_208
+  - first:
+      213: 9080928346339707817
+    second: ground-slam_gold_209
+  - first:
+      213: -609704397882077525
+    second: ground-slam_gold_210
+  - first:
+      213: 387283749472192225
+    second: ground-slam_gold_211
+  - first:
+      213: -5509879719336301103
+    second: ground-slam_gold_212
+  - first:
+      213: -203096873396662362
+    second: ground-slam_gold_213
+  - first:
+      213: -4437015356309834755
+    second: ground-slam_gold_214
+  - first:
+      213: 6973730254886195745
+    second: ground-slam_gold_215
+  - first:
+      213: 8921168769396332537
+    second: ground-slam_gold_216
+  - first:
+      213: 6111150463622322556
+    second: ground-slam_gold_217
+  - first:
+      213: -1273466806302102878
+    second: ground-slam_gold_218
+  - first:
+      213: -2231206374635865317
+    second: ground-slam_gold_219
+  - first:
+      213: -779841809639182311
+    second: ground-slam_gold_220
+  - first:
+      213: -8166021312546011951
+    second: ground-slam_gold_221
+  - first:
+      213: 5678256461396066342
+    second: ground-slam_gold_222
+  - first:
+      213: 8774414742170176565
+    second: ground-slam_gold_223
+  - first:
+      213: -7439239329204140986
+    second: ground-slam_gold_224
+  - first:
+      213: 8305272215724792863
+    second: ground-slam_gold_225
+  - first:
+      213: -1961410870363193698
+    second: ground-slam_gold_226
+  - first:
+      213: 542575650247735739
+    second: ground-slam_gold_227
+  - first:
+      213: -3381882805693114665
+    second: ground-slam_gold_228
+  - first:
+      213: 8287366607960545411
+    second: ground-slam_gold_229
+  - first:
+      213: -4706137815629724175
+    second: ground-slam_gold_230
+  - first:
+      213: 6529402383206915580
+    second: ground-slam_gold_231
+  - first:
+      213: -6224652305544257234
+    second: ground-slam_gold_232
+  - first:
+      213: 6318847386405335763
+    second: ground-slam_gold_233
+  - first:
+      213: -8123368783965821708
+    second: ground-slam_gold_234
+  - first:
+      213: 2283839708204581263
+    second: ground-slam_gold_235
+  - first:
+      213: 7960453646524728457
+    second: ground-slam_gold_236
+  - first:
+      213: -3822451527066825893
+    second: ground-slam_gold_237
+  - first:
+      213: 683830300423357833
+    second: ground-slam_gold_238
+  - first:
+      213: -3148628211569820589
+    second: ground-slam_gold_239
+  - first:
+      213: -4683147230426299937
+    second: ground-slam_gold_240
+  - first:
+      213: -5262838522726204848
+    second: ground-slam_gold_241
+  - first:
+      213: 8264840923307144025
+    second: ground-slam_gold_242
+  - first:
+      213: 9062853549048823110
+    second: ground-slam_gold_243
+  - first:
+      213: 1752712773963108595
+    second: ground-slam_gold_244
+  - first:
+      213: -9038799273904379943
+    second: ground-slam_gold_245
+  - first:
+      213: -7410898843105839897
+    second: ground-slam_gold_246
+  - first:
+      213: 609803173955431029
+    second: ground-slam_gold_247
+  - first:
+      213: 6120673272033797002
+    second: ground-slam_gold_248
+  - first:
+      213: 4628570546110900467
+    second: ground-slam_gold_249
+  - first:
+      213: -1169066414446443995
+    second: ground-slam_gold_250
+  - first:
+      213: 2974571257174124436
+    second: ground-slam_gold_251
+  - first:
+      213: -970169731047215515
+    second: ground-slam_gold_252
+  - first:
+      213: 6883466489057961981
+    second: ground-slam_gold_253
+  - first:
+      213: -5002891923282819292
+    second: ground-slam_gold_254
+  - first:
+      213: 1036563279973584891
+    second: ground-slam_gold_255
+  - first:
+      213: 4599796965729515959
+    second: ground-slam_gold_256
+  - first:
+      213: -5587224094061171932
+    second: ground-slam_gold_257
+  - first:
+      213: 8178170173761938373
+    second: ground-slam_gold_258
+  - first:
+      213: -6240133176227986673
+    second: ground-slam_gold_259
+  - first:
+      213: -735558846006256951
+    second: ground-slam_gold_260
+  - first:
+      213: -5027763074397299219
+    second: ground-slam_gold_261
+  - first:
+      213: 3924169592298049010
+    second: ground-slam_gold_262
+  - first:
+      213: -6675262726455227702
+    second: ground-slam_gold_263
+  - first:
+      213: 1043760852596275956
+    second: ground-slam_gold_264
+  - first:
+      213: 3726837033678506964
+    second: ground-slam_gold_265
+  - first:
+      213: -28296764075382220
+    second: ground-slam_gold_266
+  - first:
+      213: 479545469806483613
+    second: ground-slam_gold_267
+  - first:
+      213: 5054582713852829080
+    second: ground-slam_gold_268
+  - first:
+      213: -5211994176087209013
+    second: ground-slam_gold_269
+  - first:
+      213: 6264327179713603952
+    second: ground-slam_gold_270
+  - first:
+      213: 576388649667874585
+    second: ground-slam_gold_271
+  - first:
+      213: -3982634335139563410
+    second: ground-slam_gold_272
+  - first:
+      213: -325684259896572555
+    second: ground-slam_gold_273
+  - first:
+      213: -6149447960713214064
+    second: ground-slam_gold_274
+  - first:
+      213: -8826847776118403041
+    second: ground-slam_gold_275
+  - first:
+      213: -6371298951741841936
+    second: ground-slam_gold_276
+  - first:
+      213: -181513853167486084
+    second: ground-slam_gold_277
+  - first:
+      213: 4844129558102454915
+    second: ground-slam_gold_278
+  - first:
+      213: 4527087513342947261
+    second: ground-slam_gold_279
+  - first:
+      213: 5259188703030083330
+    second: ground-slam_gold_280
+  - first:
+      213: 282426938868081576
+    second: ground-slam_gold_281
+  - first:
+      213: 3401809597738790350
+    second: ground-slam_gold_282
+  - first:
+      213: 3925117924079181876
+    second: ground-slam_gold_283
+  - first:
+      213: 7162885247468338571
+    second: ground-slam_gold_284
+  - first:
+      213: 557157142521601140
+    second: ground-slam_gold_285
+  - first:
+      213: -4246390525964980548
+    second: ground-slam_gold_286
+  - first:
+      213: 5872819673107800967
+    second: ground-slam_gold_287
+  - first:
+      213: 849767439460445299
+    second: ground-slam_gold_288
+  - first:
+      213: 1323118645643270007
+    second: ground-slam_gold_289
+  - first:
+      213: 8870754941572285099
+    second: ground-slam_gold_290
+  - first:
+      213: -5374359015380681921
+    second: ground-slam_gold_291
+  - first:
+      213: 2230798168471735015
+    second: ground-slam_gold_292
+  - first:
+      213: -1930498768063342590
+    second: ground-slam_gold_293
+  - first:
+      213: 7447806714190813637
+    second: ground-slam_gold_294
+  - first:
+      213: -142443717565322611
+    second: ground-slam_gold_295
+  - first:
+      213: -1032250947117426307
+    second: ground-slam_gold_296
+  - first:
+      213: -7138778799508185219
+    second: ground-slam_gold_297
+  - first:
+      213: 5151269275943971464
+    second: ground-slam_gold_298
+  - first:
+      213: -8391214666000435903
+    second: ground-slam_gold_299
+  - first:
+      213: -3513053026965604085
+    second: ground-slam_gold_300
+  - first:
+      213: 354057947932062973
+    second: ground-slam_gold_301
+  - first:
+      213: 991683270609425622
+    second: ground-slam_gold_302
+  - first:
+      213: -2904511602045389451
+    second: ground-slam_gold_303
+  - first:
+      213: -1144079432040123075
+    second: ground-slam_gold_304
+  - first:
+      213: -2198241914828648760
+    second: ground-slam_gold_305
+  - first:
+      213: -190619984800393195
+    second: ground-slam_gold_306
+  - first:
+      213: 1907828634101332222
+    second: ground-slam_gold_307
+  - first:
+      213: 2327061929001437254
+    second: ground-slam_gold_308
+  - first:
+      213: -5072246349979278479
+    second: ground-slam_gold_309
+  - first:
+      213: -1620679752875940705
+    second: ground-slam_gold_310
+  - first:
+      213: -4620024292396805393
+    second: ground-slam_gold_311
+  - first:
+      213: 5104344964869934733
+    second: ground-slam_gold_312
+  - first:
+      213: 7005193043797092771
+    second: ground-slam_gold_313
+  - first:
+      213: 7945444264219434708
+    second: ground-slam_gold_314
+  - first:
+      213: 5210033130850687650
+    second: ground-slam_gold_315
+  - first:
+      213: 284262890655702392
+    second: ground-slam_gold_316
+  - first:
+      213: 3301817011803400140
+    second: ground-slam_gold_317
+  - first:
+      213: 4570247034010727387
+    second: ground-slam_gold_318
+  - first:
+      213: 4522620395668169801
+    second: ground-slam_gold_319
+  - first:
+      213: -2421999873372360014
+    second: ground-slam_gold_320
+  - first:
+      213: 7219027915751527885
+    second: ground-slam_gold_321
+  - first:
+      213: -8540411037011183412
+    second: ground-slam_gold_322
+  - first:
+      213: 6147051444567106256
+    second: ground-slam_gold_323
+  - first:
+      213: -70017549414237215
+    second: ground-slam_gold_324
+  - first:
+      213: 5770338373356087413
+    second: ground-slam_gold_325
+  - first:
+      213: 6035482416749834939
+    second: ground-slam_gold_326
+  - first:
+      213: 9100649496374823492
+    second: ground-slam_gold_327
+  - first:
+      213: 1328307549920094199
+    second: ground-slam_gold_328
+  - first:
+      213: -7278884117593524679
+    second: ground-slam_gold_329
+  - first:
+      213: -5170521250166351880
+    second: ground-slam_gold_330
+  - first:
+      213: 1854149891788307970
+    second: ground-slam_gold_331
+  - first:
+      213: 1442707311862338348
+    second: ground-slam_gold_332
+  - first:
+      213: -9122567974922063041
+    second: ground-slam_gold_333
+  - first:
+      213: -2438808188984917510
+    second: ground-slam_gold_334
+  - first:
+      213: -4173868512493519551
+    second: ground-slam_gold_335
+  - first:
+      213: 8635028741375145048
+    second: ground-slam_gold_336
+  - first:
+      213: -8545373558801820283
+    second: ground-slam_gold_337
+  - first:
+      213: -4985394276956915068
+    second: ground-slam_gold_338
+  - first:
+      213: -5369225302018231797
+    second: ground-slam_gold_339
+  - first:
+      213: -3813448834680080118
+    second: ground-slam_gold_340
+  - first:
+      213: 4177091641721376795
+    second: ground-slam_gold_341
+  - first:
+      213: 8424602836354008895
+    second: ground-slam_gold_342
+  - first:
+      213: -8104444396557826973
+    second: ground-slam_gold_343
+  - first:
+      213: -7027658034465060273
+    second: ground-slam_gold_344
+  - first:
+      213: 272953290264190069
+    second: ground-slam_gold_345
+  - first:
+      213: 7995556855851160046
+    second: ground-slam_gold_346
+  - first:
+      213: 8776467989980847235
+    second: ground-slam_gold_347
+  - first:
+      213: -5717122191991105918
+    second: ground-slam_gold_348
+  - first:
+      213: -6836069974913925185
+    second: ground-slam_gold_349
+  - first:
+      213: 4035636147226219174
+    second: ground-slam_gold_350
+  - first:
+      213: 2147701531603970960
+    second: ground-slam_gold_351
+  - first:
+      213: 6864849886099578846
+    second: ground-slam_gold_352
+  - first:
+      213: 5324428264299234729
+    second: ground-slam_gold_353
+  - first:
+      213: 439363240632445878
+    second: ground-slam_gold_354
+  - first:
+      213: -5280441446693383414
+    second: ground-slam_gold_355
+  - first:
+      213: -4922579068193586627
+    second: ground-slam_gold_356
+  - first:
+      213: 4755707010475143861
+    second: ground-slam_gold_357
+  - first:
+      213: 3545323252269051048
+    second: ground-slam_gold_358
+  - first:
+      213: -2481560078566280296
+    second: ground-slam_gold_359
+  - first:
+      213: 2471169311837915658
+    second: ground-slam_gold_360
+  - first:
+      213: 1669304378019195055
+    second: ground-slam_gold_361
+  - first:
+      213: 7535137087609447898
+    second: ground-slam_gold_362
+  - first:
+      213: -4092307335606054271
+    second: ground-slam_gold_363
+  - first:
+      213: -8916881213720235778
+    second: ground-slam_gold_364
+  - first:
+      213: 8662921158126181473
+    second: ground-slam_gold_365
+  - first:
+      213: 6596622901450955154
+    second: ground-slam_gold_366
+  - first:
+      213: -459971259079824341
+    second: ground-slam_gold_367
+  - first:
+      213: -3355720608326227878
+    second: ground-slam_gold_368
+  - first:
+      213: -4452054912649498666
+    second: ground-slam_gold_369
+  - first:
+      213: -2706744171965940151
+    second: ground-slam_gold_370
+  - first:
+      213: 4898649332387431559
+    second: ground-slam_gold_371
+  - first:
+      213: -6390423344031611795
+    second: ground-slam_gold_372
+  - first:
+      213: -6686929242145197501
+    second: ground-slam_gold_373
+  - first:
+      213: -4785398267926065143
+    second: ground-slam_gold_374
+  - first:
+      213: -1034874528475644002
+    second: ground-slam_gold_375
+  - first:
+      213: 3070874517091146208
+    second: ground-slam_gold_376
+  - first:
+      213: 6789381841522769212
+    second: ground-slam_gold_377
+  - first:
+      213: -5080714730169633170
+    second: ground-slam_gold_378
+  - first:
+      213: -1161452759482320712
+    second: ground-slam_gold_379
+  - first:
+      213: 5912646347526830953
+    second: ground-slam_gold_380
+  - first:
+      213: -7446385529187124596
+    second: ground-slam_gold_381
+  - first:
+      213: -6695165362382511919
+    second: ground-slam_gold_382
+  - first:
+      213: -5893190770661691054
+    second: ground-slam_gold_383
+  - first:
+      213: -8658414352118057853
+    second: ground-slam_gold_384
+  - first:
+      213: 2847983142413534564
+    second: ground-slam_gold_385
+  - first:
+      213: -2141892638067280685
+    second: ground-slam_gold_386
+  - first:
+      213: 6597614752224942965
+    second: ground-slam_gold_387
+  - first:
+      213: -7525266384351968560
+    second: ground-slam_gold_388
+  - first:
+      213: -2139087982967852629
+    second: ground-slam_gold_389
+  - first:
+      213: -5450586870899336227
+    second: ground-slam_gold_390
+  - first:
+      213: 7249090344579796895
+    second: ground-slam_gold_391
+  - first:
+      213: 6156827082596751235
+    second: ground-slam_gold_392
+  - first:
+      213: -6712976763152553448
+    second: ground-slam_gold_393
+  - first:
+      213: 4766357087640600708
+    second: ground-slam_gold_394
+  - first:
+      213: 6480566746210790449
+    second: ground-slam_gold_395
+  - first:
+      213: -8016132446787823653
+    second: ground-slam_gold_396
+  - first:
+      213: -4902755341739936929
+    second: ground-slam_gold_397
+  - first:
+      213: -3489988044091233546
+    second: ground-slam_gold_398
+  - first:
+      213: 4906117021405958089
+    second: ground-slam_gold_399
+  - first:
+      213: 2416749465035231363
+    second: ground-slam_gold_400
+  - first:
+      213: 9160753413007588906
+    second: ground-slam_gold_401
+  - first:
+      213: 3898672746290388668
+    second: ground-slam_gold_402
+  - first:
+      213: -8826129143352029946
+    second: ground-slam_gold_403
+  - first:
+      213: 436757945868875019
+    second: ground-slam_gold_404
+  - first:
+      213: -5394082243756217130
+    second: ground-slam_gold_405
+  - first:
+      213: -5810134494718487282
+    second: ground-slam_gold_406
+  - first:
+      213: 3804489470952232295
+    second: ground-slam_gold_407
+  - first:
+      213: -7842089805414039439
+    second: ground-slam_gold_408
+  - first:
+      213: 6974938845261246220
+    second: ground-slam_gold_409
+  - first:
+      213: -3098113871799406946
+    second: ground-slam_gold_410
+  - first:
+      213: 1202282508231804979
+    second: ground-slam_gold_411
+  - first:
+      213: 7047662261132487224
+    second: ground-slam_gold_412
+  - first:
+      213: -1782175078307412089
+    second: ground-slam_gold_413
+  - first:
+      213: -9150755783714968991
+    second: ground-slam_gold_414
+  - first:
+      213: 6669909306947051509
+    second: ground-slam_gold_415
+  - first:
+      213: 2092836684677198577
+    second: ground-slam_gold_416
+  - first:
+      213: 1600791166080384528
+    second: ground-slam_gold_417
+  - first:
+      213: 4856623930388872892
+    second: ground-slam_gold_418
+  - first:
+      213: 3835647488148803216
+    second: ground-slam_gold_419
+  - first:
+      213: -8104368241252273470
+    second: ground-slam_gold_420
+  - first:
+      213: -4953149046665835932
+    second: ground-slam_gold_421
+  - first:
+      213: -4088094019263548319
+    second: ground-slam_gold_422
+  - first:
+      213: -356848153478529214
+    second: ground-slam_gold_423
+  - first:
+      213: 6700892254706412306
+    second: ground-slam_gold_424
+  - first:
+      213: 3906648148190032077
+    second: ground-slam_gold_425
+  - first:
+      213: -1868602955868035962
+    second: ground-slam_gold_426
+  - first:
+      213: -1672471523983792662
+    second: ground-slam_gold_427
+  - first:
+      213: -4548669601883359300
+    second: ground-slam_gold_428
+  - first:
+      213: 7787244129931894780
+    second: ground-slam_gold_429
+  - first:
+      213: -2852436117183080725
+    second: ground-slam_gold_430
+  - first:
+      213: 6039704767918396137
+    second: ground-slam_gold_431
+  - first:
+      213: 6800329790087858436
+    second: ground-slam_gold_432
+  - first:
+      213: -6955290927956280024
+    second: ground-slam_gold_433
+  - first:
+      213: -6813861182315932325
+    second: ground-slam_gold_434
+  - first:
+      213: 5079738018445194968
+    second: ground-slam_gold_435
+  - first:
+      213: -2015410229891361480
+    second: ground-slam_gold_436
+  - first:
+      213: -4925886084120616453
+    second: ground-slam_gold_437
+  - first:
+      213: 9182518076945224168
+    second: ground-slam_gold_438
+  - first:
+      213: -9134868889782038366
+    second: ground-slam_gold_439
+  - first:
+      213: 1912079675166216822
+    second: ground-slam_gold_440
+  - first:
+      213: -9100672427101595801
+    second: ground-slam_gold_441
+  - first:
+      213: 8837230432376140761
+    second: ground-slam_gold_442
+  - first:
+      213: 4022685186625409361
+    second: ground-slam_gold_443
+  - first:
+      213: -5502800260346813865
+    second: ground-slam_gold_444
+  - first:
+      213: -190445029849603036
+    second: ground-slam_gold_445
+  - first:
+      213: 7398301470399047595
+    second: ground-slam_gold_446
+  - first:
+      213: 4576402734390527663
+    second: ground-slam_gold_447
+  - first:
+      213: 373719624590423912
+    second: ground-slam_gold_448
+  - first:
+      213: 945715134900047112
+    second: ground-slam_gold_449
+  - first:
+      213: -9032368871237795585
+    second: ground-slam_gold_450
+  - first:
+      213: 3965066148584374928
+    second: ground-slam_gold_451
+  - first:
+      213: -1898164753431055253
+    second: ground-slam_gold_452
+  - first:
+      213: -9166281966446215611
+    second: ground-slam_gold_453
+  - first:
+      213: 7915165297869892963
+    second: ground-slam_gold_454
+  - first:
+      213: -3441141688682669009
+    second: ground-slam_gold_455
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ground-slam_gold_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f61c6c52780236947b00f0c442946dd6
+      internalID: -1126171913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_001
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac46d2a9320cf154885d53e9d407ffb2
+      internalID: -1051024700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_002
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f06be56d08e42a247936ddb14b47d46d
+      internalID: 1578610342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_003
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e237f5dd28395db409e964555d2e2968
+      internalID: -1009688359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_004
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cb99fd79227b0b48837a0f813cfb367
+      internalID: 1143237452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_005
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc144e840cfee3d43a59aa014b5a3b83
+      internalID: -1776379461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_006
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9d332b25f78c6f40a6bb2e25fe76889
+      internalID: 883235705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_007
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db2853c91e7c9a946b06c7d5094b075b
+      internalID: 1346924985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_008
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d1b393333ecc0446b335358df160bc6
+      internalID: -1508108619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 366f7ec6299508840a0acb1b6796d68e
+      internalID: 1418888683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_010
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a43b7fdc416ebd4899f5c72d94e742c
+      internalID: 94417303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_011
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22e2f4ca613649d4ca92faf050a3ec7b
+      internalID: 56663318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_012
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcfe4601caccd1a4a9eee1d2cb47fcba
+      internalID: -787599361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_013
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d4b2ffdf17e0f343a13c8171d326481
+      internalID: -1918362555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_014
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bd2f1e2e3e535048b8739800b634988
+      internalID: -1806656038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_015
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dcdb0579cc512047808db9dcffe0eb4
+      internalID: -1070632750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_016
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74e91e6253837e74daa8fb9acde09eac
+      internalID: 1169115692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_017
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6497852e6ceadf46a0a3e1c2e3b30d8
+      internalID: -814707047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b8dae17da65e934dbecc4efb948854d
+      internalID: -1397438980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_019
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b014b5eea6e799408c271cf59c8d7eb
+      internalID: 202795015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_020
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f087d9a60d99e948bd2f45c7f4b0a74
+      internalID: 1881189050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_021
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79f4afb86ce57004fa39a9ec1325f219
+      internalID: -1839023924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_022
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fb4ebc419bea7541b194d7ce1fa906d
+      internalID: 1273181369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_023
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f61b97673390d4b41a18b73729409f5c
+      internalID: -1208682568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_024
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df8f0c0ede7966245b4b5c8963744d80
+      internalID: -1894296085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_025
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6907b6b4ec1f3e243aa72470d1dfc968
+      internalID: -50132925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_026
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cdb481b45d21774cb73232ebecbe163
+      internalID: 1387501479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 510969d2ba2176c46ba6184fe7754c13
+      internalID: 1447940426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_028
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5b0a422acb77fb43b232b8f2a432e7a
+      internalID: 752708471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_029
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0c88803870fcfd44a9cc8104d10658a
+      internalID: -1080938132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_030
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c04395729f8a5aa4d939db114f432064
+      internalID: -951140444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_031
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adbee3c00c39d994590a71f9ad59c628
+      internalID: -1174056992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_032
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9582a15cb29c95f409ae29d4e085839d
+      internalID: 641615311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_033
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45c4ddee26ab8aa4985571594b9e0ffa
+      internalID: 2077832013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_034
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 064673258ef5ed54abacbe1b7d20e62a
+      internalID: 2076976771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_035
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03d4fa99eddb13a4ab1cd256e29f469e
+      internalID: -106820619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50edc6d747b3b4943ad2d3d282b8707a
+      internalID: 1517648086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_037
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b37fb82796484146a7b5a1cc1748fdf
+      internalID: 2068333539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_038
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 454e6040718f5b049b906732fe2cbb95
+      internalID: -898548124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_039
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9ac92c152cf6524aa5d7c92cd57dd50
+      internalID: 283172955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_040
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dadeaa3248b939142890d1c0e48eff98
+      internalID: 1195681413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_041
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b654e23d169d71946bc96393a8a3aa4e
+      internalID: 1902855946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_042
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bd4318e20eeb774c9bcf27e079b12be
+      internalID: -2033400731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_043
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c61d95e4ccd471049bcf6414e3ab3728
+      internalID: 1360016408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_044
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7350ce4ef992418458d1904fb314f6fd
+      internalID: -1628439285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9af8e42bc81c0b842859406698966ae2
+      internalID: 831980317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_046
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84723694509d93549b079bcb3df12e9f
+      internalID: -325110835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_047
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d897bc7dac690f47aed3c474cdd28cf
+      internalID: -1941063551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_048
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5dd06cb3ec17e34a84468aa89074ca2
+      internalID: -2021703715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_049
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a35e90c02888b7549b3e7582b39cd9a7
+      internalID: -1073554539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_050
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eb07da2f46910f429c31d8390805bb5
+      internalID: -516301076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_051
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50ecc0185f58c774ba583e14be7b1063
+      internalID: -1617229208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_052
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1fc2c9a969b637419ea4389ac54b3b0
+      internalID: -237838796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_053
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c71661bda1baa34b84928f1ea0bb322
+      internalID: 469362755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a898356fc67cb34abad81d0652fffd2
+      internalID: -769707763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_055
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6e520a3c4e7e8347b1a9924a2c7f822
+      internalID: -924143648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_056
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4329e066f62665340b43bd1f150a1ef4
+      internalID: -1534908785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_057
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a072b1126da0ca42a192dc07555453a
+      internalID: -1369718047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_058
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 811142c352ca5a54b9e1c823a9c3853a
+      internalID: -1948301037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_059
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7862cb3178b23445a44b905a3f18b2d
+      internalID: 642845521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_060
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0fa63bfdbe361c43b73ba6c4a39b109
+      internalID: -1477372755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_061
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e796384724248d44291f76199baca93b
+      internalID: 1822552176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_062
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67c6615207056fa438bef7dbca7f3fd3
+      internalID: -1831707968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 445d9fc1c99b445499f5d9eb0c7f2ec6
+      internalID: 1442635423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_064
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f51a3737831c628469ee4896e3f11297
+      internalID: -318921998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_065
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70eebcee93e655c4e8ce94b8b44125b5
+      internalID: -723109965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_066
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b53ff44fdd88a54aab394ba0bd29706
+      internalID: 1865907824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_067
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a6594b236d03f74a81fa36ed988b0b5
+      internalID: 362714584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_068
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55a34a1cb8c91e44d89149f21bb78931
+      internalID: -359157882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_069
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bf081de30880354abe0af27cc655399
+      internalID: 293062757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_070
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79b3e3539163a3b44a73adf6765952f7
+      internalID: -544880897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_071
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a2620b84ede544e95cefb8f15a5158
+      internalID: 370742915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af93346fe481a2047822dce5bdfc1f6f
+      internalID: 1453919737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_073
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99185796d912ce441a2975e17aa1ba64
+      internalID: 642867445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_074
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a057db8c63f97234d9a97fc75ffefc81
+      internalID: -373260599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_075
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df9fab571e2b87748867fc9d2a5ec812
+      internalID: 214242804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_076
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1c0f72a9fb812b46a90bb81b44aea74
+      internalID: 162093668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_077
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1a0320fa21bc3c449d4c6579ba2eecd
+      internalID: -1537865636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_078
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa9b783a3e831064faf97386d85605af
+      internalID: -1113472109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_079
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b03ff1ac05cb8840b842236e13437ba
+      internalID: -1045604358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_080
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52f8fc79b6f0e9a43a1cbac4e1be32cf
+      internalID: 1565041844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_081
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e817a9aa3e895734ca27f77a1522c078
+      internalID: -669561162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_082
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4edc1d48d872fbc45949311368480abc
+      internalID: 1557226794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_083
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cc365a5f09c0784cb241967e8ac4965
+      internalID: -2026654233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_084
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 746ec4156ed04c04bbb9203ae457c6f3
+      internalID: -1985898443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_085
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 368548b37edb6824d94c9dae2623046e
+      internalID: -1876107075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_086
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34949b685a9659044b30c11860ce59d6
+      internalID: 1498946100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_087
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3624d36a370b3cf4492f2ae0cf1c4886
+      internalID: -1448810364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_088
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0261a6a8f63a0c5449191b5afa759aa2
+      internalID: -2067171970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_089
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c198e5b0f9a2d94e9c870a428816485
+      internalID: -1418641203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2238808f0e8f6f41bbc8a7ab9e14a5f
+      internalID: -2031863236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_091
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 128e1991c70e799478133d4528ece5c9
+      internalID: -1625534769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_092
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fb04ef76373ae946bd95e049c265c96
+      internalID: -249245361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_093
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 722f8ac82dc33e046bd8b1700455fcd5
+      internalID: 813039614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_094
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eb0e4b48e504184ea282c4d9341b149
+      internalID: 1739380974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_095
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35716c574fb4a7a46bf0ba28011a567d
+      internalID: -61998990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_gold_096
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab3bf21eccb86fe418ae10868d65ddb3
+      internalID: 116508582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fc65cb207dd0b60449975cef4f352e47
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ground-slam_gold_0: -5150015740417369587
+      ground-slam_gold_000: -1126171913
+      ground-slam_gold_001: -1051024700
+      ground-slam_gold_002: 1578610342
+      ground-slam_gold_003: -1009688359
+      ground-slam_gold_004: 1143237452
+      ground-slam_gold_005: -1776379461
+      ground-slam_gold_006: 883235705
+      ground-slam_gold_007: 1346924985
+      ground-slam_gold_008: -1508108619
+      ground-slam_gold_009: 1418888683
+      ground-slam_gold_010: 94417303
+      ground-slam_gold_011: 56663318
+      ground-slam_gold_012: -787599361
+      ground-slam_gold_013: -1918362555
+      ground-slam_gold_014: -1806656038
+      ground-slam_gold_015: -1070632750
+      ground-slam_gold_016: 1169115692
+      ground-slam_gold_017: -814707047
+      ground-slam_gold_018: -1397438980
+      ground-slam_gold_019: 202795015
+      ground-slam_gold_020: 1881189050
+      ground-slam_gold_021: -1839023924
+      ground-slam_gold_022: 1273181369
+      ground-slam_gold_023: -1208682568
+      ground-slam_gold_024: -1894296085
+      ground-slam_gold_025: -50132925
+      ground-slam_gold_026: 1387501479
+      ground-slam_gold_027: 1447940426
+      ground-slam_gold_028: 752708471
+      ground-slam_gold_029: -1080938132
+      ground-slam_gold_030: -951140444
+      ground-slam_gold_031: -1174056992
+      ground-slam_gold_032: 641615311
+      ground-slam_gold_033: 2077832013
+      ground-slam_gold_034: 2076976771
+      ground-slam_gold_035: -106820619
+      ground-slam_gold_036: 1517648086
+      ground-slam_gold_037: 2068333539
+      ground-slam_gold_038: -898548124
+      ground-slam_gold_039: 283172955
+      ground-slam_gold_040: 1195681413
+      ground-slam_gold_041: 1902855946
+      ground-slam_gold_042: -2033400731
+      ground-slam_gold_043: 1360016408
+      ground-slam_gold_044: -1628439285
+      ground-slam_gold_045: 831980317
+      ground-slam_gold_046: -325110835
+      ground-slam_gold_047: -1941063551
+      ground-slam_gold_048: -2021703715
+      ground-slam_gold_049: -1073554539
+      ground-slam_gold_050: -516301076
+      ground-slam_gold_051: -1617229208
+      ground-slam_gold_052: -237838796
+      ground-slam_gold_053: 469362755
+      ground-slam_gold_054: -769707763
+      ground-slam_gold_055: -924143648
+      ground-slam_gold_056: -1534908785
+      ground-slam_gold_057: -1369718047
+      ground-slam_gold_058: -1948301037
+      ground-slam_gold_059: 642845521
+      ground-slam_gold_060: -1477372755
+      ground-slam_gold_061: 1822552176
+      ground-slam_gold_062: -1831707968
+      ground-slam_gold_063: 1442635423
+      ground-slam_gold_064: -318921998
+      ground-slam_gold_065: -723109965
+      ground-slam_gold_066: 1865907824
+      ground-slam_gold_067: 362714584
+      ground-slam_gold_068: -359157882
+      ground-slam_gold_069: 293062757
+      ground-slam_gold_070: -544880897
+      ground-slam_gold_071: 370742915
+      ground-slam_gold_072: 1453919737
+      ground-slam_gold_073: 642867445
+      ground-slam_gold_074: -373260599
+      ground-slam_gold_075: 214242804
+      ground-slam_gold_076: 162093668
+      ground-slam_gold_077: -1537865636
+      ground-slam_gold_078: -1113472109
+      ground-slam_gold_079: -1045604358
+      ground-slam_gold_080: 1565041844
+      ground-slam_gold_081: -669561162
+      ground-slam_gold_082: 1557226794
+      ground-slam_gold_083: -2026654233
+      ground-slam_gold_084: -1985898443
+      ground-slam_gold_085: -1876107075
+      ground-slam_gold_086: 1498946100
+      ground-slam_gold_087: -1448810364
+      ground-slam_gold_088: -2067171970
+      ground-slam_gold_089: -1418641203
+      ground-slam_gold_090: -2031863236
+      ground-slam_gold_091: -1625534769
+      ground-slam_gold_092: -249245361
+      ground-slam_gold_093: 813039614
+      ground-slam_gold_094: 1739380974
+      ground-slam_gold_095: -61998990
+      ground-slam_gold_096: 116508582
+      ground-slam_gold_1: 3652588769542898239
+      ground-slam_gold_10: -156587393650326395
+      ground-slam_gold_100: 7466382355371599411
+      ground-slam_gold_101: -8165707339750718794
+      ground-slam_gold_102: 8426994163513279957
+      ground-slam_gold_103: -1383149961463229990
+      ground-slam_gold_104: -5942484670538202111
+      ground-slam_gold_105: 5517731371417147717
+      ground-slam_gold_106: -8796043180759089476
+      ground-slam_gold_107: 492761256695966828
+      ground-slam_gold_108: 4241357113429819317
+      ground-slam_gold_109: 4712217912954988529
+      ground-slam_gold_11: -4170351508294409438
+      ground-slam_gold_110: -611879243766474757
+      ground-slam_gold_111: -5451178030759142402
+      ground-slam_gold_112: 4566570151907584184
+      ground-slam_gold_113: 5643721688311646712
+      ground-slam_gold_114: -5015263351468627777
+      ground-slam_gold_115: -101712989624425385
+      ground-slam_gold_116: -8673522251594736841
+      ground-slam_gold_117: -4114564245913922010
+      ground-slam_gold_118: 5904505369501671794
+      ground-slam_gold_119: -6979867540056253817
+      ground-slam_gold_12: -4875749159552199670
+      ground-slam_gold_120: 3876436343626964942
+      ground-slam_gold_121: -5627655509522021173
+      ground-slam_gold_122: 2997691833935815256
+      ground-slam_gold_123: -5978944447292406186
+      ground-slam_gold_124: -2785897341999268101
+      ground-slam_gold_125: -371706959651585983
+      ground-slam_gold_126: 1449128500256100785
+      ground-slam_gold_127: 5338923469096835310
+      ground-slam_gold_128: -381950038539852481
+      ground-slam_gold_129: 1579680380137754058
+      ground-slam_gold_13: 3095903017339719944
+      ground-slam_gold_130: 3301014762443243885
+      ground-slam_gold_131: 242574316303228255
+      ground-slam_gold_132: -3016655749676895237
+      ground-slam_gold_133: 2984084104472332623
+      ground-slam_gold_134: 8064467783266477068
+      ground-slam_gold_135: -5499014133992589285
+      ground-slam_gold_136: 2607162709027228351
+      ground-slam_gold_137: 4553458730591145919
+      ground-slam_gold_138: -2823990373503258298
+      ground-slam_gold_139: -8373977416788501616
+      ground-slam_gold_14: 622594282066291296
+      ground-slam_gold_140: 3953605253761725582
+      ground-slam_gold_141: 6672208074840038183
+      ground-slam_gold_142: -5336422310093232347
+      ground-slam_gold_143: 4361520143143789109
+      ground-slam_gold_144: -235577177241416973
+      ground-slam_gold_145: 7831162108941870314
+      ground-slam_gold_146: -1723876463449528307
+      ground-slam_gold_147: -2567469481473602231
+      ground-slam_gold_148: -6863616019765000128
+      ground-slam_gold_149: 3136240237322746252
+      ground-slam_gold_15: -4037082799215654880
+      ground-slam_gold_150: -1021174958266961106
+      ground-slam_gold_151: -5181287796656870486
+      ground-slam_gold_152: -6294045292553688918
+      ground-slam_gold_153: -1702322903319859246
+      ground-slam_gold_154: 3430172835494026621
+      ground-slam_gold_155: -8794807482675909691
+      ground-slam_gold_156: -788521416663984613
+      ground-slam_gold_157: -3122783815915246648
+      ground-slam_gold_158: -767717158727574282
+      ground-slam_gold_159: -6223157684084320520
+      ground-slam_gold_16: 4243345819325622297
+      ground-slam_gold_160: -742038675019877716
+      ground-slam_gold_161: 4677402529021912548
+      ground-slam_gold_162: -851474905810493178
+      ground-slam_gold_163: 7661177305812814743
+      ground-slam_gold_164: -2497150071795485144
+      ground-slam_gold_165: 6920796021055151469
+      ground-slam_gold_166: 1115174598537607740
+      ground-slam_gold_167: 5485383820020446529
+      ground-slam_gold_168: -7443775543403305764
+      ground-slam_gold_169: 8802821922606796213
+      ground-slam_gold_17: -4203824413107154612
+      ground-slam_gold_170: -8872842992392779888
+      ground-slam_gold_171: 275246179667295518
+      ground-slam_gold_172: -4832950608595567637
+      ground-slam_gold_173: 8703510524278181883
+      ground-slam_gold_174: 8379057296369580714
+      ground-slam_gold_175: 5392112847612765819
+      ground-slam_gold_176: 970160539601525099
+      ground-slam_gold_177: -6117993140709090936
+      ground-slam_gold_178: -9079191099570762449
+      ground-slam_gold_179: 2885630475604843089
+      ground-slam_gold_18: 9089612176281896834
+      ground-slam_gold_180: -2445320559909833187
+      ground-slam_gold_181: -7492583200031020007
+      ground-slam_gold_182: 588747330486022527
+      ground-slam_gold_183: 8195288779491796220
+      ground-slam_gold_184: -4530659954275887576
+      ground-slam_gold_185: -5181056032895909867
+      ground-slam_gold_186: -3609351730806655272
+      ground-slam_gold_187: 84155570531971837
+      ground-slam_gold_188: 3646884054012073419
+      ground-slam_gold_189: -5003606420806543795
+      ground-slam_gold_19: 7688340588279404961
+      ground-slam_gold_190: 7026244001037521530
+      ground-slam_gold_191: -4367277831245261743
+      ground-slam_gold_192: -6737160610904266079
+      ground-slam_gold_193: -1862624721009298340
+      ground-slam_gold_194: 5564749586466382320
+      ground-slam_gold_195: 3972547281340838827
+      ground-slam_gold_196: -907209508575837366
+      ground-slam_gold_197: 2836040116335075446
+      ground-slam_gold_198: 7808176174810236639
+      ground-slam_gold_199: -3884190460518665184
+      ground-slam_gold_2: 6299780024707797265
+      ground-slam_gold_20: -5303551472329971268
+      ground-slam_gold_200: 11815565187300724
+      ground-slam_gold_201: 4254447858753695486
+      ground-slam_gold_202: 6222076721713207000
+      ground-slam_gold_203: 5796456944589012502
+      ground-slam_gold_204: 5433868998315721809
+      ground-slam_gold_205: 754131331621114957
+      ground-slam_gold_206: -417240202759591854
+      ground-slam_gold_207: -3490432067670636901
+      ground-slam_gold_208: 7352162281191524935
+      ground-slam_gold_209: 9080928346339707817
+      ground-slam_gold_21: 6625242645557459325
+      ground-slam_gold_210: -609704397882077525
+      ground-slam_gold_211: 387283749472192225
+      ground-slam_gold_212: -5509879719336301103
+      ground-slam_gold_213: -203096873396662362
+      ground-slam_gold_214: -4437015356309834755
+      ground-slam_gold_215: 6973730254886195745
+      ground-slam_gold_216: 8921168769396332537
+      ground-slam_gold_217: 6111150463622322556
+      ground-slam_gold_218: -1273466806302102878
+      ground-slam_gold_219: -2231206374635865317
+      ground-slam_gold_22: 3561451719377186000
+      ground-slam_gold_220: -779841809639182311
+      ground-slam_gold_221: -8166021312546011951
+      ground-slam_gold_222: 5678256461396066342
+      ground-slam_gold_223: 8774414742170176565
+      ground-slam_gold_224: -7439239329204140986
+      ground-slam_gold_225: 8305272215724792863
+      ground-slam_gold_226: -1961410870363193698
+      ground-slam_gold_227: 542575650247735739
+      ground-slam_gold_228: -3381882805693114665
+      ground-slam_gold_229: 8287366607960545411
+      ground-slam_gold_23: -2710613375849022333
+      ground-slam_gold_230: -4706137815629724175
+      ground-slam_gold_231: 6529402383206915580
+      ground-slam_gold_232: -6224652305544257234
+      ground-slam_gold_233: 6318847386405335763
+      ground-slam_gold_234: -8123368783965821708
+      ground-slam_gold_235: 2283839708204581263
+      ground-slam_gold_236: 7960453646524728457
+      ground-slam_gold_237: -3822451527066825893
+      ground-slam_gold_238: 683830300423357833
+      ground-slam_gold_239: -3148628211569820589
+      ground-slam_gold_24: -6394878031873949477
+      ground-slam_gold_240: -4683147230426299937
+      ground-slam_gold_241: -5262838522726204848
+      ground-slam_gold_242: 8264840923307144025
+      ground-slam_gold_243: 9062853549048823110
+      ground-slam_gold_244: 1752712773963108595
+      ground-slam_gold_245: -9038799273904379943
+      ground-slam_gold_246: -7410898843105839897
+      ground-slam_gold_247: 609803173955431029
+      ground-slam_gold_248: 6120673272033797002
+      ground-slam_gold_249: 4628570546110900467
+      ground-slam_gold_25: -6458064257073992552
+      ground-slam_gold_250: -1169066414446443995
+      ground-slam_gold_251: 2974571257174124436
+      ground-slam_gold_252: -970169731047215515
+      ground-slam_gold_253: 6883466489057961981
+      ground-slam_gold_254: -5002891923282819292
+      ground-slam_gold_255: 1036563279973584891
+      ground-slam_gold_256: 4599796965729515959
+      ground-slam_gold_257: -5587224094061171932
+      ground-slam_gold_258: 8178170173761938373
+      ground-slam_gold_259: -6240133176227986673
+      ground-slam_gold_26: -847679993104848135
+      ground-slam_gold_260: -735558846006256951
+      ground-slam_gold_261: -5027763074397299219
+      ground-slam_gold_262: 3924169592298049010
+      ground-slam_gold_263: -6675262726455227702
+      ground-slam_gold_264: 1043760852596275956
+      ground-slam_gold_265: 3726837033678506964
+      ground-slam_gold_266: -28296764075382220
+      ground-slam_gold_267: 479545469806483613
+      ground-slam_gold_268: 5054582713852829080
+      ground-slam_gold_269: -5211994176087209013
+      ground-slam_gold_27: 6241926282803020840
+      ground-slam_gold_270: 6264327179713603952
+      ground-slam_gold_271: 576388649667874585
+      ground-slam_gold_272: -3982634335139563410
+      ground-slam_gold_273: -325684259896572555
+      ground-slam_gold_274: -6149447960713214064
+      ground-slam_gold_275: -8826847776118403041
+      ground-slam_gold_276: -6371298951741841936
+      ground-slam_gold_277: -181513853167486084
+      ground-slam_gold_278: 4844129558102454915
+      ground-slam_gold_279: 4527087513342947261
+      ground-slam_gold_28: -113700108607188017
+      ground-slam_gold_280: 5259188703030083330
+      ground-slam_gold_281: 282426938868081576
+      ground-slam_gold_282: 3401809597738790350
+      ground-slam_gold_283: 3925117924079181876
+      ground-slam_gold_284: 7162885247468338571
+      ground-slam_gold_285: 557157142521601140
+      ground-slam_gold_286: -4246390525964980548
+      ground-slam_gold_287: 5872819673107800967
+      ground-slam_gold_288: 849767439460445299
+      ground-slam_gold_289: 1323118645643270007
+      ground-slam_gold_29: -7186231669753470485
+      ground-slam_gold_290: 8870754941572285099
+      ground-slam_gold_291: -5374359015380681921
+      ground-slam_gold_292: 2230798168471735015
+      ground-slam_gold_293: -1930498768063342590
+      ground-slam_gold_294: 7447806714190813637
+      ground-slam_gold_295: -142443717565322611
+      ground-slam_gold_296: -1032250947117426307
+      ground-slam_gold_297: -7138778799508185219
+      ground-slam_gold_298: 5151269275943971464
+      ground-slam_gold_299: -8391214666000435903
+      ground-slam_gold_3: -1905184906406419254
+      ground-slam_gold_30: -5556994966135617951
+      ground-slam_gold_300: -3513053026965604085
+      ground-slam_gold_301: 354057947932062973
+      ground-slam_gold_302: 991683270609425622
+      ground-slam_gold_303: -2904511602045389451
+      ground-slam_gold_304: -1144079432040123075
+      ground-slam_gold_305: -2198241914828648760
+      ground-slam_gold_306: -190619984800393195
+      ground-slam_gold_307: 1907828634101332222
+      ground-slam_gold_308: 2327061929001437254
+      ground-slam_gold_309: -5072246349979278479
+      ground-slam_gold_31: 7429951405155358354
+      ground-slam_gold_310: -1620679752875940705
+      ground-slam_gold_311: -4620024292396805393
+      ground-slam_gold_312: 5104344964869934733
+      ground-slam_gold_313: 7005193043797092771
+      ground-slam_gold_314: 7945444264219434708
+      ground-slam_gold_315: 5210033130850687650
+      ground-slam_gold_316: 284262890655702392
+      ground-slam_gold_317: 3301817011803400140
+      ground-slam_gold_318: 4570247034010727387
+      ground-slam_gold_319: 4522620395668169801
+      ground-slam_gold_32: 5872137189430622024
+      ground-slam_gold_320: -2421999873372360014
+      ground-slam_gold_321: 7219027915751527885
+      ground-slam_gold_322: -8540411037011183412
+      ground-slam_gold_323: 6147051444567106256
+      ground-slam_gold_324: -70017549414237215
+      ground-slam_gold_325: 5770338373356087413
+      ground-slam_gold_326: 6035482416749834939
+      ground-slam_gold_327: 9100649496374823492
+      ground-slam_gold_328: 1328307549920094199
+      ground-slam_gold_329: -7278884117593524679
+      ground-slam_gold_33: -5176339949335056222
+      ground-slam_gold_330: -5170521250166351880
+      ground-slam_gold_331: 1854149891788307970
+      ground-slam_gold_332: 1442707311862338348
+      ground-slam_gold_333: -9122567974922063041
+      ground-slam_gold_334: -2438808188984917510
+      ground-slam_gold_335: -4173868512493519551
+      ground-slam_gold_336: 8635028741375145048
+      ground-slam_gold_337: -8545373558801820283
+      ground-slam_gold_338: -4985394276956915068
+      ground-slam_gold_339: -5369225302018231797
+      ground-slam_gold_34: 7198480129079820873
+      ground-slam_gold_340: -3813448834680080118
+      ground-slam_gold_341: 4177091641721376795
+      ground-slam_gold_342: 8424602836354008895
+      ground-slam_gold_343: -8104444396557826973
+      ground-slam_gold_344: -7027658034465060273
+      ground-slam_gold_345: 272953290264190069
+      ground-slam_gold_346: 7995556855851160046
+      ground-slam_gold_347: 8776467989980847235
+      ground-slam_gold_348: -5717122191991105918
+      ground-slam_gold_349: -6836069974913925185
+      ground-slam_gold_35: 1969726392040797042
+      ground-slam_gold_350: 4035636147226219174
+      ground-slam_gold_351: 2147701531603970960
+      ground-slam_gold_352: 6864849886099578846
+      ground-slam_gold_353: 5324428264299234729
+      ground-slam_gold_354: 439363240632445878
+      ground-slam_gold_355: -5280441446693383414
+      ground-slam_gold_356: -4922579068193586627
+      ground-slam_gold_357: 4755707010475143861
+      ground-slam_gold_358: 3545323252269051048
+      ground-slam_gold_359: -2481560078566280296
+      ground-slam_gold_36: 1897083140058094779
+      ground-slam_gold_360: 2471169311837915658
+      ground-slam_gold_361: 1669304378019195055
+      ground-slam_gold_362: 7535137087609447898
+      ground-slam_gold_363: -4092307335606054271
+      ground-slam_gold_364: -8916881213720235778
+      ground-slam_gold_365: 8662921158126181473
+      ground-slam_gold_366: 6596622901450955154
+      ground-slam_gold_367: -459971259079824341
+      ground-slam_gold_368: -3355720608326227878
+      ground-slam_gold_369: -4452054912649498666
+      ground-slam_gold_37: -6087830794943789681
+      ground-slam_gold_370: -2706744171965940151
+      ground-slam_gold_371: 4898649332387431559
+      ground-slam_gold_372: -6390423344031611795
+      ground-slam_gold_373: -6686929242145197501
+      ground-slam_gold_374: -4785398267926065143
+      ground-slam_gold_375: -1034874528475644002
+      ground-slam_gold_376: 3070874517091146208
+      ground-slam_gold_377: 6789381841522769212
+      ground-slam_gold_378: -5080714730169633170
+      ground-slam_gold_379: -1161452759482320712
+      ground-slam_gold_38: -2524438685644597480
+      ground-slam_gold_380: 5912646347526830953
+      ground-slam_gold_381: -7446385529187124596
+      ground-slam_gold_382: -6695165362382511919
+      ground-slam_gold_383: -5893190770661691054
+      ground-slam_gold_384: -8658414352118057853
+      ground-slam_gold_385: 2847983142413534564
+      ground-slam_gold_386: -2141892638067280685
+      ground-slam_gold_387: 6597614752224942965
+      ground-slam_gold_388: -7525266384351968560
+      ground-slam_gold_389: -2139087982967852629
+      ground-slam_gold_39: 6837570738175185246
+      ground-slam_gold_390: -5450586870899336227
+      ground-slam_gold_391: 7249090344579796895
+      ground-slam_gold_392: 6156827082596751235
+      ground-slam_gold_393: -6712976763152553448
+      ground-slam_gold_394: 4766357087640600708
+      ground-slam_gold_395: 6480566746210790449
+      ground-slam_gold_396: -8016132446787823653
+      ground-slam_gold_397: -4902755341739936929
+      ground-slam_gold_398: -3489988044091233546
+      ground-slam_gold_399: 4906117021405958089
+      ground-slam_gold_4: 6933022195652499255
+      ground-slam_gold_40: 322916666795187941
+      ground-slam_gold_400: 2416749465035231363
+      ground-slam_gold_401: 9160753413007588906
+      ground-slam_gold_402: 3898672746290388668
+      ground-slam_gold_403: -8826129143352029946
+      ground-slam_gold_404: 436757945868875019
+      ground-slam_gold_405: -5394082243756217130
+      ground-slam_gold_406: -5810134494718487282
+      ground-slam_gold_407: 3804489470952232295
+      ground-slam_gold_408: -7842089805414039439
+      ground-slam_gold_409: 6974938845261246220
+      ground-slam_gold_41: -8414636719649089772
+      ground-slam_gold_410: -3098113871799406946
+      ground-slam_gold_411: 1202282508231804979
+      ground-slam_gold_412: 7047662261132487224
+      ground-slam_gold_413: -1782175078307412089
+      ground-slam_gold_414: -9150755783714968991
+      ground-slam_gold_415: 6669909306947051509
+      ground-slam_gold_416: 2092836684677198577
+      ground-slam_gold_417: 1600791166080384528
+      ground-slam_gold_418: 4856623930388872892
+      ground-slam_gold_419: 3835647488148803216
+      ground-slam_gold_42: 4274949869969533704
+      ground-slam_gold_420: -8104368241252273470
+      ground-slam_gold_421: -4953149046665835932
+      ground-slam_gold_422: -4088094019263548319
+      ground-slam_gold_423: -356848153478529214
+      ground-slam_gold_424: 6700892254706412306
+      ground-slam_gold_425: 3906648148190032077
+      ground-slam_gold_426: -1868602955868035962
+      ground-slam_gold_427: -1672471523983792662
+      ground-slam_gold_428: -4548669601883359300
+      ground-slam_gold_429: 7787244129931894780
+      ground-slam_gold_43: -4655185298206007428
+      ground-slam_gold_430: -2852436117183080725
+      ground-slam_gold_431: 6039704767918396137
+      ground-slam_gold_432: 6800329790087858436
+      ground-slam_gold_433: -6955290927956280024
+      ground-slam_gold_434: -6813861182315932325
+      ground-slam_gold_435: 5079738018445194968
+      ground-slam_gold_436: -2015410229891361480
+      ground-slam_gold_437: -4925886084120616453
+      ground-slam_gold_438: 9182518076945224168
+      ground-slam_gold_439: -9134868889782038366
+      ground-slam_gold_44: 109502241492562464
+      ground-slam_gold_440: 1912079675166216822
+      ground-slam_gold_441: -9100672427101595801
+      ground-slam_gold_442: 8837230432376140761
+      ground-slam_gold_443: 4022685186625409361
+      ground-slam_gold_444: -5502800260346813865
+      ground-slam_gold_445: -190445029849603036
+      ground-slam_gold_446: 7398301470399047595
+      ground-slam_gold_447: 4576402734390527663
+      ground-slam_gold_448: 373719624590423912
+      ground-slam_gold_449: 945715134900047112
+      ground-slam_gold_45: 5433620782266359024
+      ground-slam_gold_450: -9032368871237795585
+      ground-slam_gold_451: 3965066148584374928
+      ground-slam_gold_452: -1898164753431055253
+      ground-slam_gold_453: -9166281966446215611
+      ground-slam_gold_454: 7915165297869892963
+      ground-slam_gold_455: -3441141688682669009
+      ground-slam_gold_46: -6288439829126722866
+      ground-slam_gold_47: -8264182940446127077
+      ground-slam_gold_48: -5530192386383625544
+      ground-slam_gold_49: -6709554436591535258
+      ground-slam_gold_5: -7663979678658049335
+      ground-slam_gold_50: -6819042488653331565
+      ground-slam_gold_51: -12559067452922667
+      ground-slam_gold_52: 6866226554458263314
+      ground-slam_gold_53: -1027837189856183767
+      ground-slam_gold_54: 5495573546209828951
+      ground-slam_gold_55: -1339360207653400906
+      ground-slam_gold_56: -6682817115390542760
+      ground-slam_gold_57: -7855335111494720008
+      ground-slam_gold_58: 8236207373559571874
+      ground-slam_gold_59: -3174404404822177448
+      ground-slam_gold_6: -8250475381117690801
+      ground-slam_gold_60: -6918939649726450102
+      ground-slam_gold_61: -8227753716469648648
+      ground-slam_gold_62: -6676367078531848305
+      ground-slam_gold_63: -2156185754376016553
+      ground-slam_gold_64: -4154399115325109164
+      ground-slam_gold_65: 4641739011264353873
+      ground-slam_gold_66: 2419590861615463016
+      ground-slam_gold_67: 6061116443967932546
+      ground-slam_gold_68: -4807166617074168661
+      ground-slam_gold_69: -1437134501660668979
+      ground-slam_gold_7: 4712172543785292253
+      ground-slam_gold_70: -6280940615554421875
+      ground-slam_gold_71: -4464586321542982784
+      ground-slam_gold_72: 1639719163759446703
+      ground-slam_gold_73: -3615711392368928578
+      ground-slam_gold_74: -4761503703554792544
+      ground-slam_gold_75: -1222283771514220125
+      ground-slam_gold_76: -1082552016079413730
+      ground-slam_gold_77: -4542677037834955151
+      ground-slam_gold_78: -1427343697961075752
+      ground-slam_gold_79: -731561049178263077
+      ground-slam_gold_8: 7951414045242351974
+      ground-slam_gold_80: 217559493109601064
+      ground-slam_gold_81: -1439095047760179883
+      ground-slam_gold_82: 4507711163769554325
+      ground-slam_gold_83: -2380244386044338354
+      ground-slam_gold_84: 8160996513966809220
+      ground-slam_gold_85: 2729557469239812650
+      ground-slam_gold_86: 1956966367316430752
+      ground-slam_gold_87: 6450702303368366608
+      ground-slam_gold_88: -7216563723354728723
+      ground-slam_gold_89: 2605203780930985209
+      ground-slam_gold_9: -8578546038493675189
+      ground-slam_gold_90: 3320212699065816701
+      ground-slam_gold_91: 6105481574366417563
+      ground-slam_gold_92: 9112397175780483844
+      ground-slam_gold_93: 2095140834244337201
+      ground-slam_gold_94: -8302441073373243056
+      ground-slam_gold_95: 4129543441577765326
+      ground-slam_gold_96: -2264555850780524524
+      ground-slam_gold_97: -2388079983040304231
+      ground-slam_gold_98: 5312060382846439392
+      ground-slam_gold_99: -4187026276845604860
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

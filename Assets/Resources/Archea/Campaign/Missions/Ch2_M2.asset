@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb2c21d6f016b44d8437b48e66b136a, type: 3}
+  m_Name: Ch2_M2
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.HistoricalMissionData
+  missionId: Ch2_M2
+  chapterNumber: 2
+  missionIndexInChapter: 2
+  chapterTitle: "Ch\u01B0\u01A1ng 2 \u2014 Ph\u1EBF T\xEDch C\u1ED5 & Ph\xE1o \u0110\xE0i B\xF2 R\u1EEBng"
+  missionTitle: "Th\xE1nh \u0110\u01B0\u1EDDng B\u1ECB L\xE3ng Qu\xEAn"
+  historicalDate: "\u0110\xEAm 04/11/N\u0103m 415 K\u1EF7 Nguy\xEAn Tro T\xE0n"
+  historicalSubtitle: "\u0110\xEAm Ph\xF2ng Th\u1EE7 Phong \u1EA4n Th\xE1nh \u0110\u01B0\u1EDDng"
+  missionMode: 0
+  sceneName: Ch2_M2_BoneLabyrinth
+  recommendedMinLevel: 22
+  recommendedMaxLevel: 26
+  rewardExp: 1080
+  rewardGold: 500
+  rewardRelicId: 
+  rewardRelicName: 
+  requiredMissionIds:
+  - Ch2_M1
+  requiredRelicCount: 0
+  storySummary: "B\u1EA3o v\u1EC7 B\u1EC7 Phong \u1EA4n trung t\xE2m Th\xE1nh \u0110\u01B0\u1EDDng tr\u01B0\u1EDBc 3 \u0111\u1EE3t t\u1ED5ng c\xF4ng k\xEDch hai c\xE1nh c\u1EE7a t\xE0 gi\xE1o v\xE0 k\u1EF5 s\u0129 h\u1EAFc h\xF3a \u0111\u1EC3 m\u1EDF \u0111\u01B0\u1EDDng ti\u1EBFn v\xE0o Ph\xE1o \u0110\xE0i B\xF2 R\u1EEBng."
+  preMissionDialogue: "Uriel: \"Gi\u1EEF v\u1EEFng B\u1EC7 Phong \u1EA4n cho t\u1EDBi khi c\u1ED5ng d\u1ECBch chuy\u1EC3n Ph\xE1o \u0110\xE0i m\u1EDF ra!\""
+  postMissionDialogue: "Uriel: \"Phong \u1EA5n \u0111\xE3 gi\u1EEF v\u1EEFng. Ph\xE1o \u0110\xE0i Cao Nguy\xEAn c\u1EE7a Minotaur \u0111ang \u1EDF ngay ph\xEDa tr\u01B0\u1EDBc.\""

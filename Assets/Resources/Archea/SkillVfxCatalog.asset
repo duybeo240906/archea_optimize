@@ -1,0 +1,1297 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a76e0366ddbe1145b133001db6d3824, type: 3}
+  m_Name: SkillVfxCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillVfxCatalog
+  entries:
+  - skillId: sw_b1_crescent
+    primaryVfxPrefab: {fileID: 5357115812273272782, guid: 0c69a7e6cdf973f48bbccdf747ede0d5, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 1, y: 0.1}
+    scale: 1.32
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: sw_b2_cleave
+    primaryVfxPrefab: {fileID: 8280954068993448276, guid: 5049434c1d09dda4eb0a4cdcceac8633, type: 3}
+    secondaryVfxPrefab: {fileID: 860966204024376110, guid: f016a3de0e2ccd245be7cb14d97cba5b, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 1.1, y: 0.1}
+    scale: 1.35
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: sw_b3_lunge
+    primaryVfxPrefab: {fileID: 7255130001837917263, guid: 1025ccea02783024f8ae98cfdd26c7d7, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 1, y: 0}
+    scale: 1.34
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: sw_b4_ult
+    primaryVfxPrefab: {fileID: 5446147683053737805, guid: b5e1cd4eb7e411645aa72bd2804289be, type: 3}
+    secondaryVfxPrefab: {fileID: 3156389863741061905, guid: e33db576e525647448aa497a264b5491, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 1, y: 0}
+    scale: 1.44
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: swordman_j01_lv20
+    primaryVfxPrefab: {fileID: 7448142882956937581, guid: 8a73e4ac388a44440a45ce0ccc6bca1a, type: 3}
+    secondaryVfxPrefab: {fileID: 3156389863741061905, guid: e33db576e525647448aa497a264b5491, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0.6, y: 0}
+    scale: 1.4
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: swordman_j02_lv25
+    primaryVfxPrefab: {fileID: 1710941545750159456, guid: f2faaeb6ae0452246b4754bd888424df, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 1.2, y: 0.1}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: swordman_j03_lv30
+    primaryVfxPrefab: {fileID: 5848410012992026530, guid: fd96d71f60cfa47419e519262a158f5b, type: 3}
+    secondaryVfxPrefab: {fileID: 3283123107102264963, guid: 7ed165356e643244f8a10ffa56b5f720, type: 3}
+    sortingOrder: 17
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.36
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: swordman_j04_lv35
+    primaryVfxPrefab: {fileID: 7255130001837917263, guid: 1025ccea02783024f8ae98cfdd26c7d7, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 1.1, y: 0}
+    scale: 1.38
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: swordman_j05_lv40
+    primaryVfxPrefab: {fileID: 413249648090347444, guid: 797ba9032142f5840aa889e808b1d50c, type: 3}
+    secondaryVfxPrefab: {fileID: 8280954068993448276, guid: 5049434c1d09dda4eb0a4cdcceac8633, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.8, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: swordman_j06_lv45
+    primaryVfxPrefab: {fileID: 302231535425584783, guid: b378ee6255694124994d2f7bff1eef62, type: 3}
+    secondaryVfxPrefab: {fileID: 2947080837465719097, guid: 881b70cc8483b2e498deade22cd44372, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.8, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: swordman_j07_lv50
+    primaryVfxPrefab: {fileID: 9109134534402389701, guid: 894a013f5cf86764da3828a8fa8f95d6, type: 3}
+    secondaryVfxPrefab: {fileID: 2591008001784892097, guid: 42871473c335dbc458442f79b658fab7, type: 3}
+    sortingOrder: 7
+    secondarySortingOrder: 6
+    localOffset: {x: 0, y: 0}
+    scale: 1.58
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: swordman_j08_lv55
+    primaryVfxPrefab: {fileID: 6324827117679495632, guid: 18de029696b55ea4db5427710a86cbd2, type: 3}
+    secondaryVfxPrefab: {fileID: 4850684042134001792, guid: 7555d56438dc73548bfd94968a632e07, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.42
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: swordman_j09_lv60
+    primaryVfxPrefab: {fileID: 2893481157435214459, guid: 06f51e2af66c295448a00337b29d3061, type: 3}
+    secondaryVfxPrefab: {fileID: 3876439073857461851, guid: 2722e0b8997509441a9c601809f3e9b3, type: 3}
+    sortingOrder: 17
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.34
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: swordman_j10_lv65
+    primaryVfxPrefab: {fileID: 7237028757570523552, guid: 115ca8bf2336dcc4b855bf07068da821, type: 3}
+    secondaryVfxPrefab: {fileID: 3834122292404796989, guid: 4548ee594ec29c04980b3a2fd6768cf0, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.8, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: swordman_j11_lv70
+    primaryVfxPrefab: {fileID: 4583950840447959748, guid: 9f5673f9a1c8c4c4a912610e4653f1be, type: 3}
+    secondaryVfxPrefab: {fileID: 8477715039683846579, guid: 4c83ea7d7febe1542895a341454f0e6f, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.24
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 1
+  - skillId: paladin_j01_lv20
+    primaryVfxPrefab: {fileID: 6834693587616794120, guid: e62405961ecb61d49a23249269b0b1c4, type: 3}
+    secondaryVfxPrefab: {fileID: 84551178645391398, guid: b175479a39440cf46844c2cb284fe6a3, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 1, y: 0.1}
+    scale: 1.34
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: paladin_j02_lv25
+    primaryVfxPrefab: {fileID: 789242156946265915, guid: 686b1d90fc06bf5409a5192358ac74e0, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.6, y: 0}
+    scale: 1.28
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: paladin_j03_lv30
+    primaryVfxPrefab: {fileID: 615727795426613673, guid: 8437662d46095764a9e0cf5d5ceeacf5, type: 3}
+    secondaryVfxPrefab: {fileID: 1953924177820972517, guid: 829293ba98b4ac74ca38b89c6b2429a1, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.38
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: paladin_j04_lv35
+    primaryVfxPrefab: {fileID: 5624504374861706039, guid: 46844ca025bf3db4e9b4b1d1e83c927a, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.6, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: paladin_j05_lv40
+    primaryVfxPrefab: {fileID: 406008088409114025, guid: 52a0a45abeb7df541b1f0c508610aaf4, type: 3}
+    secondaryVfxPrefab: {fileID: 1761115718674783967, guid: 706ea20768f5cb847b79a7cedc6e13ae, type: 3}
+    sortingOrder: 17
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.34
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: paladin_j06_lv45
+    primaryVfxPrefab: {fileID: 4184925004669358144, guid: 8a40ce077a0e881449e90b8040356484, type: 3}
+    secondaryVfxPrefab: {fileID: 2650774400292603396, guid: 4772cbad10a66df468098c10b7cc6058, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.4
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: paladin_j07_lv50
+    primaryVfxPrefab: {fileID: 630960086914923493, guid: bffe8f6c37c27fe4e8417f6d07c696ea, type: 3}
+    secondaryVfxPrefab: {fileID: 6213545870761063741, guid: 5e9a2e851eef8af4f90c7a808a485a84, type: 3}
+    sortingOrder: 7
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.56
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: paladin_j08_lv55
+    primaryVfxPrefab: {fileID: 8475270299372640477, guid: e300e5d72f060d448a957c0c84f979a2, type: 3}
+    secondaryVfxPrefab: {fileID: 4812835853378932304, guid: 713587c4fb0b83e41b68453ae0ea7d91, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.42
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 1
+  - skillId: paladin_j09_lv60
+    primaryVfxPrefab: {fileID: 9064386378409528655, guid: 71ec8e23fd146ac45949afadffc5c139, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 16
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.36
+    followCaster: 0
+    durationOverride: 5.05
+    spawnAtTarget: 0
+  - skillId: paladin_j10_lv65
+    primaryVfxPrefab: {fileID: 2249745679794775829, guid: f2b02e913cb910640b618c70f00767cd, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.42
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 1
+  - skillId: paladin_j11_lv70
+    primaryVfxPrefab: {fileID: 1588959482970172433, guid: 8be6bf54de5f9ec418fd0adec0eeea87, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.32
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 1
+  - skillId: berserker_j01_lv20
+    primaryVfxPrefab: {fileID: 5958304347097720961, guid: 44da50c45d4d7c34f92bf912f595b65b, type: 3}
+    secondaryVfxPrefab: {fileID: 8709252888379284979, guid: 07167f0a136a0624e8e969e6a7678de9, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.36
+    followCaster: 0
+    durationOverride: 1.25
+    spawnAtTarget: 0
+  - skillId: berserker_j02_lv25
+    primaryVfxPrefab: {fileID: 716921185312844890, guid: b9aea75a9eb069347995aee30d85ee12, type: 3}
+    secondaryVfxPrefab: {fileID: 4023634453376207423, guid: f30e62b1cbb550945a2502aad94c62f0, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0.8, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 1.75
+    spawnAtTarget: 0
+  - skillId: berserker_j03_lv30
+    primaryVfxPrefab: {fileID: 2593377478160596, guid: 3252da4f81ebfb744945cf2c9ef0b221, type: 3}
+    secondaryVfxPrefab: {fileID: 6420568008085554986, guid: 6a40f905153d78a43830780e9899355e, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.36
+    followCaster: 1
+    durationOverride: 1.8
+    spawnAtTarget: 0
+  - skillId: berserker_j04_lv35
+    primaryVfxPrefab: {fileID: 7168073902571154921, guid: 2589dc74f06ade8419e36f90517fafbf, type: 3}
+    secondaryVfxPrefab: {fileID: 2593377478160596, guid: 3252da4f81ebfb744945cf2c9ef0b221, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0.3, y: 0}
+    scale: 1.38
+    followCaster: 1
+    durationOverride: 1.25
+    spawnAtTarget: 0
+  - skillId: berserker_j05_lv40
+    primaryVfxPrefab: {fileID: 5864140116087040433, guid: 8ff69cc76e36ec049ba3c8d07803c805, type: 3}
+    secondaryVfxPrefab: {fileID: 5827286433373804628, guid: 6e08b6b5bb7ce0b4badd41853355e573, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 1, y: 0.1}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 1.45
+    spawnAtTarget: 0
+  - skillId: berserker_j06_lv45
+    primaryVfxPrefab: {fileID: 3728770248276251736, guid: 3d0a11de3b9d3ee42979e5821d4d36d0, type: 3}
+    secondaryVfxPrefab: {fileID: 2094617059637672240, guid: ce6036893d2e7ea44b869ce75b8d0d6c, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.42
+    followCaster: 1
+    durationOverride: 1.55
+    spawnAtTarget: 0
+  - skillId: berserker_j07_lv50
+    primaryVfxPrefab: {fileID: 6698129260408404265, guid: 9c65ec57b6c36f64b90d1c9da98a5249, type: 3}
+    secondaryVfxPrefab: {fileID: 5827286433373804628, guid: 6e08b6b5bb7ce0b4badd41853355e573, type: 3}
+    sortingOrder: 16
+    secondarySortingOrder: 18
+    localOffset: {x: 0, y: 0}
+    scale: 1.32
+    followCaster: 1
+    durationOverride: 2.1
+    spawnAtTarget: 0
+  - skillId: berserker_j08_lv55
+    primaryVfxPrefab: {fileID: 2094617059637672240, guid: ce6036893d2e7ea44b869ce75b8d0d6c, type: 3}
+    secondaryVfxPrefab: {fileID: 5958304347097720961, guid: 44da50c45d4d7c34f92bf912f595b65b, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.42
+    followCaster: 0
+    durationOverride: 1.75
+    spawnAtTarget: 1
+  - skillId: berserker_j09_lv60
+    primaryVfxPrefab: {fileID: 2334736156899841992, guid: 92149d1880edc5c4cbdc812056a445d9, type: 3}
+    secondaryVfxPrefab: {fileID: 5061686006708338774, guid: 4b2481f1d857e7240a71f239ce2f32dc, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.42
+    followCaster: 1
+    durationOverride: 1.95
+    spawnAtTarget: 0
+  - skillId: berserker_j10_lv65
+    primaryVfxPrefab: {fileID: 5375412932516247251, guid: cdbefaea4c81929479224c3b2afdd4c2, type: 3}
+    secondaryVfxPrefab: {fileID: 1240235063646290621, guid: a9750157540ce4b4188a35d37deb69a4, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 1, y: 0.1}
+    scale: 1.4
+    followCaster: 0
+    durationOverride: 1.35
+    spawnAtTarget: 0
+  - skillId: berserker_j11_lv70
+    primaryVfxPrefab: {fileID: 5834297455103790888, guid: 221923ec37b41f243aba9c29f7c7aca2, type: 3}
+    secondaryVfxPrefab: {fileID: 6314686965304782618, guid: a99c6d35e48618942a88d808eb536de0, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.46
+    followCaster: 0
+    durationOverride: 2.65
+    spawnAtTarget: 1
+  - skillId: ma_b1_palm
+    primaryVfxPrefab: {fileID: 9088860053635517210, guid: 51171b9bb9ce53249a1b2354ddc3bc39, type: 3}
+    secondaryVfxPrefab: {fileID: 5957921230395588625, guid: e0c60eefcfb6ab247b6fe9e74c72620d, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 1, y: 0}
+    scale: 1.32
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: ma_b2_dashkick
+    primaryVfxPrefab: {fileID: 934535089771469039, guid: 976819e4a3b1bde468bec458b4782239, type: 3}
+    secondaryVfxPrefab: {fileID: 7786355299818792572, guid: 3d3cc85e3e2996849baac73b1e577cd0, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.7, y: 0}
+    scale: 1.34
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: ma_b3_focus
+    primaryVfxPrefab: {fileID: 5957921230395588625, guid: e0c60eefcfb6ab247b6fe9e74c72620d, type: 3}
+    secondaryVfxPrefab: {fileID: 7572559278303325409, guid: 9cd16a8c256540549b08f61ef974718f, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.34
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: ma_b4_ult
+    primaryVfxPrefab: {fileID: 6404990585425927113, guid: 35f8610cdfba77e44a161026bae3ca8b, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.8, y: 0}
+    scale: 1.42
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: monk_j01_lv20
+    primaryVfxPrefab: {fileID: 9157537999270910123, guid: a798ab2ab92de0e4a8c1edfa4d18ffc6, type: 3}
+    secondaryVfxPrefab: {fileID: 4665537605357824943, guid: 4bad2cd6a3dd57f43940893d9c06b480, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 1, y: 0}
+    scale: 1.34
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: monk_j02_lv25
+    primaryVfxPrefab: {fileID: 6286494230438542757, guid: 7ed7e3d71bd419b47bb4d5fcd2e178e0, type: 3}
+    secondaryVfxPrefab: {fileID: 3276553620472971282, guid: 8480edbe18f3c0b418864d9c3e2acb37, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.32
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: monk_j03_lv30
+    primaryVfxPrefab: {fileID: 578450944716166582, guid: 11f9f62d5da8d484aa4e07426c316dcd, type: 3}
+    secondaryVfxPrefab: {fileID: 1067624771956560530, guid: 68540e841296aba438cf939c52f259e0, type: 3}
+    sortingOrder: 17
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.36
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: monk_j04_lv35
+    primaryVfxPrefab: {fileID: 2519988421568264252, guid: f1f7b0fa5cfab3e4e96c4aeff9325c81, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 1, y: 0}
+    scale: 1.38
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: monk_j05_lv40
+    primaryVfxPrefab: {fileID: 362149055890767669, guid: ed6b8ce7b4b8b1543bf7e825fa406a9c, type: 3}
+    secondaryVfxPrefab: {fileID: 5957921230395588625, guid: e0c60eefcfb6ab247b6fe9e74c72620d, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.32
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: monk_j06_lv45
+    primaryVfxPrefab: {fileID: 1897573219217608272, guid: 273460bf443992e46bba8498169bdc2f, type: 3}
+    secondaryVfxPrefab: {fileID: 1661561556270609159, guid: 2a60a05357410b342a2afa54d87b4c48, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.4
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: monk_j07_lv50
+    primaryVfxPrefab: {fileID: 4483349901321002958, guid: 6f302daf1cb9be84c8cd490d4eda7223, type: 3}
+    secondaryVfxPrefab: {fileID: 6036024866031675929, guid: a02642255d0cda041a4512aa1bacfa2b, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.42
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 1
+  - skillId: monk_j08_lv55
+    primaryVfxPrefab: {fileID: 3828943380866308816, guid: c665c28bcb19f2240b70382fa294d208, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 0.8, y: 0}
+    scale: 1.42
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: monk_j09_lv60
+    primaryVfxPrefab: {fileID: 7323758523990046155, guid: a3e00458a519e2443b15e9c24e0a7822, type: 3}
+    secondaryVfxPrefab: {fileID: 8327622454277437901, guid: 413a361262d09a34f86db08974106e62, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.38
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: monk_j10_lv65
+    primaryVfxPrefab: {fileID: 4682687093737957517, guid: 8b4f8c9beb15c9346a009847490a57bd, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0.7, y: 0}
+    scale: 1.44
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: monk_j11_lv70
+    primaryVfxPrefab: {fileID: 8898919175027717270, guid: 0e0acc2f43c45e34abc00fad4c61fed4, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.34
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 1
+  - skillId: beastfist_j01_lv20
+    primaryVfxPrefab: {fileID: 6508550230795895346, guid: 282118389dc6ea1438fdffca3fe1a029, type: 3}
+    secondaryVfxPrefab: {fileID: 5894905081643402475, guid: 89a1caea784119f4b91c4848b7f467cd, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 1, y: 0}
+    scale: 1.36
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: beastfist_j02_lv25
+    primaryVfxPrefab: {fileID: 4589774922515682468, guid: 2300b0d58ad5c40438edb080285d03ef, type: 3}
+    secondaryVfxPrefab: {fileID: 7496983519374055407, guid: e15261ed37e82f54a91a5b17464c3633, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 1, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: beastfist_j03_lv30
+    primaryVfxPrefab: {fileID: 1706243404790343802, guid: ddaa844d7a567f248ba3615458a51a1e, type: 3}
+    secondaryVfxPrefab: {fileID: 287309163573950287, guid: 8538e2dd53ae75642be9a419ed404fb6, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.38
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: beastfist_j04_lv35
+    primaryVfxPrefab: {fileID: 3136701545685119343, guid: f0738761260151f4e80c322ef9dc094b, type: 3}
+    secondaryVfxPrefab: {fileID: 7575333753847786289, guid: 28e1853d938bd5f41a1df364dd80c383, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.34
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: beastfist_j05_lv40
+    primaryVfxPrefab: {fileID: 844745580536782293, guid: c1a1c62e0cb378146803e242cd74a861, type: 3}
+    secondaryVfxPrefab: {fileID: 2695152170439067190, guid: 355bf0a981f36a24cb1ced5e70ff25d8, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 1.4, y: 0}
+    scale: 1.36
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: beastfist_j06_lv45
+    primaryVfxPrefab: {fileID: 8996765076103975905, guid: ddc6af22cf4648e46988d1de2895529b, type: 3}
+    secondaryVfxPrefab: {fileID: 4388919549303456895, guid: 033b35125ab0b444490d2907a5df40db, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.34
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: beastfist_j07_lv50
+    primaryVfxPrefab: {fileID: 7464853481641156555, guid: f89418b5f78922543852a9f9b396450d, type: 3}
+    secondaryVfxPrefab: {fileID: 9014279880087189279, guid: 712d7c3ae5df31146820407be9c91cb4, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.42
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: beastfist_j08_lv55
+    primaryVfxPrefab: {fileID: 2888873709022975821, guid: e02f4f5c4265db4468bc517e3aaaa02c, type: 3}
+    secondaryVfxPrefab: {fileID: 5184071316902267341, guid: 20b7dd1d2493e924eab86313fff9dd51, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 1.4, y: 0}
+    scale: 1.42
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 1
+  - skillId: beastfist_j09_lv60
+    primaryVfxPrefab: {fileID: 3900868960977845416, guid: 64df3a29127885a43bda20b8a693785b, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.8, y: 0}
+    scale: 1.38
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: beastfist_j10_lv65
+    primaryVfxPrefab: {fileID: 7969545807417935147, guid: 0c028b4ecbdc5854db804dbc53444c04, type: 3}
+    secondaryVfxPrefab: {fileID: 4388919549303456895, guid: 033b35125ab0b444490d2907a5df40db, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 0.5, y: 0}
+    scale: 1.36
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: beastfist_j11_lv70
+    primaryVfxPrefab: {fileID: 5917992174699296461, guid: 1b4b442eb3c06814095c02f291cdcad8, type: 3}
+    secondaryVfxPrefab: {fileID: 6233612306301868813, guid: 52dcaecce2bb9fe4aa833f41778cf3ae, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.8, y: 0}
+    scale: 1.32
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: windwalker_j01_lv20
+    primaryVfxPrefab: {fileID: 2351398819002849575, guid: 776caf5e4de052643a08acfc0ab86fab, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: windwalker_j02_lv25
+    primaryVfxPrefab: {fileID: 2497938924930510138, guid: 13e4f340240a30c429e053a26db8a1ec, type: 3}
+    secondaryVfxPrefab: {fileID: 543897456435163115, guid: 0fd4e74f2c4865546aad2e9bcb0f03b6, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0.8, y: 0}
+    scale: 1.36
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: windwalker_j03_lv30
+    primaryVfxPrefab: {fileID: 7612026121212262699, guid: 19e43c3ad0abbfe43b0dcd4ea905cd49, type: 3}
+    secondaryVfxPrefab: {fileID: 8514667129609893806, guid: 6625720129e4e2e45ac69b81fd0bf8df, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 2, y: 0.5}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: windwalker_j04_lv35
+    primaryVfxPrefab: {fileID: 6635914228762391981, guid: 0f7820f9657e0e94d837e43dc9634040, type: 3}
+    secondaryVfxPrefab: {fileID: 6486057141419445013, guid: bb3a15fbd44072e44a566f8b6c2f220d, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 1.2, y: 0}
+    scale: 1.36
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: windwalker_j05_lv40
+    primaryVfxPrefab: {fileID: 8755435743612878136, guid: c9b4d86fe7d3ab143ac7de4849be105a, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.34
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: windwalker_j06_lv45
+    primaryVfxPrefab: {fileID: 5210183445239661466, guid: ef53022d645ff88438d2e1134ef898d9, type: 3}
+    secondaryVfxPrefab: {fileID: 1602601811575859176, guid: 328ef013a4875554e8a4b7417f630e43, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.36
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: windwalker_j07_lv50
+    primaryVfxPrefab: {fileID: 8752216360271968293, guid: 7acd2ff15d87a1044ace3d784a51ab4b, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.46
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 1
+  - skillId: windwalker_j08_lv55
+    primaryVfxPrefab: {fileID: 6634119658465096455, guid: 3c85173c4f9e13046b7ad21b756a509d, type: 3}
+    secondaryVfxPrefab: {fileID: 7317623808068186496, guid: f57f711edf6c90b41a2a93d07fbad83c, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 1, y: 0}
+    scale: 1.4
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: windwalker_j09_lv60
+    primaryVfxPrefab: {fileID: 5287390005945826583, guid: a77c173ca59fb0b49984ed304466115c, type: 3}
+    secondaryVfxPrefab: {fileID: 6486057141419445013, guid: bb3a15fbd44072e44a566f8b6c2f220d, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.38
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: windwalker_j10_lv65
+    primaryVfxPrefab: {fileID: 4074414806408100101, guid: 69f3562b784ac4d46bf4eb5c78713080, type: 3}
+    secondaryVfxPrefab: {fileID: 1602601811575859176, guid: 328ef013a4875554e8a4b7417f630e43, type: 3}
+    sortingOrder: 16
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.36
+    followCaster: 0
+    durationOverride: 5.05
+    spawnAtTarget: 0
+  - skillId: windwalker_j11_lv70
+    primaryVfxPrefab: {fileID: 5206850351268935029, guid: e9ad43df15799b24c9905f0bb29e5564, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 0, y: 0}
+    scale: 1.48
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 1
+  - skillId: ar_b1_bolt
+    primaryVfxPrefab: {fileID: 1323432627472059351, guid: 01b4090d5c2c64e44b946657b3f2901a, type: 3}
+    secondaryVfxPrefab: {fileID: 8437113463058261655, guid: 3f705dba698adea4696b78a76c5c5c3e, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.12
+    followCaster: 0
+    durationOverride: 0.85
+    spawnAtTarget: 0
+  - skillId: ar_b2_nova
+    primaryVfxPrefab: {fileID: 6544162109812850117, guid: fca5139c2995d3043b36b2e802d8aae0, type: 3}
+    secondaryVfxPrefab: {fileID: 9192160446827391269, guid: a0da113f2da6d5a48bacc9363aebe506, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.38
+    followCaster: 1
+    durationOverride: 1.3
+    spawnAtTarget: 0
+  - skillId: ar_b3_ward
+    primaryVfxPrefab: {fileID: 4752422927927995926, guid: 46402b5160f04804d809c2103f19b26b, type: 3}
+    secondaryVfxPrefab: {fileID: 9107714036529198060, guid: 0b3031c0547d88c4bb618ce52d7f7083, type: 3}
+    sortingOrder: 17
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.3
+    followCaster: 1
+    durationOverride: 1.65
+    spawnAtTarget: 0
+  - skillId: ar_b4_ult
+    primaryVfxPrefab: {fileID: 730379408554287104, guid: eff81114ea41d1448b5443e63c7906ea, type: 3}
+    secondaryVfxPrefab: {fileID: 9701189323961327, guid: ec98b88e160addb46b2e617a2996ddee, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 2.15
+    spawnAtTarget: 1
+  - skillId: mage_j01_lv20
+    primaryVfxPrefab: {fileID: 6415305409204010975, guid: 4cc9ac2cd553af346b4880c64271a8b6, type: 3}
+    secondaryVfxPrefab: {fileID: 2743675990758451790, guid: 2c42249803d8ced48acde1cf141ff037, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.22
+    followCaster: 0
+    durationOverride: 0.85
+    spawnAtTarget: 0
+  - skillId: mage_j02_lv25
+    primaryVfxPrefab: {fileID: 6045292561084100628, guid: ea954d5fb1c11bb41aca543cbc0461c5, type: 3}
+    secondaryVfxPrefab: {fileID: 9029703149695264056, guid: cc8045605adfd2649984cdf324ddc5b3, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.26
+    followCaster: 0
+    durationOverride: 0.85
+    spawnAtTarget: 0
+  - skillId: mage_j03_lv30
+    primaryVfxPrefab: {fileID: 8801684045134162833, guid: f51f67e42a5973647af43002528394fc, type: 3}
+    secondaryVfxPrefab: {fileID: 7027397801396062827, guid: eb41d802fb199eb4ea250f914db9b822, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.32
+    followCaster: 0
+    durationOverride: 1.35
+    spawnAtTarget: 0
+  - skillId: mage_j04_lv35
+    primaryVfxPrefab: {fileID: 477951146811778222, guid: 7cc85e35fcb7a924b927e7b745ce191b, type: 3}
+    secondaryVfxPrefab: {fileID: 3755754694446037648, guid: ff0c27dffde00374dbd6260e3842e857, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.4
+    followCaster: 1
+    durationOverride: 1.65
+    spawnAtTarget: 0
+  - skillId: mage_j05_lv40
+    primaryVfxPrefab: {fileID: 7296806752349938995, guid: fe26c7fd07fc4da4880b8d0e9405248c, type: 3}
+    secondaryVfxPrefab: {fileID: 220054804561063462, guid: 87614a6be52abcb48bd2d9e829c77fb0, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 1.75
+    spawnAtTarget: 1
+  - skillId: mage_j06_lv45
+    primaryVfxPrefab: {fileID: 1092432143055275114, guid: ecff13302665d764ea280a2e69430792, type: 3}
+    secondaryVfxPrefab: {fileID: 9107714036529198060, guid: 0b3031c0547d88c4bb618ce52d7f7083, type: 3}
+    sortingOrder: 17
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.3
+    followCaster: 1
+    durationOverride: 1.75
+    spawnAtTarget: 0
+  - skillId: mage_j07_lv50
+    primaryVfxPrefab: {fileID: 3624794670061168716, guid: 4c4588fef79d97c47864261e67c9fd91, type: 3}
+    secondaryVfxPrefab: {fileID: 5128296665198101796, guid: 5427ae5c66ef85442a0494c6961cd70a, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.42
+    followCaster: 0
+    durationOverride: 2
+    spawnAtTarget: 1
+  - skillId: mage_j08_lv55
+    primaryVfxPrefab: {fileID: 8515061361593012982, guid: 4739ae391b289764cad1562e719a1faf, type: 3}
+    secondaryVfxPrefab: {fileID: 3755754694446037648, guid: ff0c27dffde00374dbd6260e3842e857, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.6, y: 0}
+    scale: 1.36
+    followCaster: 0
+    durationOverride: 1.75
+    spawnAtTarget: 0
+  - skillId: mage_j09_lv60
+    primaryVfxPrefab: {fileID: 3613273103622831453, guid: 3a8c2e163914e66409760e44a7925783, type: 3}
+    secondaryVfxPrefab: {fileID: 7784727964788022876, guid: 99ce97afd2687284985d33a88117c144, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 1, y: 0}
+    scale: 1.3
+    followCaster: 0
+    durationOverride: 1.55
+    spawnAtTarget: 0
+  - skillId: mage_j10_lv65
+    primaryVfxPrefab: {fileID: 6563689529944894121, guid: 8a17f4f222fe4604586e606c7c24ff54, type: 3}
+    secondaryVfxPrefab: {fileID: 1942984650181173238, guid: 04589fda57db23a47a9a02399c8b9602, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.36
+    followCaster: 0
+    durationOverride: 2.55
+    spawnAtTarget: 1
+  - skillId: mage_j11_lv70
+    primaryVfxPrefab: {fileID: 5679994895080496518, guid: 9bce729b0809b1642ae154f263408f21, type: 3}
+    secondaryVfxPrefab: {fileID: 1394884017281542240, guid: 1dd9552a3ac695b4a969fb55fd24303e, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.46
+    followCaster: 0
+    durationOverride: 2.75
+    spawnAtTarget: 1
+  - skillId: warlock_j01_lv20
+    primaryVfxPrefab: {fileID: 8425476804617505459, guid: d3113f3877c06034eb108ee95dc870cb, type: 3}
+    secondaryVfxPrefab: {fileID: 1858465073373598852, guid: 89209a0b0a4a6a04cbb0f27b5c9c5b94, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.2
+    followCaster: 0
+    durationOverride: 0.85
+    spawnAtTarget: 0
+  - skillId: warlock_j02_lv25
+    primaryVfxPrefab: {fileID: 8132673342893651179, guid: eff150120e9435547bde9a3122d38cad, type: 3}
+    secondaryVfxPrefab: {fileID: 7528384735597929558, guid: 6b779b1c520fce948af0b03f379c4163, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.36
+    followCaster: 0
+    durationOverride: 1.75
+    spawnAtTarget: 1
+  - skillId: warlock_j03_lv30
+    primaryVfxPrefab: {fileID: 5809975909544612303, guid: 130dcffe3be8ee646831160a1974e3c7, type: 3}
+    secondaryVfxPrefab: {fileID: 5015649654364469501, guid: eec677cc93abc4748a7208499577a090, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.26
+    followCaster: 0
+    durationOverride: 1.25
+    spawnAtTarget: 0
+  - skillId: warlock_j04_lv35
+    primaryVfxPrefab: {fileID: 4520448946952918444, guid: 5e2be36e0dbb817448a0a2c480e561a7, type: 3}
+    secondaryVfxPrefab: {fileID: 7178968800686199204, guid: 57548838d80d87949bc9b2878d85f22c, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 1.75
+    spawnAtTarget: 1
+  - skillId: warlock_j05_lv40
+    primaryVfxPrefab: {fileID: 5796395701999812416, guid: 000b32c7a6f8bee49b812bb83c2eabc6, type: 3}
+    secondaryVfxPrefab: {fileID: 8969359525085919964, guid: 36fccd620daa09d4f983d5e7c3128049, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.24
+    followCaster: 0
+    durationOverride: 1.25
+    spawnAtTarget: 0
+  - skillId: warlock_j06_lv45
+    primaryVfxPrefab: {fileID: 1723274316168400958, guid: 19eacf98d71b2394da568a77b0ac3fcb, type: 3}
+    secondaryVfxPrefab: {fileID: 5479223540163764121, guid: 9cd6ac92a3bc9434ea35d7745ddeca37, type: 3}
+    sortingOrder: 8
+    secondarySortingOrder: 7
+    localOffset: {x: 0, y: 0}
+    scale: 1.28
+    followCaster: 1
+    durationOverride: 4
+    spawnAtTarget: 0
+  - skillId: warlock_j07_lv50
+    primaryVfxPrefab: {fileID: 7681069118607267871, guid: e1e37079719d32349bb6d53cef42ed7d, type: 3}
+    secondaryVfxPrefab: {fileID: 7043932197472948248, guid: 90da5f512e8ef3c4e87f11944190c1e3, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.44
+    followCaster: 0
+    durationOverride: 2.55
+    spawnAtTarget: 1
+  - skillId: warlock_j08_lv55
+    primaryVfxPrefab: {fileID: 3308253858311741963, guid: be2f8adaf3874d94f9d4885f2b2dbbb7, type: 3}
+    secondaryVfxPrefab: {fileID: 6253083724981422800, guid: 5e4f7094f7c1850419b089712590fcd5, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.34
+    followCaster: 0
+    durationOverride: 1.65
+    spawnAtTarget: 0
+  - skillId: warlock_j09_lv60
+    primaryVfxPrefab: {fileID: 3489768664570889755, guid: 45411b44a3c98a047a541b90b6287e90, type: 3}
+    secondaryVfxPrefab: {fileID: 6671696637685060758, guid: de9b306bb27c7124b9e36df88bb674e0, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 1.4, y: 0}
+    scale: 1.34
+    followCaster: 0
+    durationOverride: 1.65
+    spawnAtTarget: 0
+  - skillId: warlock_j10_lv65
+    primaryVfxPrefab: {fileID: 7043932197472948248, guid: 90da5f512e8ef3c4e87f11944190c1e3, type: 3}
+    secondaryVfxPrefab: {fileID: 7178968800686199204, guid: 57548838d80d87949bc9b2878d85f22c, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.4
+    followCaster: 0
+    durationOverride: 1.65
+    spawnAtTarget: 1
+  - skillId: warlock_j11_lv70
+    primaryVfxPrefab: {fileID: 3336250594769469125, guid: f03fa8acd5e6a5446aab72db4e6e56a6, type: 3}
+    secondaryVfxPrefab: {fileID: 4670756379282716381, guid: 17bec96db13f54548ac668e3d9439ec4, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 17
+    localOffset: {x: 0, y: 0}
+    scale: 1.46
+    followCaster: 0
+    durationOverride: 2.75
+    spawnAtTarget: 1
+  - skillId: bloodmage_j01_lv20
+    primaryVfxPrefab: {fileID: 1996393278724921714, guid: 492df4747df466349b53afef1899dd9e, type: 3}
+    secondaryVfxPrefab: {fileID: 8607577577144919989, guid: 9cf9d3e374bc93b408a64839aec901be, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.22
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: bloodmage_j02_lv25
+    primaryVfxPrefab: {fileID: 5611566927297183943, guid: 84adf4ca24ed1c944b5866e40c617f45, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 4.8, y: 0}
+    scale: 1.28
+    followCaster: 0
+    durationOverride: 2.15
+    spawnAtTarget: 0
+  - skillId: bloodmage_j03_lv30
+    primaryVfxPrefab: {fileID: 1734234948869901601, guid: bb52d4d6daf03fe4893d991d7a0a35f8, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.32
+    followCaster: 0
+    durationOverride: 1.65
+    spawnAtTarget: 0
+  - skillId: bloodmage_j04_lv35
+    primaryVfxPrefab: {fileID: 4449448446671291719, guid: 4d71a72cbbd32f34d8749ed69f9cd8a2, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.32
+    followCaster: 0
+    durationOverride: 1.2
+    spawnAtTarget: 1
+  - skillId: bloodmage_j05_lv40
+    primaryVfxPrefab: {fileID: 5516647212269503430, guid: ed21e6147ec815d479b7e388055ef675, type: 3}
+    secondaryVfxPrefab: {fileID: 2055520285695373940, guid: c07c8f06f0afdc84eafc7fb11b2412f3, type: 3}
+    sortingOrder: 17
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.26
+    followCaster: 1
+    durationOverride: 1.5
+    spawnAtTarget: 0
+  - skillId: bloodmage_j06_lv45
+    primaryVfxPrefab: {fileID: 7514836997401942308, guid: 79646685262c17d41b1c0e24099a465e, type: 3}
+    secondaryVfxPrefab: {fileID: 4302729272989441900, guid: e42bf1714627ebf4c80922406fc9a93a, type: 3}
+    sortingOrder: 16
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.34
+    followCaster: 0
+    durationOverride: 4.05
+    spawnAtTarget: 0
+  - skillId: bloodmage_j07_lv50
+    primaryVfxPrefab: {fileID: 3467653120248458201, guid: 1ead7601a0260634fa02e603fb35e35e, type: 3}
+    secondaryVfxPrefab: {fileID: 102910482820207339, guid: 8ea75a981f83beb4eaaf2d2284c69f1f, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.42
+    followCaster: 0
+    durationOverride: 1.6
+    spawnAtTarget: 0
+  - skillId: bloodmage_j08_lv55
+    primaryVfxPrefab: {fileID: 1996393278724921714, guid: 492df4747df466349b53afef1899dd9e, type: 3}
+    secondaryVfxPrefab: {fileID: 8607577577144919989, guid: 9cf9d3e374bc93b408a64839aec901be, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.2
+    followCaster: 0
+    durationOverride: 0.85
+    spawnAtTarget: 0
+  - skillId: bloodmage_j09_lv60
+    primaryVfxPrefab: {fileID: 1744360883936137860, guid: 4d571f8f7e4e4f94b90fd1cc579ec5a1, type: 3}
+    secondaryVfxPrefab: {fileID: 3564350408436146634, guid: 9408114f0fb492b448f7f24c12d5f09d, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.36
+    followCaster: 1
+    durationOverride: 1.25
+    spawnAtTarget: 0
+  - skillId: bloodmage_j10_lv65
+    primaryVfxPrefab: {fileID: 690296575625545107, guid: d0dff92f09818424884b18f4f56568f9, type: 3}
+    secondaryVfxPrefab: {fileID: 1678138903893541927, guid: e62a80a0d16422e45b018765326a71a6, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.3
+    followCaster: 1
+    durationOverride: 1.35
+    spawnAtTarget: 0
+  - skillId: bloodmage_j11_lv70
+    primaryVfxPrefab: {fileID: 4475436432540009845, guid: 6ed7c1ae5a81f0b4d8c42b0d44921134, type: 3}
+    secondaryVfxPrefab: {fileID: 7043151830967863861, guid: bbda5d17e595d124eac40e5cd03eeaa0, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.44
+    followCaster: 0
+    durationOverride: 2.4
+    spawnAtTarget: 1
+  - skillId: bard_j01_lv20
+    primaryVfxPrefab: {fileID: 905188292926578273, guid: be38d3f550f402d4f8bfab1c6f3f96af, type: 3}
+    secondaryVfxPrefab: {fileID: 968914311367385276, guid: 22be121b2a089df41bd9373202bbb549, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0.9, y: 0}
+    scale: 1.18
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: bard_j02_lv25
+    primaryVfxPrefab: {fileID: 17102297556029672, guid: ffc9bbd1b35854741894167f0909895a, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0.8, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: bard_j03_lv30
+    primaryVfxPrefab: {fileID: 4277860211612806491, guid: 7925734fe97b1e848bd9e9dd8f4cba41, type: 3}
+    secondaryVfxPrefab: {fileID: 5308333979199930963, guid: b90710a2c4670564bb4c6649c8fad2fe, type: 3}
+    sortingOrder: 17
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.32
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: bard_j04_lv35
+    primaryVfxPrefab: {fileID: 524692552112750805, guid: 26913b3cae679bd4bb2dc508aaa9dd3e, type: 3}
+    secondaryVfxPrefab: {fileID: 3947136660578849900, guid: c7c6a42f182793a41bbb187910b58238, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.4
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: bard_j05_lv40
+    primaryVfxPrefab: {fileID: 1842260210995239514, guid: 04080bc52a3ed6e469d5e1e50452aa4b, type: 3}
+    secondaryVfxPrefab: {fileID: 2929824388253444601, guid: dc609aa23d8180641a756f0a99b0ecc3, type: 3}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 1
+  - skillId: bard_j06_lv45
+    primaryVfxPrefab: {fileID: 4436525257189541134, guid: 24fbb4badc92be44eb30451e86b74cfe, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 1.6, y: 0}
+    scale: 1.38
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: bard_j07_lv50
+    primaryVfxPrefab: {fileID: 8767463379193657062, guid: d9f155f09ce46b7438425ba7a499a232, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.48
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: bard_j08_lv55
+    primaryVfxPrefab: {fileID: 888263446171159818, guid: d133b489d0364dd4f9e733f9eaa2a0e4, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 19
+    localOffset: {x: 0, y: 0}
+    scale: 1.42
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: bard_j09_lv60
+    primaryVfxPrefab: {fileID: 2751475718108051116, guid: f20e7bfde7b6f2b4e9e532776ffb78f5, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.38
+    followCaster: 1
+    durationOverride: 0
+    spawnAtTarget: 0
+  - skillId: bard_j10_lv65
+    primaryVfxPrefab: {fileID: 5049392354760578632, guid: 3b7ade0dc6b4d7640be271eb184e7110, type: 3}
+    secondaryVfxPrefab: {fileID: 4277860211612806491, guid: 7925734fe97b1e848bd9e9dd8f4cba41, type: 3}
+    sortingOrder: 16
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.36
+    followCaster: 0
+    durationOverride: 5.05
+    spawnAtTarget: 0
+  - skillId: bard_j11_lv70
+    primaryVfxPrefab: {fileID: 5967412435267802933, guid: d2b2cfa18b3df6849a53643317590c45, type: 3}
+    secondaryVfxPrefab: {fileID: 0}
+    sortingOrder: 18
+    secondarySortingOrder: 8
+    localOffset: {x: 0, y: 0}
+    scale: 1.44
+    followCaster: 0
+    durationOverride: 0
+    spawnAtTarget: 1
+  statusStunnedPrefab: {fileID: 2005003096194485915, guid: 2ddefd515e9438b4d922c0913be1df04, type: 3}
+  statusBleedingPrefab: {fileID: 7444011362713363039, guid: 2d6455f57946ea94782d32f3a9ca209d, type: 3}
+  statusRagePrefab: {fileID: 4618289351579115402, guid: 373ae50bcf8bc8c42b72308f1a10710d, type: 3}
+  statusHastePrefab: {fileID: 1465431472287592038, guid: a3a2dad566debcf4085baa1b8719ef19, type: 3}
+  statusPoisonedPrefab: {fileID: 752316492207117160, guid: 9cfc1ae1b2911fa4f9d244f2e877cf07, type: 3}
+  statusBurningPrefab: {fileID: 5604650578029639690, guid: 0b8818c0d738e5a429865c2e84e2c854, type: 3}
+  statusFreezePrefab: {fileID: 2740234783370188869, guid: b0fa0c53d6b3a50458fde21ef072a14f, type: 3}
+  statusCursedPrefab: {fileID: 5118286690854646997, guid: 7990d37b5cdc49841b6ed1bbce6e1bef, type: 3}
+  statusCharmedPrefab: {fileID: 159013261611853215, guid: c0755260bb5075944834ebd3d183385b, type: 3}
+  knightOrbitShieldsPrefab: {fileID: 6015473596508793837, guid: 9378f7cf274b4884f9d0203a37cc6bc7, type: 3}
+  knightAzureBladeFlamePrefab: {fileID: 5907362104717690630, guid: 0d0458b2eef16d6488591fe1cffc5b4a, type: 3}
+  paladinOrbitCrossesPrefab: {fileID: 1749607740489991405, guid: 95d1d37100308974ea484f57f4568d3d, type: 3}
+  paladinHolyOrbPrefab: {fileID: 789242156946265915, guid: 686b1d90fc06bf5409a5192358ac74e0, type: 3}
+  paladinHolyOrbHitPrefab: {fileID: 8740144382167036009, guid: 0cdad5caa5074af4c95832f11ea328f3, type: 3}
+  beastfistOrbitFistsPrefab: {fileID: 3653746526801702108, guid: a4ccd1f37c3b1ca4eb7f45a05dbdeb0a, type: 3}
+  monkOrbitBeadsPrefab: {fileID: 7522658915794485595, guid: 8ee28f9d69df91e4db9420c22cf01973, type: 3}
+  windwalkerOrbitGalePrefab: {fileID: 407207669523381118, guid: 0532933bfe2808f4fb2f438fcc3bc6c8, type: 3}
+  monkPrayerBeadPrefab: {fileID: 6286494230438542757, guid: 7ed7e3d71bd419b47bb4d5fcd2e178e0, type: 3}
+  monkQiOrbPrefab: {fileID: 362149055890767669, guid: ed6b8ce7b4b8b1543bf7e825fa406a9c, type: 3}
+  monkQiBurstPrefab: {fileID: 5957921230395588625, guid: e0c60eefcfb6ab247b6fe9e74c72620d, type: 3}
+  beastfistViperPrefab: {fileID: 3136701545685119343, guid: f0738761260151f4e80c322ef9dc094b, type: 3}
+  beastfistClawIcePrefab: {fileID: 862979365288237133, guid: ab8f136f4d2ac27418dc758da400c116, type: 3}
+  beastfistCraneArrowPrefab: {fileID: 7305579306180966848, guid: 5bffe1f32e1ff584684e14e22afd0b33, type: 3}
+  beastfistSummonRisePrefab: {fileID: 844745580536782293, guid: c1a1c62e0cb378146803e242cd74a861, type: 3}
+  beastfistSummonPoofPrefab: {fileID: 213195156345155366, guid: 3806504204486624ea81b700c6dd0324, type: 3}
+  beastfistDelayedClawPrefab: {fileID: 6508550230795895346, guid: 282118389dc6ea1438fdffca3fe1a029, type: 3}
+  windwalkerZephyrPrefab: {fileID: 2351398819002849575, guid: 776caf5e4de052643a08acfc0ab86fab, type: 3}
+  windwalkerTornadoPrefab: {fileID: 6635914228762391981, guid: 0f7820f9657e0e94d837e43dc9634040, type: 3}
+  windwalkerBladePrefab: {fileID: 8755435743612878136, guid: c9b4d86fe7d3ab143ac7de4849be105a, type: 3}
+  arcanistBasicBoltPrefab: {fileID: 1323432627472059351, guid: 01b4090d5c2c64e44b946657b3f2901a, type: 3}
+  mageBasicFirePrefab: {fileID: 8331364659522206759, guid: 8d7a5f82c1dbb6f498a581483c5267be, type: 3}
+  mageBasicIcePrefab: {fileID: 8966272773927672027, guid: e25b5b827c36b8a498ac7103651a959e, type: 3}
+  mageBasicElectricPrefab: {fileID: 6225457589510268728, guid: 5b1c1d899373bfe4e99e8c453ec0f498, type: 3}
+  warlockBasicBoltPrefab: {fileID: 8425476804617505459, guid: d3113f3877c06034eb108ee95dc870cb, type: 3}
+  bloodmageBasicBoltPrefab: {fileID: 5825216981718411509, guid: 56808ace4376a3940a006babb18b2483, type: 3}
+  bardBasicNotePrefab: {fileID: 805233807320502946, guid: c5f3e5cd73d969f4292eb2059dd0b944, type: 3}
+  arcanistShieldPrefab: {fileID: 4752422927927995926, guid: 46402b5160f04804d809c2103f19b26b, type: 3}
+  mageShieldPrefab: {fileID: 1092432143055275114, guid: ecff13302665d764ea280a2e69430792, type: 3}
+  bloodmageShieldPrefab: {fileID: 5516647212269503430, guid: ed21e6147ec815d479b7e388055ef675, type: 3}
+  bardShieldPrefab: {fileID: 4277860211612806491, guid: 7925734fe97b1e848bd9e9dd8f4cba41, type: 3}
+  mageFireballPrefab: {fileID: 6415305409204010975, guid: 4cc9ac2cd553af346b4880c64271a8b6, type: 3}
+  mageFireballHitPrefab: {fileID: 2743675990758451790, guid: 2c42249803d8ced48acde1cf141ff037, type: 3}
+  mageIceLancePrefab: {fileID: 6045292561084100628, guid: ea954d5fb1c11bb41aca543cbc0461c5, type: 3}
+  mageIceLanceHitPrefab: {fileID: 9029703149695264056, guid: cc8045605adfd2649984cdf324ddc5b3, type: 3}
+  magePhoenixPrefab: {fileID: 3613273103622831453, guid: 3a8c2e163914e66409760e44a7925783, type: 3}
+  mageLightningStrikePrefab: {fileID: 3624794670061168716, guid: 4c4588fef79d97c47864261e67c9fd91, type: 3}
+  mageZapHitPrefab: {fileID: 7027397801396062827, guid: eb41d802fb199eb4ea250f914db9b822, type: 3}
+  magePlasmaBurstPrefab: {fileID: 1942984650181173238, guid: 04589fda57db23a47a9a02399c8b9602, type: 3}
+  mageBigExplosionLavaPrefab: {fileID: 1394884017281542240, guid: 1dd9552a3ac695b4a969fb55fd24303e, type: 3}
+  warlockWraithOrbPrefab: {fileID: 8425476804617505459, guid: d3113f3877c06034eb108ee95dc870cb, type: 3}
+  warlockGhostPrefab: {fileID: 5809975909544612303, guid: 130dcffe3be8ee646831160a1974e3c7, type: 3}
+  warlockFlyingSkullPrefab: {fileID: 5796395701999812416, guid: 000b32c7a6f8bee49b812bb83c2eabc6, type: 3}
+  warlockSummonRisePrefab: {fileID: 6671696637685060758, guid: de9b306bb27c7124b9e36df88bb674e0, type: 3}
+  warlockTendrilPrefab: {fileID: 4670756379282716381, guid: 17bec96db13f54548ac668e3d9439ec4, type: 3}
+  warlockDarkExplosionPrefab: {fileID: 7043932197472948248, guid: 90da5f512e8ef3c4e87f11944190c1e3, type: 3}
+  bloodmageBoltPrefab: {fileID: 5825216981718411509, guid: 56808ace4376a3940a006babb18b2483, type: 3}
+  bloodmageWavePrefab: {fileID: 5611566927297183943, guid: 84adf4ca24ed1c944b5866e40c617f45, type: 3}
+  bloodmageDaggerPrefab: {fileID: 1996393278724921714, guid: 492df4747df466349b53afef1899dd9e, type: 3}
+  bloodmageDaggerHitPrefab: {fileID: 8607577577144919989, guid: 9cf9d3e374bc93b408a64839aec901be, type: 3}
+  bloodmageBloomExplosionPrefab: {fileID: 3301418752187189305, guid: e1b342d6ebe458a47853fbd03c814ec3, type: 3}
+  bardPreludeNotePrefab: {fileID: 905188292926578273, guid: be38d3f550f402d4f8bfab1c6f3f96af, type: 3}
+  bardNoteRainPrefab: {fileID: 1842260210995239514, guid: 04080bc52a3ed6e469d5e1e50452aa4b, type: 3}

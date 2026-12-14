@@ -1,0 +1,4594 @@
+fileFormatVersion: 2
+guid: 66766e6c09c44f84f9c28d92a7741b53
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1788788371620218325
+    second: spawn-portal_shadow_0
+  - first:
+      213: -8486137961315069375
+    second: spawn-portal_shadow_1
+  - first:
+      213: 6480917239717915486
+    second: spawn-portal_shadow_2
+  - first:
+      213: 2493421434002521399
+    second: spawn-portal_shadow_3
+  - first:
+      213: -8051311217965039675
+    second: spawn-portal_shadow_4
+  - first:
+      213: 7853611713510784497
+    second: spawn-portal_shadow_5
+  - first:
+      213: -5032152015260572178
+    second: spawn-portal_shadow_6
+  - first:
+      213: 3983228538071470577
+    second: spawn-portal_shadow_7
+  - first:
+      213: -7238487315689966058
+    second: spawn-portal_shadow_8
+  - first:
+      213: 4066993742421218068
+    second: spawn-portal_shadow_9
+  - first:
+      213: 8905591302773501903
+    second: spawn-portal_shadow_10
+  - first:
+      213: -765658189607053965
+    second: spawn-portal_shadow_11
+  - first:
+      213: 3185404801996797872
+    second: spawn-portal_shadow_12
+  - first:
+      213: -6726030628627660216
+    second: spawn-portal_shadow_13
+  - first:
+      213: -3114956438656651826
+    second: spawn-portal_shadow_14
+  - first:
+      213: 4543154312759650059
+    second: spawn-portal_shadow_15
+  - first:
+      213: -3309235399066629207
+    second: spawn-portal_shadow_16
+  - first:
+      213: 8716228451056616696
+    second: spawn-portal_shadow_17
+  - first:
+      213: 1056372839641653973
+    second: spawn-portal_shadow_18
+  - first:
+      213: 5833176015646560311
+    second: spawn-portal_shadow_19
+  - first:
+      213: -1423362632745826004
+    second: spawn-portal_shadow_20
+  - first:
+      213: 7009981268961310096
+    second: spawn-portal_shadow_21
+  - first:
+      213: -7324493209162210746
+    second: spawn-portal_shadow_22
+  - first:
+      213: -3654784569134838530
+    second: spawn-portal_shadow_23
+  - first:
+      213: -7080099081993914281
+    second: spawn-portal_shadow_24
+  - first:
+      213: 7099294095067336425
+    second: spawn-portal_shadow_25
+  - first:
+      213: 2497019817688188350
+    second: spawn-portal_shadow_26
+  - first:
+      213: -5497402444648738134
+    second: spawn-portal_shadow_27
+  - first:
+      213: 1932772759382517141
+    second: spawn-portal_shadow_28
+  - first:
+      213: -5094835813232387371
+    second: spawn-portal_shadow_29
+  - first:
+      213: 1210603287889932727
+    second: spawn-portal_shadow_30
+  - first:
+      213: 8831434726952407872
+    second: spawn-portal_shadow_31
+  - first:
+      213: -1902452799129374571
+    second: spawn-portal_shadow_32
+  - first:
+      213: 687066280048117081
+    second: spawn-portal_shadow_33
+  - first:
+      213: -2975465969183218157
+    second: spawn-portal_shadow_34
+  - first:
+      213: -5442990273420493684
+    second: spawn-portal_shadow_35
+  - first:
+      213: 5833598466819404011
+    second: spawn-portal_shadow_36
+  - first:
+      213: 608247709088861985
+    second: spawn-portal_shadow_37
+  - first:
+      213: 3924956562663305310
+    second: spawn-portal_shadow_38
+  - first:
+      213: -6846748711713932637
+    second: spawn-portal_shadow_39
+  - first:
+      213: -2468580204230957544
+    second: spawn-portal_shadow_40
+  - first:
+      213: 8352224501558081107
+    second: spawn-portal_shadow_41
+  - first:
+      213: -604510002854288621
+    second: spawn-portal_shadow_42
+  - first:
+      213: -5631052864147453123
+    second: spawn-portal_shadow_43
+  - first:
+      213: -8999477773620685736
+    second: spawn-portal_shadow_44
+  - first:
+      213: 1513688141143443781
+    second: spawn-portal_shadow_45
+  - first:
+      213: 4059085027623661509
+    second: spawn-portal_shadow_46
+  - first:
+      213: -6775226314264943906
+    second: spawn-portal_shadow_47
+  - first:
+      213: 4369354742490486461
+    second: spawn-portal_shadow_48
+  - first:
+      213: 2889160926687399772
+    second: spawn-portal_shadow_49
+  - first:
+      213: 6811439417605924422
+    second: spawn-portal_shadow_50
+  - first:
+      213: -4660620221525594864
+    second: spawn-portal_shadow_51
+  - first:
+      213: -6288532197317094675
+    second: spawn-portal_shadow_52
+  - first:
+      213: -2201434956855525591
+    second: spawn-portal_shadow_53
+  - first:
+      213: -5944186321018805129
+    second: spawn-portal_shadow_54
+  - first:
+      213: 5866143755394130095
+    second: spawn-portal_shadow_55
+  - first:
+      213: 4426369149242588041
+    second: spawn-portal_shadow_56
+  - first:
+      213: 5930788340239495939
+    second: spawn-portal_shadow_57
+  - first:
+      213: -2678430856234677865
+    second: spawn-portal_shadow_58
+  - first:
+      213: 7807061570371833201
+    second: spawn-portal_shadow_59
+  - first:
+      213: 6721102125201884651
+    second: spawn-portal_shadow_60
+  - first:
+      213: -3749167775594593334
+    second: spawn-portal_shadow_61
+  - first:
+      213: 196922197316749398
+    second: spawn-portal_shadow_62
+  - first:
+      213: -90366995999439583
+    second: spawn-portal_shadow_63
+  - first:
+      213: -4375160380047315534
+    second: spawn-portal_shadow_64
+  - first:
+      213: -1234486845784164308
+    second: spawn-portal_shadow_65
+  - first:
+      213: 5570273484363025086
+    second: spawn-portal_shadow_66
+  - first:
+      213: 4760746937732014765
+    second: spawn-portal_shadow_67
+  - first:
+      213: 4421042077605463227
+    second: spawn-portal_shadow_68
+  - first:
+      213: -6143952671539008061
+    second: spawn-portal_shadow_69
+  - first:
+      213: 2950665457144560107
+    second: spawn-portal_shadow_70
+  - first:
+      213: -624153234008859832
+    second: spawn-portal_shadow_71
+  - first:
+      213: -4684965355916932427
+    second: spawn-portal_shadow_72
+  - first:
+      213: -2033734170389245265
+    second: spawn-portal_shadow_73
+  - first:
+      213: -2827950290450658598
+    second: spawn-portal_shadow_74
+  - first:
+      213: -6704530462498507251
+    second: spawn-portal_shadow_75
+  - first:
+      213: -719858593236059899
+    second: spawn-portal_shadow_76
+  - first:
+      213: -3483685432982276080
+    second: spawn-portal_shadow_77
+  - first:
+      213: 8217741463658034534
+    second: spawn-portal_shadow_78
+  - first:
+      213: -1672847599707821829
+    second: spawn-portal_shadow_79
+  - first:
+      213: -5811379567469395024
+    second: spawn-portal_shadow_80
+  - first:
+      213: -2655104048692716215
+    second: spawn-portal_shadow_81
+  - first:
+      213: 5682340060639174634
+    second: spawn-portal_shadow_82
+  - first:
+      213: 3780770700494276089
+    second: spawn-portal_shadow_83
+  - first:
+      213: 2938708924017607643
+    second: spawn-portal_shadow_84
+  - first:
+      213: -5104484479254082615
+    second: spawn-portal_shadow_85
+  - first:
+      213: 7362333160628615427
+    second: spawn-portal_shadow_86
+  - first:
+      213: 1118293099427322056
+    second: spawn-portal_shadow_87
+  - first:
+      213: -3608804072131775709
+    second: spawn-portal_shadow_88
+  - first:
+      213: -742775259866144620
+    second: spawn-portal_shadow_89
+  - first:
+      213: -5254793900922730070
+    second: spawn-portal_shadow_90
+  - first:
+      213: -7543302644613034869
+    second: spawn-portal_shadow_91
+  - first:
+      213: 1569839186898528168
+    second: spawn-portal_shadow_92
+  - first:
+      213: 8957121155396737187
+    second: spawn-portal_shadow_93
+  - first:
+      213: 5203066336288886723
+    second: spawn-portal_shadow_94
+  - first:
+      213: -2158687002046005200
+    second: spawn-portal_shadow_95
+  - first:
+      213: -8596469702881782195
+    second: spawn-portal_shadow_96
+  - first:
+      213: -3628658302286345577
+    second: spawn-portal_shadow_97
+  - first:
+      213: -6920974120906756481
+    second: spawn-portal_shadow_98
+  - first:
+      213: -8076825092440534280
+    second: spawn-portal_shadow_99
+  - first:
+      213: -1757446153293428524
+    second: spawn-portal_shadow_100
+  - first:
+      213: -3501408894003073575
+    second: spawn-portal_shadow_101
+  - first:
+      213: 3877427171761050544
+    second: spawn-portal_shadow_102
+  - first:
+      213: -4390919150451146879
+    second: spawn-portal_shadow_103
+  - first:
+      213: -4244944154932361672
+    second: spawn-portal_shadow_104
+  - first:
+      213: -6325379359822603602
+    second: spawn-portal_shadow_105
+  - first:
+      213: 1514148162873737028
+    second: spawn-portal_shadow_106
+  - first:
+      213: 1463168454156246001
+    second: spawn-portal_shadow_107
+  - first:
+      213: -8300794675708242452
+    second: spawn-portal_shadow_108
+  - first:
+      213: 3164550980275110340
+    second: spawn-portal_shadow_109
+  - first:
+      213: 6890439753161666936
+    second: spawn-portal_shadow_110
+  - first:
+      213: -1819884664563714740
+    second: spawn-portal_shadow_111
+  - first:
+      213: 3187469725539468872
+    second: spawn-portal_shadow_112
+  - first:
+      213: -5680628585993339921
+    second: spawn-portal_shadow_113
+  - first:
+      213: 8478281255257350464
+    second: spawn-portal_shadow_114
+  - first:
+      213: 7539845646699572804
+    second: spawn-portal_shadow_115
+  - first:
+      213: 6300978463348084059
+    second: spawn-portal_shadow_116
+  - first:
+      213: -6099847947617985075
+    second: spawn-portal_shadow_117
+  - first:
+      213: 467447156101213686
+    second: spawn-portal_shadow_118
+  - first:
+      213: -8022884008023901966
+    second: spawn-portal_shadow_119
+  - first:
+      213: 2990667818537211052
+    second: spawn-portal_shadow_120
+  - first:
+      213: -221537105454158783
+    second: spawn-portal_shadow_121
+  - first:
+      213: 1127398689329556367
+    second: spawn-portal_shadow_122
+  - first:
+      213: -1638773869005273500
+    second: spawn-portal_shadow_123
+  - first:
+      213: 1639579731624419634
+    second: spawn-portal_shadow_124
+  - first:
+      213: 6551589647244076761
+    second: spawn-portal_shadow_125
+  - first:
+      213: -6925411168680513851
+    second: spawn-portal_shadow_126
+  - first:
+      213: 1499945956342334710
+    second: spawn-portal_shadow_127
+  - first:
+      213: 2173717586508539408
+    second: spawn-portal_shadow_128
+  - first:
+      213: 1665084383216012615
+    second: spawn-portal_shadow_129
+  - first:
+      213: 9106118298082320251
+    second: spawn-portal_shadow_130
+  - first:
+      213: 2852577395473501124
+    second: spawn-portal_shadow_131
+  - first:
+      213: -1729932583985969943
+    second: spawn-portal_shadow_132
+  - first:
+      213: 3557961842492825985
+    second: spawn-portal_shadow_133
+  - first:
+      213: 2829090202327375148
+    second: spawn-portal_shadow_134
+  - first:
+      213: 5022461550828697435
+    second: spawn-portal_shadow_135
+  - first:
+      213: 5111018587170579563
+    second: spawn-portal_shadow_136
+  - first:
+      213: 3669884680142279601
+    second: spawn-portal_shadow_137
+  - first:
+      213: 5226092823708611751
+    second: spawn-portal_shadow_138
+  - first:
+      213: -4829340025333635626
+    second: spawn-portal_shadow_139
+  - first:
+      213: 9210656928930259610
+    second: spawn-portal_shadow_140
+  - first:
+      213: 3165826041054832143
+    second: spawn-portal_shadow_141
+  - first:
+      213: 2247777143779722077
+    second: spawn-portal_shadow_142
+  - first:
+      213: -6745645302711781199
+    second: spawn-portal_shadow_143
+  - first:
+      213: 4559762885979468600
+    second: spawn-portal_shadow_144
+  - first:
+      213: -3208832261816899112
+    second: spawn-portal_shadow_145
+  - first:
+      213: -1863326129124251817
+    second: spawn-portal_shadow_146
+  - first:
+      213: -6018371505034775259
+    second: spawn-portal_shadow_147
+  - first:
+      213: -5878390783444669119
+    second: spawn-portal_shadow_148
+  - first:
+      213: 274975418052959051
+    second: spawn-portal_shadow_149
+  - first:
+      213: 8684938022534007534
+    second: spawn-portal_shadow_150
+  - first:
+      213: 6416572186091010374
+    second: spawn-portal_shadow_151
+  - first:
+      213: 8277379897067755010
+    second: spawn-portal_shadow_152
+  - first:
+      213: 1836221503685783869
+    second: spawn-portal_shadow_153
+  - first:
+      213: 4050765807276084524
+    second: spawn-portal_shadow_154
+  - first:
+      213: 4677837192835027928
+    second: spawn-portal_shadow_155
+  - first:
+      213: -2413027312874097432
+    second: spawn-portal_shadow_156
+  - first:
+      213: -4893492547586872890
+    second: spawn-portal_shadow_157
+  - first:
+      213: 1261926329827712830
+    second: spawn-portal_shadow_158
+  - first:
+      213: 4628547702342001184
+    second: spawn-portal_shadow_159
+  - first:
+      213: 816543865857015588
+    second: spawn-portal_shadow_160
+  - first:
+      213: 6934048932069443197
+    second: spawn-portal_shadow_161
+  - first:
+      213: 7691102872446019801
+    second: spawn-portal_shadow_162
+  - first:
+      213: -8635582077278728251
+    second: spawn-portal_shadow_163
+  - first:
+      213: 4022256040574401645
+    second: spawn-portal_shadow_164
+  - first:
+      213: -8162848197811779010
+    second: spawn-portal_shadow_165
+  - first:
+      213: 5965474869321972948
+    second: spawn-portal_shadow_166
+  - first:
+      213: 4485080047435411038
+    second: spawn-portal_shadow_167
+  - first:
+      213: 6775087431240551057
+    second: spawn-portal_shadow_168
+  - first:
+      213: 686131159057250973
+    second: spawn-portal_shadow_169
+  - first:
+      213: 7430140058201918388
+    second: spawn-portal_shadow_170
+  - first:
+      213: -8539535461959103654
+    second: spawn-portal_shadow_171
+  - first:
+      213: 947086418258076345
+    second: spawn-portal_shadow_172
+  - first:
+      213: -6990097407263285655
+    second: spawn-portal_shadow_173
+  - first:
+      213: -857843245566377201
+    second: spawn-portal_shadow_174
+  - first:
+      213: -752775568795649099
+    second: spawn-portal_shadow_175
+  - first:
+      213: -371343985412200173
+    second: spawn-portal_shadow_176
+  - first:
+      213: -7426293384583403783
+    second: spawn-portal_shadow_177
+  - first:
+      213: 7875522044004731744
+    second: spawn-portal_shadow_178
+  - first:
+      213: 987182845341663660
+    second: spawn-portal_shadow_179
+  - first:
+      213: 7503745589309017649
+    second: spawn-portal_shadow_180
+  - first:
+      213: -8833528646102980051
+    second: spawn-portal_shadow_181
+  - first:
+      213: -276572333367668196
+    second: spawn-portal_shadow_182
+  - first:
+      213: -5954184201457820441
+    second: spawn-portal_shadow_183
+  - first:
+      213: 4578179456088625428
+    second: spawn-portal_shadow_184
+  - first:
+      213: -2805324581675346123
+    second: spawn-portal_shadow_185
+  - first:
+      213: 6163922033905736864
+    second: spawn-portal_shadow_186
+  - first:
+      213: -3314520936799875808
+    second: spawn-portal_shadow_187
+  - first:
+      213: 3893157419902174299
+    second: spawn-portal_shadow_188
+  - first:
+      213: 5225100928970956105
+    second: spawn-portal_shadow_189
+  - first:
+      213: 9216715885780806197
+    second: spawn-portal_shadow_190
+  - first:
+      213: 8623400960538034164
+    second: spawn-portal_shadow_191
+  - first:
+      213: 3224491013785479327
+    second: spawn-portal_shadow_192
+  - first:
+      213: 3989722703851325488
+    second: spawn-portal_shadow_193
+  - first:
+      213: 8885647719099853985
+    second: spawn-portal_shadow_194
+  - first:
+      213: -7752947271069438646
+    second: spawn-portal_shadow_195
+  - first:
+      213: -8635767543129867613
+    second: spawn-portal_shadow_196
+  - first:
+      213: -5884787815270114425
+    second: spawn-portal_shadow_197
+  - first:
+      213: -3373593529136169465
+    second: spawn-portal_shadow_198
+  - first:
+      213: 3493424487811647104
+    second: spawn-portal_shadow_199
+  - first:
+      213: -8116989215471189443
+    second: spawn-portal_shadow_200
+  - first:
+      213: 2540149261576737577
+    second: spawn-portal_shadow_201
+  - first:
+      213: 1829044840085603331
+    second: spawn-portal_shadow_202
+  - first:
+      213: 3809929176754169273
+    second: spawn-portal_shadow_203
+  - first:
+      213: 6275291832517481836
+    second: spawn-portal_shadow_204
+  - first:
+      213: 3067378716866451213
+    second: spawn-portal_shadow_205
+  - first:
+      213: 557719020422651091
+    second: spawn-portal_shadow_206
+  - first:
+      213: -9064331664696713726
+    second: spawn-portal_shadow_207
+  - first:
+      213: 9211735216972765179
+    second: spawn-portal_shadow_208
+  - first:
+      213: -5065137245042167792
+    second: spawn-portal_shadow_209
+  - first:
+      213: 6833860621527788035
+    second: spawn-portal_shadow_210
+  - first:
+      213: 5747215828160361026
+    second: spawn-portal_shadow_211
+  - first:
+      213: 628869634580796828
+    second: spawn-portal_shadow_212
+  - first:
+      213: -2135802696557850563
+    second: spawn-portal_shadow_213
+  - first:
+      213: -2929640181073251095
+    second: spawn-portal_shadow_214
+  - first:
+      213: 4673939430515628027
+    second: spawn-portal_shadow_215
+  - first:
+      213: 1001642057979116398
+    second: spawn-portal_shadow_216
+  - first:
+      213: -5660676867918920644
+    second: spawn-portal_shadow_217
+  - first:
+      213: -112850151184950854
+    second: spawn-portal_shadow_218
+  - first:
+      213: 4174229651117709661
+    second: spawn-portal_shadow_219
+  - first:
+      213: -8187744510932868905
+    second: spawn-portal_shadow_220
+  - first:
+      213: -1256962911423654842
+    second: spawn-portal_shadow_221
+  - first:
+      213: -7540514046543514636
+    second: spawn-portal_shadow_222
+  - first:
+      213: -6669930081973699772
+    second: spawn-portal_shadow_223
+  - first:
+      213: 4276976912157051300
+    second: spawn-portal_shadow_224
+  - first:
+      213: -1972293719703458369
+    second: spawn-portal_shadow_225
+  - first:
+      213: -3291777253195205386
+    second: spawn-portal_shadow_226
+  - first:
+      213: -8815978592388374003
+    second: spawn-portal_shadow_227
+  - first:
+      213: -4268238307949219820
+    second: spawn-portal_shadow_228
+  - first:
+      213: 4675162120506581976
+    second: spawn-portal_shadow_229
+  - first:
+      213: -3413180838325390715
+    second: spawn-portal_shadow_230
+  - first:
+      213: -8458762502622677143
+    second: spawn-portal_shadow_231
+  - first:
+      213: -250069814715906001
+    second: spawn-portal_shadow_232
+  - first:
+      213: 3835088665499313475
+    second: spawn-portal_shadow_233
+  - first:
+      213: -507716701834665497
+    second: spawn-portal_shadow_234
+  - first:
+      213: -3897110969773778350
+    second: spawn-portal_shadow_235
+  - first:
+      213: -946297510970536763
+    second: spawn-portal_shadow_236
+  - first:
+      213: 4101303436773999682
+    second: spawn-portal_shadow_237
+  - first:
+      213: 7646877128966291752
+    second: spawn-portal_shadow_238
+  - first:
+      213: -8713621695083605809
+    second: spawn-portal_shadow_239
+  - first:
+      213: -457303127662342366
+    second: spawn-portal_shadow_240
+  - first:
+      213: 1595007410694572076
+    second: spawn-portal_shadow_241
+  - first:
+      213: 8842281698418911006
+    second: spawn-portal_shadow_242
+  - first:
+      213: 60145740109478335
+    second: spawn-portal_shadow_243
+  - first:
+      213: 6593123014450353093
+    second: spawn-portal_shadow_244
+  - first:
+      213: -5158351498378557824
+    second: spawn-portal_shadow_245
+  - first:
+      213: -2929027855941576131
+    second: spawn-portal_shadow_246
+  - first:
+      213: 5420962129541595519
+    second: spawn-portal_shadow_247
+  - first:
+      213: 4378626202533100248
+    second: spawn-portal_shadow_248
+  - first:
+      213: -2955640967789978634
+    second: spawn-portal_shadow_249
+  - first:
+      213: -8167146528750883557
+    second: spawn-portal_shadow_250
+  - first:
+      213: -2234987019541946404
+    second: spawn-portal_shadow_251
+  - first:
+      213: 3831784458502387706
+    second: spawn-portal_shadow_252
+  - first:
+      213: -7186380208906412789
+    second: spawn-portal_shadow_253
+  - first:
+      213: 3580447841885498571
+    second: spawn-portal_shadow_254
+  - first:
+      213: -5430081079185527048
+    second: spawn-portal_shadow_255
+  - first:
+      213: -8034491188662533989
+    second: spawn-portal_shadow_256
+  - first:
+      213: -2907208322753376017
+    second: spawn-portal_shadow_257
+  - first:
+      213: 464352978118821509
+    second: spawn-portal_shadow_258
+  - first:
+      213: -3941245619742963599
+    second: spawn-portal_shadow_259
+  - first:
+      213: 4873081807997102515
+    second: spawn-portal_shadow_260
+  - first:
+      213: -3791604999867744265
+    second: spawn-portal_shadow_261
+  - first:
+      213: -1255653715418573186
+    second: spawn-portal_shadow_262
+  - first:
+      213: 663488903871618939
+    second: spawn-portal_shadow_263
+  - first:
+      213: 173332875501444111
+    second: spawn-portal_shadow_264
+  - first:
+      213: 5183585730667214214
+    second: spawn-portal_shadow_265
+  - first:
+      213: -8449633297396939483
+    second: spawn-portal_shadow_266
+  - first:
+      213: 1146245577786249944
+    second: spawn-portal_shadow_267
+  - first:
+      213: -4400911092761510030
+    second: spawn-portal_shadow_268
+  - first:
+      213: 609863708714897473
+    second: spawn-portal_shadow_269
+  - first:
+      213: 4101725178674180208
+    second: spawn-portal_shadow_270
+  - first:
+      213: 6452514476261069168
+    second: spawn-portal_shadow_271
+  - first:
+      213: 4443859136989019331
+    second: spawn-portal_shadow_272
+  - first:
+      213: -7076898153524770697
+    second: spawn-portal_shadow_273
+  - first:
+      213: -3938039789297659670
+    second: spawn-portal_shadow_274
+  - first:
+      213: 5224376593664760778
+    second: spawn-portal_shadow_275
+  - first:
+      213: 2164129839040703802
+    second: spawn-portal_shadow_276
+  - first:
+      213: -1134772024030155892
+    second: spawn-portal_shadow_277
+  - first:
+      213: 92622854668689692
+    second: spawn-portal_shadow_278
+  - first:
+      213: 8124756292889389120
+    second: spawn-portal_shadow_279
+  - first:
+      213: 7412073498875564367
+    second: spawn-portal_shadow_280
+  - first:
+      213: 4044770740200305070
+    second: spawn-portal_shadow_281
+  - first:
+      213: 3519801616223328625
+    second: spawn-portal_shadow_282
+  - first:
+      213: 9207221254898309029
+    second: spawn-portal_shadow_283
+  - first:
+      213: -3038308079444698120
+    second: spawn-portal_shadow_284
+  - first:
+      213: -5834099500842924753
+    second: spawn-portal_shadow_285
+  - first:
+      213: -5736637668937891712
+    second: spawn-portal_shadow_286
+  - first:
+      213: 4480344761637472790
+    second: spawn-portal_shadow_287
+  - first:
+      213: 6830515601462363040
+    second: spawn-portal_shadow_288
+  - first:
+      213: -1536877469776295956
+    second: spawn-portal_shadow_289
+  - first:
+      213: 8491291416006495564
+    second: spawn-portal_shadow_290
+  - first:
+      213: 7497504826879529257
+    second: spawn-portal_shadow_291
+  - first:
+      213: 3903073348565390279
+    second: spawn-portal_shadow_292
+  - first:
+      213: -5893203822865791876
+    second: spawn-portal_shadow_293
+  - first:
+      213: -3720047045674967683
+    second: spawn-portal_shadow_294
+  - first:
+      213: -8932407855135777744
+    second: spawn-portal_shadow_295
+  - first:
+      213: -1880066213657161175
+    second: spawn-portal_shadow_296
+  - first:
+      213: 2731255513452738836
+    second: spawn-portal_shadow_297
+  - first:
+      213: -5259211566313960829
+    second: spawn-portal_shadow_298
+  - first:
+      213: 6983935761200519602
+    second: spawn-portal_shadow_299
+  - first:
+      213: -1860788888567320163
+    second: spawn-portal_shadow_300
+  - first:
+      213: -7532209480999780675
+    second: spawn-portal_shadow_301
+  - first:
+      213: 8387801384604169436
+    second: spawn-portal_shadow_302
+  - first:
+      213: 2064814950073174159
+    second: spawn-portal_shadow_303
+  - first:
+      213: 9202925795680502672
+    second: spawn-portal_shadow_304
+  - first:
+      213: 2258668063831314520
+    second: spawn-portal_shadow_305
+  - first:
+      213: 6311906516618115976
+    second: spawn-portal_shadow_306
+  - first:
+      213: 4710923201109723300
+    second: spawn-portal_shadow_307
+  - first:
+      213: 1684266928520993536
+    second: spawn-portal_shadow_308
+  - first:
+      213: 9064801545212105965
+    second: spawn-portal_shadow_309
+  - first:
+      213: -6583047331472856948
+    second: spawn-portal_shadow_310
+  - first:
+      213: 2148999620322519305
+    second: spawn-portal_shadow_311
+  - first:
+      213: -1993133983884215267
+    second: spawn-portal_shadow_312
+  - first:
+      213: -2613087301523638042
+    second: spawn-portal_shadow_313
+  - first:
+      213: -6700232259700581453
+    second: spawn-portal_shadow_314
+  - first:
+      213: 1100898294164160396
+    second: spawn-portal_shadow_315
+  - first:
+      213: -1408571809151627389
+    second: spawn-portal_shadow_316
+  - first:
+      213: -8975944981207443177
+    second: spawn-portal_shadow_317
+  - first:
+      213: 8229304134251194386
+    second: spawn-portal_shadow_318
+  - first:
+      213: 277173140291176040
+    second: spawn-portal_shadow_319
+  - first:
+      213: -6343363996872929973
+    second: spawn-portal_shadow_320
+  - first:
+      213: 117027470505245272
+    second: spawn-portal_shadow_321
+  - first:
+      213: 9030149858767355659
+    second: spawn-portal_shadow_322
+  - first:
+      213: -8808102378632532134
+    second: spawn-portal_shadow_323
+  - first:
+      213: -5350208765275745551
+    second: spawn-portal_shadow_324
+  - first:
+      213: 473116290766411739
+    second: spawn-portal_shadow_325
+  - first:
+      213: 8864100862840298105
+    second: spawn-portal_shadow_326
+  - first:
+      213: -405317276714936430
+    second: spawn-portal_shadow_327
+  - first:
+      213: -5848070738794425423
+    second: spawn-portal_shadow_328
+  - first:
+      213: -4510050743515702695
+    second: spawn-portal_shadow_329
+  - first:
+      213: -2597796750354079187
+    second: spawn-portal_shadow_330
+  - first:
+      213: -76455033232468547
+    second: spawn-portal_shadow_331
+  - first:
+      213: 6969431977688185217
+    second: spawn-portal_shadow_332
+  - first:
+      213: -3152403883133181016
+    second: spawn-portal_shadow_333
+  - first:
+      213: 6672206161076394104
+    second: spawn-portal_shadow_334
+  - first:
+      213: 2780492845743460000
+    second: spawn-portal_shadow_335
+  - first:
+      213: -313368286167195132
+    second: spawn-portal_shadow_336
+  - first:
+      213: 6469765751310300959
+    second: spawn-portal_shadow_337
+  - first:
+      213: 6814911149539714067
+    second: spawn-portal_shadow_338
+  - first:
+      213: -7296599600914514517
+    second: spawn-portal_shadow_339
+  - first:
+      213: -2312493520086669078
+    second: spawn-portal_shadow_340
+  - first:
+      213: 4967993430723138060
+    second: spawn-portal_shadow_341
+  - first:
+      213: -7698209315832936133
+    second: spawn-portal_shadow_342
+  - first:
+      213: 689450649873085823
+    second: spawn-portal_shadow_343
+  - first:
+      213: -5305620297901291580
+    second: spawn-portal_shadow_344
+  - first:
+      213: 1215540115300813801
+    second: spawn-portal_shadow_345
+  - first:
+      213: -2445764736927804
+    second: spawn-portal_shadow_346
+  - first:
+      213: -5232008774229445843
+    second: spawn-portal_shadow_347
+  - first:
+      213: 6994686777019386521
+    second: spawn-portal_shadow_348
+  - first:
+      213: -6845315257071440480
+    second: spawn-portal_shadow_349
+  - first:
+      213: -7544638031971015556
+    second: spawn-portal_shadow_350
+  - first:
+      213: -2701683394749106348
+    second: spawn-portal_shadow_351
+  - first:
+      213: 3062619454768773559
+    second: spawn-portal_shadow_352
+  - first:
+      213: -4199348348855782334
+    second: spawn-portal_shadow_353
+  - first:
+      213: -5097557348836459451
+    second: spawn-portal_shadow_354
+  - first:
+      213: -894670421122109490
+    second: spawn-portal_shadow_355
+  - first:
+      213: 7671102486040085259
+    second: spawn-portal_shadow_356
+  - first:
+      213: 2748399658522329036
+    second: spawn-portal_shadow_357
+  - first:
+      213: 2275767794452636410
+    second: spawn-portal_shadow_358
+  - first:
+      213: -6275166205523465812
+    second: spawn-portal_shadow_359
+  - first:
+      213: 3174946045961310280
+    second: spawn-portal_shadow_360
+  - first:
+      213: -511437177608063385
+    second: spawn-portal_shadow_361
+  - first:
+      213: 4727636900564120840
+    second: spawn-portal_shadow_362
+  - first:
+      213: -863679971888804996
+    second: spawn-portal_shadow_363
+  - first:
+      213: 4038847209945028842
+    second: spawn-portal_shadow_364
+  - first:
+      213: 1412874623498865376
+    second: spawn-portal_shadow_365
+  - first:
+      213: 1369185372755113991
+    second: spawn-portal_shadow_366
+  - first:
+      213: 5142564764574769528
+    second: spawn-portal_shadow_367
+  - first:
+      213: -2059058476590715518
+    second: spawn-portal_shadow_368
+  - first:
+      213: -2150948910262399116
+    second: spawn-portal_shadow_369
+  - first:
+      213: -4824329077026682356
+    second: spawn-portal_shadow_370
+  - first:
+      213: 1880224849050411994
+    second: spawn-portal_shadow_371
+  - first:
+      213: 3862967119538509076
+    second: spawn-portal_shadow_372
+  - first:
+      213: -6322671897016753650
+    second: spawn-portal_shadow_373
+  - first:
+      213: 4172489619864041512
+    second: spawn-portal_shadow_374
+  - first:
+      213: -638959366363460974
+    second: spawn-portal_shadow_375
+  - first:
+      213: 1527162950549696616
+    second: spawn-portal_shadow_376
+  - first:
+      213: -1556727797669948181
+    second: spawn-portal_shadow_377
+  - first:
+      213: 2247894620613447478
+    second: spawn-portal_shadow_378
+  - first:
+      213: -1089930715712867668
+    second: spawn-portal_shadow_379
+  - first:
+      213: 8540473810622408997
+    second: spawn-portal_shadow_380
+  - first:
+      213: 6278768221486889254
+    second: spawn-portal_shadow_381
+  - first:
+      213: 1140232535058802702
+    second: spawn-portal_shadow_382
+  - first:
+      213: -4108441288532585708
+    second: spawn-portal_shadow_383
+  - first:
+      213: -5581702563102822609
+    second: spawn-portal_shadow_384
+  - first:
+      213: 4599987819505933176
+    second: spawn-portal_shadow_385
+  - first:
+      213: 5815882883014716666
+    second: spawn-portal_shadow_386
+  - first:
+      213: 1341017795809380533
+    second: spawn-portal_shadow_387
+  - first:
+      213: -4621141098148507266
+    second: spawn-portal_shadow_388
+  - first:
+      213: 7484474184723271076
+    second: spawn-portal_shadow_389
+  - first:
+      213: -5121139459320800536
+    second: spawn-portal_shadow_390
+  - first:
+      213: 6999697918422837161
+    second: spawn-portal_shadow_391
+  - first:
+      213: 8256591566830373542
+    second: spawn-portal_shadow_392
+  - first:
+      213: -4709445623300734473
+    second: spawn-portal_shadow_393
+  - first:
+      213: -1013414848145460986
+    second: spawn-portal_shadow_394
+  - first:
+      213: 6460563684987581330
+    second: spawn-portal_shadow_395
+  - first:
+      213: -8234663264169233217
+    second: spawn-portal_shadow_396
+  - first:
+      213: 1420527175779010962
+    second: spawn-portal_shadow_397
+  - first:
+      213: -5100893453346926657
+    second: spawn-portal_shadow_398
+  - first:
+      213: -4766293145121537413
+    second: spawn-portal_shadow_399
+  - first:
+      213: -830422883028697759
+    second: spawn-portal_shadow_400
+  - first:
+      213: 2191963536213422333
+    second: spawn-portal_shadow_401
+  - first:
+      213: 2304995765645724213
+    second: spawn-portal_shadow_402
+  - first:
+      213: 7856717783951463955
+    second: spawn-portal_shadow_403
+  - first:
+      213: 4834947713333209856
+    second: spawn-portal_shadow_404
+  - first:
+      213: 7162445405971824170
+    second: spawn-portal_shadow_405
+  - first:
+      213: 1793142021295561046
+    second: spawn-portal_shadow_406
+  - first:
+      213: -5124016616007587985
+    second: spawn-portal_shadow_407
+  - first:
+      213: -6835626675688518424
+    second: spawn-portal_shadow_408
+  - first:
+      213: -5619024816140108768
+    second: spawn-portal_shadow_409
+  - first:
+      213: 8316825825782440974
+    second: spawn-portal_shadow_410
+  - first:
+      213: 402095650815116762
+    second: spawn-portal_shadow_411
+  - first:
+      213: -7777653781526999494
+    second: spawn-portal_shadow_412
+  - first:
+      213: -1838442418889342670
+    second: spawn-portal_shadow_413
+  - first:
+      213: -7061999560362042491
+    second: spawn-portal_shadow_414
+  - first:
+      213: 2473475333943397413
+    second: spawn-portal_shadow_415
+  - first:
+      213: 7788638316953349594
+    second: spawn-portal_shadow_416
+  - first:
+      213: -899845915053181161
+    second: spawn-portal_shadow_417
+  - first:
+      213: -8329757258865632570
+    second: spawn-portal_shadow_418
+  - first:
+      213: 8665075362116192670
+    second: spawn-portal_shadow_419
+  - first:
+      213: 6037814683503791820
+    second: spawn-portal_shadow_420
+  - first:
+      213: 2699619780160221726
+    second: spawn-portal_shadow_421
+  - first:
+      213: 3140668596337821752
+    second: spawn-portal_shadow_422
+  - first:
+      213: 5516985294233590521
+    second: spawn-portal_shadow_423
+  - first:
+      213: -2615016068497755316
+    second: spawn-portal_shadow_424
+  - first:
+      213: -1957098210825361940
+    second: spawn-portal_shadow_425
+  - first:
+      213: 6744404631090010015
+    second: spawn-portal_shadow_426
+  - first:
+      213: -2365315641517115860
+    second: spawn-portal_shadow_427
+  - first:
+      213: 180478832403706875
+    second: spawn-portal_shadow_428
+  - first:
+      213: 4279614938233826008
+    second: spawn-portal_shadow_429
+  - first:
+      213: -7124561701486424600
+    second: spawn-portal_shadow_430
+  - first:
+      213: -3264046245601671735
+    second: spawn-portal_shadow_431
+  - first:
+      213: 5579016026508235296
+    second: spawn-portal_shadow_432
+  - first:
+      213: -8460458037158918286
+    second: spawn-portal_shadow_433
+  - first:
+      213: -185915683365369548
+    second: spawn-portal_shadow_434
+  - first:
+      213: -319288561421544440
+    second: spawn-portal_shadow_435
+  - first:
+      213: 7324568720444183892
+    second: spawn-portal_shadow_436
+  - first:
+      213: -3329374968634339270
+    second: spawn-portal_shadow_437
+  - first:
+      213: -2198683550272699436
+    second: spawn-portal_shadow_438
+  - first:
+      213: -585870583006825744
+    second: spawn-portal_shadow_439
+  - first:
+      213: 993674005925367075
+    second: spawn-portal_shadow_440
+  - first:
+      213: 7175249893376341452
+    second: spawn-portal_shadow_441
+  - first:
+      213: -3969031227193225040
+    second: spawn-portal_shadow_442
+  - first:
+      213: 1186036508208346505
+    second: spawn-portal_shadow_443
+  - first:
+      213: 334630081409146125
+    second: spawn-portal_shadow_444
+  - first:
+      213: -1943366512066486473
+    second: spawn-portal_shadow_445
+  - first:
+      213: -1431109809381364396
+    second: spawn-portal_shadow_446
+  - first:
+      213: 2533141619695976687
+    second: spawn-portal_shadow_447
+  - first:
+      213: -7636234539163957570
+    second: spawn-portal_shadow_448
+  - first:
+      213: -2167650225280614366
+    second: spawn-portal_shadow_449
+  - first:
+      213: -7912176695954433623
+    second: spawn-portal_shadow_450
+  - first:
+      213: 8040470513712786974
+    second: spawn-portal_shadow_451
+  - first:
+      213: 7025738969735832978
+    second: spawn-portal_shadow_452
+  - first:
+      213: 5031435133727379729
+    second: spawn-portal_shadow_453
+  - first:
+      213: -7963604305445552497
+    second: spawn-portal_shadow_454
+  - first:
+      213: 8822422317499351279
+    second: spawn-portal_shadow_455
+  - first:
+      213: 8063875498461412403
+    second: spawn-portal_shadow_456
+  - first:
+      213: -6019297430018992449
+    second: spawn-portal_shadow_457
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spawn-portal_shadow_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1650
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5476d047ec763a34ab0d3b4374fe7aa8
+      internalID: 62022041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1650
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bd308a78c5225c47ae02ccdecd4cc1c
+      internalID: -1415154570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1650
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 359fa5a15adf7b04c94396906b9c080b
+      internalID: 943459868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1650
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 656f5d7a15fee6b4a939e8103545af36
+      internalID: 2033867713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1650
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51fd3de1e1d5cbd40b3ccc74bad21250
+      internalID: 1133808899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1650
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12ca31c90b2a85b41b0f3cacad115679
+      internalID: 1919957182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_006
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1650
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b7dede72f5283c4eb412cb43284ae82
+      internalID: -1830682484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_007
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1650
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90bed6ec6d9b5de4daa71360d18c9ba8
+      internalID: 24111761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_008
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1650
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fabc1161655f9e45810ad7ad7514f07
+      internalID: -37837762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_009
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 1650
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77270c3b275b6044f984e9fc46123a8e
+      internalID: -1093084966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1500
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98c700f5dd516bf47983f6674729c6ab
+      internalID: -1620783008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_011
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1500
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53dfcb319c313b64ab37a4bc0272cee3
+      internalID: 2060904400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_012
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1500
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50faf3f64caf9f046841e6e95c3f5e82
+      internalID: -672238112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_013
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1500
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74f13d8ffc06d7648b4a8e0ec59d7d8c
+      internalID: 1579093414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_014
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1500
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b061af3c9f5f7f949937735277243cb3
+      internalID: 1582626999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_015
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1500
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfd07e5007462bd4d86fdc3b8703be8c
+      internalID: 1849602231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_016
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1500
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13fe00de4668fcc4d9b0acab216162a5
+      internalID: -1961891751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_017
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1500
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e78570a15e734e4dbd8e02a5c86ac61
+      internalID: -1624232008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_018
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1500
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e740dfaf3736454ebd143f5f6594bd6
+      internalID: -1165949625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_019
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 1500
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca25d8ead0efdd942a555b3c0adecdf2
+      internalID: -793264909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1350
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a737c365b8075a04ba4e6713cfce387a
+      internalID: 1261125200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_021
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1350
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9adf8c6e2bc3db647ab9a3046b3d8fc1
+      internalID: 800037116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_022
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1350
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 928d49d538fb13a49a964eb4fc1596c9
+      internalID: -573820611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_023
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1350
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d21bd3c3ea9daa42968fb06da46f840
+      internalID: 505423361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_024
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1350
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eae0479534f1f142a08e29f6eb50d02
+      internalID: -659427326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_025
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1350
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88b2a4fa93f7ae446a6e6115b94037a4
+      internalID: -961600727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_026
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1350
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 871dbf6b91523054ea5faf501a8decef
+      internalID: 1547488266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_027
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1350
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0574d762b6b163c4f85d995a281312cc
+      internalID: -411164212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_028
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1350
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d5827e123a95b54d874795cd2f891e8
+      internalID: 1628731394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_029
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 1350
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cffa3cf023a1d340913f333a8abe370
+      internalID: 268171783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1200
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2296bcc4461a07641a99eb861b157e4e
+      internalID: 991682196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_031
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1200
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fe2dc70c5dbf4344bfe22ea4edd6fa3
+      internalID: 470024608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_032
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1200
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef280f222d488f14bb9c4c9cec45edf0
+      internalID: 1916278795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_033
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1200
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99214db2e3d6c154b9a3fc3489c1b623
+      internalID: 141547931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_034
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1200
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a0fe5f3c6d1683478d7b7d43adcfb0c
+      internalID: -211327854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_035
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1200
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63076f17e3baca449b129ad5bf694e65
+      internalID: -88271459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_036
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1200
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 899a578d7eec3d8438f23c125aad6561
+      internalID: 1995811036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_037
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1200
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f335e3a9142eb414499d3b121eccc130
+      internalID: 1121889702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_038
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1200
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48cdcb926db4a734d8119f49596c67cb
+      internalID: -1889575479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_039
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 1200
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01c12673ac2b28a4d801001e901ba959
+      internalID: 1515764693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60f468f6686985644bd328ba54f065c6
+      internalID: -224689193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_041
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e07ed04741d331241ad6237f933f4203
+      internalID: -546640149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_042
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb489a9571fae9a4385c454afc223e77
+      internalID: 1707756731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_043
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59d6681ede1e6974b96b5bc016685eef
+      internalID: 1392790115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_044
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c313bbac7dc78a046b027aba26184fd9
+      internalID: -169112555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_045
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90054411f80aa8c468cc6a60221d7bd0
+      internalID: -1033930838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_046
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01397e2f22ce236489b010cbdf8f24c9
+      internalID: 753848190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_047
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3277aad308d5aa442a5098b299fee9a6
+      internalID: -682654010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_048
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0065736b7372c9a42a0be76b1c7f8a60
+      internalID: -2057488010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_049
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b51cf833dc820184ab6596fe9886ced9
+      internalID: -954805611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cfee734b2f0b114eb59c9ad6a743147
+      internalID: 228750610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_051
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97e8cfe2c7f01d64594f80f3c008a08e
+      internalID: 1564480867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_052
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 352d54f8cae279b4aa582bc2ddb63532
+      internalID: -675865066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_053
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 850e37e55bc2e994b853276fbb3066e6
+      internalID: -1338750116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_054
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 689d0b9faf227f2499554c29854e5bab
+      internalID: -279345137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_055
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78806d166d52ebb4b9922df26026832b
+      internalID: -1323931520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_056
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efc06f5cc35d78840b7690c49b7dd9d6
+      internalID: -1895624109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_057
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5987726002c89a44c90142a8819e46c8
+      internalID: 1933036259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_058
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21db986fce2a6644d96a8166cbd71db0
+      internalID: -1387684619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_059
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9d34db2c06dac24489617188d255158
+      internalID: 1476901857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de1f91f14ce457f478f41878e6226d97
+      internalID: 778559810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_061
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1449425f3e8db4428ef8de616579448
+      internalID: -1153101376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_062
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a38f08738b8cd334aabeea6af1c3fd9f
+      internalID: -9066364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_063
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd4d7dbb621123b4fba056eb10f6260f
+      internalID: 145713549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_064
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15d3f7ff04a73a84c84c8fa2f53ebb43
+      internalID: 777989609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_065
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c94559ad44e06a4789272982752bebc
+      internalID: -838294584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_066
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fce67f2b2f8dcc94da37a067e249196c
+      internalID: -1176700787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_067
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6a6b5726edc928409da3854edcee379
+      internalID: -1648965437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_068
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0ba235311e29354d95e0812b49caae1
+      internalID: 1434824979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_069
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3321891568e44e40b6a2a4ba9811812
+      internalID: -955591740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fae720170ff255147bbf7860bdf30e81
+      internalID: -2118830288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_071
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b890d389787cc54cbae04ca75f34c4d
+      internalID: -2050380788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_072
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a90767561d10374a94fa5ca00d62340
+      internalID: -745995006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_073
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd5d8db3195dc17449b087e0088a43aa
+      internalID: -1261790764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_074
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2fa1f4bf22d53d46aae8a35ab06ac2d
+      internalID: 105402451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_075
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 551de3f66bf06784d97ed6efa7ef42b3
+      internalID: -733298266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_076
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e9a63d5a39277d40aaf02f07a0172db
+      internalID: -1448836610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_077
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a76a3f447f165c4b84380b730ee557f
+      internalID: 123463028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_078
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05cdc36f69adba243a57c2c3e6451036
+      internalID: -1181817931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_079
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22b6580447ad2054191924be074b646f
+      internalID: 1027637743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ded86b217e68aa4bae41655d1e5baa7
+      internalID: 28850791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_081
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4dab6ee5b8529e4e957bc05b3c42c07
+      internalID: -1988887568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_082
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aefc068ded6d2f34aac66a3769d0bd50
+      internalID: -1917422160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_083
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d909d0dada90bc94086946c3e00b7100
+      internalID: -1574127761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_084
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1634bf41889f6b84b9f993579618f027
+      internalID: -245350367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_085
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5434437169dfe5478ff76a80af459ec
+      internalID: 569615783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_086
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c955a0da72602f9468d355b6220da3bc
+      internalID: -919096970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_087
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f102a0bc724db64e8c4fd71c6342746
+      internalID: 928088765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_088
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b6dd2c2b407b24ca65b50170e9688e
+      internalID: -213479145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_089
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 154e1f9d98a8762498c2329e275224f1
+      internalID: -295390835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d86a3efd1b3ee846aa9898d47ecbfba
+      internalID: -1514433286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_091
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea65bf32f0cf6f64688b7dae3cd13a63
+      internalID: 1555915985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_092
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eb417fb73bc0394086516d722b3044b
+      internalID: 1733777455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_093
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2bc2dc7476682345b0fa118c7706d5e
+      internalID: 542079505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_094
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b408a5fdcca71f4479a4c4d461ef24c2
+      internalID: 542671276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_095
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cfe424139835c5458043c329e9af28b
+      internalID: 1213248681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_096
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 049de916459eed14d97de4fdc990a2cd
+      internalID: 929886328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_097
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa0b2672f46277d458f404cdbeafc563
+      internalID: 336700221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_098
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e22b51d2958fbbc4789702b8821bbfdc
+      internalID: -212910211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_099
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b35874fe32c6a5e4393c7970efc0d09d
+      internalID: 1418331466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e20b641ce2793b94c88cdbf6f5e2db94
+      internalID: -1757446153293428524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_101
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2454a4b575395cd41b255041901b6c78
+      internalID: -3501408894003073575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_102
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0208ee487f064784f9b91d25df1aafad
+      internalID: 3877427171761050544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_103
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1d0a1ed588088344816ab8ca8ddda19
+      internalID: -4390919150451146879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_104
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 056bfea5c64a2f74d83aa028439ee938
+      internalID: -4244944154932361672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_105
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a28e6f6d7345c644a39b41c007fe200
+      internalID: -6325379359822603602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_106
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f7c881e20c8bf4d82be521879443fa
+      internalID: 1514148162873737028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_107
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21ff8b7dbc9b0bb4bbc5a064763059cc
+      internalID: 1463168454156246001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_108
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a068305e6d146584c9fdde444dcda1fe
+      internalID: -8300794675708242452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_109
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f048f1071939474ba62fb85e9979148
+      internalID: 3164550980275110340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d3ab0f52031d4f429e522da8fc427c3
+      internalID: 6890439753161666936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_111
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 198dd5609b9c8cc449da5fb50d463431
+      internalID: -1819884664563714740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_112
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cd7a621fa13c4c45ad3ec85e60dd00b
+      internalID: 3187469725539468872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_113
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e3d0560a2d03b542b751edf8184ee8b
+      internalID: -5680628585993339921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spawn-portal_shadow_114
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af398be51e5623943b86901506d292b3
+      internalID: 8478281255257350464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0bc9055e2c1a63640bb47cdd24a01c19
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spawn-portal_shadow_0: -1788788371620218325
+      spawn-portal_shadow_000: 62022041
+      spawn-portal_shadow_001: -1415154570
+      spawn-portal_shadow_002: 943459868
+      spawn-portal_shadow_003: 2033867713
+      spawn-portal_shadow_004: 1133808899
+      spawn-portal_shadow_005: 1919957182
+      spawn-portal_shadow_006: -1830682484
+      spawn-portal_shadow_007: 24111761
+      spawn-portal_shadow_008: -37837762
+      spawn-portal_shadow_009: -1093084966
+      spawn-portal_shadow_010: -1620783008
+      spawn-portal_shadow_011: 2060904400
+      spawn-portal_shadow_012: -672238112
+      spawn-portal_shadow_013: 1579093414
+      spawn-portal_shadow_014: 1582626999
+      spawn-portal_shadow_015: 1849602231
+      spawn-portal_shadow_016: -1961891751
+      spawn-portal_shadow_017: -1624232008
+      spawn-portal_shadow_018: -1165949625
+      spawn-portal_shadow_019: -793264909
+      spawn-portal_shadow_020: 1261125200
+      spawn-portal_shadow_021: 800037116
+      spawn-portal_shadow_022: -573820611
+      spawn-portal_shadow_023: 505423361
+      spawn-portal_shadow_024: -659427326
+      spawn-portal_shadow_025: -961600727
+      spawn-portal_shadow_026: 1547488266
+      spawn-portal_shadow_027: -411164212
+      spawn-portal_shadow_028: 1628731394
+      spawn-portal_shadow_029: 268171783
+      spawn-portal_shadow_030: 991682196
+      spawn-portal_shadow_031: 470024608
+      spawn-portal_shadow_032: 1916278795
+      spawn-portal_shadow_033: 141547931
+      spawn-portal_shadow_034: -211327854
+      spawn-portal_shadow_035: -88271459
+      spawn-portal_shadow_036: 1995811036
+      spawn-portal_shadow_037: 1121889702
+      spawn-portal_shadow_038: -1889575479
+      spawn-portal_shadow_039: 1515764693
+      spawn-portal_shadow_040: -224689193
+      spawn-portal_shadow_041: -546640149
+      spawn-portal_shadow_042: 1707756731
+      spawn-portal_shadow_043: 1392790115
+      spawn-portal_shadow_044: -169112555
+      spawn-portal_shadow_045: -1033930838
+      spawn-portal_shadow_046: 753848190
+      spawn-portal_shadow_047: -682654010
+      spawn-portal_shadow_048: -2057488010
+      spawn-portal_shadow_049: -954805611
+      spawn-portal_shadow_050: 228750610
+      spawn-portal_shadow_051: 1564480867
+      spawn-portal_shadow_052: -675865066
+      spawn-portal_shadow_053: -1338750116
+      spawn-portal_shadow_054: -279345137
+      spawn-portal_shadow_055: -1323931520
+      spawn-portal_shadow_056: -1895624109
+      spawn-portal_shadow_057: 1933036259
+      spawn-portal_shadow_058: -1387684619
+      spawn-portal_shadow_059: 1476901857
+      spawn-portal_shadow_060: 778559810
+      spawn-portal_shadow_061: -1153101376
+      spawn-portal_shadow_062: -9066364
+      spawn-portal_shadow_063: 145713549
+      spawn-portal_shadow_064: 777989609
+      spawn-portal_shadow_065: -838294584
+      spawn-portal_shadow_066: -1176700787
+      spawn-portal_shadow_067: -1648965437
+      spawn-portal_shadow_068: 1434824979
+      spawn-portal_shadow_069: -955591740
+      spawn-portal_shadow_070: -2118830288
+      spawn-portal_shadow_071: -2050380788
+      spawn-portal_shadow_072: -745995006
+      spawn-portal_shadow_073: -1261790764
+      spawn-portal_shadow_074: 105402451
+      spawn-portal_shadow_075: -733298266
+      spawn-portal_shadow_076: -1448836610
+      spawn-portal_shadow_077: 123463028
+      spawn-portal_shadow_078: -1181817931
+      spawn-portal_shadow_079: 1027637743
+      spawn-portal_shadow_080: 28850791
+      spawn-portal_shadow_081: -1988887568
+      spawn-portal_shadow_082: -1917422160
+      spawn-portal_shadow_083: -1574127761
+      spawn-portal_shadow_084: -245350367
+      spawn-portal_shadow_085: 569615783
+      spawn-portal_shadow_086: -919096970
+      spawn-portal_shadow_087: 928088765
+      spawn-portal_shadow_088: -213479145
+      spawn-portal_shadow_089: -295390835
+      spawn-portal_shadow_090: -1514433286
+      spawn-portal_shadow_091: 1555915985
+      spawn-portal_shadow_092: 1733777455
+      spawn-portal_shadow_093: 542079505
+      spawn-portal_shadow_094: 542671276
+      spawn-portal_shadow_095: 1213248681
+      spawn-portal_shadow_096: 929886328
+      spawn-portal_shadow_097: 336700221
+      spawn-portal_shadow_098: -212910211
+      spawn-portal_shadow_099: 1418331466
+      spawn-portal_shadow_1: -8486137961315069375
+      spawn-portal_shadow_10: 8905591302773501903
+      spawn-portal_shadow_100: -1757446153293428524
+      spawn-portal_shadow_101: -3501408894003073575
+      spawn-portal_shadow_102: 3877427171761050544
+      spawn-portal_shadow_103: -4390919150451146879
+      spawn-portal_shadow_104: -4244944154932361672
+      spawn-portal_shadow_105: -6325379359822603602
+      spawn-portal_shadow_106: 1514148162873737028
+      spawn-portal_shadow_107: 1463168454156246001
+      spawn-portal_shadow_108: -8300794675708242452
+      spawn-portal_shadow_109: 3164550980275110340
+      spawn-portal_shadow_11: -765658189607053965
+      spawn-portal_shadow_110: 6890439753161666936
+      spawn-portal_shadow_111: -1819884664563714740
+      spawn-portal_shadow_112: 3187469725539468872
+      spawn-portal_shadow_113: -5680628585993339921
+      spawn-portal_shadow_114: 8478281255257350464
+      spawn-portal_shadow_115: 7539845646699572804
+      spawn-portal_shadow_116: 6300978463348084059
+      spawn-portal_shadow_117: -6099847947617985075
+      spawn-portal_shadow_118: 467447156101213686
+      spawn-portal_shadow_119: -8022884008023901966
+      spawn-portal_shadow_12: 3185404801996797872
+      spawn-portal_shadow_120: 2990667818537211052
+      spawn-portal_shadow_121: -221537105454158783
+      spawn-portal_shadow_122: 1127398689329556367
+      spawn-portal_shadow_123: -1638773869005273500
+      spawn-portal_shadow_124: 1639579731624419634
+      spawn-portal_shadow_125: 6551589647244076761
+      spawn-portal_shadow_126: -6925411168680513851
+      spawn-portal_shadow_127: 1499945956342334710
+      spawn-portal_shadow_128: 2173717586508539408
+      spawn-portal_shadow_129: 1665084383216012615
+      spawn-portal_shadow_13: -6726030628627660216
+      spawn-portal_shadow_130: 9106118298082320251
+      spawn-portal_shadow_131: 2852577395473501124
+      spawn-portal_shadow_132: -1729932583985969943
+      spawn-portal_shadow_133: 3557961842492825985
+      spawn-portal_shadow_134: 2829090202327375148
+      spawn-portal_shadow_135: 5022461550828697435
+      spawn-portal_shadow_136: 5111018587170579563
+      spawn-portal_shadow_137: 3669884680142279601
+      spawn-portal_shadow_138: 5226092823708611751
+      spawn-portal_shadow_139: -4829340025333635626
+      spawn-portal_shadow_14: -3114956438656651826
+      spawn-portal_shadow_140: 9210656928930259610
+      spawn-portal_shadow_141: 3165826041054832143
+      spawn-portal_shadow_142: 2247777143779722077
+      spawn-portal_shadow_143: -6745645302711781199
+      spawn-portal_shadow_144: 4559762885979468600
+      spawn-portal_shadow_145: -3208832261816899112
+      spawn-portal_shadow_146: -1863326129124251817
+      spawn-portal_shadow_147: -6018371505034775259
+      spawn-portal_shadow_148: -5878390783444669119
+      spawn-portal_shadow_149: 274975418052959051
+      spawn-portal_shadow_15: 4543154312759650059
+      spawn-portal_shadow_150: 8684938022534007534
+      spawn-portal_shadow_151: 6416572186091010374
+      spawn-portal_shadow_152: 8277379897067755010
+      spawn-portal_shadow_153: 1836221503685783869
+      spawn-portal_shadow_154: 4050765807276084524
+      spawn-portal_shadow_155: 4677837192835027928
+      spawn-portal_shadow_156: -2413027312874097432
+      spawn-portal_shadow_157: -4893492547586872890
+      spawn-portal_shadow_158: 1261926329827712830
+      spawn-portal_shadow_159: 4628547702342001184
+      spawn-portal_shadow_16: -3309235399066629207
+      spawn-portal_shadow_160: 816543865857015588
+      spawn-portal_shadow_161: 6934048932069443197
+      spawn-portal_shadow_162: 7691102872446019801
+      spawn-portal_shadow_163: -8635582077278728251
+      spawn-portal_shadow_164: 4022256040574401645
+      spawn-portal_shadow_165: -8162848197811779010
+      spawn-portal_shadow_166: 5965474869321972948
+      spawn-portal_shadow_167: 4485080047435411038
+      spawn-portal_shadow_168: 6775087431240551057
+      spawn-portal_shadow_169: 686131159057250973
+      spawn-portal_shadow_17: 8716228451056616696
+      spawn-portal_shadow_170: 7430140058201918388
+      spawn-portal_shadow_171: -8539535461959103654
+      spawn-portal_shadow_172: 947086418258076345
+      spawn-portal_shadow_173: -6990097407263285655
+      spawn-portal_shadow_174: -857843245566377201
+      spawn-portal_shadow_175: -752775568795649099
+      spawn-portal_shadow_176: -371343985412200173
+      spawn-portal_shadow_177: -7426293384583403783
+      spawn-portal_shadow_178: 7875522044004731744
+      spawn-portal_shadow_179: 987182845341663660
+      spawn-portal_shadow_18: 1056372839641653973
+      spawn-portal_shadow_180: 7503745589309017649
+      spawn-portal_shadow_181: -8833528646102980051
+      spawn-portal_shadow_182: -276572333367668196
+      spawn-portal_shadow_183: -5954184201457820441
+      spawn-portal_shadow_184: 4578179456088625428
+      spawn-portal_shadow_185: -2805324581675346123
+      spawn-portal_shadow_186: 6163922033905736864
+      spawn-portal_shadow_187: -3314520936799875808
+      spawn-portal_shadow_188: 3893157419902174299
+      spawn-portal_shadow_189: 5225100928970956105
+      spawn-portal_shadow_19: 5833176015646560311
+      spawn-portal_shadow_190: 9216715885780806197
+      spawn-portal_shadow_191: 8623400960538034164
+      spawn-portal_shadow_192: 3224491013785479327
+      spawn-portal_shadow_193: 3989722703851325488
+      spawn-portal_shadow_194: 8885647719099853985
+      spawn-portal_shadow_195: -7752947271069438646
+      spawn-portal_shadow_196: -8635767543129867613
+      spawn-portal_shadow_197: -5884787815270114425
+      spawn-portal_shadow_198: -3373593529136169465
+      spawn-portal_shadow_199: 3493424487811647104
+      spawn-portal_shadow_2: 6480917239717915486
+      spawn-portal_shadow_20: -1423362632745826004
+      spawn-portal_shadow_200: -8116989215471189443
+      spawn-portal_shadow_201: 2540149261576737577
+      spawn-portal_shadow_202: 1829044840085603331
+      spawn-portal_shadow_203: 3809929176754169273
+      spawn-portal_shadow_204: 6275291832517481836
+      spawn-portal_shadow_205: 3067378716866451213
+      spawn-portal_shadow_206: 557719020422651091
+      spawn-portal_shadow_207: -9064331664696713726
+      spawn-portal_shadow_208: 9211735216972765179
+      spawn-portal_shadow_209: -5065137245042167792
+      spawn-portal_shadow_21: 7009981268961310096
+      spawn-portal_shadow_210: 6833860621527788035
+      spawn-portal_shadow_211: 5747215828160361026
+      spawn-portal_shadow_212: 628869634580796828
+      spawn-portal_shadow_213: -2135802696557850563
+      spawn-portal_shadow_214: -2929640181073251095
+      spawn-portal_shadow_215: 4673939430515628027
+      spawn-portal_shadow_216: 1001642057979116398
+      spawn-portal_shadow_217: -5660676867918920644
+      spawn-portal_shadow_218: -112850151184950854
+      spawn-portal_shadow_219: 4174229651117709661
+      spawn-portal_shadow_22: -7324493209162210746
+      spawn-portal_shadow_220: -8187744510932868905
+      spawn-portal_shadow_221: -1256962911423654842
+      spawn-portal_shadow_222: -7540514046543514636
+      spawn-portal_shadow_223: -6669930081973699772
+      spawn-portal_shadow_224: 4276976912157051300
+      spawn-portal_shadow_225: -1972293719703458369
+      spawn-portal_shadow_226: -3291777253195205386
+      spawn-portal_shadow_227: -8815978592388374003
+      spawn-portal_shadow_228: -4268238307949219820
+      spawn-portal_shadow_229: 4675162120506581976
+      spawn-portal_shadow_23: -3654784569134838530
+      spawn-portal_shadow_230: -3413180838325390715
+      spawn-portal_shadow_231: -8458762502622677143
+      spawn-portal_shadow_232: -250069814715906001
+      spawn-portal_shadow_233: 3835088665499313475
+      spawn-portal_shadow_234: -507716701834665497
+      spawn-portal_shadow_235: -3897110969773778350
+      spawn-portal_shadow_236: -946297510970536763
+      spawn-portal_shadow_237: 4101303436773999682
+      spawn-portal_shadow_238: 7646877128966291752
+      spawn-portal_shadow_239: -8713621695083605809
+      spawn-portal_shadow_24: -7080099081993914281
+      spawn-portal_shadow_240: -457303127662342366
+      spawn-portal_shadow_241: 1595007410694572076
+      spawn-portal_shadow_242: 8842281698418911006
+      spawn-portal_shadow_243: 60145740109478335
+      spawn-portal_shadow_244: 6593123014450353093
+      spawn-portal_shadow_245: -5158351498378557824
+      spawn-portal_shadow_246: -2929027855941576131
+      spawn-portal_shadow_247: 5420962129541595519
+      spawn-portal_shadow_248: 4378626202533100248
+      spawn-portal_shadow_249: -2955640967789978634
+      spawn-portal_shadow_25: 7099294095067336425
+      spawn-portal_shadow_250: -8167146528750883557
+      spawn-portal_shadow_251: -2234987019541946404
+      spawn-portal_shadow_252: 3831784458502387706
+      spawn-portal_shadow_253: -7186380208906412789
+      spawn-portal_shadow_254: 3580447841885498571
+      spawn-portal_shadow_255: -5430081079185527048
+      spawn-portal_shadow_256: -8034491188662533989
+      spawn-portal_shadow_257: -2907208322753376017
+      spawn-portal_shadow_258: 464352978118821509
+      spawn-portal_shadow_259: -3941245619742963599
+      spawn-portal_shadow_26: 2497019817688188350
+      spawn-portal_shadow_260: 4873081807997102515
+      spawn-portal_shadow_261: -3791604999867744265
+      spawn-portal_shadow_262: -1255653715418573186
+      spawn-portal_shadow_263: 663488903871618939
+      spawn-portal_shadow_264: 173332875501444111
+      spawn-portal_shadow_265: 5183585730667214214
+      spawn-portal_shadow_266: -8449633297396939483
+      spawn-portal_shadow_267: 1146245577786249944
+      spawn-portal_shadow_268: -4400911092761510030
+      spawn-portal_shadow_269: 609863708714897473
+      spawn-portal_shadow_27: -5497402444648738134
+      spawn-portal_shadow_270: 4101725178674180208
+      spawn-portal_shadow_271: 6452514476261069168
+      spawn-portal_shadow_272: 4443859136989019331
+      spawn-portal_shadow_273: -7076898153524770697
+      spawn-portal_shadow_274: -3938039789297659670
+      spawn-portal_shadow_275: 5224376593664760778
+      spawn-portal_shadow_276: 2164129839040703802
+      spawn-portal_shadow_277: -1134772024030155892
+      spawn-portal_shadow_278: 92622854668689692
+      spawn-portal_shadow_279: 8124756292889389120
+      spawn-portal_shadow_28: 1932772759382517141
+      spawn-portal_shadow_280: 7412073498875564367
+      spawn-portal_shadow_281: 4044770740200305070
+      spawn-portal_shadow_282: 3519801616223328625
+      spawn-portal_shadow_283: 9207221254898309029
+      spawn-portal_shadow_284: -3038308079444698120
+      spawn-portal_shadow_285: -5834099500842924753
+      spawn-portal_shadow_286: -5736637668937891712
+      spawn-portal_shadow_287: 4480344761637472790
+      spawn-portal_shadow_288: 6830515601462363040
+      spawn-portal_shadow_289: -1536877469776295956
+      spawn-portal_shadow_29: -5094835813232387371
+      spawn-portal_shadow_290: 8491291416006495564
+      spawn-portal_shadow_291: 7497504826879529257
+      spawn-portal_shadow_292: 3903073348565390279
+      spawn-portal_shadow_293: -5893203822865791876
+      spawn-portal_shadow_294: -3720047045674967683
+      spawn-portal_shadow_295: -8932407855135777744
+      spawn-portal_shadow_296: -1880066213657161175
+      spawn-portal_shadow_297: 2731255513452738836
+      spawn-portal_shadow_298: -5259211566313960829
+      spawn-portal_shadow_299: 6983935761200519602
+      spawn-portal_shadow_3: 2493421434002521399
+      spawn-portal_shadow_30: 1210603287889932727
+      spawn-portal_shadow_300: -1860788888567320163
+      spawn-portal_shadow_301: -7532209480999780675
+      spawn-portal_shadow_302: 8387801384604169436
+      spawn-portal_shadow_303: 2064814950073174159
+      spawn-portal_shadow_304: 9202925795680502672
+      spawn-portal_shadow_305: 2258668063831314520
+      spawn-portal_shadow_306: 6311906516618115976
+      spawn-portal_shadow_307: 4710923201109723300
+      spawn-portal_shadow_308: 1684266928520993536
+      spawn-portal_shadow_309: 9064801545212105965
+      spawn-portal_shadow_31: 8831434726952407872
+      spawn-portal_shadow_310: -6583047331472856948
+      spawn-portal_shadow_311: 2148999620322519305
+      spawn-portal_shadow_312: -1993133983884215267
+      spawn-portal_shadow_313: -2613087301523638042
+      spawn-portal_shadow_314: -6700232259700581453
+      spawn-portal_shadow_315: 1100898294164160396
+      spawn-portal_shadow_316: -1408571809151627389
+      spawn-portal_shadow_317: -8975944981207443177
+      spawn-portal_shadow_318: 8229304134251194386
+      spawn-portal_shadow_319: 277173140291176040
+      spawn-portal_shadow_32: -1902452799129374571
+      spawn-portal_shadow_320: -6343363996872929973
+      spawn-portal_shadow_321: 117027470505245272
+      spawn-portal_shadow_322: 9030149858767355659
+      spawn-portal_shadow_323: -8808102378632532134
+      spawn-portal_shadow_324: -5350208765275745551
+      spawn-portal_shadow_325: 473116290766411739
+      spawn-portal_shadow_326: 8864100862840298105
+      spawn-portal_shadow_327: -405317276714936430
+      spawn-portal_shadow_328: -5848070738794425423
+      spawn-portal_shadow_329: -4510050743515702695
+      spawn-portal_shadow_33: 687066280048117081
+      spawn-portal_shadow_330: -2597796750354079187
+      spawn-portal_shadow_331: -76455033232468547
+      spawn-portal_shadow_332: 6969431977688185217
+      spawn-portal_shadow_333: -3152403883133181016
+      spawn-portal_shadow_334: 6672206161076394104
+      spawn-portal_shadow_335: 2780492845743460000
+      spawn-portal_shadow_336: -313368286167195132
+      spawn-portal_shadow_337: 6469765751310300959
+      spawn-portal_shadow_338: 6814911149539714067
+      spawn-portal_shadow_339: -7296599600914514517
+      spawn-portal_shadow_34: -2975465969183218157
+      spawn-portal_shadow_340: -2312493520086669078
+      spawn-portal_shadow_341: 4967993430723138060
+      spawn-portal_shadow_342: -7698209315832936133
+      spawn-portal_shadow_343: 689450649873085823
+      spawn-portal_shadow_344: -5305620297901291580
+      spawn-portal_shadow_345: 1215540115300813801
+      spawn-portal_shadow_346: -2445764736927804
+      spawn-portal_shadow_347: -5232008774229445843
+      spawn-portal_shadow_348: 6994686777019386521
+      spawn-portal_shadow_349: -6845315257071440480
+      spawn-portal_shadow_35: -5442990273420493684
+      spawn-portal_shadow_350: -7544638031971015556
+      spawn-portal_shadow_351: -2701683394749106348
+      spawn-portal_shadow_352: 3062619454768773559
+      spawn-portal_shadow_353: -4199348348855782334
+      spawn-portal_shadow_354: -5097557348836459451
+      spawn-portal_shadow_355: -894670421122109490
+      spawn-portal_shadow_356: 7671102486040085259
+      spawn-portal_shadow_357: 2748399658522329036
+      spawn-portal_shadow_358: 2275767794452636410
+      spawn-portal_shadow_359: -6275166205523465812
+      spawn-portal_shadow_36: 5833598466819404011
+      spawn-portal_shadow_360: 3174946045961310280
+      spawn-portal_shadow_361: -511437177608063385
+      spawn-portal_shadow_362: 4727636900564120840
+      spawn-portal_shadow_363: -863679971888804996
+      spawn-portal_shadow_364: 4038847209945028842
+      spawn-portal_shadow_365: 1412874623498865376
+      spawn-portal_shadow_366: 1369185372755113991
+      spawn-portal_shadow_367: 5142564764574769528
+      spawn-portal_shadow_368: -2059058476590715518
+      spawn-portal_shadow_369: -2150948910262399116
+      spawn-portal_shadow_37: 608247709088861985
+      spawn-portal_shadow_370: -4824329077026682356
+      spawn-portal_shadow_371: 1880224849050411994
+      spawn-portal_shadow_372: 3862967119538509076
+      spawn-portal_shadow_373: -6322671897016753650
+      spawn-portal_shadow_374: 4172489619864041512
+      spawn-portal_shadow_375: -638959366363460974
+      spawn-portal_shadow_376: 1527162950549696616
+      spawn-portal_shadow_377: -1556727797669948181
+      spawn-portal_shadow_378: 2247894620613447478
+      spawn-portal_shadow_379: -1089930715712867668
+      spawn-portal_shadow_38: 3924956562663305310
+      spawn-portal_shadow_380: 8540473810622408997
+      spawn-portal_shadow_381: 6278768221486889254
+      spawn-portal_shadow_382: 1140232535058802702
+      spawn-portal_shadow_383: -4108441288532585708
+      spawn-portal_shadow_384: -5581702563102822609
+      spawn-portal_shadow_385: 4599987819505933176
+      spawn-portal_shadow_386: 5815882883014716666
+      spawn-portal_shadow_387: 1341017795809380533
+      spawn-portal_shadow_388: -4621141098148507266
+      spawn-portal_shadow_389: 7484474184723271076
+      spawn-portal_shadow_39: -6846748711713932637
+      spawn-portal_shadow_390: -5121139459320800536
+      spawn-portal_shadow_391: 6999697918422837161
+      spawn-portal_shadow_392: 8256591566830373542
+      spawn-portal_shadow_393: -4709445623300734473
+      spawn-portal_shadow_394: -1013414848145460986
+      spawn-portal_shadow_395: 6460563684987581330
+      spawn-portal_shadow_396: -8234663264169233217
+      spawn-portal_shadow_397: 1420527175779010962
+      spawn-portal_shadow_398: -5100893453346926657
+      spawn-portal_shadow_399: -4766293145121537413
+      spawn-portal_shadow_4: -8051311217965039675
+      spawn-portal_shadow_40: -2468580204230957544
+      spawn-portal_shadow_400: -830422883028697759
+      spawn-portal_shadow_401: 2191963536213422333
+      spawn-portal_shadow_402: 2304995765645724213
+      spawn-portal_shadow_403: 7856717783951463955
+      spawn-portal_shadow_404: 4834947713333209856
+      spawn-portal_shadow_405: 7162445405971824170
+      spawn-portal_shadow_406: 1793142021295561046
+      spawn-portal_shadow_407: -5124016616007587985
+      spawn-portal_shadow_408: -6835626675688518424
+      spawn-portal_shadow_409: -5619024816140108768
+      spawn-portal_shadow_41: 8352224501558081107
+      spawn-portal_shadow_410: 8316825825782440974
+      spawn-portal_shadow_411: 402095650815116762
+      spawn-portal_shadow_412: -7777653781526999494
+      spawn-portal_shadow_413: -1838442418889342670
+      spawn-portal_shadow_414: -7061999560362042491
+      spawn-portal_shadow_415: 2473475333943397413
+      spawn-portal_shadow_416: 7788638316953349594
+      spawn-portal_shadow_417: -899845915053181161
+      spawn-portal_shadow_418: -8329757258865632570
+      spawn-portal_shadow_419: 8665075362116192670
+      spawn-portal_shadow_42: -604510002854288621
+      spawn-portal_shadow_420: 6037814683503791820
+      spawn-portal_shadow_421: 2699619780160221726
+      spawn-portal_shadow_422: 3140668596337821752
+      spawn-portal_shadow_423: 5516985294233590521
+      spawn-portal_shadow_424: -2615016068497755316
+      spawn-portal_shadow_425: -1957098210825361940
+      spawn-portal_shadow_426: 6744404631090010015
+      spawn-portal_shadow_427: -2365315641517115860
+      spawn-portal_shadow_428: 180478832403706875
+      spawn-portal_shadow_429: 4279614938233826008
+      spawn-portal_shadow_43: -5631052864147453123
+      spawn-portal_shadow_430: -7124561701486424600
+      spawn-portal_shadow_431: -3264046245601671735
+      spawn-portal_shadow_432: 5579016026508235296
+      spawn-portal_shadow_433: -8460458037158918286
+      spawn-portal_shadow_434: -185915683365369548
+      spawn-portal_shadow_435: -319288561421544440
+      spawn-portal_shadow_436: 7324568720444183892
+      spawn-portal_shadow_437: -3329374968634339270
+      spawn-portal_shadow_438: -2198683550272699436
+      spawn-portal_shadow_439: -585870583006825744
+      spawn-portal_shadow_44: -8999477773620685736
+      spawn-portal_shadow_440: 993674005925367075
+      spawn-portal_shadow_441: 7175249893376341452
+      spawn-portal_shadow_442: -3969031227193225040
+      spawn-portal_shadow_443: 1186036508208346505
+      spawn-portal_shadow_444: 334630081409146125
+      spawn-portal_shadow_445: -1943366512066486473
+      spawn-portal_shadow_446: -1431109809381364396
+      spawn-portal_shadow_447: 2533141619695976687
+      spawn-portal_shadow_448: -7636234539163957570
+      spawn-portal_shadow_449: -2167650225280614366
+      spawn-portal_shadow_45: 1513688141143443781
+      spawn-portal_shadow_450: -7912176695954433623
+      spawn-portal_shadow_451: 8040470513712786974
+      spawn-portal_shadow_452: 7025738969735832978
+      spawn-portal_shadow_453: 5031435133727379729
+      spawn-portal_shadow_454: -7963604305445552497
+      spawn-portal_shadow_455: 8822422317499351279
+      spawn-portal_shadow_456: 8063875498461412403
+      spawn-portal_shadow_457: -6019297430018992449
+      spawn-portal_shadow_46: 4059085027623661509
+      spawn-portal_shadow_47: -6775226314264943906
+      spawn-portal_shadow_48: 4369354742490486461
+      spawn-portal_shadow_49: 2889160926687399772
+      spawn-portal_shadow_5: 7853611713510784497
+      spawn-portal_shadow_50: 6811439417605924422
+      spawn-portal_shadow_51: -4660620221525594864
+      spawn-portal_shadow_52: -6288532197317094675
+      spawn-portal_shadow_53: -2201434956855525591
+      spawn-portal_shadow_54: -5944186321018805129
+      spawn-portal_shadow_55: 5866143755394130095
+      spawn-portal_shadow_56: 4426369149242588041
+      spawn-portal_shadow_57: 5930788340239495939
+      spawn-portal_shadow_58: -2678430856234677865
+      spawn-portal_shadow_59: 7807061570371833201
+      spawn-portal_shadow_6: -5032152015260572178
+      spawn-portal_shadow_60: 6721102125201884651
+      spawn-portal_shadow_61: -3749167775594593334
+      spawn-portal_shadow_62: 196922197316749398
+      spawn-portal_shadow_63: -90366995999439583
+      spawn-portal_shadow_64: -4375160380047315534
+      spawn-portal_shadow_65: -1234486845784164308
+      spawn-portal_shadow_66: 5570273484363025086
+      spawn-portal_shadow_67: 4760746937732014765
+      spawn-portal_shadow_68: 4421042077605463227
+      spawn-portal_shadow_69: -6143952671539008061
+      spawn-portal_shadow_7: 3983228538071470577
+      spawn-portal_shadow_70: 2950665457144560107
+      spawn-portal_shadow_71: -624153234008859832
+      spawn-portal_shadow_72: -4684965355916932427
+      spawn-portal_shadow_73: -2033734170389245265
+      spawn-portal_shadow_74: -2827950290450658598
+      spawn-portal_shadow_75: -6704530462498507251
+      spawn-portal_shadow_76: -719858593236059899
+      spawn-portal_shadow_77: -3483685432982276080
+      spawn-portal_shadow_78: 8217741463658034534
+      spawn-portal_shadow_79: -1672847599707821829
+      spawn-portal_shadow_8: -7238487315689966058
+      spawn-portal_shadow_80: -5811379567469395024
+      spawn-portal_shadow_81: -2655104048692716215
+      spawn-portal_shadow_82: 5682340060639174634
+      spawn-portal_shadow_83: 3780770700494276089
+      spawn-portal_shadow_84: 2938708924017607643
+      spawn-portal_shadow_85: -5104484479254082615
+      spawn-portal_shadow_86: 7362333160628615427
+      spawn-portal_shadow_87: 1118293099427322056
+      spawn-portal_shadow_88: -3608804072131775709
+      spawn-portal_shadow_89: -742775259866144620
+      spawn-portal_shadow_9: 4066993742421218068
+      spawn-portal_shadow_90: -5254793900922730070
+      spawn-portal_shadow_91: -7543302644613034869
+      spawn-portal_shadow_92: 1569839186898528168
+      spawn-portal_shadow_93: 8957121155396737187
+      spawn-portal_shadow_94: 5203066336288886723
+      spawn-portal_shadow_95: -2158687002046005200
+      spawn-portal_shadow_96: -8596469702881782195
+      spawn-portal_shadow_97: -3628658302286345577
+      spawn-portal_shadow_98: -6920974120906756481
+      spawn-portal_shadow_99: -8076825092440534280
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

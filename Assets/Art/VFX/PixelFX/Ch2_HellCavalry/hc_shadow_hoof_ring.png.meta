@@ -1,0 +1,625 @@
+fileFormatVersion: 2
+guid: 6aef19468e8925c4bb3b871996851d89
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3385671223041860592
+    second: hc_shadow_hoof_ring_0
+  - first:
+      213: 4522055220428865092
+    second: hc_shadow_hoof_ring_1
+  - first:
+      213: 3441962603074992024
+    second: hc_shadow_hoof_ring_2
+  - first:
+      213: -2773767087377746082
+    second: hc_shadow_hoof_ring_3
+  - first:
+      213: -3795784272017132115
+    second: hc_shadow_hoof_ring_4
+  - first:
+      213: -7730896892845948407
+    second: hc_shadow_hoof_ring_5
+  - first:
+      213: -1260987108625909935
+    second: hc_shadow_hoof_ring_6
+  - first:
+      213: -1312762499103028589
+    second: hc_shadow_hoof_ring_7
+  - first:
+      213: -9052622147948999854
+    second: hc_shadow_hoof_ring_8
+  - first:
+      213: -4281226349993590716
+    second: hc_shadow_hoof_ring_9
+  - first:
+      213: -1641542997338857955
+    second: hc_shadow_hoof_ring_10
+  - first:
+      213: -6952901102620503210
+    second: hc_shadow_hoof_ring_11
+  - first:
+      213: 744340728821105831
+    second: hc_shadow_hoof_ring_12
+  - first:
+      213: 186349564983126455
+    second: hc_shadow_hoof_ring_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f146c11c6a43ae94aa588c79b6b5f79f
+      internalID: 1018894645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 544
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 110acb9b36480bb4fa3c3c8a3a5b29df
+      internalID: 126709357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 544
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bdf7f55ff4ec0243968942dbc986e9b
+      internalID: 1583186988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 544
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54194983d5fa7a049988a8b715ea7935
+      internalID: -880516097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b02a000e1a5532d4fb96b8b41bc2a94e
+      internalID: 403526869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_005
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 408
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b9267d9ad3b75c45b2e7423a7b41695
+      internalID: 2077487449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_006
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 408
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1122f16f40760204d86ff0b2e1963a79
+      internalID: 989930222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_007
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 408
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a5804a0d25efb94fb52a2b7e49d5aa3
+      internalID: -1600164964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc17229c8e8b3b3468f9816845b6dcbe
+      internalID: -30375961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_009
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 272
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9c53ab6ec1893e4aaf3771627301f59
+      internalID: 280390930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_010
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 272
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1493160999faada47ade41b559086b17
+      internalID: -1161553518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_011
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 272
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b26d39f9a9bd27d45a49b6e4291d087e
+      internalID: 1054701334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 614d64ae27d2b6a45bfdada2f72d3434
+      internalID: -2055299382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_013
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 136
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53d10598e03e416459bf2923205379b3
+      internalID: 1304170988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_014
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 136
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d26946927ed5635409a4d21367f2795f
+      internalID: -879623816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_015
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 136
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 004140bb205137a4c8556c5be22cc612
+      internalID: 1827920816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e9cd9846909a6d479d4f066d24c7622
+      internalID: -104457808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_017
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68c25e9a7adbe2449835b17cb143488b
+      internalID: -400617033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_shadow_hoof_ring_018
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5190533ac1c40714a9a81d308a3e09a2
+      internalID: -1356807233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 76c966fba25f3be4a97ee99f9a7c00f1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hc_shadow_hoof_ring_0: -3385671223041860592
+      hc_shadow_hoof_ring_000: 1018894645
+      hc_shadow_hoof_ring_001: 126709357
+      hc_shadow_hoof_ring_002: 1583186988
+      hc_shadow_hoof_ring_003: -880516097
+      hc_shadow_hoof_ring_004: 403526869
+      hc_shadow_hoof_ring_005: 2077487449
+      hc_shadow_hoof_ring_006: 989930222
+      hc_shadow_hoof_ring_007: -1600164964
+      hc_shadow_hoof_ring_008: -30375961
+      hc_shadow_hoof_ring_009: 280390930
+      hc_shadow_hoof_ring_010: -1161553518
+      hc_shadow_hoof_ring_011: 1054701334
+      hc_shadow_hoof_ring_012: -2055299382
+      hc_shadow_hoof_ring_013: 1304170988
+      hc_shadow_hoof_ring_014: -879623816
+      hc_shadow_hoof_ring_015: 1827920816
+      hc_shadow_hoof_ring_016: -104457808
+      hc_shadow_hoof_ring_017: -400617033
+      hc_shadow_hoof_ring_018: -1356807233
+      hc_shadow_hoof_ring_1: 4522055220428865092
+      hc_shadow_hoof_ring_10: -1641542997338857955
+      hc_shadow_hoof_ring_11: -6952901102620503210
+      hc_shadow_hoof_ring_12: 744340728821105831
+      hc_shadow_hoof_ring_13: 186349564983126455
+      hc_shadow_hoof_ring_2: 3441962603074992024
+      hc_shadow_hoof_ring_3: -2773767087377746082
+      hc_shadow_hoof_ring_4: -3795784272017132115
+      hc_shadow_hoof_ring_5: -7730896892845948407
+      hc_shadow_hoof_ring_6: -1260987108625909935
+      hc_shadow_hoof_ring_7: -1312762499103028589
+      hc_shadow_hoof_ring_8: -9052622147948999854
+      hc_shadow_hoof_ring_9: -4281226349993590716
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

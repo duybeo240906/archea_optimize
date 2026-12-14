@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch5_m2_betrayal_cutscene
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch5_m2_betrayal_cutscene
+  entries:
+  - speakerName: "Uriel \u2014 T\u1ED5ng L\xE3nh Thi\xEAn S\u1EE9"
+    portrait: {fileID: 21300000, guid: 82a85a43d048ba44b9db6b9b79627d31, type: 3}
+    side: 0
+    text: "Ch\xE0o m\u1EEBng t\u1EDBi \u0110\u1EA1i S\u1EA3nh, nh\u1EEFng qu\xE2n c\u1EDD ki\xEAn c\u01B0\u1EDDng nh\u1EA5t c\u1EE7a ta. C\u1EA3 b\u1ED1n M\u1EA3nh C\u1ED5 V\u1EADt \u0111\xE3 h\u1ED9i t\u1EE5 \u2014 c\xE1c ng\u01B0\u01A1i \u0111\xE3 di\u1EC5n tr\xF2n vai h\u01A1n c\u1EA3 mong \u0111\u1EE3i."
+    commsDuration: 0
+  - speakerName: "Anh H\xF9ng"
+    portrait: {fileID: 0}
+    side: 0
+    text: "Uriel?! Ng\u01B0\u01A1i n\xF3i qu\xE2n c\u1EDD l\xE0 sao? B\u1EA7u tr\u1EDDi Nh\u1EADt Th\u1EF1c n\xE0y... Thi\xEAn Gi\u1EDBi n\xE0y \u0111\xE3 s\u1EE5p \u0111\u1ED5 t\u1EEB tr\u01B0\u1EDBc khi ch\xFAng ta \u0111\u01B0\u1EE3c tri\u1EC7u h\u1ED3i sao?!"
+    commsDuration: 0
+  - speakerName: "Uriel \u2014 T\u1ED5ng L\xE3nh Thi\xEAn S\u1EE9"
+    portrait: {fileID: 21300000, guid: 82a85a43d048ba44b9db6b9b79627d31, type: 3}
+    side: 0
+    text: "C\xE1c ng\u01B0\u01A1i th\u1EF1c s\u1EF1 ngh\u0129 \u0111\xE2y l\xE0 l\u1EA7n \u0111\u1EA7u ti\xEAn m\xECnh b\u01B0\u1EDBc qua C\u1ED5ng Thi\xEAn \u0110\u01B0\u1EDDng sao? Th\u1EADt \u0111\xE1ng th\u01B0\u01A1ng... C\xE1c ng\u01B0\u01A1i \u0111\xE3 th\u1EA5t b\u1EA1i, g\u1EE5c ng\xE3 v\xE0 b\u1ECB h\u1ED3i sinh c\u1EA3 TR\u0102M L\u1EA6N r\u1ED3i!"
+    commsDuration: 0
+  - speakerName: "Uriel \u2014 K\u1EBB D\u1EABn K\u1ECBch"
+    portrait: {fileID: 21300000, guid: 167a95cc41630ab4e8957c07f41889d6, type: 3}
+    side: 0
+    text: "\u0110\xE2y l\xE0 l\u1EA7n c\xE1c ng\u01B0\u01A1i ti\u1EBFn xa nh\u1EA5t \u2014 nh\u01B0ng t\u1EA5t c\u1EA3 nh\u1EEFng g\xEC c\xE1c ng\u01B0\u01A1i chi\u1EBFn \u0111\u1EA5u v\xE0 hy sinh su\u1ED1t bao ki\u1EBFp qua \u0111\u1EC1u ch\u1EC9 l\xE0 tr\xF2 ti\xEAu khi\u1EC3n cho Ng\xE0i \u1EA5y... Ch\xFAa T\u1EC3 Lucifer! \u0110\u1EE9ng l\xEAn \u0111i \u2014 ta s\u1EBD t\u1EF1 tay ch\u1EA5m d\u1EE9t v\xF2ng l\u1EB7p n\xE0y!"
+    commsDuration: 0

@@ -1,0 +1,726 @@
+fileFormatVersion: 2
+guid: 834624b9424872c4ba0efa5089a4cee4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 959919563093166053
+    second: paladin-holy-orb_0
+  - first:
+      213: -775936182068428333
+    second: paladin-holy-orb_1
+  - first:
+      213: -3625591710896549943
+    second: paladin-holy-orb_2
+  - first:
+      213: -6608787320595640330
+    second: paladin-holy-orb_3
+  - first:
+      213: -449493983053634618
+    second: paladin-holy-orb_4
+  - first:
+      213: 8694190562398575333
+    second: paladin-holy-orb_5
+  - first:
+      213: 4818520965005425755
+    second: paladin-holy-orb_6
+  - first:
+      213: 3566428201655897826
+    second: paladin-holy-orb_7
+  - first:
+      213: -8787083230574465574
+    second: paladin-holy-orb_8
+  - first:
+      213: -3168825728373378717
+    second: paladin-holy-orb_9
+  - first:
+      213: -7410883167209975254
+    second: paladin-holy-orb_10
+  - first:
+      213: 5657691714740033573
+    second: paladin-holy-orb_11
+  - first:
+      213: -4162093562160185368
+    second: paladin-holy-orb_12
+  - first:
+      213: 6390009825400883598
+    second: paladin-holy-orb_13
+  - first:
+      213: 3910394685898976443
+    second: paladin-holy-orb_14
+  - first:
+      213: 8824677400308667153
+    second: paladin-holy-orb_15
+  - first:
+      213: -4733301249143394837
+    second: paladin-holy-orb_16
+  - first:
+      213: -5737044797568264836
+    second: paladin-holy-orb_17
+  - first:
+      213: -1669666341423208894
+    second: paladin-holy-orb_18
+  - first:
+      213: 327031867095578799
+    second: paladin-holy-orb_19
+  - first:
+      213: 5962508825047998093
+    second: paladin-holy-orb_20
+  - first:
+      213: -5401202148236630423
+    second: paladin-holy-orb_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: paladin-holy-orb_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb271dd38fc03974db2929a3ccefbcca
+      internalID: 943194528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_001
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 384
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5286159c5bfde3a43964c5663cb96333
+      internalID: -261653309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_002
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 384
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 688278803b914e4459d885abe37cecbe
+      internalID: -1697589063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_003
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 384
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0efbef8fb0e47ed4f939e581ec46c4ca
+      internalID: -2034288840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_004
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 384
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b478bbf08c3e931459e59704e438180c
+      internalID: -1249135527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ffcf8e0978d8bd44b5cc4fbd51b88e1
+      internalID: 814822399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_006
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 288
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0193597a75d1ee04b8738aa12f7ec899
+      internalID: 43298491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_007
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 288
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2731f7c9633336b43859a3d853335f51
+      internalID: 322194493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_008
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 288
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36a985af5171a1646ac47757e73e48d4
+      internalID: -1187976779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_009
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 288
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9aa78e3d4c4488439ab97158173b34a
+      internalID: -1123090715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c04e07c5cf0b3804eb34f35ea3203cd2
+      internalID: -864566374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_011
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 192
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ac062f5b175e14468c043d86505caf4
+      internalID: -564662453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_012
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 192
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b53dde9dcb1228b4697fce6fe841bcf0
+      internalID: 2059006919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_013
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 192
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41d1de11e35c90944a86ab96a5eceaee
+      internalID: 447131673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_014
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 192
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a95b1a6955c4440afc3a53a1fa7940
+      internalID: -710179135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f1bb2a77b6c6734795a96deb44ea16b
+      internalID: -1645842496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_016
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 96
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3956061e39a7094babbad79722ee3e9
+      internalID: -1192986908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_017
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 96
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9561c2b29d69cc14ab9c206152c981b9
+      internalID: -1746312434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_018
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 96
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61a5af4b166a0a04386c8a9bdb17e213
+      internalID: -1109547488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_019
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 96
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dee929a09729164ba0a4ccc8577606b
+      internalID: -760376321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb0dc8d47d10aaf4bbb0b43caa9aec5a
+      internalID: 2092408054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paladin-holy-orb_021
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 104
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36f57bf05d385c44194546fe1e144d57
+      internalID: -528828902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f5f67f446445afe40970fce4a303aab7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      paladin-holy-orb_0: 959919563093166053
+      paladin-holy-orb_000: 943194528
+      paladin-holy-orb_001: -261653309
+      paladin-holy-orb_002: -1697589063
+      paladin-holy-orb_003: -2034288840
+      paladin-holy-orb_004: -1249135527
+      paladin-holy-orb_005: 814822399
+      paladin-holy-orb_006: 43298491
+      paladin-holy-orb_007: 322194493
+      paladin-holy-orb_008: -1187976779
+      paladin-holy-orb_009: -1123090715
+      paladin-holy-orb_010: -864566374
+      paladin-holy-orb_011: -564662453
+      paladin-holy-orb_012: 2059006919
+      paladin-holy-orb_013: 447131673
+      paladin-holy-orb_014: -710179135
+      paladin-holy-orb_015: -1645842496
+      paladin-holy-orb_016: -1192986908
+      paladin-holy-orb_017: -1746312434
+      paladin-holy-orb_018: -1109547488
+      paladin-holy-orb_019: -760376321
+      paladin-holy-orb_020: 2092408054
+      paladin-holy-orb_021: -528828902
+      paladin-holy-orb_1: -775936182068428333
+      paladin-holy-orb_10: -7410883167209975254
+      paladin-holy-orb_11: 5657691714740033573
+      paladin-holy-orb_12: -4162093562160185368
+      paladin-holy-orb_13: 6390009825400883598
+      paladin-holy-orb_14: 3910394685898976443
+      paladin-holy-orb_15: 8824677400308667153
+      paladin-holy-orb_16: -4733301249143394837
+      paladin-holy-orb_17: -5737044797568264836
+      paladin-holy-orb_18: -1669666341423208894
+      paladin-holy-orb_19: 327031867095578799
+      paladin-holy-orb_2: -3625591710896549943
+      paladin-holy-orb_20: 5962508825047998093
+      paladin-holy-orb_21: -5401202148236630423
+      paladin-holy-orb_3: -6608787320595640330
+      paladin-holy-orb_4: -449493983053634618
+      paladin-holy-orb_5: 8694190562398575333
+      paladin-holy-orb_6: 4818520965005425755
+      paladin-holy-orb_7: 3566428201655897826
+      paladin-holy-orb_8: -8787083230574465574
+      paladin-holy-orb_9: -3168825728373378717
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

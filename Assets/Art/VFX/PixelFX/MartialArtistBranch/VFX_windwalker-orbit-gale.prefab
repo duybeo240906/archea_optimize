@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &407207669523381118
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2991962673060945157}
+  - component: {fileID: 5015221747428048093}
+  - component: {fileID: 32121412963358207}
+  m_Layer: 0
+  m_Name: VFX_windwalker-orbit-gale
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2991962673060945157
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 407207669523381118}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &5015221747428048093
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 407207669523381118}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 15
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 603917832, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 7.8, y: 5.8}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!114 &32121412963358207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 407207669523381118}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a3cd97fb69d534cbbf8e98ee5a5bec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.PixelFxPlayer
+  effectId: melee/windwalker-orbit-gale
+  frames:
+  - {fileID: 603917832, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -402864350, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 1820099802, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 765361342, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -1772264713, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -1146191654, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -1200718521, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -1392366008, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -19001738, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 744068338, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 827265, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -2068830647, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -558550854, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 941093299, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -1282582274, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -710116286, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -1496737883, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 754332712, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -1273938024, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 1001724376, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -408353450, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 1052011071, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 1470013264, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 1432384467, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 1656409549, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -1182152988, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 1547463968, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 699121346, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 288264123, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 898357380, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: 1593803704, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -1664991343, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  - {fileID: -477294646, guid: 2396e42996509ee42a08a3acd0b28cfd, type: 3}
+  fps: 30
+  loop: 1
+  autoDestroy: 0
+  maxLifetime: 0
+  enableImpactPop: 1

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: warlock_j06_lv45
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: warlock_j06_lv45
+  displayName: "\xC1o Cho\xE0ng B\xF3ng T\u1ED1i"
+  description: "H\xF3a b\xF3ng m\u1EDD trong 4s: gi\u1EA3m 30% s\xE1t th\u01B0\u01A1ng nh\u1EADn v\xE0o, t\u0103ng +25% t\u1ED1c ch\u1EA1y & +20% AP, t\u1EF1 \u0111\u1ED9ng g\xE2y s\xE1t th\u01B0\u01A1ng b\xF3ng t\u1ED1i cho \u0111\u1ECBch \xE1p s\xE1t."
+  icon: {fileID: 21300000, guid: e4593f4fa68e0d24c9a353f31cf29d4a, type: 3}
+  ownerClass: 2
+  ownerJob: 7
+  requiredLevel: 45
+  category: 0
+  baseCooldown: 14.5
+  adRatio: 0
+  apRatio: 0
+  damageType: 3
+  executionArchetype: 4
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 0.76, g: 0.46, b: 1, a: 1}
+  vfxAssetId: shadow/shadow-flames
+  windup: 0.14
+  hitStop: 0
+  shake: 0
+  recovery: 0.14
+  allowAirCast: 0
+  requiresTargetPoint: 0

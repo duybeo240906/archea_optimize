@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb2c21d6f016b44d8437b48e66b136a, type: 3}
+  m_Name: Ch3_M1
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.HistoricalMissionData
+  missionId: Ch3_M1
+  chapterNumber: 3
+  missionIndexInChapter: 1
+  chapterTitle: "Ch\u01B0\u01A1ng 3 \u2014 C\u1ED5 Tr\u1EA5n & \u0110\u1EC1n Y\xEAu Ma"
+  missionTitle: "C\u1ED5 Tr\u1EA5n M\xF9 S\u01B0\u01A1ng"
+  historicalDate: "\u0110\xEAm S\u01B0\u01A1ng M\xF9 21/03/N\u0103m 418 K\u1EF7 Nguy\xEAn Tro T\xE0n"
+  historicalSubtitle: "\u0110\xEAm Y\xEAu Kh\xED Tr\xE0n Xu\u1ED1ng C\u1ED5 Tr\u1EA5n Ph\u01B0\u01A1ng \u0110\xF4ng"
+  missionMode: 0
+  sceneName: Ch3_M1_MistyOldTown
+  recommendedMinLevel: 30
+  recommendedMaxLevel: 35
+  rewardExp: 1650
+  rewardGold: 780
+  rewardRelicId: 
+  rewardRelicName: 
+  requiredMissionIds:
+  - Ch2_M3
+  requiredRelicCount: 0
+  storySummary: "B\u1EA3o v\u1EC7 \u0110\xE8n Tr\u1EA5n Y\xEAu gi\u1EEFa Qu\u1EA3ng Tr\u01B0\u1EDDng C\u1ED5 Tr\u1EA5n tr\u01B0\u1EDBc 3 \u0111\u1EE3t t\u1EA5n c\xF4ng hai c\xE1nh c\u1EE7a qu\xE2n \u0111o\xE0n V\xF5 S\u0129 Tha H\xF3a \u0111\u1EC3 ch\u1EB7n y\xEAu kh\xED nh\u1EA5n ch\xECm th\u1ECB tr\u1EA5n."
+  preMissionDialogue: "Uriel: \"N\u1EBFu \u0110\xE8n Tr\u1EA5n Y\xEAu t\u1EAFt, c\u1EA3 C\u1ED5 Tr\u1EA5n s\u1EBD h\xF3a th\xE0nh l\xE3nh \u0111\u1ECBa c\u1EE7a Song Y\xEAu.\""
+  postMissionDialogue: "Uriel: \"\xC1nh \u0111\xE8n \u0111\xE3 \u0111\u1EA9y l\xF9i m\xE0n s\u01B0\u01A1ng. Gi\u1EDD h\xE3y ti\u1EBFn l\xEAn d\u1ED1c \u0110\u1EC1n Torii t\xECm B\xF9a Gi\u1EA3i \u1EA4n.\""

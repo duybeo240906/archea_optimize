@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: beastfist_j10_lv65
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: beastfist_j10_lv65
+  displayName: "H\u1EA1c D\u1EF1c L\u0103ng Kh\xF4ng"
+  description: "2.0 AD + 1.8 AP, t\u1EA7m 5.5m. Tung c\xFA \u0111\xE1 m\xF3c bay l\xEAn cao k\xE9o theo l\u1ED1c l\xF4ng v\u0169, h\u1EA5t tung qu\xE1i v\xE0 t\u1EA1o l\xE1 ch\u1EAFn nh\u1EB9 10% HP."
+  icon: {fileID: 21300000, guid: e657f3709e02127458748fbc6e1d9a27, type: 3}
+  ownerClass: 1
+  ownerJob: 6
+  requiredLevel: 65
+  category: 0
+  baseCooldown: 10
+  adRatio: 2
+  apRatio: 1.8
+  damageType: 2
+  executionArchetype: 2
+  scalingPerLevel: 0.13
+  range: 5.5
+  vfxColor: {r: 0.98, g: 0.55, b: 0.28, a: 1}
+  vfxAssetId: melee/uppercut
+  windup: 0.1
+  hitStop: 0.09
+  shake: 0.13
+  recovery: 0.2
+  allowAirCast: 1
+  requiresTargetPoint: 0

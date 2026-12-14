@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb2c21d6f016b44d8437b48e66b136a, type: 3}
+  m_Name: Ch1_M1
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.HistoricalMissionData
+  missionId: Ch1_M1
+  chapterNumber: 1
+  missionIndexInChapter: 1
+  chapterTitle: "Ch\u01B0\u01A1ng 1 \u2014 Th\xE0nh C\u1ED5 & R\u1EEBng \u0110\u1ECF"
+  missionTitle: "Cu\u1ED9c V\xE2y H\xE3m Th\xE0nh C\u1ED5"
+  historicalDate: "\u0110\xEAm 14/09/N\u0103m 412 K\u1EF7 Nguy\xEAn Tro T\xE0n"
+  historicalSubtitle: "\u0110\xEAm Th\u1EA5t Th\u1EE7 C\u1ED5ng \u0110\xF4ng Th\xE0nh C\u1ED5 Archea"
+  missionMode: 0
+  sceneName: Ch1_M1_CastleDefense
+  recommendedMinLevel: 5
+  recommendedMaxLevel: 9
+  rewardExp: 320
+  rewardGold: 160
+  rewardRelicId: 
+  rewardRelicName: 
+  requiredMissionIds: []
+  requiredRelicCount: 0
+  storySummary: "M\u1ED1c l\u1ECBch s\u1EED \u0111\u1EA7u ti\xEAn Uriel \u0111\u01B0a Anh H\xF9ng quay ng\u01B0\u1EE3c th\u1EDDi gian. Gi\u1EEF v\u1EEFng C\u1ED5ng \u0110\xF4ng Th\xE0nh C\u1ED5 qua 3 \u0111\u1EE3t c\xF4ng th\xE0nh \u0111\u1EC3 c\u01B0 d\xE2n v\xE0 H\u1ECDc Gi\u1EA3 C\u1ED5 Ng\u1EEF k\u1ECBp tho\xE1t v\xE0o R\u1EEBng \u0110\u1ECF."
+  preMissionDialogue: "Uriel: \"Gi\u1EEF l\u1EA5y c\xE1nh c\u1ED5ng \u1EA5y, h\u1EE1i Anh H\xF9ng. \u0110\xEAm nay kh\xF4ng \u0111\u01B0\u1EE3c ph\xE9p k\u1EBFt th\xFAc trong tro t\xE0n.\""
+  postMissionDialogue: "Uriel: \"T\u1ED1t. H\u1ECDc Gi\u1EA3 \u0111ang gi\u1EEF tung t\xEDch M\u1EA3nh C\u1ED5 V\u1EADt th\u1EE9 nh\u1EA5t \u2014 h\xE3y \u0111u\u1ED5i theo \xF4ng ta v\xE0o R\u1EEBng \u0110\u1ECF ngay.\""

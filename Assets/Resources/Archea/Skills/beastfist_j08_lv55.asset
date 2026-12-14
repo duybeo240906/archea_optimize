@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: beastfist_j08_lv55
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: beastfist_j08_lv55
+  displayName: "To\xE1i Th\u1EA1ch Th\xFA Quy\u1EC1n"
+  description: "2.8 AD + 0.8 AP, t\u1EA7m 4.5m. \u0110\u1EA5m song quy\u1EC1n gi\xE1ng th\u1EB3ng m\u1EB7t \u0111\u1EA5t l\xE0m h\u1EA5t tung gai \u0111\xE1 ph\xEDa tr\u01B0\u1EDBc, g\xE2y cho\xE1ng 1.0s."
+  icon: {fileID: 21300000, guid: d80aca18e92ff56448d14c50007aa7ca, type: 3}
+  ownerClass: 1
+  ownerJob: 6
+  requiredLevel: 55
+  category: 0
+  baseCooldown: 10
+  adRatio: 2.8
+  apRatio: 0.8
+  damageType: 0
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 4.5
+  vfxColor: {r: 0.98, g: 0.55, b: 0.28, a: 1}
+  vfxAssetId: moves/earth-stomp
+  windup: 0.16
+  hitStop: 0.11
+  shake: 0.17
+  recovery: 0.22
+  allowAirCast: 0
+  requiresTargetPoint: 1

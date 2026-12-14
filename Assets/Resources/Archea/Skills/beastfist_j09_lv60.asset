@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: beastfist_j09_lv60
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: beastfist_j09_lv60
+  displayName: "B\xE1o \u1EA2nh \u0110\u1ED9t K\xEDch"
+  description: "2.5 AD + 1.0 AP, l\u01B0\u1EDBt 6.5m. L\u01B0\u1EDBt x\xE9 gi\xF3 xuy\xEAn h\xE0ng \u0111\u1ECBch \u0111\u1EC3 l\u1EA1i 3 v\u1EBFt c\xE0o tr\u1EC5 n\u1ED5 sau 0.35s."
+  icon: {fileID: 21300000, guid: a4c54068339039c4e8af82aa5c3b79f3, type: 3}
+  ownerClass: 1
+  ownerJob: 6
+  requiredLevel: 60
+  category: 0
+  baseCooldown: 8.5
+  adRatio: 2.5
+  apRatio: 1
+  damageType: 0
+  executionArchetype: 2
+  scalingPerLevel: 0.13
+  range: 6.5
+  vfxColor: {r: 0.98, g: 0.55, b: 0.28, a: 1}
+  vfxAssetId: moves/dash-strike
+  windup: 0.08
+  hitStop: 0.08
+  shake: 0.12
+  recovery: 0.16
+  allowAirCast: 0
+  requiresTargetPoint: 0

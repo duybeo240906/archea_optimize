@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: warlock_j09_lv60
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: warlock_j09_lv60
+  displayName: "Tri\u1EC7u H\u1ED3i: Kh\xF4 L\xE2u Ma"
+  description: "Tri\u1EC7u h\u1ED3i Kh\xF4 L\xE2u Ma t\u1ED3n t\u1EA1i 10s (k\u1EBF th\u1EEBa 55% HP, 80% AP), b\xE1m \u0111\xE1nh \u0111\u1ECBch b\u1EB1ng x\xFAc tu b\xF3ng t\u1ED1i v\xE0 t\u1EF1 n\u1ED5 2.0 AP khi h\u1EBFt gi\u1EDD."
+  icon: {fileID: 21300000, guid: 80533e8e13b1f224099748ed534648ce, type: 3}
+  ownerClass: 2
+  ownerJob: 7
+  requiredLevel: 60
+  category: 0
+  baseCooldown: 20
+  adRatio: 0
+  apRatio: 2
+  damageType: 4
+  executionArchetype: 5
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 0.76, g: 0.46, b: 1, a: 1}
+  vfxAssetId: spawn/spawn-portal
+  windup: 0.2
+  hitStop: 0
+  shake: 0
+  recovery: 0.18
+  allowAirCast: 0
+  requiresTargetPoint: 0

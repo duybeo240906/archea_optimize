@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: monk_j06_lv45
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: monk_j06_lv45
+  displayName: "Thi\u1EC1n \u0110\u1ECBnh H\u1ED3i Nguy\xEAn"
+  description: "H\u1ED3i 22% MaxHP trong 2s, x\xF3a hi\u1EC7u \u1EE9ng x\u1EA5u v\xE0 h\u1ED3i ngay 2 l\u01B0\u1EE3t Dash."
+  icon: {fileID: 21300000, guid: a16aa4ba08eb89f4e92349ca373eb202, type: 3}
+  ownerClass: 1
+  ownerJob: 4
+  requiredLevel: 45
+  category: 0
+  baseCooldown: 14.5
+  adRatio: 0
+  apRatio: 0
+  damageType: 3
+  executionArchetype: 4
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 1, g: 0.78, b: 0.4, a: 1}
+  vfxAssetId: nature/healing-bloom
+  windup: 0.18
+  hitStop: 0
+  shake: 0
+  recovery: 0.2
+  allowAirCast: 0
+  requiresTargetPoint: 0

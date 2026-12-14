@@ -1,0 +1,680 @@
+fileFormatVersion: 2
+guid: 6df4b191bff221a4bab884a2b4561380
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5366304041122710339
+    second: windwalker-zephyr-palm_0
+  - first:
+      213: 8907180933325748152
+    second: windwalker-zephyr-palm_1
+  - first:
+      213: 7952800707620920868
+    second: windwalker-zephyr-palm_2
+  - first:
+      213: 671453795789437460
+    second: windwalker-zephyr-palm_3
+  - first:
+      213: 8949503909318786611
+    second: windwalker-zephyr-palm_4
+  - first:
+      213: 5415222957606880083
+    second: windwalker-zephyr-palm_5
+  - first:
+      213: 1151823273708982590
+    second: windwalker-zephyr-palm_6
+  - first:
+      213: 5187570833960718186
+    second: windwalker-zephyr-palm_7
+  - first:
+      213: -2188714464228354500
+    second: windwalker-zephyr-palm_8
+  - first:
+      213: -2974659618682837773
+    second: windwalker-zephyr-palm_9
+  - first:
+      213: 6651532170200369393
+    second: windwalker-zephyr-palm_10
+  - first:
+      213: 7560257876838690970
+    second: windwalker-zephyr-palm_11
+  - first:
+      213: -8214119824656532162
+    second: windwalker-zephyr-palm_12
+  - first:
+      213: 8266281309582135224
+    second: windwalker-zephyr-palm_13
+  - first:
+      213: 5522334540610461095
+    second: windwalker-zephyr-palm_14
+  - first:
+      213: -2910812266901449823
+    second: windwalker-zephyr-palm_15
+  - first:
+      213: 3788525570217633216
+    second: windwalker-zephyr-palm_16
+  - first:
+      213: 8063056111851732279
+    second: windwalker-zephyr-palm_17
+  - first:
+      213: -8613062146366094289
+    second: windwalker-zephyr-palm_18
+  - first:
+      213: -4131169455578327912
+    second: windwalker-zephyr-palm_19
+  - first:
+      213: 5534523181039805538
+    second: windwalker-zephyr-palm_20
+  - first:
+      213: -3357512754355741975
+    second: windwalker-zephyr-palm_21
+  - first:
+      213: 6592475341582717807
+    second: windwalker-zephyr-palm_22
+  - first:
+      213: -2961298538686479032
+    second: windwalker-zephyr-palm_23
+  - first:
+      213: 8861244569165048729
+    second: windwalker-zephyr-palm_24
+  - first:
+      213: -5671182270961777886
+    second: windwalker-zephyr-palm_25
+  - first:
+      213: 922768499264497185
+    second: windwalker-zephyr-palm_26
+  - first:
+      213: -8329690018286028309
+    second: windwalker-zephyr-palm_27
+  - first:
+      213: -7252076911726258985
+    second: windwalker-zephyr-palm_28
+  - first:
+      213: -4810898391888116242
+    second: windwalker-zephyr-palm_29
+  - first:
+      213: 6177169648207840611
+    second: windwalker-zephyr-palm_30
+  - first:
+      213: 1578349307531913630
+    second: windwalker-zephyr-palm_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31de263650f7fda4c9064834d8f6cfc1
+      internalID: 127048078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_001
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 528
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca437eb456f3c7344b9f313b5278b371
+      internalID: 1902177591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_002
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 528
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 302ea4d8c5bc35f42b8ff707a36555ea
+      internalID: -1900209728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_003
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 528
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79aa7932380b53d4aae9a1190a80982e
+      internalID: 253997425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 396
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 604298d8c2df0ef4aae5b2d7b159ed39
+      internalID: -1393333747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_005
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 396
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80bca55fc53f4e94ab999e265bc8e0a9
+      internalID: -998438329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_006
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 396
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e62950adb53c6f441ab76840b7856c7b
+      internalID: 2131398663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_007
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 396
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35a4cd461126f474d8572cdbc57b0931
+      internalID: 876732600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 264
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f6ce1925880ed94bb8612228830f013
+      internalID: 495152435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_009
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 264
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8383b41dd139bc4ea788a81f071ab64
+      internalID: -373834080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_010
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 264
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a1fbd9e756d5524483e8996a71285e3
+      internalID: 1036681367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_011
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 264
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c759a0cd4d82fdb4b91471b3dc6e01a6
+      internalID: -1264200153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 132
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51c3e5b204704b147860748e43daa512
+      internalID: -1931639206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_013
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 132
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73248b72595c2f549b520c990ad7215e
+      internalID: -179923736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_014
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 132
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ec9ddc41a5eb3b418b0fd1979d2a0ad
+      internalID: 2007239020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_015
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 132
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f597d431ef5b0d54dbeab4f4713575e4
+      internalID: 142941321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53753cc02b8babc4d818f79f673b3e97
+      internalID: 1512468218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker-zephyr-palm_017
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 176
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72756bfd68ab246409fffcce7776f5f1
+      internalID: 1263973111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 55ac7d8083d7b704dbfca0409cf5ac2a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      windwalker-zephyr-palm_0: -5366304041122710339
+      windwalker-zephyr-palm_000: 127048078
+      windwalker-zephyr-palm_001: 1902177591
+      windwalker-zephyr-palm_002: -1900209728
+      windwalker-zephyr-palm_003: 253997425
+      windwalker-zephyr-palm_004: -1393333747
+      windwalker-zephyr-palm_005: -998438329
+      windwalker-zephyr-palm_006: 2131398663
+      windwalker-zephyr-palm_007: 876732600
+      windwalker-zephyr-palm_008: 495152435
+      windwalker-zephyr-palm_009: -373834080
+      windwalker-zephyr-palm_010: 1036681367
+      windwalker-zephyr-palm_011: -1264200153
+      windwalker-zephyr-palm_012: -1931639206
+      windwalker-zephyr-palm_013: -179923736
+      windwalker-zephyr-palm_014: 2007239020
+      windwalker-zephyr-palm_015: 142941321
+      windwalker-zephyr-palm_016: 1512468218
+      windwalker-zephyr-palm_017: 1263973111
+      windwalker-zephyr-palm_018: 435606079
+      windwalker-zephyr-palm_019: -691557219
+      windwalker-zephyr-palm_020: 610057334
+      windwalker-zephyr-palm_021: -843041049
+      windwalker-zephyr-palm_022: 976363364
+      windwalker-zephyr-palm_023: -272293574
+      windwalker-zephyr-palm_1: 8907180933325748152
+      windwalker-zephyr-palm_10: 6651532170200369393
+      windwalker-zephyr-palm_11: 7560257876838690970
+      windwalker-zephyr-palm_12: -8214119824656532162
+      windwalker-zephyr-palm_13: 8266281309582135224
+      windwalker-zephyr-palm_14: 5522334540610461095
+      windwalker-zephyr-palm_15: -2910812266901449823
+      windwalker-zephyr-palm_16: 3788525570217633216
+      windwalker-zephyr-palm_17: 8063056111851732279
+      windwalker-zephyr-palm_18: -8613062146366094289
+      windwalker-zephyr-palm_19: -4131169455578327912
+      windwalker-zephyr-palm_2: 7952800707620920868
+      windwalker-zephyr-palm_20: 5534523181039805538
+      windwalker-zephyr-palm_21: -3357512754355741975
+      windwalker-zephyr-palm_22: 6592475341582717807
+      windwalker-zephyr-palm_23: -2961298538686479032
+      windwalker-zephyr-palm_24: 8861244569165048729
+      windwalker-zephyr-palm_25: -5671182270961777886
+      windwalker-zephyr-palm_26: 922768499264497185
+      windwalker-zephyr-palm_27: -8329690018286028309
+      windwalker-zephyr-palm_28: -7252076911726258985
+      windwalker-zephyr-palm_29: -4810898391888116242
+      windwalker-zephyr-palm_3: 671453795789437460
+      windwalker-zephyr-palm_30: 6177169648207840611
+      windwalker-zephyr-palm_31: 1578349307531913630
+      windwalker-zephyr-palm_4: 8949503909318786611
+      windwalker-zephyr-palm_5: 5415222957606880083
+      windwalker-zephyr-palm_6: 1151823273708982590
+      windwalker-zephyr-palm_7: 5187570833960718186
+      windwalker-zephyr-palm_8: -2188714464228354500
+      windwalker-zephyr-palm_9: -2974659618682837773
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

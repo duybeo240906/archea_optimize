@@ -1,0 +1,3966 @@
+fileFormatVersion: 2
+guid: 68af563793915d844a063a6aa9ca5ab3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4937396218387289646
+    second: quake_lava_0
+  - first:
+      213: 3823809077241815622
+    second: quake_lava_1
+  - first:
+      213: 1478236069196803468
+    second: quake_lava_2
+  - first:
+      213: 3077817849658788422
+    second: quake_lava_3
+  - first:
+      213: 1399584216755607125
+    second: quake_lava_4
+  - first:
+      213: 3346374903410489989
+    second: quake_lava_5
+  - first:
+      213: -7943375890371313596
+    second: quake_lava_6
+  - first:
+      213: -8497986211109892497
+    second: quake_lava_7
+  - first:
+      213: -1210695519961704283
+    second: quake_lava_8
+  - first:
+      213: 1539800020551159630
+    second: quake_lava_9
+  - first:
+      213: -5507972884124722565
+    second: quake_lava_10
+  - first:
+      213: -7673415424623408292
+    second: quake_lava_11
+  - first:
+      213: 8922185141763042807
+    second: quake_lava_12
+  - first:
+      213: 4617208623478987350
+    second: quake_lava_13
+  - first:
+      213: -2882601671724936109
+    second: quake_lava_14
+  - first:
+      213: 3079170729346657064
+    second: quake_lava_15
+  - first:
+      213: 9168294275842603299
+    second: quake_lava_16
+  - first:
+      213: 7605525366450618346
+    second: quake_lava_17
+  - first:
+      213: 4494378808049099651
+    second: quake_lava_18
+  - first:
+      213: 6951231836026846201
+    second: quake_lava_19
+  - first:
+      213: -8452555106530910101
+    second: quake_lava_20
+  - first:
+      213: -3068220045753188612
+    second: quake_lava_21
+  - first:
+      213: -6815394235244496725
+    second: quake_lava_22
+  - first:
+      213: -8112851123403843061
+    second: quake_lava_23
+  - first:
+      213: 3898130667083157528
+    second: quake_lava_24
+  - first:
+      213: 6255200238016766989
+    second: quake_lava_25
+  - first:
+      213: -8047959844900862840
+    second: quake_lava_26
+  - first:
+      213: -2786709704992916684
+    second: quake_lava_27
+  - first:
+      213: 7167716132228800676
+    second: quake_lava_28
+  - first:
+      213: 4123389585613480654
+    second: quake_lava_29
+  - first:
+      213: -8191763764321579059
+    second: quake_lava_30
+  - first:
+      213: -7162312318165115740
+    second: quake_lava_31
+  - first:
+      213: -1695155926792625827
+    second: quake_lava_32
+  - first:
+      213: 2110810014167304992
+    second: quake_lava_33
+  - first:
+      213: -4062703525710193573
+    second: quake_lava_34
+  - first:
+      213: 1187926179079418293
+    second: quake_lava_35
+  - first:
+      213: 1137372233073367524
+    second: quake_lava_36
+  - first:
+      213: 4106470891095617135
+    second: quake_lava_37
+  - first:
+      213: -5489634228064827643
+    second: quake_lava_38
+  - first:
+      213: 8298229946411393506
+    second: quake_lava_39
+  - first:
+      213: -597878615420167995
+    second: quake_lava_40
+  - first:
+      213: 5949752843300473705
+    second: quake_lava_41
+  - first:
+      213: -1683261848637544844
+    second: quake_lava_42
+  - first:
+      213: -9059605746727856415
+    second: quake_lava_43
+  - first:
+      213: 4920241163251905826
+    second: quake_lava_44
+  - first:
+      213: -900664740823811203
+    second: quake_lava_45
+  - first:
+      213: -4151081492997573382
+    second: quake_lava_46
+  - first:
+      213: -4146787517466452318
+    second: quake_lava_47
+  - first:
+      213: -9119520965255151925
+    second: quake_lava_48
+  - first:
+      213: -4757560411255250779
+    second: quake_lava_49
+  - first:
+      213: 2857692415927180991
+    second: quake_lava_50
+  - first:
+      213: -4439311919089656810
+    second: quake_lava_51
+  - first:
+      213: 3625568455664321289
+    second: quake_lava_52
+  - first:
+      213: 2429375800455297714
+    second: quake_lava_53
+  - first:
+      213: -3743589614021610391
+    second: quake_lava_54
+  - first:
+      213: -3115138223711439193
+    second: quake_lava_55
+  - first:
+      213: -4013195162299187345
+    second: quake_lava_56
+  - first:
+      213: -5019834992259227257
+    second: quake_lava_57
+  - first:
+      213: -791398992260456859
+    second: quake_lava_58
+  - first:
+      213: 2066246185488277996
+    second: quake_lava_59
+  - first:
+      213: 9086956307968994759
+    second: quake_lava_60
+  - first:
+      213: -7462545105363048647
+    second: quake_lava_61
+  - first:
+      213: 4905725102231540816
+    second: quake_lava_62
+  - first:
+      213: 5244941016074251268
+    second: quake_lava_63
+  - first:
+      213: 7622838691588800774
+    second: quake_lava_64
+  - first:
+      213: -7227336549909147780
+    second: quake_lava_65
+  - first:
+      213: 3090798418410636692
+    second: quake_lava_66
+  - first:
+      213: -2029247710875280022
+    second: quake_lava_67
+  - first:
+      213: 6118780510317541251
+    second: quake_lava_68
+  - first:
+      213: 2695094183131128918
+    second: quake_lava_69
+  - first:
+      213: 4381888710871868488
+    second: quake_lava_70
+  - first:
+      213: -7297616298350173621
+    second: quake_lava_71
+  - first:
+      213: -967349498742095880
+    second: quake_lava_72
+  - first:
+      213: -704537512753054570
+    second: quake_lava_73
+  - first:
+      213: -7681885157032173388
+    second: quake_lava_74
+  - first:
+      213: -5348166756622244559
+    second: quake_lava_75
+  - first:
+      213: 2377529840030465915
+    second: quake_lava_76
+  - first:
+      213: 5113670760901595665
+    second: quake_lava_77
+  - first:
+      213: 2652622819271656608
+    second: quake_lava_78
+  - first:
+      213: -153334562724084967
+    second: quake_lava_79
+  - first:
+      213: 4637336338787685096
+    second: quake_lava_80
+  - first:
+      213: 6335614462763342840
+    second: quake_lava_81
+  - first:
+      213: 8984982717010392453
+    second: quake_lava_82
+  - first:
+      213: 4934500682749858451
+    second: quake_lava_83
+  - first:
+      213: -242900151620251100
+    second: quake_lava_84
+  - first:
+      213: -3119167553477894064
+    second: quake_lava_85
+  - first:
+      213: -9081948152496782029
+    second: quake_lava_86
+  - first:
+      213: 7254340241954996483
+    second: quake_lava_87
+  - first:
+      213: -5788500136165625172
+    second: quake_lava_88
+  - first:
+      213: 3609511315893386830
+    second: quake_lava_89
+  - first:
+      213: -4966331242110030299
+    second: quake_lava_90
+  - first:
+      213: 8905113911123825646
+    second: quake_lava_91
+  - first:
+      213: -8292404763232210710
+    second: quake_lava_92
+  - first:
+      213: 4073453948161064967
+    second: quake_lava_93
+  - first:
+      213: 9101961858162351660
+    second: quake_lava_94
+  - first:
+      213: -1578302261305379641
+    second: quake_lava_95
+  - first:
+      213: -46368070937854122
+    second: quake_lava_96
+  - first:
+      213: -2941876807314216109
+    second: quake_lava_97
+  - first:
+      213: -2075453997865890600
+    second: quake_lava_98
+  - first:
+      213: 7048869434753574051
+    second: quake_lava_99
+  - first:
+      213: -3004063993876244865
+    second: quake_lava_100
+  - first:
+      213: -4051294087062487063
+    second: quake_lava_101
+  - first:
+      213: -761091762413125792
+    second: quake_lava_102
+  - first:
+      213: 3239819455367984641
+    second: quake_lava_103
+  - first:
+      213: -7413168042669404070
+    second: quake_lava_104
+  - first:
+      213: 7999696439231607627
+    second: quake_lava_105
+  - first:
+      213: -2602499812554205621
+    second: quake_lava_106
+  - first:
+      213: -9146698703692981397
+    second: quake_lava_107
+  - first:
+      213: -1972860641688288157
+    second: quake_lava_108
+  - first:
+      213: -3978326459383797176
+    second: quake_lava_109
+  - first:
+      213: -6878517846849625159
+    second: quake_lava_110
+  - first:
+      213: 1828493492147841304
+    second: quake_lava_111
+  - first:
+      213: 4070372093546979268
+    second: quake_lava_112
+  - first:
+      213: -1614140192002882563
+    second: quake_lava_113
+  - first:
+      213: 5727818790978539963
+    second: quake_lava_114
+  - first:
+      213: -4161190951155700593
+    second: quake_lava_115
+  - first:
+      213: -3453943325354825585
+    second: quake_lava_116
+  - first:
+      213: 3829356875940187745
+    second: quake_lava_117
+  - first:
+      213: 2832914430398521051
+    second: quake_lava_118
+  - first:
+      213: -6009352269548716240
+    second: quake_lava_119
+  - first:
+      213: -2389225799769585037
+    second: quake_lava_120
+  - first:
+      213: 2927260790466290578
+    second: quake_lava_121
+  - first:
+      213: 5108567067682807412
+    second: quake_lava_122
+  - first:
+      213: -6329960286895034746
+    second: quake_lava_123
+  - first:
+      213: -7414538134185766509
+    second: quake_lava_124
+  - first:
+      213: 5324651107908860028
+    second: quake_lava_125
+  - first:
+      213: -8811093102057711111
+    second: quake_lava_126
+  - first:
+      213: -5666892300305467354
+    second: quake_lava_127
+  - first:
+      213: -1337656690764380457
+    second: quake_lava_128
+  - first:
+      213: 3866317235491351869
+    second: quake_lava_129
+  - first:
+      213: 7479077129126614472
+    second: quake_lava_130
+  - first:
+      213: -3267355783857965746
+    second: quake_lava_131
+  - first:
+      213: 6244781251013627909
+    second: quake_lava_132
+  - first:
+      213: -6343257490983837372
+    second: quake_lava_133
+  - first:
+      213: 755692969094153728
+    second: quake_lava_134
+  - first:
+      213: -4946142212793402005
+    second: quake_lava_135
+  - first:
+      213: -5549461128343704444
+    second: quake_lava_136
+  - first:
+      213: -4373467693068076921
+    second: quake_lava_137
+  - first:
+      213: 7559524546520595083
+    second: quake_lava_138
+  - first:
+      213: -8092913918694615450
+    second: quake_lava_139
+  - first:
+      213: -4159087624194372845
+    second: quake_lava_140
+  - first:
+      213: -8759653284930196851
+    second: quake_lava_141
+  - first:
+      213: 600222670470013113
+    second: quake_lava_142
+  - first:
+      213: -8774966899185744190
+    second: quake_lava_143
+  - first:
+      213: -1749684533490056517
+    second: quake_lava_144
+  - first:
+      213: -3873505468488603439
+    second: quake_lava_145
+  - first:
+      213: -6676300993329418801
+    second: quake_lava_146
+  - first:
+      213: -2316713356855762905
+    second: quake_lava_147
+  - first:
+      213: -5864261394385363417
+    second: quake_lava_148
+  - first:
+      213: -7870566373030539405
+    second: quake_lava_149
+  - first:
+      213: -4011865414069504078
+    second: quake_lava_150
+  - first:
+      213: 1943055090243807182
+    second: quake_lava_151
+  - first:
+      213: 4495563418737809106
+    second: quake_lava_152
+  - first:
+      213: -8976929238780852816
+    second: quake_lava_153
+  - first:
+      213: -2282857820782557393
+    second: quake_lava_154
+  - first:
+      213: -3846247884439075211
+    second: quake_lava_155
+  - first:
+      213: 5807107658255549489
+    second: quake_lava_156
+  - first:
+      213: -100078893974865950
+    second: quake_lava_157
+  - first:
+      213: -2885714449250091717
+    second: quake_lava_158
+  - first:
+      213: 3102225372615986024
+    second: quake_lava_159
+  - first:
+      213: -5864105421845967516
+    second: quake_lava_160
+  - first:
+      213: -3234535121722960652
+    second: quake_lava_161
+  - first:
+      213: -2027766200662039166
+    second: quake_lava_162
+  - first:
+      213: 7292483202423019630
+    second: quake_lava_163
+  - first:
+      213: -2285406378747534261
+    second: quake_lava_164
+  - first:
+      213: 4070981979669175751
+    second: quake_lava_165
+  - first:
+      213: -1267513640037017271
+    second: quake_lava_166
+  - first:
+      213: 1098179542968175886
+    second: quake_lava_167
+  - first:
+      213: 4998905384259164680
+    second: quake_lava_168
+  - first:
+      213: -523117076554335177
+    second: quake_lava_169
+  - first:
+      213: -5994473856349655317
+    second: quake_lava_170
+  - first:
+      213: -267158114652015895
+    second: quake_lava_171
+  - first:
+      213: 8999022246022941997
+    second: quake_lava_172
+  - first:
+      213: -1094997535806083849
+    second: quake_lava_173
+  - first:
+      213: 8974962508106511383
+    second: quake_lava_174
+  - first:
+      213: -7935594222796154442
+    second: quake_lava_175
+  - first:
+      213: 2008944830140656096
+    second: quake_lava_176
+  - first:
+      213: 3404210104728523624
+    second: quake_lava_177
+  - first:
+      213: 3989027212851295331
+    second: quake_lava_178
+  - first:
+      213: -7814651505539545878
+    second: quake_lava_179
+  - first:
+      213: -6147920680558675373
+    second: quake_lava_180
+  - first:
+      213: -1606014565680910762
+    second: quake_lava_181
+  - first:
+      213: -1404228778767462483
+    second: quake_lava_182
+  - first:
+      213: -234289577632524004
+    second: quake_lava_183
+  - first:
+      213: 7981939904488664118
+    second: quake_lava_184
+  - first:
+      213: -2042095680076546636
+    second: quake_lava_185
+  - first:
+      213: 1234470212140324125
+    second: quake_lava_186
+  - first:
+      213: -9021259483640494456
+    second: quake_lava_187
+  - first:
+      213: 3936903072926662545
+    second: quake_lava_188
+  - first:
+      213: -2137596367338057449
+    second: quake_lava_189
+  - first:
+      213: -488223306520112925
+    second: quake_lava_190
+  - first:
+      213: 8488366236073992135
+    second: quake_lava_191
+  - first:
+      213: 7792218538279382509
+    second: quake_lava_192
+  - first:
+      213: 3438343750403073713
+    second: quake_lava_193
+  - first:
+      213: -2364810561149063418
+    second: quake_lava_194
+  - first:
+      213: -8532118413796307618
+    second: quake_lava_195
+  - first:
+      213: 4355758334302264648
+    second: quake_lava_196
+  - first:
+      213: 1719493095271342718
+    second: quake_lava_197
+  - first:
+      213: 4676698834763811714
+    second: quake_lava_198
+  - first:
+      213: 7403805894151864149
+    second: quake_lava_199
+  - first:
+      213: -1891190227563859380
+    second: quake_lava_200
+  - first:
+      213: -6974838008554246357
+    second: quake_lava_201
+  - first:
+      213: -6971679503300021799
+    second: quake_lava_202
+  - first:
+      213: 6708817218060776457
+    second: quake_lava_203
+  - first:
+      213: -2714107437021790749
+    second: quake_lava_204
+  - first:
+      213: -4355439341445271746
+    second: quake_lava_205
+  - first:
+      213: 3314042156627581316
+    second: quake_lava_206
+  - first:
+      213: -4329047683109193035
+    second: quake_lava_207
+  - first:
+      213: 3121528909098405973
+    second: quake_lava_208
+  - first:
+      213: 3084517152483450698
+    second: quake_lava_209
+  - first:
+      213: -4932492540576708088
+    second: quake_lava_210
+  - first:
+      213: -4222030639230589772
+    second: quake_lava_211
+  - first:
+      213: 6863860291658832898
+    second: quake_lava_212
+  - first:
+      213: 964498429106617773
+    second: quake_lava_213
+  - first:
+      213: 6300667262334804017
+    second: quake_lava_214
+  - first:
+      213: 6516958843243960402
+    second: quake_lava_215
+  - first:
+      213: 7486408112690397906
+    second: quake_lava_216
+  - first:
+      213: 8509337832664634188
+    second: quake_lava_217
+  - first:
+      213: 182695050118054378
+    second: quake_lava_218
+  - first:
+      213: -1181968449691824437
+    second: quake_lava_219
+  - first:
+      213: 5544929890610865177
+    second: quake_lava_220
+  - first:
+      213: 4789060616051855846
+    second: quake_lava_221
+  - first:
+      213: 9043797132676547821
+    second: quake_lava_222
+  - first:
+      213: -4698456069504231259
+    second: quake_lava_223
+  - first:
+      213: -4879001926934340761
+    second: quake_lava_224
+  - first:
+      213: -1205084191747973523
+    second: quake_lava_225
+  - first:
+      213: -504227227521281224
+    second: quake_lava_226
+  - first:
+      213: 9078157520703194624
+    second: quake_lava_227
+  - first:
+      213: -8663198750342276232
+    second: quake_lava_228
+  - first:
+      213: 657016156398740540
+    second: quake_lava_229
+  - first:
+      213: -8785974014944995082
+    second: quake_lava_230
+  - first:
+      213: 7836360009038916707
+    second: quake_lava_231
+  - first:
+      213: -3502810915568047240
+    second: quake_lava_232
+  - first:
+      213: 4780854761760534783
+    second: quake_lava_233
+  - first:
+      213: 6826414230153707136
+    second: quake_lava_234
+  - first:
+      213: 2673032679859355140
+    second: quake_lava_235
+  - first:
+      213: -8009499488350985283
+    second: quake_lava_236
+  - first:
+      213: -5039105204213981752
+    second: quake_lava_237
+  - first:
+      213: -9033872236055459333
+    second: quake_lava_238
+  - first:
+      213: 50272536264402638
+    second: quake_lava_239
+  - first:
+      213: 8994738745726647776
+    second: quake_lava_240
+  - first:
+      213: 2919546869940381109
+    second: quake_lava_241
+  - first:
+      213: -5799295981582939980
+    second: quake_lava_242
+  - first:
+      213: -6769250036883262250
+    second: quake_lava_243
+  - first:
+      213: -3142636801076208575
+    second: quake_lava_244
+  - first:
+      213: 721064533174631866
+    second: quake_lava_245
+  - first:
+      213: 4640994271324404562
+    second: quake_lava_246
+  - first:
+      213: 2512933701167165031
+    second: quake_lava_247
+  - first:
+      213: -511172102148713391
+    second: quake_lava_248
+  - first:
+      213: -6527745097893664832
+    second: quake_lava_249
+  - first:
+      213: 7718472986669993317
+    second: quake_lava_250
+  - first:
+      213: -7527043002341291669
+    second: quake_lava_251
+  - first:
+      213: 1947982193274832116
+    second: quake_lava_252
+  - first:
+      213: 328216511353844436
+    second: quake_lava_253
+  - first:
+      213: -4332008848185521947
+    second: quake_lava_254
+  - first:
+      213: 2628541826204590313
+    second: quake_lava_255
+  - first:
+      213: -6404881276455876742
+    second: quake_lava_256
+  - first:
+      213: 3791843532800665292
+    second: quake_lava_257
+  - first:
+      213: -2935918652312609922
+    second: quake_lava_258
+  - first:
+      213: -9216576415036966
+    second: quake_lava_259
+  - first:
+      213: -7866829403121344267
+    second: quake_lava_260
+  - first:
+      213: -8806050584126171636
+    second: quake_lava_261
+  - first:
+      213: 1270488789705385255
+    second: quake_lava_262
+  - first:
+      213: 4152134049093586556
+    second: quake_lava_263
+  - first:
+      213: 7931509983828305795
+    second: quake_lava_264
+  - first:
+      213: 4156142759380693800
+    second: quake_lava_265
+  - first:
+      213: -411905934148511766
+    second: quake_lava_266
+  - first:
+      213: 829195438984847499
+    second: quake_lava_267
+  - first:
+      213: -8142693690651928160
+    second: quake_lava_268
+  - first:
+      213: -1693967467996323510
+    second: quake_lava_269
+  - first:
+      213: 817273060079796567
+    second: quake_lava_270
+  - first:
+      213: -7563399621802015419
+    second: quake_lava_271
+  - first:
+      213: 8416882981985001902
+    second: quake_lava_272
+  - first:
+      213: 3154472278930286545
+    second: quake_lava_273
+  - first:
+      213: -7273810925261025360
+    second: quake_lava_274
+  - first:
+      213: 5022704669411193523
+    second: quake_lava_275
+  - first:
+      213: -2441534657301114461
+    second: quake_lava_276
+  - first:
+      213: 5991248284209524375
+    second: quake_lava_277
+  - first:
+      213: -3701230600112512655
+    second: quake_lava_278
+  - first:
+      213: 1751805710133133355
+    second: quake_lava_279
+  - first:
+      213: -7862008047379895663
+    second: quake_lava_280
+  - first:
+      213: 822278723895336620
+    second: quake_lava_281
+  - first:
+      213: -5338598287251018465
+    second: quake_lava_282
+  - first:
+      213: -8936926228608334100
+    second: quake_lava_283
+  - first:
+      213: -6015220216683235975
+    second: quake_lava_284
+  - first:
+      213: -1194002163192905635
+    second: quake_lava_285
+  - first:
+      213: -2443704329349267414
+    second: quake_lava_286
+  - first:
+      213: 8731361427635361983
+    second: quake_lava_287
+  - first:
+      213: -4169636443157409451
+    second: quake_lava_288
+  - first:
+      213: 629599948811239132
+    second: quake_lava_289
+  - first:
+      213: -4721525522608902600
+    second: quake_lava_290
+  - first:
+      213: 771249632864661415
+    second: quake_lava_291
+  - first:
+      213: 1991716827691333173
+    second: quake_lava_292
+  - first:
+      213: -699457647830011285
+    second: quake_lava_293
+  - first:
+      213: -3738580095385644892
+    second: quake_lava_294
+  - first:
+      213: -256929338150190244
+    second: quake_lava_295
+  - first:
+      213: -3811385633481353059
+    second: quake_lava_296
+  - first:
+      213: -1044469221379546991
+    second: quake_lava_297
+  - first:
+      213: -3014922688896992246
+    second: quake_lava_298
+  - first:
+      213: -7486734092412916999
+    second: quake_lava_299
+  - first:
+      213: -8809190166172871246
+    second: quake_lava_300
+  - first:
+      213: 7882095365788575371
+    second: quake_lava_301
+  - first:
+      213: -6960737875520865502
+    second: quake_lava_302
+  - first:
+      213: 59494798181022781
+    second: quake_lava_303
+  - first:
+      213: 4564289522236735023
+    second: quake_lava_304
+  - first:
+      213: -4599440389768045342
+    second: quake_lava_305
+  - first:
+      213: -8258592229124951957
+    second: quake_lava_306
+  - first:
+      213: -118131915070498281
+    second: quake_lava_307
+  - first:
+      213: 7383568689860969942
+    second: quake_lava_308
+  - first:
+      213: -5358340723868122360
+    second: quake_lava_309
+  - first:
+      213: -7292703606360743430
+    second: quake_lava_310
+  - first:
+      213: -2000776364986175242
+    second: quake_lava_311
+  - first:
+      213: 4966365512068079823
+    second: quake_lava_312
+  - first:
+      213: 1557334829770205990
+    second: quake_lava_313
+  - first:
+      213: -8432995451763933988
+    second: quake_lava_314
+  - first:
+      213: 3674291755885485477
+    second: quake_lava_315
+  - first:
+      213: 5675245413550808610
+    second: quake_lava_316
+  - first:
+      213: -1459776502699162144
+    second: quake_lava_317
+  - first:
+      213: 4602811938680563796
+    second: quake_lava_318
+  - first:
+      213: 635817311638528375
+    second: quake_lava_319
+  - first:
+      213: 8680103072425787630
+    second: quake_lava_320
+  - first:
+      213: -708836322554800838
+    second: quake_lava_321
+  - first:
+      213: 471949875435960181
+    second: quake_lava_322
+  - first:
+      213: 3935030000630666880
+    second: quake_lava_323
+  - first:
+      213: 6742754791938833437
+    second: quake_lava_324
+  - first:
+      213: 7152117017988673581
+    second: quake_lava_325
+  - first:
+      213: -2720360225037499690
+    second: quake_lava_326
+  - first:
+      213: -4261885765900337056
+    second: quake_lava_327
+  - first:
+      213: 21159222211106785
+    second: quake_lava_328
+  - first:
+      213: -2637398268753436702
+    second: quake_lava_329
+  - first:
+      213: -6951904631469052880
+    second: quake_lava_330
+  - first:
+      213: -7650426879115763812
+    second: quake_lava_331
+  - first:
+      213: 4083845476424045611
+    second: quake_lava_332
+  - first:
+      213: -356311476524275813
+    second: quake_lava_333
+  - first:
+      213: -8258081705534738267
+    second: quake_lava_334
+  - first:
+      213: 148066509183332058
+    second: quake_lava_335
+  - first:
+      213: -7495858970398863833
+    second: quake_lava_336
+  - first:
+      213: -1125112206361042057
+    second: quake_lava_337
+  - first:
+      213: 6677393451345653327
+    second: quake_lava_338
+  - first:
+      213: -99037608621776051
+    second: quake_lava_339
+  - first:
+      213: 7100168424370584176
+    second: quake_lava_340
+  - first:
+      213: -1806157710798588371
+    second: quake_lava_341
+  - first:
+      213: 4686525338120805861
+    second: quake_lava_342
+  - first:
+      213: 4360120762247000169
+    second: quake_lava_343
+  - first:
+      213: 805488416446461099
+    second: quake_lava_344
+  - first:
+      213: 6646452979382171165
+    second: quake_lava_345
+  - first:
+      213: -7680838672414626254
+    second: quake_lava_346
+  - first:
+      213: 9112060929408724101
+    second: quake_lava_347
+  - first:
+      213: 3588363183961681478
+    second: quake_lava_348
+  - first:
+      213: 8972934047148368125
+    second: quake_lava_349
+  - first:
+      213: 582940611208184332
+    second: quake_lava_350
+  - first:
+      213: -3433385907543784060
+    second: quake_lava_351
+  - first:
+      213: -8745480283821153867
+    second: quake_lava_352
+  - first:
+      213: -1031497552606057114
+    second: quake_lava_353
+  - first:
+      213: -2204087718334160727
+    second: quake_lava_354
+  - first:
+      213: 1526674313796707671
+    second: quake_lava_355
+  - first:
+      213: 8206269349909301996
+    second: quake_lava_356
+  - first:
+      213: -8959725789148548148
+    second: quake_lava_357
+  - first:
+      213: 5351048896057542312
+    second: quake_lava_358
+  - first:
+      213: 8244681319215282236
+    second: quake_lava_359
+  - first:
+      213: 6021228119936491863
+    second: quake_lava_360
+  - first:
+      213: 4351864791112760160
+    second: quake_lava_361
+  - first:
+      213: -4112059150445205005
+    second: quake_lava_362
+  - first:
+      213: -7389342056944747343
+    second: quake_lava_363
+  - first:
+      213: -6679782891452370099
+    second: quake_lava_364
+  - first:
+      213: -17844849796473519
+    second: quake_lava_365
+  - first:
+      213: -5959563917933149733
+    second: quake_lava_366
+  - first:
+      213: -8655652304688701951
+    second: quake_lava_367
+  - first:
+      213: 1486527194192956571
+    second: quake_lava_368
+  - first:
+      213: 7886978881758074853
+    second: quake_lava_369
+  - first:
+      213: 538694269640671133
+    second: quake_lava_370
+  - first:
+      213: 6179901292486093697
+    second: quake_lava_371
+  - first:
+      213: 218973454335200924
+    second: quake_lava_372
+  - first:
+      213: 7116456483687555952
+    second: quake_lava_373
+  - first:
+      213: -1092991771342852411
+    second: quake_lava_374
+  - first:
+      213: -6567686144900689351
+    second: quake_lava_375
+  - first:
+      213: -8040199011870714795
+    second: quake_lava_376
+  - first:
+      213: 6001028631731290145
+    second: quake_lava_377
+  - first:
+      213: -6098611371645707359
+    second: quake_lava_378
+  - first:
+      213: 88564303506192333
+    second: quake_lava_379
+  - first:
+      213: 2620568001590337222
+    second: quake_lava_380
+  - first:
+      213: 4346355764237166881
+    second: quake_lava_381
+  - first:
+      213: 8323971247888856283
+    second: quake_lava_382
+  - first:
+      213: -9037514550568345166
+    second: quake_lava_383
+  - first:
+      213: -7110993334453358394
+    second: quake_lava_384
+  - first:
+      213: 4717009383702891166
+    second: quake_lava_385
+  - first:
+      213: 1707293013691604500
+    second: quake_lava_386
+  - first:
+      213: 8316435714513993296
+    second: quake_lava_387
+  - first:
+      213: 446518566690353088
+    second: quake_lava_388
+  - first:
+      213: -3368283025140694177
+    second: quake_lava_389
+  - first:
+      213: 7203315260558742406
+    second: quake_lava_390
+  - first:
+      213: 2285287526541463465
+    second: quake_lava_391
+  - first:
+      213: -5858234275785308392
+    second: quake_lava_392
+  - first:
+      213: -7605053770315049860
+    second: quake_lava_393
+  - first:
+      213: 4547469421724558610
+    second: quake_lava_394
+  - first:
+      213: -3644930651974299330
+    second: quake_lava_395
+  - first:
+      213: -7663837294158033944
+    second: quake_lava_396
+  - first:
+      213: 4633229342554434935
+    second: quake_lava_397
+  - first:
+      213: 2997573850817535349
+    second: quake_lava_398
+  - first:
+      213: 7219633211932699255
+    second: quake_lava_399
+  - first:
+      213: -3389851031812356310
+    second: quake_lava_400
+  - first:
+      213: 3184131357620454135
+    second: quake_lava_401
+  - first:
+      213: 3290896100935548623
+    second: quake_lava_402
+  - first:
+      213: -6447586508604530113
+    second: quake_lava_403
+  - first:
+      213: 1278160908243387357
+    second: quake_lava_404
+  - first:
+      213: 1637411754164621829
+    second: quake_lava_405
+  - first:
+      213: 1061737328651828930
+    second: quake_lava_406
+  - first:
+      213: -1879517905530785439
+    second: quake_lava_407
+  - first:
+      213: 6434886614930352424
+    second: quake_lava_408
+  - first:
+      213: 6987811519685791775
+    second: quake_lava_409
+  - first:
+      213: 294237385786644952
+    second: quake_lava_410
+  - first:
+      213: 7760301364135123999
+    second: quake_lava_411
+  - first:
+      213: -7756959408042579646
+    second: quake_lava_412
+  - first:
+      213: -4557814258581908248
+    second: quake_lava_413
+  - first:
+      213: -7143433838619928602
+    second: quake_lava_414
+  - first:
+      213: 8006553878221746589
+    second: quake_lava_415
+  - first:
+      213: 5475207830695475242
+    second: quake_lava_416
+  - first:
+      213: -812308406169450065
+    second: quake_lava_417
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: quake_lava_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1560
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c73d64abdd22c2a48b35ae7b7a953e48
+      internalID: 789634026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_001
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1560
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c095ccd0cc740948bce8d947a1ace28
+      internalID: 1661600544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_002
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1560
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85e5e9dff603fa245b93807750dede33
+      internalID: -351742707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_003
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1560
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4002a8ef87489b4bb4e994c456af852
+      internalID: 537312071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_004
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1560
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6e17c9721cc63b40ac7b6454fde521d
+      internalID: 1742250453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_005
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1560
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b91e557df56f4de40bb1d7eee9d9f792
+      internalID: 1589765420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1456
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c9d5bccd2922ef4c88a4349c1557015
+      internalID: -112564744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_007
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1456
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b45912a513573442a3ec1607734dfa3
+      internalID: 1459561715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_008
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1456
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f023e61761ff8304a9723def505b1eb0
+      internalID: 996208455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_009
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1456
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b99992417961e22429c185f47e185ec0
+      internalID: -1424301150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_010
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1456
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03c392d980c691a4496f6ca1d15b520f
+      internalID: -580169337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_011
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1456
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d07fceb92e75eb479ec5a5c590b4013
+      internalID: 727125783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1352
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1d6a07ff3e8c8647a6115a5bbf19cb5
+      internalID: -1715132830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_013
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1352
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80e6e3e0014cf9d478e386275d10b5b9
+      internalID: -259697199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_014
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1352
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd3ecc8dc9575244aaa8fc88e4047863
+      internalID: -633554679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_015
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1352
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a7b36aba5b5ba747a82daf667b12bd1
+      internalID: -1428405621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_016
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1352
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b53bd8528ad2134faa80070cb231144
+      internalID: -747095337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_017
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1352
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a70315ab229acb34598c7ed49874b59c
+      internalID: 1879190920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe689da67870cf41b1bc55cb65d3749
+      internalID: 1137497449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_019
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1c7c66152b9ec54d96d06edf8723bd0
+      internalID: 616817652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_020
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dae865e2e9f72c4aac4d4dc02d5f6df
+      internalID: -1854979536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_021
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cb583ed7419fb6489f83eaa7ac0dc5e
+      internalID: 1160696905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_022
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f364767c4bb4b094da11eaea4ab8a4b5
+      internalID: -1169999080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_023
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cf4bc92151703a40922f94687bc8564
+      internalID: -1924960859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17554aba4c4b4684eadd5ba0d3037571
+      internalID: 1681421254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_025
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab4c087000b57c942b11e2c92c6bfb54
+      internalID: 1968874189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_026
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0879888d5ced65419a11a0f240610ec
+      internalID: 2046760325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_027
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 427df8c983231684ba7ba9d18318d0e3
+      internalID: 1827829201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_028
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5953f12a7682c6d4fa2dbd37951c7bbe
+      internalID: -1242419289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_029
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b12670c9060b61f4db7dfe4cae2b700a
+      internalID: -771118122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b676802de98728746bbcd2e616e7d12b
+      internalID: -1206553622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_031
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 007b3d400f6a29c4c966547420580a70
+      internalID: 1075507017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_032
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aca421516299c1c45a635b188f2b5e71
+      internalID: -756964698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_033
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40d47507e54eb3b47a2d24edc2a33af9
+      internalID: -75977554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_034
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b7ae5e35967b7343adaaee0417ce6b0
+      internalID: -1257985065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_035
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6db373e10c5c9246a4188d151072908
+      internalID: 1473730060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecddd4fa57908cb478af1655196fa650
+      internalID: -1573295736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_037
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d8caedc944c5cd49a881c3a42cc3b2a
+      internalID: 1408690859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_038
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cf4f2742d274324c9a383d7a89770c7
+      internalID: -753261190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_039
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f2ef0b9952b5a4a8c448d59963cd96
+      internalID: 723528432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_040
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6e77ef089291dc42bd512d6cd32f1e9
+      internalID: 2009999115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_041
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d37a118b1de6f542ae6064f9197e3ef
+      internalID: 2049094047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe8c65726169a614ab5546513f82ddb4
+      internalID: 1179168600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_043
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8402bc1535dfc864ba76471447460be8
+      internalID: 1068650674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_044
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 040bf779f1ff32941859c734481b5f60
+      internalID: 1660780961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_045
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 634e1b7c039b9b840831529da2a51bfb
+      internalID: 129201833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_046
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1d8a82b522e9c34990df99c18d58637
+      internalID: 819272706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_047
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e88e78f4842c69147a0b918eba96dfb5
+      internalID: -144165596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb30c0fce2e9ee74b91cf177685ba7aa
+      internalID: -1627575111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_049
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5721b54608d339b4c9cdf64bfd54de6b
+      internalID: 804707802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_050
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1d091d80aa9415478d1b97543c717c5
+      internalID: 1070652313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_051
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19bf7f8562bf11c4e923e872f9ab86ef
+      internalID: -2106856860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_052
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47fc9369cb911974eabe7ba7c416aa69
+      internalID: 922997189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_053
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f72f8c95d63063c40aa976814a37e728
+      internalID: 1253636505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56ff95f1de3075e4fb40adfb17919dbc
+      internalID: -854832891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_055
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fac373bfafbffdf40ba879812fc218b7
+      internalID: -610229540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_056
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6275433cf032e4b418a194a80842f6ad
+      internalID: -1498623677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_057
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3d78cb72441bb1438dd4e71cef4a576
+      internalID: -27189201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_058
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6bf6cce9c0e5f1449dee2351e97997b
+      internalID: 1294357417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_059
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6b96ec5473fcdb4a8db640894f08fd3
+      internalID: 1709757793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a4f66b06bdfcaa419d61a362297cfa8
+      internalID: -1517339896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_061
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a60417f71365dc45b0da763d82a8ddf
+      internalID: -1046904406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_062
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a6f3e26716cf564195255d51ef34dd4
+      internalID: -377642181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_063
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48844933cc70abe468d329df461cc5ef
+      internalID: -73856151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_064
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a140f472a7df42b49b859c1f01b8b1b9
+      internalID: 1885867637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_065
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c77ccc6086a65f24997328517de145a4
+      internalID: 1334408633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10ca13c682e806a4a94da4ba78974bb0
+      internalID: -109153333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_067
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42f7076db7518134cafebbe83b2ad115
+      internalID: 416151673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_068
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 161c1b6729022c648b191fe03bb04363
+      internalID: 1293993113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_069
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4b7179fc0f159749a9a938ec87e4f27
+      internalID: -408902106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_070
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9608080fac9b65648ad4883b46d11107
+      internalID: 2071677524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_071
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3261cf154f4cfac46976cea0d1079911
+      internalID: -1109610193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c55eb882d509184bbf3d4edae10db4a
+      internalID: -700492813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_073
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b00aaa63ff84f0d4d92c8dfd1389f457
+      internalID: 1656191904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_074
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 765c36cf3cd27cc498a2ceca9c8e801b
+      internalID: 1330487006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_075
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 996c460422c9ad24f8ffcb561cd4b00c
+      internalID: 737987664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_076
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 113ea3a46d942414d91e2a848cf6c9b3
+      internalID: -1444223052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_077
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcd3ab0e0936b394787a1c831f4cbf73
+      internalID: -1240802790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_078
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71fa939ce5bd6f048b349ee39c1c2b89
+      internalID: 1697706104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_079
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7cb3f6b772c961469a36d14b426ff4d
+      internalID: 1603815161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_080
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aaae756a26c05a45814ae02ddf3a17a
+      internalID: -1581087278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_081
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59905a8c489a7084fa253931ca9ed44c
+      internalID: 321215776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_082
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18eb40013b1e97a46954315bc0c96552
+      internalID: 1439905884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_083
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54cea169fa081894396d3e4211783512
+      internalID: -877315177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5de4ebe026aaa7040904144b1a218e27
+      internalID: -1256358588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_085
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba2e10adb3d448643b1373ef24a324ea
+      internalID: 2078318496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_086
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b30336b6998f2dc47b6df4e7351060c9
+      internalID: 738380760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_087
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 940716bbebb408b42a93460edfa26685
+      internalID: -686485540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_088
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6be837cf055c251418ce3844d99f30d0
+      internalID: 276303314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_089
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 383d740133450c740b20d4f9588db6c6
+      internalID: 761974979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87aad82efa3e9da4c92f01bcb30533be
+      internalID: 1219891439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_091
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 512a51bcbd005304680a713cb3b89840
+      internalID: -1395226864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_092
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d9ff17892ce7264393b6f01ea95e724
+      internalID: 1580856446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quake_lava_093
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf6ae28070a4ec8408e6e9a83a045b1f
+      internalID: -1177636815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7144a50146b60e14ba1b5e502e3f849a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      quake_lava_0: -4937396218387289646
+      quake_lava_000: 789634026
+      quake_lava_001: 1661600544
+      quake_lava_002: -351742707
+      quake_lava_003: 537312071
+      quake_lava_004: 1742250453
+      quake_lava_005: 1589765420
+      quake_lava_006: -112564744
+      quake_lava_007: 1459561715
+      quake_lava_008: 996208455
+      quake_lava_009: -1424301150
+      quake_lava_010: -580169337
+      quake_lava_011: 727125783
+      quake_lava_012: -1715132830
+      quake_lava_013: -259697199
+      quake_lava_014: -633554679
+      quake_lava_015: -1428405621
+      quake_lava_016: -747095337
+      quake_lava_017: 1879190920
+      quake_lava_018: 1137497449
+      quake_lava_019: 616817652
+      quake_lava_020: -1854979536
+      quake_lava_021: 1160696905
+      quake_lava_022: -1169999080
+      quake_lava_023: -1924960859
+      quake_lava_024: 1681421254
+      quake_lava_025: 1968874189
+      quake_lava_026: 2046760325
+      quake_lava_027: 1827829201
+      quake_lava_028: -1242419289
+      quake_lava_029: -771118122
+      quake_lava_030: -1206553622
+      quake_lava_031: 1075507017
+      quake_lava_032: -756964698
+      quake_lava_033: -75977554
+      quake_lava_034: -1257985065
+      quake_lava_035: 1473730060
+      quake_lava_036: -1573295736
+      quake_lava_037: 1408690859
+      quake_lava_038: -753261190
+      quake_lava_039: 723528432
+      quake_lava_040: 2009999115
+      quake_lava_041: 2049094047
+      quake_lava_042: 1179168600
+      quake_lava_043: 1068650674
+      quake_lava_044: 1660780961
+      quake_lava_045: 129201833
+      quake_lava_046: 819272706
+      quake_lava_047: -144165596
+      quake_lava_048: -1627575111
+      quake_lava_049: 804707802
+      quake_lava_050: 1070652313
+      quake_lava_051: -2106856860
+      quake_lava_052: 922997189
+      quake_lava_053: 1253636505
+      quake_lava_054: -854832891
+      quake_lava_055: -610229540
+      quake_lava_056: -1498623677
+      quake_lava_057: -27189201
+      quake_lava_058: 1294357417
+      quake_lava_059: 1709757793
+      quake_lava_060: -1517339896
+      quake_lava_061: -1046904406
+      quake_lava_062: -377642181
+      quake_lava_063: -73856151
+      quake_lava_064: 1885867637
+      quake_lava_065: 1334408633
+      quake_lava_066: -109153333
+      quake_lava_067: 416151673
+      quake_lava_068: 1293993113
+      quake_lava_069: -408902106
+      quake_lava_070: 2071677524
+      quake_lava_071: -1109610193
+      quake_lava_072: -700492813
+      quake_lava_073: 1656191904
+      quake_lava_074: 1330487006
+      quake_lava_075: 737987664
+      quake_lava_076: -1444223052
+      quake_lava_077: -1240802790
+      quake_lava_078: 1697706104
+      quake_lava_079: 1603815161
+      quake_lava_080: -1581087278
+      quake_lava_081: 321215776
+      quake_lava_082: 1439905884
+      quake_lava_083: -877315177
+      quake_lava_084: -1256358588
+      quake_lava_085: 2078318496
+      quake_lava_086: 738380760
+      quake_lava_087: -686485540
+      quake_lava_088: 276303314
+      quake_lava_089: 761974979
+      quake_lava_090: 1219891439
+      quake_lava_091: -1395226864
+      quake_lava_092: 1580856446
+      quake_lava_093: -1177636815
+      quake_lava_1: 3823809077241815622
+      quake_lava_10: -5507972884124722565
+      quake_lava_100: -3004063993876244865
+      quake_lava_101: -4051294087062487063
+      quake_lava_102: -761091762413125792
+      quake_lava_103: 3239819455367984641
+      quake_lava_104: -7413168042669404070
+      quake_lava_105: 7999696439231607627
+      quake_lava_106: -2602499812554205621
+      quake_lava_107: -9146698703692981397
+      quake_lava_108: -1972860641688288157
+      quake_lava_109: -3978326459383797176
+      quake_lava_11: -7673415424623408292
+      quake_lava_110: -6878517846849625159
+      quake_lava_111: 1828493492147841304
+      quake_lava_112: 4070372093546979268
+      quake_lava_113: -1614140192002882563
+      quake_lava_114: 5727818790978539963
+      quake_lava_115: -4161190951155700593
+      quake_lava_116: -3453943325354825585
+      quake_lava_117: 3829356875940187745
+      quake_lava_118: 2832914430398521051
+      quake_lava_119: -6009352269548716240
+      quake_lava_12: 8922185141763042807
+      quake_lava_120: -2389225799769585037
+      quake_lava_121: 2927260790466290578
+      quake_lava_122: 5108567067682807412
+      quake_lava_123: -6329960286895034746
+      quake_lava_124: -7414538134185766509
+      quake_lava_125: 5324651107908860028
+      quake_lava_126: -8811093102057711111
+      quake_lava_127: -5666892300305467354
+      quake_lava_128: -1337656690764380457
+      quake_lava_129: 3866317235491351869
+      quake_lava_13: 4617208623478987350
+      quake_lava_130: 7479077129126614472
+      quake_lava_131: -3267355783857965746
+      quake_lava_132: 6244781251013627909
+      quake_lava_133: -6343257490983837372
+      quake_lava_134: 755692969094153728
+      quake_lava_135: -4946142212793402005
+      quake_lava_136: -5549461128343704444
+      quake_lava_137: -4373467693068076921
+      quake_lava_138: 7559524546520595083
+      quake_lava_139: -8092913918694615450
+      quake_lava_14: -2882601671724936109
+      quake_lava_140: -4159087624194372845
+      quake_lava_141: -8759653284930196851
+      quake_lava_142: 600222670470013113
+      quake_lava_143: -8774966899185744190
+      quake_lava_144: -1749684533490056517
+      quake_lava_145: -3873505468488603439
+      quake_lava_146: -6676300993329418801
+      quake_lava_147: -2316713356855762905
+      quake_lava_148: -5864261394385363417
+      quake_lava_149: -7870566373030539405
+      quake_lava_15: 3079170729346657064
+      quake_lava_150: -4011865414069504078
+      quake_lava_151: 1943055090243807182
+      quake_lava_152: 4495563418737809106
+      quake_lava_153: -8976929238780852816
+      quake_lava_154: -2282857820782557393
+      quake_lava_155: -3846247884439075211
+      quake_lava_156: 5807107658255549489
+      quake_lava_157: -100078893974865950
+      quake_lava_158: -2885714449250091717
+      quake_lava_159: 3102225372615986024
+      quake_lava_16: 9168294275842603299
+      quake_lava_160: -5864105421845967516
+      quake_lava_161: -3234535121722960652
+      quake_lava_162: -2027766200662039166
+      quake_lava_163: 7292483202423019630
+      quake_lava_164: -2285406378747534261
+      quake_lava_165: 4070981979669175751
+      quake_lava_166: -1267513640037017271
+      quake_lava_167: 1098179542968175886
+      quake_lava_168: 4998905384259164680
+      quake_lava_169: -523117076554335177
+      quake_lava_17: 7605525366450618346
+      quake_lava_170: -5994473856349655317
+      quake_lava_171: -267158114652015895
+      quake_lava_172: 8999022246022941997
+      quake_lava_173: -1094997535806083849
+      quake_lava_174: 8974962508106511383
+      quake_lava_175: -7935594222796154442
+      quake_lava_176: 2008944830140656096
+      quake_lava_177: 3404210104728523624
+      quake_lava_178: 3989027212851295331
+      quake_lava_179: -7814651505539545878
+      quake_lava_18: 4494378808049099651
+      quake_lava_180: -6147920680558675373
+      quake_lava_181: -1606014565680910762
+      quake_lava_182: -1404228778767462483
+      quake_lava_183: -234289577632524004
+      quake_lava_184: 7981939904488664118
+      quake_lava_185: -2042095680076546636
+      quake_lava_186: 1234470212140324125
+      quake_lava_187: -9021259483640494456
+      quake_lava_188: 3936903072926662545
+      quake_lava_189: -2137596367338057449
+      quake_lava_19: 6951231836026846201
+      quake_lava_190: -488223306520112925
+      quake_lava_191: 8488366236073992135
+      quake_lava_192: 7792218538279382509
+      quake_lava_193: 3438343750403073713
+      quake_lava_194: -2364810561149063418
+      quake_lava_195: -8532118413796307618
+      quake_lava_196: 4355758334302264648
+      quake_lava_197: 1719493095271342718
+      quake_lava_198: 4676698834763811714
+      quake_lava_199: 7403805894151864149
+      quake_lava_2: 1478236069196803468
+      quake_lava_20: -8452555106530910101
+      quake_lava_200: -1891190227563859380
+      quake_lava_201: -6974838008554246357
+      quake_lava_202: -6971679503300021799
+      quake_lava_203: 6708817218060776457
+      quake_lava_204: -2714107437021790749
+      quake_lava_205: -4355439341445271746
+      quake_lava_206: 3314042156627581316
+      quake_lava_207: -4329047683109193035
+      quake_lava_208: 3121528909098405973
+      quake_lava_209: 3084517152483450698
+      quake_lava_21: -3068220045753188612
+      quake_lava_210: -4932492540576708088
+      quake_lava_211: -4222030639230589772
+      quake_lava_212: 6863860291658832898
+      quake_lava_213: 964498429106617773
+      quake_lava_214: 6300667262334804017
+      quake_lava_215: 6516958843243960402
+      quake_lava_216: 7486408112690397906
+      quake_lava_217: 8509337832664634188
+      quake_lava_218: 182695050118054378
+      quake_lava_219: -1181968449691824437
+      quake_lava_22: -6815394235244496725
+      quake_lava_220: 5544929890610865177
+      quake_lava_221: 4789060616051855846
+      quake_lava_222: 9043797132676547821
+      quake_lava_223: -4698456069504231259
+      quake_lava_224: -4879001926934340761
+      quake_lava_225: -1205084191747973523
+      quake_lava_226: -504227227521281224
+      quake_lava_227: 9078157520703194624
+      quake_lava_228: -8663198750342276232
+      quake_lava_229: 657016156398740540
+      quake_lava_23: -8112851123403843061
+      quake_lava_230: -8785974014944995082
+      quake_lava_231: 7836360009038916707
+      quake_lava_232: -3502810915568047240
+      quake_lava_233: 4780854761760534783
+      quake_lava_234: 6826414230153707136
+      quake_lava_235: 2673032679859355140
+      quake_lava_236: -8009499488350985283
+      quake_lava_237: -5039105204213981752
+      quake_lava_238: -9033872236055459333
+      quake_lava_239: 50272536264402638
+      quake_lava_24: 3898130667083157528
+      quake_lava_240: 8994738745726647776
+      quake_lava_241: 2919546869940381109
+      quake_lava_242: -5799295981582939980
+      quake_lava_243: -6769250036883262250
+      quake_lava_244: -3142636801076208575
+      quake_lava_245: 721064533174631866
+      quake_lava_246: 4640994271324404562
+      quake_lava_247: 2512933701167165031
+      quake_lava_248: -511172102148713391
+      quake_lava_249: -6527745097893664832
+      quake_lava_25: 6255200238016766989
+      quake_lava_250: 7718472986669993317
+      quake_lava_251: -7527043002341291669
+      quake_lava_252: 1947982193274832116
+      quake_lava_253: 328216511353844436
+      quake_lava_254: -4332008848185521947
+      quake_lava_255: 2628541826204590313
+      quake_lava_256: -6404881276455876742
+      quake_lava_257: 3791843532800665292
+      quake_lava_258: -2935918652312609922
+      quake_lava_259: -9216576415036966
+      quake_lava_26: -8047959844900862840
+      quake_lava_260: -7866829403121344267
+      quake_lava_261: -8806050584126171636
+      quake_lava_262: 1270488789705385255
+      quake_lava_263: 4152134049093586556
+      quake_lava_264: 7931509983828305795
+      quake_lava_265: 4156142759380693800
+      quake_lava_266: -411905934148511766
+      quake_lava_267: 829195438984847499
+      quake_lava_268: -8142693690651928160
+      quake_lava_269: -1693967467996323510
+      quake_lava_27: -2786709704992916684
+      quake_lava_270: 817273060079796567
+      quake_lava_271: -7563399621802015419
+      quake_lava_272: 8416882981985001902
+      quake_lava_273: 3154472278930286545
+      quake_lava_274: -7273810925261025360
+      quake_lava_275: 5022704669411193523
+      quake_lava_276: -2441534657301114461
+      quake_lava_277: 5991248284209524375
+      quake_lava_278: -3701230600112512655
+      quake_lava_279: 1751805710133133355
+      quake_lava_28: 7167716132228800676
+      quake_lava_280: -7862008047379895663
+      quake_lava_281: 822278723895336620
+      quake_lava_282: -5338598287251018465
+      quake_lava_283: -8936926228608334100
+      quake_lava_284: -6015220216683235975
+      quake_lava_285: -1194002163192905635
+      quake_lava_286: -2443704329349267414
+      quake_lava_287: 8731361427635361983
+      quake_lava_288: -4169636443157409451
+      quake_lava_289: 629599948811239132
+      quake_lava_29: 4123389585613480654
+      quake_lava_290: -4721525522608902600
+      quake_lava_291: 771249632864661415
+      quake_lava_292: 1991716827691333173
+      quake_lava_293: -699457647830011285
+      quake_lava_294: -3738580095385644892
+      quake_lava_295: -256929338150190244
+      quake_lava_296: -3811385633481353059
+      quake_lava_297: -1044469221379546991
+      quake_lava_298: -3014922688896992246
+      quake_lava_299: -7486734092412916999
+      quake_lava_3: 3077817849658788422
+      quake_lava_30: -8191763764321579059
+      quake_lava_300: -8809190166172871246
+      quake_lava_301: 7882095365788575371
+      quake_lava_302: -6960737875520865502
+      quake_lava_303: 59494798181022781
+      quake_lava_304: 4564289522236735023
+      quake_lava_305: -4599440389768045342
+      quake_lava_306: -8258592229124951957
+      quake_lava_307: -118131915070498281
+      quake_lava_308: 7383568689860969942
+      quake_lava_309: -5358340723868122360
+      quake_lava_31: -7162312318165115740
+      quake_lava_310: -7292703606360743430
+      quake_lava_311: -2000776364986175242
+      quake_lava_312: 4966365512068079823
+      quake_lava_313: 1557334829770205990
+      quake_lava_314: -8432995451763933988
+      quake_lava_315: 3674291755885485477
+      quake_lava_316: 5675245413550808610
+      quake_lava_317: -1459776502699162144
+      quake_lava_318: 4602811938680563796
+      quake_lava_319: 635817311638528375
+      quake_lava_32: -1695155926792625827
+      quake_lava_320: 8680103072425787630
+      quake_lava_321: -708836322554800838
+      quake_lava_322: 471949875435960181
+      quake_lava_323: 3935030000630666880
+      quake_lava_324: 6742754791938833437
+      quake_lava_325: 7152117017988673581
+      quake_lava_326: -2720360225037499690
+      quake_lava_327: -4261885765900337056
+      quake_lava_328: 21159222211106785
+      quake_lava_329: -2637398268753436702
+      quake_lava_33: 2110810014167304992
+      quake_lava_330: -6951904631469052880
+      quake_lava_331: -7650426879115763812
+      quake_lava_332: 4083845476424045611
+      quake_lava_333: -356311476524275813
+      quake_lava_334: -8258081705534738267
+      quake_lava_335: 148066509183332058
+      quake_lava_336: -7495858970398863833
+      quake_lava_337: -1125112206361042057
+      quake_lava_338: 6677393451345653327
+      quake_lava_339: -99037608621776051
+      quake_lava_34: -4062703525710193573
+      quake_lava_340: 7100168424370584176
+      quake_lava_341: -1806157710798588371
+      quake_lava_342: 4686525338120805861
+      quake_lava_343: 4360120762247000169
+      quake_lava_344: 805488416446461099
+      quake_lava_345: 6646452979382171165
+      quake_lava_346: -7680838672414626254
+      quake_lava_347: 9112060929408724101
+      quake_lava_348: 3588363183961681478
+      quake_lava_349: 8972934047148368125
+      quake_lava_35: 1187926179079418293
+      quake_lava_350: 582940611208184332
+      quake_lava_351: -3433385907543784060
+      quake_lava_352: -8745480283821153867
+      quake_lava_353: -1031497552606057114
+      quake_lava_354: -2204087718334160727
+      quake_lava_355: 1526674313796707671
+      quake_lava_356: 8206269349909301996
+      quake_lava_357: -8959725789148548148
+      quake_lava_358: 5351048896057542312
+      quake_lava_359: 8244681319215282236
+      quake_lava_36: 1137372233073367524
+      quake_lava_360: 6021228119936491863
+      quake_lava_361: 4351864791112760160
+      quake_lava_362: -4112059150445205005
+      quake_lava_363: -7389342056944747343
+      quake_lava_364: -6679782891452370099
+      quake_lava_365: -17844849796473519
+      quake_lava_366: -5959563917933149733
+      quake_lava_367: -8655652304688701951
+      quake_lava_368: 1486527194192956571
+      quake_lava_369: 7886978881758074853
+      quake_lava_37: 4106470891095617135
+      quake_lava_370: 538694269640671133
+      quake_lava_371: 6179901292486093697
+      quake_lava_372: 218973454335200924
+      quake_lava_373: 7116456483687555952
+      quake_lava_374: -1092991771342852411
+      quake_lava_375: -6567686144900689351
+      quake_lava_376: -8040199011870714795
+      quake_lava_377: 6001028631731290145
+      quake_lava_378: -6098611371645707359
+      quake_lava_379: 88564303506192333
+      quake_lava_38: -5489634228064827643
+      quake_lava_380: 2620568001590337222
+      quake_lava_381: 4346355764237166881
+      quake_lava_382: 8323971247888856283
+      quake_lava_383: -9037514550568345166
+      quake_lava_384: -7110993334453358394
+      quake_lava_385: 4717009383702891166
+      quake_lava_386: 1707293013691604500
+      quake_lava_387: 8316435714513993296
+      quake_lava_388: 446518566690353088
+      quake_lava_389: -3368283025140694177
+      quake_lava_39: 8298229946411393506
+      quake_lava_390: 7203315260558742406
+      quake_lava_391: 2285287526541463465
+      quake_lava_392: -5858234275785308392
+      quake_lava_393: -7605053770315049860
+      quake_lava_394: 4547469421724558610
+      quake_lava_395: -3644930651974299330
+      quake_lava_396: -7663837294158033944
+      quake_lava_397: 4633229342554434935
+      quake_lava_398: 2997573850817535349
+      quake_lava_399: 7219633211932699255
+      quake_lava_4: 1399584216755607125
+      quake_lava_40: -597878615420167995
+      quake_lava_400: -3389851031812356310
+      quake_lava_401: 3184131357620454135
+      quake_lava_402: 3290896100935548623
+      quake_lava_403: -6447586508604530113
+      quake_lava_404: 1278160908243387357
+      quake_lava_405: 1637411754164621829
+      quake_lava_406: 1061737328651828930
+      quake_lava_407: -1879517905530785439
+      quake_lava_408: 6434886614930352424
+      quake_lava_409: 6987811519685791775
+      quake_lava_41: 5949752843300473705
+      quake_lava_410: 294237385786644952
+      quake_lava_411: 7760301364135123999
+      quake_lava_412: -7756959408042579646
+      quake_lava_413: -4557814258581908248
+      quake_lava_414: -7143433838619928602
+      quake_lava_415: 8006553878221746589
+      quake_lava_416: 5475207830695475242
+      quake_lava_417: -812308406169450065
+      quake_lava_42: -1683261848637544844
+      quake_lava_43: -9059605746727856415
+      quake_lava_44: 4920241163251905826
+      quake_lava_45: -900664740823811203
+      quake_lava_46: -4151081492997573382
+      quake_lava_47: -4146787517466452318
+      quake_lava_48: -9119520965255151925
+      quake_lava_49: -4757560411255250779
+      quake_lava_5: 3346374903410489989
+      quake_lava_50: 2857692415927180991
+      quake_lava_51: -4439311919089656810
+      quake_lava_52: 3625568455664321289
+      quake_lava_53: 2429375800455297714
+      quake_lava_54: -3743589614021610391
+      quake_lava_55: -3115138223711439193
+      quake_lava_56: -4013195162299187345
+      quake_lava_57: -5019834992259227257
+      quake_lava_58: -791398992260456859
+      quake_lava_59: 2066246185488277996
+      quake_lava_6: -7943375890371313596
+      quake_lava_60: 9086956307968994759
+      quake_lava_61: -7462545105363048647
+      quake_lava_62: 4905725102231540816
+      quake_lava_63: 5244941016074251268
+      quake_lava_64: 7622838691588800774
+      quake_lava_65: -7227336549909147780
+      quake_lava_66: 3090798418410636692
+      quake_lava_67: -2029247710875280022
+      quake_lava_68: 6118780510317541251
+      quake_lava_69: 2695094183131128918
+      quake_lava_7: -8497986211109892497
+      quake_lava_70: 4381888710871868488
+      quake_lava_71: -7297616298350173621
+      quake_lava_72: -967349498742095880
+      quake_lava_73: -704537512753054570
+      quake_lava_74: -7681885157032173388
+      quake_lava_75: -5348166756622244559
+      quake_lava_76: 2377529840030465915
+      quake_lava_77: 5113670760901595665
+      quake_lava_78: 2652622819271656608
+      quake_lava_79: -153334562724084967
+      quake_lava_8: -1210695519961704283
+      quake_lava_80: 4637336338787685096
+      quake_lava_81: 6335614462763342840
+      quake_lava_82: 8984982717010392453
+      quake_lava_83: 4934500682749858451
+      quake_lava_84: -242900151620251100
+      quake_lava_85: -3119167553477894064
+      quake_lava_86: -9081948152496782029
+      quake_lava_87: 7254340241954996483
+      quake_lava_88: -5788500136165625172
+      quake_lava_89: 3609511315893386830
+      quake_lava_9: 1539800020551159630
+      quake_lava_90: -4966331242110030299
+      quake_lava_91: 8905113911123825646
+      quake_lava_92: -8292404763232210710
+      quake_lava_93: 4073453948161064967
+      quake_lava_94: 9101961858162351660
+      quake_lava_95: -1578302261305379641
+      quake_lava_96: -46368070937854122
+      quake_lava_97: -2941876807314216109
+      quake_lava_98: -2075453997865890600
+      quake_lava_99: 7048869434753574051
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

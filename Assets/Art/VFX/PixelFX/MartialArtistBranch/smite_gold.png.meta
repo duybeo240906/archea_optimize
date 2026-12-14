@@ -1,0 +1,2987 @@
+fileFormatVersion: 2
+guid: e795f63cb3a4de746a47501ac4bc01e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1921119834528206989
+    second: smite_gold_0
+  - first:
+      213: -3720569685877944753
+    second: smite_gold_1
+  - first:
+      213: 8970077360740745535
+    second: smite_gold_2
+  - first:
+      213: 8020925687612909459
+    second: smite_gold_3
+  - first:
+      213: -2104464225566298556
+    second: smite_gold_4
+  - first:
+      213: 6835735982981448755
+    second: smite_gold_5
+  - first:
+      213: -4106976083761058503
+    second: smite_gold_6
+  - first:
+      213: -4175224603529718815
+    second: smite_gold_7
+  - first:
+      213: -7949388041329972846
+    second: smite_gold_8
+  - first:
+      213: -3794179627465162608
+    second: smite_gold_9
+  - first:
+      213: 537549450658628768
+    second: smite_gold_10
+  - first:
+      213: 6663555938529215463
+    second: smite_gold_11
+  - first:
+      213: 2259450142726609724
+    second: smite_gold_12
+  - first:
+      213: -895025711674133370
+    second: smite_gold_13
+  - first:
+      213: 2489141650681562104
+    second: smite_gold_14
+  - first:
+      213: 2106656080378920213
+    second: smite_gold_15
+  - first:
+      213: -5847658646213554054
+    second: smite_gold_16
+  - first:
+      213: 5917161832110613316
+    second: smite_gold_17
+  - first:
+      213: 2227793337940139657
+    second: smite_gold_18
+  - first:
+      213: 1234415124052513666
+    second: smite_gold_19
+  - first:
+      213: 3727346912024455605
+    second: smite_gold_20
+  - first:
+      213: 8508796842505150579
+    second: smite_gold_21
+  - first:
+      213: -8543279235344491466
+    second: smite_gold_22
+  - first:
+      213: 1283756442036326548
+    second: smite_gold_23
+  - first:
+      213: 830232382786038479
+    second: smite_gold_24
+  - first:
+      213: -3125260782010401653
+    second: smite_gold_25
+  - first:
+      213: 4271322421270386724
+    second: smite_gold_26
+  - first:
+      213: 4783872538252084159
+    second: smite_gold_27
+  - first:
+      213: 8004844781350674581
+    second: smite_gold_28
+  - first:
+      213: -6337222747331589451
+    second: smite_gold_29
+  - first:
+      213: -388112498659388537
+    second: smite_gold_30
+  - first:
+      213: 854428557353161162
+    second: smite_gold_31
+  - first:
+      213: 5928441874834219413
+    second: smite_gold_32
+  - first:
+      213: 970246384574820764
+    second: smite_gold_33
+  - first:
+      213: 4847767502730078053
+    second: smite_gold_34
+  - first:
+      213: 3041708569183803630
+    second: smite_gold_35
+  - first:
+      213: 9079573299385700371
+    second: smite_gold_36
+  - first:
+      213: 8936134445104954499
+    second: smite_gold_37
+  - first:
+      213: -1266138445293881600
+    second: smite_gold_38
+  - first:
+      213: 2565763893056838360
+    second: smite_gold_39
+  - first:
+      213: -4262568124352867453
+    second: smite_gold_40
+  - first:
+      213: -3878043249131805185
+    second: smite_gold_41
+  - first:
+      213: -7405973085828686654
+    second: smite_gold_42
+  - first:
+      213: 4663819356601384982
+    second: smite_gold_43
+  - first:
+      213: 164396733538638820
+    second: smite_gold_44
+  - first:
+      213: 4535333250376991983
+    second: smite_gold_45
+  - first:
+      213: -1507897754602968858
+    second: smite_gold_46
+  - first:
+      213: 2673810353651762270
+    second: smite_gold_47
+  - first:
+      213: -8587354540280059870
+    second: smite_gold_48
+  - first:
+      213: 6073471777160702874
+    second: smite_gold_49
+  - first:
+      213: -27520682942701203
+    second: smite_gold_50
+  - first:
+      213: 6577077535442567083
+    second: smite_gold_51
+  - first:
+      213: -2474435580958509197
+    second: smite_gold_52
+  - first:
+      213: -3374044864120774437
+    second: smite_gold_53
+  - first:
+      213: 5315015756128609121
+    second: smite_gold_54
+  - first:
+      213: -1994305285434219107
+    second: smite_gold_55
+  - first:
+      213: 4192921537031610040
+    second: smite_gold_56
+  - first:
+      213: -6468294006634750640
+    second: smite_gold_57
+  - first:
+      213: -6891197054356643790
+    second: smite_gold_58
+  - first:
+      213: 1918963468406839149
+    second: smite_gold_59
+  - first:
+      213: -8602658458219425588
+    second: smite_gold_60
+  - first:
+      213: 3840106824752853987
+    second: smite_gold_61
+  - first:
+      213: -6434031102079425703
+    second: smite_gold_62
+  - first:
+      213: -6619072361457066535
+    second: smite_gold_63
+  - first:
+      213: -4173146473675644350
+    second: smite_gold_64
+  - first:
+      213: 8614529737089128317
+    second: smite_gold_65
+  - first:
+      213: 2144898120482934948
+    second: smite_gold_66
+  - first:
+      213: 862311558985741879
+    second: smite_gold_67
+  - first:
+      213: -3460889986667237750
+    second: smite_gold_68
+  - first:
+      213: 3712952988819878840
+    second: smite_gold_69
+  - first:
+      213: -8745451975952584924
+    second: smite_gold_70
+  - first:
+      213: -1526718702374512519
+    second: smite_gold_71
+  - first:
+      213: 7129692935001120915
+    second: smite_gold_72
+  - first:
+      213: -2302571476626114840
+    second: smite_gold_73
+  - first:
+      213: -535753595873897625
+    second: smite_gold_74
+  - first:
+      213: -3609371158675011833
+    second: smite_gold_75
+  - first:
+      213: 8669882397221327483
+    second: smite_gold_76
+  - first:
+      213: -4552793761930168732
+    second: smite_gold_77
+  - first:
+      213: -9175048782983841021
+    second: smite_gold_78
+  - first:
+      213: -5831341268831663125
+    second: smite_gold_79
+  - first:
+      213: 8606811371307643654
+    second: smite_gold_80
+  - first:
+      213: 6171449839046762513
+    second: smite_gold_81
+  - first:
+      213: 1519236980119683687
+    second: smite_gold_82
+  - first:
+      213: 5233817272010187780
+    second: smite_gold_83
+  - first:
+      213: 878201714855134985
+    second: smite_gold_84
+  - first:
+      213: -7817098558442932180
+    second: smite_gold_85
+  - first:
+      213: 1125307990298613932
+    second: smite_gold_86
+  - first:
+      213: -430058056344131824
+    second: smite_gold_87
+  - first:
+      213: 7419710319579827583
+    second: smite_gold_88
+  - first:
+      213: 7644175369014103900
+    second: smite_gold_89
+  - first:
+      213: -2687925870662473116
+    second: smite_gold_90
+  - first:
+      213: 8100411341214017514
+    second: smite_gold_91
+  - first:
+      213: 3083575298857365836
+    second: smite_gold_92
+  - first:
+      213: -2174775030444167528
+    second: smite_gold_93
+  - first:
+      213: -8001270382861460715
+    second: smite_gold_94
+  - first:
+      213: 5028348992603548330
+    second: smite_gold_95
+  - first:
+      213: 616766704594325405
+    second: smite_gold_96
+  - first:
+      213: -871571598678639047
+    second: smite_gold_97
+  - first:
+      213: 2034327622225850789
+    second: smite_gold_98
+  - first:
+      213: 7362180108689595414
+    second: smite_gold_99
+  - first:
+      213: 8597763287402014015
+    second: smite_gold_100
+  - first:
+      213: -1093048907413545519
+    second: smite_gold_101
+  - first:
+      213: -9169015964352412254
+    second: smite_gold_102
+  - first:
+      213: -6454828048463859682
+    second: smite_gold_103
+  - first:
+      213: 6409959106361023141
+    second: smite_gold_104
+  - first:
+      213: 8991161113885809778
+    second: smite_gold_105
+  - first:
+      213: -1541652701232106307
+    second: smite_gold_106
+  - first:
+      213: 2442360118461964461
+    second: smite_gold_107
+  - first:
+      213: -2336049478622795017
+    second: smite_gold_108
+  - first:
+      213: -4133316219393647280
+    second: smite_gold_109
+  - first:
+      213: 2251773291297906324
+    second: smite_gold_110
+  - first:
+      213: 4504012344727447829
+    second: smite_gold_111
+  - first:
+      213: 2997081268480797950
+    second: smite_gold_112
+  - first:
+      213: 7714255066788084558
+    second: smite_gold_113
+  - first:
+      213: 3135127595769152182
+    second: smite_gold_114
+  - first:
+      213: 7429198080097695505
+    second: smite_gold_115
+  - first:
+      213: -5737823773045744136
+    second: smite_gold_116
+  - first:
+      213: 5223643812787025927
+    second: smite_gold_117
+  - first:
+      213: 9197104394548011942
+    second: smite_gold_118
+  - first:
+      213: -6569010872019209283
+    second: smite_gold_119
+  - first:
+      213: 5378988969167865808
+    second: smite_gold_120
+  - first:
+      213: -8383020797120413554
+    second: smite_gold_121
+  - first:
+      213: -1901732449157563921
+    second: smite_gold_122
+  - first:
+      213: -6842787661535494887
+    second: smite_gold_123
+  - first:
+      213: 2169966414358376666
+    second: smite_gold_124
+  - first:
+      213: 4128676927067368382
+    second: smite_gold_125
+  - first:
+      213: 3514435048797279517
+    second: smite_gold_126
+  - first:
+      213: 4498939238030921945
+    second: smite_gold_127
+  - first:
+      213: 6648054293887054876
+    second: smite_gold_128
+  - first:
+      213: 5224566764646720429
+    second: smite_gold_129
+  - first:
+      213: 3103273605627326151
+    second: smite_gold_130
+  - first:
+      213: 7778930037429553974
+    second: smite_gold_131
+  - first:
+      213: -354157282202116761
+    second: smite_gold_132
+  - first:
+      213: 2714442766264584596
+    second: smite_gold_133
+  - first:
+      213: -3758949363874521121
+    second: smite_gold_134
+  - first:
+      213: 2313693224306560839
+    second: smite_gold_135
+  - first:
+      213: 1370125480074536378
+    second: smite_gold_136
+  - first:
+      213: -821548582113678909
+    second: smite_gold_137
+  - first:
+      213: 769054165093336135
+    second: smite_gold_138
+  - first:
+      213: -7632142662073415057
+    second: smite_gold_139
+  - first:
+      213: -1625543642336755342
+    second: smite_gold_140
+  - first:
+      213: 7256929338918316173
+    second: smite_gold_141
+  - first:
+      213: -262019350247797083
+    second: smite_gold_142
+  - first:
+      213: -1231642944469323649
+    second: smite_gold_143
+  - first:
+      213: 7074994643521897781
+    second: smite_gold_144
+  - first:
+      213: -7629841916798294112
+    second: smite_gold_145
+  - first:
+      213: -8780144116326560860
+    second: smite_gold_146
+  - first:
+      213: 7611772426092211986
+    second: smite_gold_147
+  - first:
+      213: -3854954852971484132
+    second: smite_gold_148
+  - first:
+      213: 7453578747643512619
+    second: smite_gold_149
+  - first:
+      213: -9135714312443630384
+    second: smite_gold_150
+  - first:
+      213: 748806328439196176
+    second: smite_gold_151
+  - first:
+      213: -8349959322756745494
+    second: smite_gold_152
+  - first:
+      213: 4681705266942651199
+    second: smite_gold_153
+  - first:
+      213: 8130993897084279412
+    second: smite_gold_154
+  - first:
+      213: -2121742460461386009
+    second: smite_gold_155
+  - first:
+      213: -4543074070079421111
+    second: smite_gold_156
+  - first:
+      213: 2701181007323306550
+    second: smite_gold_157
+  - first:
+      213: 5946838169246381295
+    second: smite_gold_158
+  - first:
+      213: 1276181193025170467
+    second: smite_gold_159
+  - first:
+      213: -5777053340476344014
+    second: smite_gold_160
+  - first:
+      213: -1573209217428798049
+    second: smite_gold_161
+  - first:
+      213: 2153855332146941240
+    second: smite_gold_162
+  - first:
+      213: -7746311156825210398
+    second: smite_gold_163
+  - first:
+      213: -4822651714714552126
+    second: smite_gold_164
+  - first:
+      213: 3025526322431194826
+    second: smite_gold_165
+  - first:
+      213: 3055035827226767642
+    second: smite_gold_166
+  - first:
+      213: -488571559250306516
+    second: smite_gold_167
+  - first:
+      213: 8682281375746216118
+    second: smite_gold_168
+  - first:
+      213: 4246034444771119501
+    second: smite_gold_169
+  - first:
+      213: -1923923038140390353
+    second: smite_gold_170
+  - first:
+      213: -421649141037816086
+    second: smite_gold_171
+  - first:
+      213: 2924828411610373768
+    second: smite_gold_172
+  - first:
+      213: -1142212111093105495
+    second: smite_gold_173
+  - first:
+      213: -4230877204833867798
+    second: smite_gold_174
+  - first:
+      213: -1239128612342300038
+    second: smite_gold_175
+  - first:
+      213: -5081448739790710914
+    second: smite_gold_176
+  - first:
+      213: 9097004912335374988
+    second: smite_gold_177
+  - first:
+      213: -2341719315768217054
+    second: smite_gold_178
+  - first:
+      213: 7641634727323101340
+    second: smite_gold_179
+  - first:
+      213: -7557198985410903490
+    second: smite_gold_180
+  - first:
+      213: -8623828686138773473
+    second: smite_gold_181
+  - first:
+      213: 1478848571801289584
+    second: smite_gold_182
+  - first:
+      213: -921894106762504035
+    second: smite_gold_183
+  - first:
+      213: -1830427790730336082
+    second: smite_gold_184
+  - first:
+      213: 4550724201085590388
+    second: smite_gold_185
+  - first:
+      213: -1303178988253898359
+    second: smite_gold_186
+  - first:
+      213: 376161765717400948
+    second: smite_gold_187
+  - first:
+      213: -919209228650280828
+    second: smite_gold_188
+  - first:
+      213: 6793473163282515546
+    second: smite_gold_189
+  - first:
+      213: -533645446548096079
+    second: smite_gold_190
+  - first:
+      213: 9063980695952912627
+    second: smite_gold_191
+  - first:
+      213: 1503094375613961072
+    second: smite_gold_192
+  - first:
+      213: 1839374452562234892
+    second: smite_gold_193
+  - first:
+      213: -2007657717787398041
+    second: smite_gold_194
+  - first:
+      213: 4376984667631929035
+    second: smite_gold_195
+  - first:
+      213: 7764222983101632812
+    second: smite_gold_196
+  - first:
+      213: 6461886556666586168
+    second: smite_gold_197
+  - first:
+      213: -3096820398054239286
+    second: smite_gold_198
+  - first:
+      213: -8351690948470565371
+    second: smite_gold_199
+  - first:
+      213: -7680980154618631658
+    second: smite_gold_200
+  - first:
+      213: -4878882987041196771
+    second: smite_gold_201
+  - first:
+      213: 2258890051294665545
+    second: smite_gold_202
+  - first:
+      213: 4213921012355515107
+    second: smite_gold_203
+  - first:
+      213: 7610035808686704730
+    second: smite_gold_204
+  - first:
+      213: 5123714053151352372
+    second: smite_gold_205
+  - first:
+      213: -4233325674884680840
+    second: smite_gold_206
+  - first:
+      213: 6328235834686096286
+    second: smite_gold_207
+  - first:
+      213: -8806152443044210325
+    second: smite_gold_208
+  - first:
+      213: -2779982836962842313
+    second: smite_gold_209
+  - first:
+      213: 480100791237094500
+    second: smite_gold_210
+  - first:
+      213: -2550104276201406575
+    second: smite_gold_211
+  - first:
+      213: -1046667224107081429
+    second: smite_gold_212
+  - first:
+      213: 2384363795992190442
+    second: smite_gold_213
+  - first:
+      213: -3645674882780418843
+    second: smite_gold_214
+  - first:
+      213: -202521561786183649
+    second: smite_gold_215
+  - first:
+      213: 9194495585344108992
+    second: smite_gold_216
+  - first:
+      213: 8563252467506831777
+    second: smite_gold_217
+  - first:
+      213: -2207649725977933457
+    second: smite_gold_218
+  - first:
+      213: -6322999062037759930
+    second: smite_gold_219
+  - first:
+      213: 1108872909640078688
+    second: smite_gold_220
+  - first:
+      213: -1715133365735192550
+    second: smite_gold_221
+  - first:
+      213: -5645797200038780065
+    second: smite_gold_222
+  - first:
+      213: 1668420585421549018
+    second: smite_gold_223
+  - first:
+      213: -362176173174728557
+    second: smite_gold_224
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: smite_gold_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a04fde08bc0d20845b4011d88d35b918
+      internalID: -1728742170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_001
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95523130d0edd4f4d98fb23b984c9374
+      internalID: 892529408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_002
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a91817c0b44e5b40ab8e5eb3b8174d7
+      internalID: -2038376055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_003
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04574831b1d213f4699982f880f54e85
+      internalID: -1683635219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_004
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c16d769e5ce175f4eb43b8e35470ade0
+      internalID: -364190424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_005
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20481176a4ce31848b3f0ab9e5be7bc8
+      internalID: -982777202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_006
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a5ff92d97abd234ea6caed306c664f9
+      internalID: 248728208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_007
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f94df1d2fa6e3e64e95b53ccabb6a2ce
+      internalID: -663309644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_008
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5be85d7e18e89bc44927710bca557a02
+      internalID: 718584939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aff0788528a482d488d3cd7e27d3f73d
+      internalID: 2086337373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_010
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1354a761ec15aab4c83209b050393d15
+      internalID: 2003559753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_011
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8de9d973b7d51394a82830cc311097fc
+      internalID: -1165652539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_012
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0d98ddb41779b843b794806c553e007
+      internalID: 866887496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_013
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e01b1352d41139146aaf999745eb353c
+      internalID: 589821369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_014
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fd1a424d7fc3da4783b8f4e02575804
+      internalID: 152223523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_015
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 574130d089032ab4d8169b7c230c7660
+      internalID: 727068116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_016
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 039a562cc6da8c143b2aa4068242146e
+      internalID: 249786283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_017
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9fcf1ff67d212740b7f84f51865dc8a
+      internalID: 82352501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 957dc987e78083643aa1b5008dafa002
+      internalID: 1564451788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_019
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce7783ee8e2e7b648b058f8f85ff1452
+      internalID: 336762304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_020
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11db9efb867345e4581ca1f91b9562a9
+      internalID: 225440069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_021
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c96cc73e4e0dd254e93aaf5dbcc76ac4
+      internalID: -299326631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_022
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 200b29f464d33ef4bb279acb9229b3ce
+      internalID: -195610383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_023
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90a67ae35f396f145ad941cdc33540b5
+      internalID: 1817143007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_024
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2447d79c395dab54bb59b063394e6023
+      internalID: 995035747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_025
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbf86e74cb1dde64bbb8ba0fd93f55b2
+      internalID: 2006106786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_026
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f16b7aa32a23c05478a714f78b9d0acb
+      internalID: 624279565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e63cd35061aa7c4580da208851521bd
+      internalID: -2002458326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_028
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 130561d70608c0b48a6c73d236728f9b
+      internalID: 1609623976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_029
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a60794acd31790c4aaddcda6d548b58e
+      internalID: 289864139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_030
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08475b7127c02ba4fa789fa4f7e61484
+      internalID: -2031949662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_031
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ffa7afec32620645bfcfbebf06d6bc6
+      internalID: -587521408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_032
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 469df18552f98eb40b7b2cd5c4341830
+      internalID: -1722650686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_033
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 140c5028626d78d48998bb84c8ac384d
+      internalID: -962012693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_034
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04b9efdd51d956a46b03dc470808cb63
+      internalID: -1288801064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_035
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48033ee22eb1ac741b6067eadc64d244
+      internalID: 494250849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80e75c6b8954cfb42ba83259988ebd46
+      internalID: 414374769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_037
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12bc603c7a734424fbcfa3f75cb1e8c2
+      internalID: -1741792242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_038
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f99526733dea0764daa9d0cd71fc947a
+      internalID: 1067171470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_039
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b6c5870b2bed974988bb6c87b3e54d9
+      internalID: -1276317320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_040
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca36269aadc5d3a409e105d3e0ed5f00
+      internalID: -582339450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_041
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6de184388c3596c4abfdfb9f900756f4
+      internalID: 1314193043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_042
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9b08b083bfa0934ba5a2fedfb1ee1a5
+      internalID: -953204729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_043
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7ff3059d0f83904bba51f7ad459d126
+      internalID: -447933250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_044
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c87ae96ff6818e4f8cc509914e1d824
+      internalID: 1546000735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58bf68d4ef062654c96a6263993c3339
+      internalID: -386359647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_046
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c649372df0be17a4d87df3a80f3510eb
+      internalID: -1376452636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_047
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 042f71fbf28b0e540ada68e09baf0bcb
+      internalID: 955053234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_048
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02c971dfe2a1dac4d870a87e349f6949
+      internalID: 230402785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_049
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4369b13a7f3d99f4880f98783198abd1
+      internalID: 1697520732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_050
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e61c30f2d2c69d0489febb5f47e8895a
+      internalID: 1604397956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_051
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bc26ca7b414dc94a8d0c85918d62d0f
+      internalID: -916823224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_052
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b55c51a72173b02469e1b8c357e013aa
+      internalID: -186449666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_053
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 614489300df21d344a941d33100071db
+      internalID: -2093768889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75a4e25653e73e34aa5a92c237fa4b15
+      internalID: -1977829915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_055
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25bfab63a7da04143bc42aa01d528495
+      internalID: -307851024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_056
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1464704a6c2cc13499056acef0a0afa1
+      internalID: 1043758275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_057
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2dc6d9bbc050694b937a16405f12b51
+      internalID: 1819520846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_058
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a457d36df44353c4eac0ec003bbb2f61
+      internalID: -890079753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_059
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41d57d2fed12425408e2f847697be340
+      internalID: -1360631878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_060
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d63d7031dfc24944ba7c0c7407ec9cf
+      internalID: -128272922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_061
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1d6d3b239d69e34c814f662ef59366d
+      internalID: 1473598115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_062
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 564524f31147bd443bc5bf6c19b70b5e
+      internalID: 164716099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e065d91d7a5d3545a8264afc2a495bc
+      internalID: -884402656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_064
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14217db1f7224304aa6f51295675b043
+      internalID: -1763462001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_065
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27f9446f197f3dc4a91678f2eaaa366a
+      internalID: 1637486373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_066
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f64e8f8f9fedb45b8f1296c521964b
+      internalID: -1333982941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_067
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a88b82ff31169bb49bfc347771c68c04
+      internalID: -763483307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_068
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9bb1ea7fa61646499e0e12f4025f0c6
+      internalID: -1739004390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_069
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a92388aa363f8874781b023db7404d54
+      internalID: 579324465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_070
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f629662d8cb2ad94f84fc3736171d24c
+      internalID: 1928941240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_071
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beabcb948db1daa4498c538100ed8897
+      internalID: 850644730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d28bda1047646045bd49543618fd94b
+      internalID: -493386694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_073
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8078dbea3116d34ba0ec44700190411
+      internalID: -196024818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_074
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa50306c77d8e0b479739fc18e94b875
+      internalID: -427513259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_075
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b49934b1319ba498be2155601773a6
+      internalID: 1322847341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_076
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07ba2769996dae0448f7428a4bcefe89
+      internalID: -1134232633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_077
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d93de01668a0b5844bb8b6f6c9046ed7
+      internalID: -252855536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_078
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0d92650b74796546a76bdabb080d7ed
+      internalID: 614582800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_079
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afe58e33aa5160744892a380b20fa555
+      internalID: 1265681329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_080
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62d888416d8cc054891ff528d0030e7f
+      internalID: -222196954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_081
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f7cb907f0437fd4cac903bdf25a2bd6
+      internalID: -1380864921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_082
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89c3b3703608b8646b1940322ab1846d
+      internalID: -1336678943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_083
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbe76176036935045a6c2ca82e913718
+      internalID: -683707460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smite_gold_084
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ba6ead4b0fa90468a7bc8c20dc0cfd
+      internalID: 540124752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7224e1ff3f6bd5749b4d36a8ec965555
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      smite_gold_0: -1921119834528206989
+      smite_gold_000: -1728742170
+      smite_gold_001: 892529408
+      smite_gold_002: -2038376055
+      smite_gold_003: -1683635219
+      smite_gold_004: -364190424
+      smite_gold_005: -982777202
+      smite_gold_006: 248728208
+      smite_gold_007: -663309644
+      smite_gold_008: 718584939
+      smite_gold_009: 2086337373
+      smite_gold_010: 2003559753
+      smite_gold_011: -1165652539
+      smite_gold_012: 866887496
+      smite_gold_013: 589821369
+      smite_gold_014: 152223523
+      smite_gold_015: 727068116
+      smite_gold_016: 249786283
+      smite_gold_017: 82352501
+      smite_gold_018: 1564451788
+      smite_gold_019: 336762304
+      smite_gold_020: 225440069
+      smite_gold_021: -299326631
+      smite_gold_022: -195610383
+      smite_gold_023: 1817143007
+      smite_gold_024: 995035747
+      smite_gold_025: 2006106786
+      smite_gold_026: 624279565
+      smite_gold_027: -2002458326
+      smite_gold_028: 1609623976
+      smite_gold_029: 289864139
+      smite_gold_030: -2031949662
+      smite_gold_031: -587521408
+      smite_gold_032: -1722650686
+      smite_gold_033: -962012693
+      smite_gold_034: -1288801064
+      smite_gold_035: 494250849
+      smite_gold_036: 414374769
+      smite_gold_037: -1741792242
+      smite_gold_038: 1067171470
+      smite_gold_039: -1276317320
+      smite_gold_040: -582339450
+      smite_gold_041: 1314193043
+      smite_gold_042: -953204729
+      smite_gold_043: -447933250
+      smite_gold_044: 1546000735
+      smite_gold_045: -386359647
+      smite_gold_046: -1376452636
+      smite_gold_047: 955053234
+      smite_gold_048: 230402785
+      smite_gold_049: 1697520732
+      smite_gold_050: 1604397956
+      smite_gold_051: -916823224
+      smite_gold_052: -186449666
+      smite_gold_053: -2093768889
+      smite_gold_054: -1977829915
+      smite_gold_055: -307851024
+      smite_gold_056: 1043758275
+      smite_gold_057: 1819520846
+      smite_gold_058: -890079753
+      smite_gold_059: -1360631878
+      smite_gold_060: -128272922
+      smite_gold_061: 1473598115
+      smite_gold_062: 164716099
+      smite_gold_063: -884402656
+      smite_gold_064: -1763462001
+      smite_gold_065: 1637486373
+      smite_gold_066: -1333982941
+      smite_gold_067: -763483307
+      smite_gold_068: -1739004390
+      smite_gold_069: 579324465
+      smite_gold_070: 1928941240
+      smite_gold_071: 850644730
+      smite_gold_072: -493386694
+      smite_gold_073: -196024818
+      smite_gold_074: -427513259
+      smite_gold_075: 1322847341
+      smite_gold_076: -1134232633
+      smite_gold_077: -252855536
+      smite_gold_078: 614582800
+      smite_gold_079: 1265681329
+      smite_gold_080: -222196954
+      smite_gold_081: -1380864921
+      smite_gold_082: -1336678943
+      smite_gold_083: -683707460
+      smite_gold_084: 540124752
+      smite_gold_1: -3720569685877944753
+      smite_gold_10: 537549450658628768
+      smite_gold_100: 8597763287402014015
+      smite_gold_101: -1093048907413545519
+      smite_gold_102: -9169015964352412254
+      smite_gold_103: -6454828048463859682
+      smite_gold_104: 6409959106361023141
+      smite_gold_105: 8991161113885809778
+      smite_gold_106: -1541652701232106307
+      smite_gold_107: 2442360118461964461
+      smite_gold_108: -2336049478622795017
+      smite_gold_109: -4133316219393647280
+      smite_gold_11: 6663555938529215463
+      smite_gold_110: 2251773291297906324
+      smite_gold_111: 4504012344727447829
+      smite_gold_112: 2997081268480797950
+      smite_gold_113: 7714255066788084558
+      smite_gold_114: 3135127595769152182
+      smite_gold_115: 7429198080097695505
+      smite_gold_116: -5737823773045744136
+      smite_gold_117: 5223643812787025927
+      smite_gold_118: 9197104394548011942
+      smite_gold_119: -6569010872019209283
+      smite_gold_12: 2259450142726609724
+      smite_gold_120: 5378988969167865808
+      smite_gold_121: -8383020797120413554
+      smite_gold_122: -1901732449157563921
+      smite_gold_123: -6842787661535494887
+      smite_gold_124: 2169966414358376666
+      smite_gold_125: 4128676927067368382
+      smite_gold_126: 3514435048797279517
+      smite_gold_127: 4498939238030921945
+      smite_gold_128: 6648054293887054876
+      smite_gold_129: 5224566764646720429
+      smite_gold_13: -895025711674133370
+      smite_gold_130: 3103273605627326151
+      smite_gold_131: 7778930037429553974
+      smite_gold_132: -354157282202116761
+      smite_gold_133: 2714442766264584596
+      smite_gold_134: -3758949363874521121
+      smite_gold_135: 2313693224306560839
+      smite_gold_136: 1370125480074536378
+      smite_gold_137: -821548582113678909
+      smite_gold_138: 769054165093336135
+      smite_gold_139: -7632142662073415057
+      smite_gold_14: 2489141650681562104
+      smite_gold_140: -1625543642336755342
+      smite_gold_141: 7256929338918316173
+      smite_gold_142: -262019350247797083
+      smite_gold_143: -1231642944469323649
+      smite_gold_144: 7074994643521897781
+      smite_gold_145: -7629841916798294112
+      smite_gold_146: -8780144116326560860
+      smite_gold_147: 7611772426092211986
+      smite_gold_148: -3854954852971484132
+      smite_gold_149: 7453578747643512619
+      smite_gold_15: 2106656080378920213
+      smite_gold_150: -9135714312443630384
+      smite_gold_151: 748806328439196176
+      smite_gold_152: -8349959322756745494
+      smite_gold_153: 4681705266942651199
+      smite_gold_154: 8130993897084279412
+      smite_gold_155: -2121742460461386009
+      smite_gold_156: -4543074070079421111
+      smite_gold_157: 2701181007323306550
+      smite_gold_158: 5946838169246381295
+      smite_gold_159: 1276181193025170467
+      smite_gold_16: -5847658646213554054
+      smite_gold_160: -5777053340476344014
+      smite_gold_161: -1573209217428798049
+      smite_gold_162: 2153855332146941240
+      smite_gold_163: -7746311156825210398
+      smite_gold_164: -4822651714714552126
+      smite_gold_165: 3025526322431194826
+      smite_gold_166: 3055035827226767642
+      smite_gold_167: -488571559250306516
+      smite_gold_168: 8682281375746216118
+      smite_gold_169: 4246034444771119501
+      smite_gold_17: 5917161832110613316
+      smite_gold_170: -1923923038140390353
+      smite_gold_171: -421649141037816086
+      smite_gold_172: 2924828411610373768
+      smite_gold_173: -1142212111093105495
+      smite_gold_174: -4230877204833867798
+      smite_gold_175: -1239128612342300038
+      smite_gold_176: -5081448739790710914
+      smite_gold_177: 9097004912335374988
+      smite_gold_178: -2341719315768217054
+      smite_gold_179: 7641634727323101340
+      smite_gold_18: 2227793337940139657
+      smite_gold_180: -7557198985410903490
+      smite_gold_181: -8623828686138773473
+      smite_gold_182: 1478848571801289584
+      smite_gold_183: -921894106762504035
+      smite_gold_184: -1830427790730336082
+      smite_gold_185: 4550724201085590388
+      smite_gold_186: -1303178988253898359
+      smite_gold_187: 376161765717400948
+      smite_gold_188: -919209228650280828
+      smite_gold_189: 6793473163282515546
+      smite_gold_19: 1234415124052513666
+      smite_gold_190: -533645446548096079
+      smite_gold_191: 9063980695952912627
+      smite_gold_192: 1503094375613961072
+      smite_gold_193: 1839374452562234892
+      smite_gold_194: -2007657717787398041
+      smite_gold_195: 4376984667631929035
+      smite_gold_196: 7764222983101632812
+      smite_gold_197: 6461886556666586168
+      smite_gold_198: -3096820398054239286
+      smite_gold_199: -8351690948470565371
+      smite_gold_2: 8970077360740745535
+      smite_gold_20: 3727346912024455605
+      smite_gold_200: -7680980154618631658
+      smite_gold_201: -4878882987041196771
+      smite_gold_202: 2258890051294665545
+      smite_gold_203: 4213921012355515107
+      smite_gold_204: 7610035808686704730
+      smite_gold_205: 5123714053151352372
+      smite_gold_206: -4233325674884680840
+      smite_gold_207: 6328235834686096286
+      smite_gold_208: -8806152443044210325
+      smite_gold_209: -2779982836962842313
+      smite_gold_21: 8508796842505150579
+      smite_gold_210: 480100791237094500
+      smite_gold_211: -2550104276201406575
+      smite_gold_212: -1046667224107081429
+      smite_gold_213: 2384363795992190442
+      smite_gold_214: -3645674882780418843
+      smite_gold_215: -202521561786183649
+      smite_gold_216: 9194495585344108992
+      smite_gold_217: 8563252467506831777
+      smite_gold_218: -2207649725977933457
+      smite_gold_219: -6322999062037759930
+      smite_gold_22: -8543279235344491466
+      smite_gold_220: 1108872909640078688
+      smite_gold_221: -1715133365735192550
+      smite_gold_222: -5645797200038780065
+      smite_gold_223: 1668420585421549018
+      smite_gold_224: -362176173174728557
+      smite_gold_23: 1283756442036326548
+      smite_gold_24: 830232382786038479
+      smite_gold_25: -3125260782010401653
+      smite_gold_26: 4271322421270386724
+      smite_gold_27: 4783872538252084159
+      smite_gold_28: 8004844781350674581
+      smite_gold_29: -6337222747331589451
+      smite_gold_3: 8020925687612909459
+      smite_gold_30: -388112498659388537
+      smite_gold_31: 854428557353161162
+      smite_gold_32: 5928441874834219413
+      smite_gold_33: 970246384574820764
+      smite_gold_34: 4847767502730078053
+      smite_gold_35: 3041708569183803630
+      smite_gold_36: 9079573299385700371
+      smite_gold_37: 8936134445104954499
+      smite_gold_38: -1266138445293881600
+      smite_gold_39: 2565763893056838360
+      smite_gold_4: -2104464225566298556
+      smite_gold_40: -4262568124352867453
+      smite_gold_41: -3878043249131805185
+      smite_gold_42: -7405973085828686654
+      smite_gold_43: 4663819356601384982
+      smite_gold_44: 164396733538638820
+      smite_gold_45: 4535333250376991983
+      smite_gold_46: -1507897754602968858
+      smite_gold_47: 2673810353651762270
+      smite_gold_48: -8587354540280059870
+      smite_gold_49: 6073471777160702874
+      smite_gold_5: 6835735982981448755
+      smite_gold_50: -27520682942701203
+      smite_gold_51: 6577077535442567083
+      smite_gold_52: -2474435580958509197
+      smite_gold_53: -3374044864120774437
+      smite_gold_54: 5315015756128609121
+      smite_gold_55: -1994305285434219107
+      smite_gold_56: 4192921537031610040
+      smite_gold_57: -6468294006634750640
+      smite_gold_58: -6891197054356643790
+      smite_gold_59: 1918963468406839149
+      smite_gold_6: -4106976083761058503
+      smite_gold_60: -8602658458219425588
+      smite_gold_61: 3840106824752853987
+      smite_gold_62: -6434031102079425703
+      smite_gold_63: -6619072361457066535
+      smite_gold_64: -4173146473675644350
+      smite_gold_65: 8614529737089128317
+      smite_gold_66: 2144898120482934948
+      smite_gold_67: 862311558985741879
+      smite_gold_68: -3460889986667237750
+      smite_gold_69: 3712952988819878840
+      smite_gold_7: -4175224603529718815
+      smite_gold_70: -8745451975952584924
+      smite_gold_71: -1526718702374512519
+      smite_gold_72: 7129692935001120915
+      smite_gold_73: -2302571476626114840
+      smite_gold_74: -535753595873897625
+      smite_gold_75: -3609371158675011833
+      smite_gold_76: 8669882397221327483
+      smite_gold_77: -4552793761930168732
+      smite_gold_78: -9175048782983841021
+      smite_gold_79: -5831341268831663125
+      smite_gold_8: -7949388041329972846
+      smite_gold_80: 8606811371307643654
+      smite_gold_81: 6171449839046762513
+      smite_gold_82: 1519236980119683687
+      smite_gold_83: 5233817272010187780
+      smite_gold_84: 878201714855134985
+      smite_gold_85: -7817098558442932180
+      smite_gold_86: 1125307990298613932
+      smite_gold_87: -430058056344131824
+      smite_gold_88: 7419710319579827583
+      smite_gold_89: 7644175369014103900
+      smite_gold_9: -3794179627465162608
+      smite_gold_90: -2687925870662473116
+      smite_gold_91: 8100411341214017514
+      smite_gold_92: 3083575298857365836
+      smite_gold_93: -2174775030444167528
+      smite_gold_94: -8001270382861460715
+      smite_gold_95: 5028348992603548330
+      smite_gold_96: 616766704594325405
+      smite_gold_97: -871571598678639047
+      smite_gold_98: 2034327622225850789
+      smite_gold_99: 7362180108689595414
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

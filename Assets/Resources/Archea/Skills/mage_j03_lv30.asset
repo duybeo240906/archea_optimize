@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: mage_j03_lv30
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: mage_j03_lv30
+  displayName: "Chu\u1ED7i S\xE9t Li\xEAn Ho\xE0n"
+  description: "2.1 AP, t\u1EA7m 10.0m. Ph\xF3ng tia s\xE9t nh\u1EA3y chuy\u1EC1n t\u1ED1i \u0111a 4 m\u1EE5c ti\xEAu li\xEAn ti\u1EBFp, g\xE2y t\xEA li\u1EC7t ng\u1EAFn 0.4s."
+  icon: {fileID: 21300000, guid: ed51291c913c36f4f8c74cc4298c7913, type: 3}
+  ownerClass: 2
+  ownerJob: 9
+  requiredLevel: 30
+  category: 0
+  baseCooldown: 8
+  adRatio: 0
+  apRatio: 2.1
+  damageType: 1
+  executionArchetype: 1
+  scalingPerLevel: 0.13
+  range: 10
+  vfxColor: {r: 0.44, g: 0.82, b: 1, a: 1}
+  vfxAssetId: lightning/charge-up
+  windup: 0.14
+  hitStop: 0.05
+  shake: 0.09
+  recovery: 0.15
+  allowAirCast: 1
+  requiresTargetPoint: 1

@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6015473596508793837
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1286097233728627618}
+  - component: {fileID: 3673015582719431431}
+  - component: {fileID: 2225416506752804872}
+  m_Layer: 0
+  m_Name: VFX_knight-orbit-shields
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1286097233728627618
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6015473596508793837}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3673015582719431431
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6015473596508793837}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 15
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: -1774873106, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 7.8, y: 5.8}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!114 &2225416506752804872
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6015473596508793837}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a3cd97fb69d534cbbf8e98ee5a5bec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.PixelFxPlayer
+  effectId: melee/knight-orbit-shields
+  frames:
+  - {fileID: -1774873106, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: 1436122359, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: 1117623628, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: 1282573858, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -939683712, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -643591500, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -1185743592, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: 1961965999, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: 1116008888, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -764933907, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -559936636, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -1221081709, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: 2017866980, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: 1757681091, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -63146469, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -936710930, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -842910837, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -975577280, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -1207049112, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: 1516629455, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: 785052603, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -238361612, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: 313384620, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -1757162012, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -311408025, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -776681333, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -1216452475, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -1371439980, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -670763824, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -203570256, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -1507083706, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -1968461707, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: 341121929, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -841770144, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: 1344847913, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  - {fileID: -1114598073, guid: b082f42276d930c4b9fae56370b80d04, type: 3}
+  fps: 30
+  loop: 1
+  autoDestroy: 0
+  maxLifetime: 0
+  enableImpactPop: 1

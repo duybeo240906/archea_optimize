@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: bloodmage_j02_lv25
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: bloodmage_j02_lv25
+  displayName: "Huy\u1EBFt Tri\u1EC1u Qu\xE9t Ngang"
+  description: "T\u1ED1n 4% HP, g\xE2y 2.4 AP, t\u1EA7m 8.0m. \u0110\u1EA9y 1 con s\xF3ng m\xE1u cu\u1ED3n cu\u1ED9n qu\xE9t ngang m\u1EB7t \u0111\u1EA5t \u0111\u1EA9y l\xF9i k\u1EBB \u0111\u1ECBch v\xE0 g\xE2y Ch\u1EA3y M\xE1u 3s."
+  icon: {fileID: 21300000, guid: 44fa2184eb465c24d8e0125215c3a98b, type: 3}
+  ownerClass: 2
+  ownerJob: 8
+  requiredLevel: 25
+  category: 0
+  baseCooldown: 7.5
+  adRatio: 0
+  apRatio: 2.4
+  damageType: 1
+  executionArchetype: 1
+  scalingPerLevel: 0.13
+  range: 8
+  vfxColor: {r: 0.92, g: 0.24, b: 0.38, a: 1}
+  vfxAssetId: water/wave-crash
+  windup: 0.15
+  hitStop: 0.08
+  shake: 0.12
+  recovery: 0.18
+  allowAirCast: 0
+  requiresTargetPoint: 0

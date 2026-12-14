@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch5_m3_opening
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch5_m3_opening
+  entries:
+  - speakerName: "Anh H\xF9ng"
+    portrait: {fileID: 0}
+    side: 0
+    text: "Ph\xEDa tr\u01B0\u1EDBc l\xE0 v\u1EF1c s\xE2u chia c\u1EAFt Thi\xEAn Gi\u1EDBi \u2014 c\u1EA9n th\u1EADn t\u1EEBng b\u01B0\u1EDBc nh\u1EA3y qua c\xE1c \u0111\u1EA3o \u0111\xE1 n\u1ED5i \u0111\u1EC3 ti\u1EBFn l\xEAn Ngai V\xE0ng Tr\u1ED1ng!"
+    commsDuration: 0

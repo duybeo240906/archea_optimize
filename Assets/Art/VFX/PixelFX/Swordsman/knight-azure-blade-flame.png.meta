@@ -1,0 +1,682 @@
+fileFormatVersion: 2
+guid: 7a3a7ecb445bf424a9e90fe138c56684
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7211587211386881148
+    second: knight-azure-blade-flame_0
+  - first:
+      213: 3012597758723615211
+    second: knight-azure-blade-flame_1
+  - first:
+      213: -6216098087162082664
+    second: knight-azure-blade-flame_2
+  - first:
+      213: 2510772943171874709
+    second: knight-azure-blade-flame_3
+  - first:
+      213: -2174787784757654301
+    second: knight-azure-blade-flame_4
+  - first:
+      213: 3423112565393244731
+    second: knight-azure-blade-flame_5
+  - first:
+      213: 5228329459413939080
+    second: knight-azure-blade-flame_6
+  - first:
+      213: 6385077580367292448
+    second: knight-azure-blade-flame_7
+  - first:
+      213: 1666371053580546527
+    second: knight-azure-blade-flame_8
+  - first:
+      213: -5332312917978059408
+    second: knight-azure-blade-flame_9
+  - first:
+      213: -5785554872910351428
+    second: knight-azure-blade-flame_10
+  - first:
+      213: 5373769177001736570
+    second: knight-azure-blade-flame_11
+  - first:
+      213: 9121989392074808112
+    second: knight-azure-blade-flame_12
+  - first:
+      213: -6234644605539399297
+    second: knight-azure-blade-flame_13
+  - first:
+      213: 5407036272302483467
+    second: knight-azure-blade-flame_14
+  - first:
+      213: 5597164841730740357
+    second: knight-azure-blade-flame_15
+  - first:
+      213: 1045757126216810456
+    second: knight-azure-blade-flame_16
+  - first:
+      213: -414670016071475356
+    second: knight-azure-blade-flame_17
+  - first:
+      213: 1885450326847270070
+    second: knight-azure-blade-flame_18
+  - first:
+      213: -1002700031573873841
+    second: knight-azure-blade-flame_19
+  - first:
+      213: 316443359079403193
+    second: knight-azure-blade-flame_20
+  - first:
+      213: -8977126242992126440
+    second: knight-azure-blade-flame_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 284acb376a4b2f043b10660ee82a66f7
+      internalID: 818473739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_001
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 160
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4d8fb4c73098a14ab429ad18797106d
+      internalID: -783929330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_002
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 160
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9055682a6bacaa84287a0dfc5ba0c392
+      internalID: -669646833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_003
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 160
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c201e4f7165e9c340a05bac8c6bc85c6
+      internalID: -1303538789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b823c14978f87164aadcbb4703baa356
+      internalID: -228750913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_005
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 120
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8deff76a7050f84c9c17c7c1f7d4e88
+      internalID: -2021441834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_006
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 120
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bb5fbc48e2131c4798df2d8a8adb372
+      internalID: -935080221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_007
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 120
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6426e58cbfb071a408d77358d7b7fa0b
+      internalID: 925030566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7685f4e1bc9b33f4c85151a58dbe2712
+      internalID: 819662733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_009
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 80
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d1375e058d9e11419c803f69e33ce79
+      internalID: 1254739206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_010
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 80
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f90c55d59c48e040baa98d91d8ae330
+      internalID: -2042186616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_011
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 80
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83eb62cad6eaaf9499c81db689b391bb
+      internalID: -888449008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 40
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5839cf6aab9c9644a99feb2d683a87f
+      internalID: -839608588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_013
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 40
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da92cefbd9e9a5c46a292253b3c49860
+      internalID: -2118861480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_014
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 40
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9435586b3e533e4f976c07e5ac09ec8
+      internalID: 1381300451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_015
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 40
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42a84a6bc1bad354da875ee92f00a245
+      internalID: -860066730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2fa1fe407ebe4f4f9294c791e8405df
+      internalID: 664379391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_017
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 0
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91b00ad86d742b641844c3364e21197e
+      internalID: -1106920683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_018
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 510e27a1af96de14d8b4c4e803f405c7
+      internalID: -1926604974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight-azure-blade-flame_019
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 0
+        width: 52
+        height: 40
+      alignment: 9
+      pivot: {x: 0.26923078, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d546b54284d8d0d4aa24d6f7d98004d0
+      internalID: 879702607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5507670502eb3624383a1c2a48cc0cce
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight-azure-blade-flame_0: 7211587211386881148
+      knight-azure-blade-flame_000: 818473739
+      knight-azure-blade-flame_001: -783929330
+      knight-azure-blade-flame_002: -669646833
+      knight-azure-blade-flame_003: -1303538789
+      knight-azure-blade-flame_004: -228750913
+      knight-azure-blade-flame_005: -2021441834
+      knight-azure-blade-flame_006: -935080221
+      knight-azure-blade-flame_007: 925030566
+      knight-azure-blade-flame_008: 819662733
+      knight-azure-blade-flame_009: 1254739206
+      knight-azure-blade-flame_010: -2042186616
+      knight-azure-blade-flame_011: -888449008
+      knight-azure-blade-flame_012: -839608588
+      knight-azure-blade-flame_013: -2118861480
+      knight-azure-blade-flame_014: 1381300451
+      knight-azure-blade-flame_015: -860066730
+      knight-azure-blade-flame_016: 664379391
+      knight-azure-blade-flame_017: -1106920683
+      knight-azure-blade-flame_018: -1926604974
+      knight-azure-blade-flame_019: 879702607
+      knight-azure-blade-flame_020: 1573586496
+      knight-azure-blade-flame_021: 657711382
+      knight-azure-blade-flame_1: 3012597758723615211
+      knight-azure-blade-flame_10: -5785554872910351428
+      knight-azure-blade-flame_11: 5373769177001736570
+      knight-azure-blade-flame_12: 9121989392074808112
+      knight-azure-blade-flame_13: -6234644605539399297
+      knight-azure-blade-flame_14: 5407036272302483467
+      knight-azure-blade-flame_15: 5597164841730740357
+      knight-azure-blade-flame_16: 1045757126216810456
+      knight-azure-blade-flame_17: -414670016071475356
+      knight-azure-blade-flame_18: 1885450326847270070
+      knight-azure-blade-flame_19: -1002700031573873841
+      knight-azure-blade-flame_2: -6216098087162082664
+      knight-azure-blade-flame_20: 316443359079403193
+      knight-azure-blade-flame_21: -8977126242992126440
+      knight-azure-blade-flame_3: 2510772943171874709
+      knight-azure-blade-flame_4: -2174787784757654301
+      knight-azure-blade-flame_5: 3423112565393244731
+      knight-azure-blade-flame_6: 5228329459413939080
+      knight-azure-blade-flame_7: 6385077580367292448
+      knight-azure-blade-flame_8: 1666371053580546527
+      knight-azure-blade-flame_9: -5332312917978059408
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

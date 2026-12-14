@@ -1,0 +1,995 @@
+fileFormatVersion: 2
+guid: bc8a53ab59c57d244b35eef7cd20f5d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1953220911664215313
+    second: double-slash_ice_0
+  - first:
+      213: -740565192110647535
+    second: double-slash_ice_1
+  - first:
+      213: -3635116837590789630
+    second: double-slash_ice_2
+  - first:
+      213: -1454393201836727469
+    second: double-slash_ice_3
+  - first:
+      213: -2649847009240422956
+    second: double-slash_ice_4
+  - first:
+      213: -8266894234717142388
+    second: double-slash_ice_5
+  - first:
+      213: -2995846193525214129
+    second: double-slash_ice_6
+  - first:
+      213: 9136468287725905886
+    second: double-slash_ice_7
+  - first:
+      213: 8040896476878173268
+    second: double-slash_ice_8
+  - first:
+      213: 3045998681660525866
+    second: double-slash_ice_9
+  - first:
+      213: -3951220176200911457
+    second: double-slash_ice_10
+  - first:
+      213: -8997670759925155883
+    second: double-slash_ice_11
+  - first:
+      213: 8888647127044184651
+    second: double-slash_ice_12
+  - first:
+      213: 156253023352533654
+    second: double-slash_ice_13
+  - first:
+      213: -6776315130955119332
+    second: double-slash_ice_14
+  - first:
+      213: -5068705547193043094
+    second: double-slash_ice_15
+  - first:
+      213: -17593158017937930
+    second: double-slash_ice_16
+  - first:
+      213: -144834016736688670
+    second: double-slash_ice_17
+  - first:
+      213: -1533322759357053172
+    second: double-slash_ice_18
+  - first:
+      213: 1476570254934068896
+    second: double-slash_ice_19
+  - first:
+      213: -9110574080544179451
+    second: double-slash_ice_20
+  - first:
+      213: 5193031628575688150
+    second: double-slash_ice_21
+  - first:
+      213: 3246026268608431740
+    second: double-slash_ice_22
+  - first:
+      213: -7031695825556584788
+    second: double-slash_ice_23
+  - first:
+      213: -4019308976565223045
+    second: double-slash_ice_24
+  - first:
+      213: -2999043242079526975
+    second: double-slash_ice_25
+  - first:
+      213: -657547440860595669
+    second: double-slash_ice_26
+  - first:
+      213: -2700607170095285061
+    second: double-slash_ice_27
+  - first:
+      213: -8821227847542849660
+    second: double-slash_ice_28
+  - first:
+      213: 8594632892486459418
+    second: double-slash_ice_29
+  - first:
+      213: 8105662936508324592
+    second: double-slash_ice_30
+  - first:
+      213: -7014488584930925750
+    second: double-slash_ice_31
+  - first:
+      213: 9141423462088519599
+    second: double-slash_ice_32
+  - first:
+      213: -8965321429834308231
+    second: double-slash_ice_33
+  - first:
+      213: -1794543613657489713
+    second: double-slash_ice_34
+  - first:
+      213: 8973223337092508589
+    second: double-slash_ice_35
+  - first:
+      213: -1904123551041129342
+    second: double-slash_ice_36
+  - first:
+      213: 4139824379460809679
+    second: double-slash_ice_37
+  - first:
+      213: -7534722218287220921
+    second: double-slash_ice_38
+  - first:
+      213: -3704646945431628028
+    second: double-slash_ice_39
+  - first:
+      213: 650528087813520242
+    second: double-slash_ice_40
+  - first:
+      213: 7588550053617362877
+    second: double-slash_ice_41
+  - first:
+      213: -1309900845597297399
+    second: double-slash_ice_42
+  - first:
+      213: 666951038357419008
+    second: double-slash_ice_43
+  - first:
+      213: -9167050383505989891
+    second: double-slash_ice_44
+  - first:
+      213: -3260275690220545826
+    second: double-slash_ice_45
+  - first:
+      213: 3521225645354938448
+    second: double-slash_ice_46
+  - first:
+      213: 5131911254557787416
+    second: double-slash_ice_47
+  - first:
+      213: -1135350534822902297
+    second: double-slash_ice_48
+  - first:
+      213: -694936286770374104
+    second: double-slash_ice_49
+  - first:
+      213: -1441066138544476513
+    second: double-slash_ice_50
+  - first:
+      213: -411064393309924774
+    second: double-slash_ice_51
+  - first:
+      213: -5081421840506720702
+    second: double-slash_ice_52
+  - first:
+      213: 589661212687595051
+    second: double-slash_ice_53
+  - first:
+      213: 7237438012678769911
+    second: double-slash_ice_54
+  - first:
+      213: -1930816179381705418
+    second: double-slash_ice_55
+  - first:
+      213: 4022530225476780843
+    second: double-slash_ice_56
+  - first:
+      213: -863821678410945871
+    second: double-slash_ice_57
+  - first:
+      213: 2474400219049726960
+    second: double-slash_ice_58
+  - first:
+      213: 3044959076673727614
+    second: double-slash_ice_59
+  - first:
+      213: -5460775049490381146
+    second: double-slash_ice_60
+  - first:
+      213: 5214939439757219897
+    second: double-slash_ice_61
+  - first:
+      213: 3574152588946201865
+    second: double-slash_ice_62
+  - first:
+      213: 7894676916181363845
+    second: double-slash_ice_63
+  - first:
+      213: 2780121136417121936
+    second: double-slash_ice_64
+  - first:
+      213: 3553022717324649737
+    second: double-slash_ice_65
+  - first:
+      213: -485550732010550904
+    second: double-slash_ice_66
+  - first:
+      213: 2501139585321351330
+    second: double-slash_ice_67
+  - first:
+      213: 4161293772619983770
+    second: double-slash_ice_68
+  - first:
+      213: -2286476461476233424
+    second: double-slash_ice_69
+  - first:
+      213: 3065094234668886982
+    second: double-slash_ice_70
+  - first:
+      213: -4898928528707876156
+    second: double-slash_ice_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: double-slash_ice_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 919feef2c3c73fb49bfbc458bde0831c
+      internalID: -548422745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_001
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bb15e3303ea2a34281d88afe560cc56
+      internalID: 975078771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_002
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af1160a2178cdf841a7f023bcb9183d1
+      internalID: -1867488670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_003
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c98fd6a0041d57541953c4156f6825a3
+      internalID: -1999331181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_004
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae3c033b3864efc4f8e01788f48f6a4e
+      internalID: -58805809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19288be60aa11ca4fa77cb72b9d3dd79
+      internalID: 1480990818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_006
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c47ac6ce09d40b40aaa1ce4579a813a
+      internalID: 995643990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_007
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e6d27ecf44cb584eba6464b17b425b3
+      internalID: 567260245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_008
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 156fc79a374cb394d8d8abd31f12f311
+      internalID: -2070410137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_009
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7ece32ef38c38c4292fd732cbcd596e
+      internalID: -1959289540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00adecfc360e3e94bb79255e14ed7d18
+      internalID: -1641888650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_011
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3589166bf851a7a4381a17d2eccc13cd
+      internalID: -1208417100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_012
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9942a55eea1abe3439dcc718ead60e8d
+      internalID: 1748411559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_013
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8635bf4c78df06b42a56d1f0833b6113
+      internalID: 206770276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_014
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3503b4539fb214b4f896f5b34cb25d74
+      internalID: 1846214660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390a709bae8fa824cb89c7578e95f813
+      internalID: 572424499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_016
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 379269ed47dacbd438066ce9b70fceca
+      internalID: 1120337419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_017
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb85a65910dea3645957d6a3cded4b19
+      internalID: 578538081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_018
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50d3bbb32b7109f4db1276c560dfc5b4
+      internalID: -1108156478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_019
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c694b54d8b3fdc48915d8b7f60c1573
+      internalID: -499576159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b1360cbc7c53f6419fce2cc075974c7
+      internalID: 985845999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_021
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db999752c82c7ca46add01a0c43d7672
+      internalID: -275378713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_022
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c94e4013ede8ac9409b8d017bc0fa815
+      internalID: 433148683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_023
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abe4faa880c0fc84ba4e49ca92a251af
+      internalID: 252128969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: double-slash_ice_024
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4763b16ef4c73ae4b96d67f17c8d53ef
+      internalID: 198492887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 291ad0d3ec45466438886715bf72617e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      double-slash_ice_0: 1953220911664215313
+      double-slash_ice_000: -548422745
+      double-slash_ice_001: 975078771
+      double-slash_ice_002: -1867488670
+      double-slash_ice_003: -1999331181
+      double-slash_ice_004: -58805809
+      double-slash_ice_005: 1480990818
+      double-slash_ice_006: 995643990
+      double-slash_ice_007: 567260245
+      double-slash_ice_008: -2070410137
+      double-slash_ice_009: -1959289540
+      double-slash_ice_010: -1641888650
+      double-slash_ice_011: -1208417100
+      double-slash_ice_012: 1748411559
+      double-slash_ice_013: 206770276
+      double-slash_ice_014: 1846214660
+      double-slash_ice_015: 572424499
+      double-slash_ice_016: 1120337419
+      double-slash_ice_017: 578538081
+      double-slash_ice_018: -1108156478
+      double-slash_ice_019: -499576159
+      double-slash_ice_020: 985845999
+      double-slash_ice_021: -275378713
+      double-slash_ice_022: 433148683
+      double-slash_ice_023: 252128969
+      double-slash_ice_024: 198492887
+      double-slash_ice_1: -740565192110647535
+      double-slash_ice_10: -3951220176200911457
+      double-slash_ice_11: -8997670759925155883
+      double-slash_ice_12: 8888647127044184651
+      double-slash_ice_13: 156253023352533654
+      double-slash_ice_14: -6776315130955119332
+      double-slash_ice_15: -5068705547193043094
+      double-slash_ice_16: -17593158017937930
+      double-slash_ice_17: -144834016736688670
+      double-slash_ice_18: -1533322759357053172
+      double-slash_ice_19: 1476570254934068896
+      double-slash_ice_2: -3635116837590789630
+      double-slash_ice_20: -9110574080544179451
+      double-slash_ice_21: 5193031628575688150
+      double-slash_ice_22: 3246026268608431740
+      double-slash_ice_23: -7031695825556584788
+      double-slash_ice_24: -4019308976565223045
+      double-slash_ice_25: -2999043242079526975
+      double-slash_ice_26: -657547440860595669
+      double-slash_ice_27: -2700607170095285061
+      double-slash_ice_28: -8821227847542849660
+      double-slash_ice_29: 8594632892486459418
+      double-slash_ice_3: -1454393201836727469
+      double-slash_ice_30: 8105662936508324592
+      double-slash_ice_31: -7014488584930925750
+      double-slash_ice_32: 9141423462088519599
+      double-slash_ice_33: -8965321429834308231
+      double-slash_ice_34: -1794543613657489713
+      double-slash_ice_35: 8973223337092508589
+      double-slash_ice_36: -1904123551041129342
+      double-slash_ice_37: 4139824379460809679
+      double-slash_ice_38: -7534722218287220921
+      double-slash_ice_39: -3704646945431628028
+      double-slash_ice_4: -2649847009240422956
+      double-slash_ice_40: 650528087813520242
+      double-slash_ice_41: 7588550053617362877
+      double-slash_ice_42: -1309900845597297399
+      double-slash_ice_43: 666951038357419008
+      double-slash_ice_44: -9167050383505989891
+      double-slash_ice_45: -3260275690220545826
+      double-slash_ice_46: 3521225645354938448
+      double-slash_ice_47: 5131911254557787416
+      double-slash_ice_48: -1135350534822902297
+      double-slash_ice_49: -694936286770374104
+      double-slash_ice_5: -8266894234717142388
+      double-slash_ice_50: -1441066138544476513
+      double-slash_ice_51: -411064393309924774
+      double-slash_ice_52: -5081421840506720702
+      double-slash_ice_53: 589661212687595051
+      double-slash_ice_54: 7237438012678769911
+      double-slash_ice_55: -1930816179381705418
+      double-slash_ice_56: 4022530225476780843
+      double-slash_ice_57: -863821678410945871
+      double-slash_ice_58: 2474400219049726960
+      double-slash_ice_59: 3044959076673727614
+      double-slash_ice_6: -2995846193525214129
+      double-slash_ice_60: -5460775049490381146
+      double-slash_ice_61: 5214939439757219897
+      double-slash_ice_62: 3574152588946201865
+      double-slash_ice_63: 7894676916181363845
+      double-slash_ice_64: 2780121136417121936
+      double-slash_ice_65: 3553022717324649737
+      double-slash_ice_66: -485550732010550904
+      double-slash_ice_67: 2501139585321351330
+      double-slash_ice_68: 4161293772619983770
+      double-slash_ice_69: -2286476461476233424
+      double-slash_ice_7: 9136468287725905886
+      double-slash_ice_70: 3065094234668886982
+      double-slash_ice_71: -4898928528707876156
+      double-slash_ice_8: 8040896476878173268
+      double-slash_ice_9: 3045998681660525866
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

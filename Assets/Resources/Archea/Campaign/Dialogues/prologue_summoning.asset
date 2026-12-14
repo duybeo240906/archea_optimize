@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: prologue_summoning
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: prologue_summoning
+  entries:
+  - speakerName: "L\u1EDDi C\u1EA7u Nguy\u1EC7n Archea"
+    portrait: {fileID: 0}
+    side: 0
+    text: "\"N\u1EBFu c\xF2n m\u1ED9t tia s\xE1ng n\xE0o l\u1EAFng nghe gi\u1EEFa tro t\xE0n c\u1EE7a v\u01B0\u01A1ng qu\u1ED1c n\xE0y... xin h\xE3y ban cho ch\xFAng t\xF4i m\u1ED9t Anh H\xF9ng.\""
+    commsDuration: 3.6
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "L\u1EDDi kh\u1EA9n c\u1EA7u c\u1EE7a c\u01B0 d\xE2n Archea \u0111\xE3 xuy\xEAn qua d\xF2ng th\u1EDDi gian v\u1EE1 v\u1EE5n. \xC1nh s\xE1ng tri\u1EC7u h\u1ED3i \u0111\xE3 \u0111\u01B0a ng\u01B0\u01A1i \u0111\u1EBFn L\xE0ng C\u1ED5."
+    commsDuration: 3.8
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "Ta l\xE0 Uriel. Th\u1EBF gi\u1EDBi n\xE0y \u0111\xE3 s\u1EE5p \u0111\u1ED5 qua 5 k\u1EF7 nguy\xEAn \u0111\u1EABm m\xE1u \u2014 ch\u1EC9 c\xF3 ng\u01B0\u01A1i m\u1EDBi \u0111\u1EE7 s\u1EE9c quay ng\u01B0\u1EE3c t\u1EEBng m\u1ED1c l\u1ECBch s\u1EED v\xE0 thu h\u1ED3i 4 M\u1EA3nh C\u1ED5 V\u1EADt."
+    commsDuration: 3.8
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "H\xE3y \u0111\u1EBFn tr\xF2 chuy\u1EC7n v\u1EDBi ta t\u1EA1i qu\u1EA3ng tr\u01B0\u1EDDng L\xE0ng ho\u1EB7c nh\u1EA5n [M] \u0111\u1EC3 m\u1EDF S\u1ED5 Bi\xEAn Ni\xEAn S\u1EED Archea."
+    commsDuration: 3.6

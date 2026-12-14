@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: windwalker_j02_lv25
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: windwalker_j02_lv25
+  displayName: "Ng\u1EF1 Phong B\u1ED9"
+  description: "1.7 AD + 0.5 AP, l\u01B0\u1EDBt 6.5m (d\xF9ng \u0111\u01B0\u1EE3c c\u1EA3 tr\xEAn kh\xF4ng). L\u01B0\u1EDBt kh\xF4ng va ch\u1EA1m xuy\xEAn \u0111\u1ECBch, k\xE9o theo lu\u1ED3ng gi\xF3 c\u1EAFt."
+  icon: {fileID: 21300000, guid: adf8f49f22062a64ca9f4c3305350b16, type: 3}
+  ownerClass: 1
+  ownerJob: 5
+  requiredLevel: 25
+  category: 0
+  baseCooldown: 5.5
+  adRatio: 1.7
+  apRatio: 0.5
+  damageType: 0
+  executionArchetype: 2
+  scalingPerLevel: 0.13
+  range: 6.5
+  vfxColor: {r: 0.45, g: 1, b: 0.78, a: 1}
+  vfxAssetId: status/haste
+  windup: 0.06
+  hitStop: 0.05
+  shake: 0.07
+  recovery: 0.12
+  allowAirCast: 1
+  requiresTargetPoint: 0

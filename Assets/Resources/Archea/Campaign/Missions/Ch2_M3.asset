@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb2c21d6f016b44d8437b48e66b136a, type: 3}
+  m_Name: Ch2_M3
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.HistoricalMissionData
+  missionId: Ch2_M3
+  chapterNumber: 2
+  missionIndexInChapter: 3
+  chapterTitle: "Ch\u01B0\u01A1ng 2 \u2014 Ph\u1EBF T\xEDch C\u1ED5 & Ph\xE1o \u0110\xE0i B\xF2 R\u1EEBng"
+  missionTitle: "Ph\xE1o \u0110\xE0i B\xF2 R\u1EEBng"
+  historicalDate: "\u0110\xEAm 05/11/N\u0103m 415 K\u1EF7 Nguy\xEAn Tro T\xE0n"
+  historicalSubtitle: "\u0110\xEAm C\xF4ng Ph\xE1 Ph\xE1o \u0110\xE0i B\xF2 R\u1EEBng"
+  missionMode: 3
+  sceneName: Ch2_M3_MinotaurCitadel
+  recommendedMinLevel: 26
+  recommendedMaxLevel: 30
+  rewardExp: 1480
+  rewardGold: 720
+  rewardRelicId: relic_ch2_citadel_seal
+  rewardRelicName: "M\u1EA3nh C\u1ED5 V\u1EADt 2/4 \u2014 M\u1EA3nh K\xFD \u1EE8c Ph\xE1o \u0110\xE0i"
+  requiredMissionIds:
+  - Ch2_M2
+  requiredRelicCount: 0
+  storySummary: "\u0110\u1ED9t k\xEDch ph\xE1o \u0111\xE0i x\u01B0\u01A1ng, v\u01B0\u1EE3t qua H\u1ED9 V\u1EC7 H\u1EAFc Gi\xE1p r\u1ED3i \u0111\xE1nh b\u1EA1i Ch\xFAa T\u1EC3 M\xEA Cung Minotaur (2 giai \u0111o\u1EA1n) \u0111\u1EC3 thu h\u1ED3i M\u1EA3nh C\u1ED5 V\u1EADt th\u1EE9 hai."
+  preMissionDialogue: "Minotaur: \"K\u1EBB n\xE0o d\xE1m b\u01B0\u1EDBc v\xE0o l\xE3nh \u0111\u1ECBa c\u1EE7a ta d\u01B0\u1EDBi tr\u01B0\u1EDBng k\u1EBB mang c\xE1nh v\xE0ng?!\""
+  postMissionDialogue: "Uriel: \"Hai m\u1EA3nh \u0111\xE3 v\u1EC1 tay. Khe th\u1EDDi gian ti\u1EBFp theo m\u1EDF t\u1EDBi C\u1ED5 Tr\u1EA5n ph\u01B0\u01A1ng \u0110\xF4ng \u0111ang ch\xECm trong y\xEAu kh\xED.\""

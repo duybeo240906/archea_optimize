@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb2c21d6f016b44d8437b48e66b136a, type: 3}
+  m_Name: Ch3_M3
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.HistoricalMissionData
+  missionId: Ch3_M3
+  chapterNumber: 3
+  missionIndexInChapter: 3
+  chapterTitle: "Ch\u01B0\u01A1ng 3 \u2014 C\u1ED5 Tr\u1EA5n & \u0110\u1EC1n Y\xEAu Ma"
+  missionTitle: "Ch\xEDnh \u0110i\u1EC7n Song Y\xEAu"
+  historicalDate: "B\xECnh Minh \u0110\u1ECF 22/03/N\u0103m 418 K\u1EF7 Nguy\xEAn Tro T\xE0n"
+  historicalSubtitle: "Tr\u1EADn Quy\u1EBFt Chi\u1EBFn Ch\xEDnh \u0110i\u1EC7n Song Y\xEAu"
+  missionMode: 3
+  sceneName: Ch3_M3_TwinYokaiSanctum
+  recommendedMinLevel: 40
+  recommendedMaxLevel: 45
+  rewardExp: 2500
+  rewardGold: 1220
+  rewardRelicId: relic_ch3_yokai_seal
+  rewardRelicName: "M\u1EA3nh C\u1ED5 V\u1EADt 3/4 \u2014 M\u1EA3nh K\xFD \u1EE8c Y\xEAu \u1EA4n"
+  requiredMissionIds:
+  - Ch3_M2
+  requiredRelicCount: 0
+  storySummary: "X\xF4ng v\xE0o ch\xEDnh \u0111i\u1EC7n y\xEAu ma, h\u1EA1 g\u1EE5c Y\xEAu T\u01B0\u1EDBng Canh C\u1ED5ng r\u1ED3i ti\xEAu di\u1EC7t c\u1EB7p Song Y\xEAu \u0110\u1ECF - Lam \u0111\u1EC3 thu h\u1ED3i M\u1EA3nh C\u1ED5 V\u1EADt th\u1EE9 ba."
+  preMissionDialogue: "C\u1EEDu V\u0129 H\u1ED3: \"K\u1EBB mang h\xE0o quang gi\u1EA3 t\u1EA1o l\u1EA1i ph\xE1i qu\xE2n c\u1EDD m\u1EDBi t\u1EDBi sao? Th\xFA v\u1ECB \u0111\u1EA5y!\""
+  postMissionDialogue: "Uriel: \"Ba ph\u1EA7n t\u01B0 phong \u1EA5n \u0111\xE3 v\u1EE1... Ch\u1EC9 c\xF2n M\u1EA3nh C\u1ED5 V\u1EADt cu\u1ED1i c\xF9ng d\u01B0\u1EDBi \u0111\xE1y V\u1EF1c \u0110\u1ECBa Ng\u1EE5c.\""

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: paladin_j02_lv25
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: paladin_j02_lv25
+  displayName: "Th\xE1nh Th\u01B0 Khai \u1EA4n"
+  description: "1.9 AP, t\u1EA7m 10.5m. R\xFAt s\xE1ch ph\xE9p ph\xF3ng 1 lu\u1ED3ng c\u1EA7u th\xE1nh quang n\u1ED5 s\xE1t th\u01B0\u01A1ng ph\xE9p khi ch\u1EA1m m\u1EE5c ti\xEAu."
+  icon: {fileID: 21300000, guid: e76d890a2a648f347a14f59591693bab, type: 3}
+  ownerClass: 0
+  ownerJob: 2
+  requiredLevel: 25
+  category: 0
+  baseCooldown: 7
+  adRatio: 0
+  apRatio: 1.9
+  damageType: 1
+  executionArchetype: 1
+  scalingPerLevel: 0.13
+  range: 10.5
+  vfxColor: {r: 1, g: 0.92, b: 0.52, a: 1}
+  vfxAssetId: projectiles/magic-missile
+  windup: 0.14
+  hitStop: 0.05
+  shake: 0.07
+  recovery: 0.16
+  allowAirCast: 1
+  requiresTargetPoint: 0

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: windwalker_j11_lv70
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: windwalker_j11_lv70
+  displayName: "C\u1EEDu Thi\xEAn Cu\u1ED3ng Phong"
+  description: "4.5 AD + 2.2 AP, v\xF9ng 8.0m. Bay l\u01A1 l\u1EEDng v\u1EBD v\xF2ng Th\xE1i C\u1EF1c gi\xF3 g\u1ECDi si\xEAu b\xE3o c\xE0n qu\xE9t to\xE0n chi\u1EBFn tr\u01B0\u1EDDng trong 2.0s, h\xFAt to\xE0n b\u1ED9 qu\xE1i v\xE0o t\xE2m r\u1ED3i ch\xE9m n\xE1t b\u1EB1ng 1 nh\xE1t gi\xF3 c\u1EAFt ngang."
+  icon: {fileID: 21300000, guid: a36b84a4a04fae04aa16aa9a6aca3a76, type: 3}
+  ownerClass: 1
+  ownerJob: 5
+  requiredLevel: 70
+  category: 1
+  baseCooldown: 27
+  adRatio: 4.5
+  apRatio: 2.2
+  damageType: 2
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 8
+  vfxColor: {r: 0.45, g: 1, b: 0.78, a: 1}
+  vfxAssetId: ice/blizzard-vortex
+  windup: 0.24
+  hitStop: 0.18
+  shake: 0.28
+  recovery: 0.26
+  allowAirCast: 1
+  requiresTargetPoint: 1

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 989aecbaf6d06db45a57f1169ed70012, type: 3}
+  m_Name: charm_revive_bell
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.ConsumableItemData
+  itemId: charm_revive_bell
+  displayName: "Chu\xF4ng Chi\xEAu H\u1ED3n"
+  category: 2
+  shortTag: "H\u1ED3i Sinh"
+  description: "Co-op: C\u1EE9u \u0111\u1ED3ng \u0111\u1ED9i g\u1EE5c g\u1EA7n nh\u1EA5t trong 6 \xF4 ch\u1EC9 m\u1EA5t 0.5s (h\u1ED3i 75% HP). Solo: B\xF9a B\u1EA5t Khu\u1EA5t 90s \u2014 ch\u1EB7n 1 \u0111\xF2n ch\xED t\u1EED (gi\u1EEF 1 HP, h\u1ED3i 25% HP, b\u1EA5t t\u1EED 2s), t\u1ED1i \u0111a 1 l\u1EA7n/m\xE0n."
+  icon: {fileID: 21300000, guid: 70e922b652bd00045ad547e40003db46, type: 3}
+  worldPickupSprite: {fileID: 21300000, guid: 70e922b652bd00045ad547e40003db46, type: 3}
+  vfxTint: {r: 1, g: 0.86, b: 0.42, a: 1}
+  goldPrice: 600
+  sellPrice: 300
+  maxStashStack: 3
+  unlockRunTier: 2
+  effectType: 9
+  primaryValue: 0.75
+  secondaryValue: 0.25
+  durationSeconds: 90
+  cooldownSeconds: 60
+  cooldownGroup: 4
+  allowInPvP: 1

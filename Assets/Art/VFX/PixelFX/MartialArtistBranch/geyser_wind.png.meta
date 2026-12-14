@@ -1,0 +1,4530 @@
+fileFormatVersion: 2
+guid: 9d2448d895af12742b8cce43640234e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1397804756116138842
+    second: geyser_wind_0
+  - first:
+      213: -318856087636130306
+    second: geyser_wind_1
+  - first:
+      213: -5430078345683944852
+    second: geyser_wind_2
+  - first:
+      213: -196290846562894306
+    second: geyser_wind_3
+  - first:
+      213: 8134442254411296704
+    second: geyser_wind_4
+  - first:
+      213: -6416447108643088676
+    second: geyser_wind_5
+  - first:
+      213: -6658644680374959927
+    second: geyser_wind_6
+  - first:
+      213: -5197375101802387059
+    second: geyser_wind_7
+  - first:
+      213: 6808459594038654258
+    second: geyser_wind_8
+  - first:
+      213: 1692240250980907035
+    second: geyser_wind_9
+  - first:
+      213: 2165199798094547952
+    second: geyser_wind_10
+  - first:
+      213: 7107301039005053292
+    second: geyser_wind_11
+  - first:
+      213: 5746541382345746523
+    second: geyser_wind_12
+  - first:
+      213: -2500091440592116960
+    second: geyser_wind_13
+  - first:
+      213: -8487406012950341614
+    second: geyser_wind_14
+  - first:
+      213: 3104253790841603961
+    second: geyser_wind_15
+  - first:
+      213: -5469514944406053573
+    second: geyser_wind_16
+  - first:
+      213: -8524211800357371968
+    second: geyser_wind_17
+  - first:
+      213: -5248325807063171230
+    second: geyser_wind_18
+  - first:
+      213: -6188220707358893547
+    second: geyser_wind_19
+  - first:
+      213: 3307763144532708723
+    second: geyser_wind_20
+  - first:
+      213: -6945653122364810477
+    second: geyser_wind_21
+  - first:
+      213: -910804583534721927
+    second: geyser_wind_22
+  - first:
+      213: 3540285197112307027
+    second: geyser_wind_23
+  - first:
+      213: 5695968147607526687
+    second: geyser_wind_24
+  - first:
+      213: -3591832223192575077
+    second: geyser_wind_25
+  - first:
+      213: -1560618143726412049
+    second: geyser_wind_26
+  - first:
+      213: 3932835748105153058
+    second: geyser_wind_27
+  - first:
+      213: 704996026388281535
+    second: geyser_wind_28
+  - first:
+      213: -3049743888522944042
+    second: geyser_wind_29
+  - first:
+      213: 8373979509098900112
+    second: geyser_wind_30
+  - first:
+      213: 6053610835928775800
+    second: geyser_wind_31
+  - first:
+      213: 4996633983591149278
+    second: geyser_wind_32
+  - first:
+      213: 2408789850354091621
+    second: geyser_wind_33
+  - first:
+      213: -4563797840621206513
+    second: geyser_wind_34
+  - first:
+      213: -7492064861497756036
+    second: geyser_wind_35
+  - first:
+      213: -8162938503674957687
+    second: geyser_wind_36
+  - first:
+      213: 6148997584377415515
+    second: geyser_wind_37
+  - first:
+      213: -2448636488542620068
+    second: geyser_wind_38
+  - first:
+      213: 3705951498377905669
+    second: geyser_wind_39
+  - first:
+      213: 341769685682098940
+    second: geyser_wind_40
+  - first:
+      213: -8404101367401472711
+    second: geyser_wind_41
+  - first:
+      213: -7519373925054376528
+    second: geyser_wind_42
+  - first:
+      213: 5744601221384542455
+    second: geyser_wind_43
+  - first:
+      213: 1452131421888848852
+    second: geyser_wind_44
+  - first:
+      213: 2754361330539704702
+    second: geyser_wind_45
+  - first:
+      213: 1892784671398657460
+    second: geyser_wind_46
+  - first:
+      213: 313697182095661656
+    second: geyser_wind_47
+  - first:
+      213: -1122891763964346100
+    second: geyser_wind_48
+  - first:
+      213: 2026381050568543322
+    second: geyser_wind_49
+  - first:
+      213: -2983057300499679011
+    second: geyser_wind_50
+  - first:
+      213: -9039599669252470441
+    second: geyser_wind_51
+  - first:
+      213: -2908376161856092358
+    second: geyser_wind_52
+  - first:
+      213: -6615926483237561915
+    second: geyser_wind_53
+  - first:
+      213: 794963690567106932
+    second: geyser_wind_54
+  - first:
+      213: -998358799410841484
+    second: geyser_wind_55
+  - first:
+      213: -4951843650703076539
+    second: geyser_wind_56
+  - first:
+      213: 7686968840435178337
+    second: geyser_wind_57
+  - first:
+      213: -4676980223021978660
+    second: geyser_wind_58
+  - first:
+      213: 1203572251836204242
+    second: geyser_wind_59
+  - first:
+      213: -3557554783435539511
+    second: geyser_wind_60
+  - first:
+      213: 6417261680801074874
+    second: geyser_wind_61
+  - first:
+      213: -5544559581781395100
+    second: geyser_wind_62
+  - first:
+      213: 5046465320624638202
+    second: geyser_wind_63
+  - first:
+      213: 4432475553114073739
+    second: geyser_wind_64
+  - first:
+      213: -7009929968765044635
+    second: geyser_wind_65
+  - first:
+      213: -7524170626644511420
+    second: geyser_wind_66
+  - first:
+      213: 8379176359122740769
+    second: geyser_wind_67
+  - first:
+      213: -3522150646779904938
+    second: geyser_wind_68
+  - first:
+      213: -635446843826181389
+    second: geyser_wind_69
+  - first:
+      213: -568633740224450265
+    second: geyser_wind_70
+  - first:
+      213: 3042551011314038546
+    second: geyser_wind_71
+  - first:
+      213: 7844553127612848219
+    second: geyser_wind_72
+  - first:
+      213: 2380408360129202723
+    second: geyser_wind_73
+  - first:
+      213: 8689034673019082559
+    second: geyser_wind_74
+  - first:
+      213: -3571678305799924911
+    second: geyser_wind_75
+  - first:
+      213: 8479443015935834921
+    second: geyser_wind_76
+  - first:
+      213: 5123114349561019990
+    second: geyser_wind_77
+  - first:
+      213: -4511600419136681980
+    second: geyser_wind_78
+  - first:
+      213: -8318952692238498822
+    second: geyser_wind_79
+  - first:
+      213: 5915323050379130220
+    second: geyser_wind_80
+  - first:
+      213: 6153626802543623420
+    second: geyser_wind_81
+  - first:
+      213: 6568422985381451072
+    second: geyser_wind_82
+  - first:
+      213: -873458115480691372
+    second: geyser_wind_83
+  - first:
+      213: 6335768828106895521
+    second: geyser_wind_84
+  - first:
+      213: -7980577534115708977
+    second: geyser_wind_85
+  - first:
+      213: 1753161808233884889
+    second: geyser_wind_86
+  - first:
+      213: 308272444722845029
+    second: geyser_wind_87
+  - first:
+      213: -7210774061720020208
+    second: geyser_wind_88
+  - first:
+      213: 9081815294371828926
+    second: geyser_wind_89
+  - first:
+      213: 4711696452435158845
+    second: geyser_wind_90
+  - first:
+      213: 2506584771448007387
+    second: geyser_wind_91
+  - first:
+      213: -787961447300382348
+    second: geyser_wind_92
+  - first:
+      213: 7362701050957101340
+    second: geyser_wind_93
+  - first:
+      213: 3753093387901128694
+    second: geyser_wind_94
+  - first:
+      213: 6762210412466596260
+    second: geyser_wind_95
+  - first:
+      213: 8526832169584738122
+    second: geyser_wind_96
+  - first:
+      213: -8059392193576370697
+    second: geyser_wind_97
+  - first:
+      213: 3440769351377660224
+    second: geyser_wind_98
+  - first:
+      213: -685714749297948555
+    second: geyser_wind_99
+  - first:
+      213: 5868599062940218678
+    second: geyser_wind_100
+  - first:
+      213: 1620064918328075874
+    second: geyser_wind_101
+  - first:
+      213: -2618865370222598348
+    second: geyser_wind_102
+  - first:
+      213: 5662759441639126939
+    second: geyser_wind_103
+  - first:
+      213: 6848983358753422646
+    second: geyser_wind_104
+  - first:
+      213: 1645058845598088233
+    second: geyser_wind_105
+  - first:
+      213: -6728281053956425432
+    second: geyser_wind_106
+  - first:
+      213: -6172707885420253693
+    second: geyser_wind_107
+  - first:
+      213: 9000015991992838718
+    second: geyser_wind_108
+  - first:
+      213: -8666439442379422293
+    second: geyser_wind_109
+  - first:
+      213: -4080083815615369853
+    second: geyser_wind_110
+  - first:
+      213: -5729997777170132669
+    second: geyser_wind_111
+  - first:
+      213: -1014258163135521776
+    second: geyser_wind_112
+  - first:
+      213: -1058615092261484047
+    second: geyser_wind_113
+  - first:
+      213: -4049272774627637925
+    second: geyser_wind_114
+  - first:
+      213: -4766321657627316432
+    second: geyser_wind_115
+  - first:
+      213: 7412110978215351765
+    second: geyser_wind_116
+  - first:
+      213: 833735415674017185
+    second: geyser_wind_117
+  - first:
+      213: 2605259061048250793
+    second: geyser_wind_118
+  - first:
+      213: -1328305230477528690
+    second: geyser_wind_119
+  - first:
+      213: 8841804111146077993
+    second: geyser_wind_120
+  - first:
+      213: -5450111640064990443
+    second: geyser_wind_121
+  - first:
+      213: 1083939785844602590
+    second: geyser_wind_122
+  - first:
+      213: 4509976347404857444
+    second: geyser_wind_123
+  - first:
+      213: 4088915430192664572
+    second: geyser_wind_124
+  - first:
+      213: -6955929588388206790
+    second: geyser_wind_125
+  - first:
+      213: 7142216589232873860
+    second: geyser_wind_126
+  - first:
+      213: 778445251711693758
+    second: geyser_wind_127
+  - first:
+      213: -7446182608845851055
+    second: geyser_wind_128
+  - first:
+      213: 3575763632168627158
+    second: geyser_wind_129
+  - first:
+      213: 1252542831471489823
+    second: geyser_wind_130
+  - first:
+      213: 7099950531164825508
+    second: geyser_wind_131
+  - first:
+      213: 5984541772391384676
+    second: geyser_wind_132
+  - first:
+      213: 5511140459530817627
+    second: geyser_wind_133
+  - first:
+      213: 2381293642794667007
+    second: geyser_wind_134
+  - first:
+      213: 352111058717990195
+    second: geyser_wind_135
+  - first:
+      213: -7540843242607803163
+    second: geyser_wind_136
+  - first:
+      213: 7076333186723015834
+    second: geyser_wind_137
+  - first:
+      213: 232187582627917864
+    second: geyser_wind_138
+  - first:
+      213: -2128609087051695296
+    second: geyser_wind_139
+  - first:
+      213: 8812923645556923317
+    second: geyser_wind_140
+  - first:
+      213: 4606603516502249423
+    second: geyser_wind_141
+  - first:
+      213: -2405960958364383690
+    second: geyser_wind_142
+  - first:
+      213: 429301825185035311
+    second: geyser_wind_143
+  - first:
+      213: 147036542974949837
+    second: geyser_wind_144
+  - first:
+      213: 1619125870834613333
+    second: geyser_wind_145
+  - first:
+      213: -4440499184670040258
+    second: geyser_wind_146
+  - first:
+      213: -7497068355639741999
+    second: geyser_wind_147
+  - first:
+      213: 740964188992635174
+    second: geyser_wind_148
+  - first:
+      213: -7373640247962523820
+    second: geyser_wind_149
+  - first:
+      213: -3195856760648554206
+    second: geyser_wind_150
+  - first:
+      213: -1833821531845737913
+    second: geyser_wind_151
+  - first:
+      213: -5377191288007540760
+    second: geyser_wind_152
+  - first:
+      213: 5446042005017845505
+    second: geyser_wind_153
+  - first:
+      213: 632220998582196829
+    second: geyser_wind_154
+  - first:
+      213: -2654248917991014148
+    second: geyser_wind_155
+  - first:
+      213: -7266259219623657321
+    second: geyser_wind_156
+  - first:
+      213: 1586321802658178174
+    second: geyser_wind_157
+  - first:
+      213: -2227210387585313625
+    second: geyser_wind_158
+  - first:
+      213: -561261066789363782
+    second: geyser_wind_159
+  - first:
+      213: 1483700036915275403
+    second: geyser_wind_160
+  - first:
+      213: 5498761885461591017
+    second: geyser_wind_161
+  - first:
+      213: -416226241881008047
+    second: geyser_wind_162
+  - first:
+      213: 5970875825085828378
+    second: geyser_wind_163
+  - first:
+      213: -4037543799493240078
+    second: geyser_wind_164
+  - first:
+      213: -4154926975841232901
+    second: geyser_wind_165
+  - first:
+      213: -2410192041976369588
+    second: geyser_wind_166
+  - first:
+      213: 14004953213164970
+    second: geyser_wind_167
+  - first:
+      213: 6901406736632594837
+    second: geyser_wind_168
+  - first:
+      213: -7513465016708527224
+    second: geyser_wind_169
+  - first:
+      213: 6431132169857503547
+    second: geyser_wind_170
+  - first:
+      213: 106262881514661306
+    second: geyser_wind_171
+  - first:
+      213: 1809467258593447606
+    second: geyser_wind_172
+  - first:
+      213: -2280593676539013403
+    second: geyser_wind_173
+  - first:
+      213: 2711662372506261287
+    second: geyser_wind_174
+  - first:
+      213: 5265885233824620255
+    second: geyser_wind_175
+  - first:
+      213: 6229062224935222233
+    second: geyser_wind_176
+  - first:
+      213: 8274359124812015076
+    second: geyser_wind_177
+  - first:
+      213: -4008176108951375954
+    second: geyser_wind_178
+  - first:
+      213: 2908200602864919815
+    second: geyser_wind_179
+  - first:
+      213: -6159568083920125435
+    second: geyser_wind_180
+  - first:
+      213: 4657238482268762300
+    second: geyser_wind_181
+  - first:
+      213: 905073837523896736
+    second: geyser_wind_182
+  - first:
+      213: 101875546960824509
+    second: geyser_wind_183
+  - first:
+      213: 8356414605638109104
+    second: geyser_wind_184
+  - first:
+      213: -8986919957000848932
+    second: geyser_wind_185
+  - first:
+      213: -875246801890472855
+    second: geyser_wind_186
+  - first:
+      213: 5562846624297853811
+    second: geyser_wind_187
+  - first:
+      213: 9148757457547574809
+    second: geyser_wind_188
+  - first:
+      213: 4535475832402444671
+    second: geyser_wind_189
+  - first:
+      213: -4022382945839156987
+    second: geyser_wind_190
+  - first:
+      213: 3957940195402697994
+    second: geyser_wind_191
+  - first:
+      213: 2543125302405766829
+    second: geyser_wind_192
+  - first:
+      213: 4753905500543653730
+    second: geyser_wind_193
+  - first:
+      213: -6199221116586684619
+    second: geyser_wind_194
+  - first:
+      213: 1854683871774577439
+    second: geyser_wind_195
+  - first:
+      213: 780558313390286751
+    second: geyser_wind_196
+  - first:
+      213: -5797646646833570807
+    second: geyser_wind_197
+  - first:
+      213: 6432069864384118322
+    second: geyser_wind_198
+  - first:
+      213: 5681829421970475679
+    second: geyser_wind_199
+  - first:
+      213: -2457212853572472176
+    second: geyser_wind_200
+  - first:
+      213: -7427279103297336675
+    second: geyser_wind_201
+  - first:
+      213: 2961714980563507867
+    second: geyser_wind_202
+  - first:
+      213: -3124281179143864574
+    second: geyser_wind_203
+  - first:
+      213: -8930591792984459203
+    second: geyser_wind_204
+  - first:
+      213: 2363510041863491723
+    second: geyser_wind_205
+  - first:
+      213: 1537308584513689808
+    second: geyser_wind_206
+  - first:
+      213: 6153152647065008754
+    second: geyser_wind_207
+  - first:
+      213: 3961692026278901362
+    second: geyser_wind_208
+  - first:
+      213: -7816408357888612169
+    second: geyser_wind_209
+  - first:
+      213: -4364337964399330399
+    second: geyser_wind_210
+  - first:
+      213: 2824552946336481934
+    second: geyser_wind_211
+  - first:
+      213: -7184212516021651431
+    second: geyser_wind_212
+  - first:
+      213: 1069929903905891236
+    second: geyser_wind_213
+  - first:
+      213: 1938568594862922279
+    second: geyser_wind_214
+  - first:
+      213: -3658658794920378715
+    second: geyser_wind_215
+  - first:
+      213: -1963203883130835433
+    second: geyser_wind_216
+  - first:
+      213: 2237071682902075199
+    second: geyser_wind_217
+  - first:
+      213: 9023982854275793435
+    second: geyser_wind_218
+  - first:
+      213: 3105362497381211127
+    second: geyser_wind_219
+  - first:
+      213: 391862056355288454
+    second: geyser_wind_220
+  - first:
+      213: -6297171156390819509
+    second: geyser_wind_221
+  - first:
+      213: -7982347346337374964
+    second: geyser_wind_222
+  - first:
+      213: 5096746025520656525
+    second: geyser_wind_223
+  - first:
+      213: 180018097790937298
+    second: geyser_wind_224
+  - first:
+      213: 1203370148361966759
+    second: geyser_wind_225
+  - first:
+      213: 8034171088116765405
+    second: geyser_wind_226
+  - first:
+      213: 6214951953812999650
+    second: geyser_wind_227
+  - first:
+      213: 2507781565157628092
+    second: geyser_wind_228
+  - first:
+      213: 1733647428462121468
+    second: geyser_wind_229
+  - first:
+      213: 1059457814136315443
+    second: geyser_wind_230
+  - first:
+      213: 6830766143830259323
+    second: geyser_wind_231
+  - first:
+      213: -5558790320832359200
+    second: geyser_wind_232
+  - first:
+      213: -2594018952896446307
+    second: geyser_wind_233
+  - first:
+      213: 6117081851771520735
+    second: geyser_wind_234
+  - first:
+      213: -8388197176163684431
+    second: geyser_wind_235
+  - first:
+      213: -782711336774779040
+    second: geyser_wind_236
+  - first:
+      213: -6307695828977122368
+    second: geyser_wind_237
+  - first:
+      213: 1184311166875187290
+    second: geyser_wind_238
+  - first:
+      213: 9017717578246639909
+    second: geyser_wind_239
+  - first:
+      213: -2186366149629030819
+    second: geyser_wind_240
+  - first:
+      213: 6327085946169025574
+    second: geyser_wind_241
+  - first:
+      213: 8376714638486985447
+    second: geyser_wind_242
+  - first:
+      213: 8981043569110653288
+    second: geyser_wind_243
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: geyser_wind_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2016
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f21f0cb6309675489ef7a46f8e6b87e
+      internalID: -1123777903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_001
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 2016
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10f81e17922fcae41986b07bbcc2bd72
+      internalID: -10040662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_002
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 2016
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2dca0d34647bb844b784e864b53a67f
+      internalID: 831627415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_003
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 2016
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49460ff0db5bb6f4f9a82073454c4064
+      internalID: 1325497541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_004
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 2016
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35bc4598802ec5d46a82adf9eba205db
+      internalID: 813266411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_005
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 2016
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b187f52282bfda4a947f7f3f42fe5e8
+      internalID: -1251280854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_006
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 2016
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28a5b92d1fb3f8c48a301b94dde7dc81
+      internalID: 314866250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_007
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 2016
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a720271ce611e44786b0c478f446b0a
+      internalID: -2020935407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_008
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 2016
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d3734f181ec87040993b3188b75a363
+      internalID: -925955381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_009
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 2016
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a597614b7d75b14c91f9651530439c0
+      internalID: -238150466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_010
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 2016
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 835e8fb2ef340424ea08df0c70976e45
+      internalID: 351473274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_011
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 2016
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfa01beb496affe4fb13a41d2a91e315
+      internalID: -1732731354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1848
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ad1c3bc8466765459527a7816072027
+      internalID: -1601877908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_013
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1848
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63b6199687a160d4ea42d3d4f1d7b3b4
+      internalID: 481320911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_014
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1848
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99a5e99d4fa3101449f1bb6ee277ad2e
+      internalID: -42726178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_015
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1848
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bf250832d9b48144b8fddd2a7d54e64
+      internalID: -1231016608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_016
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1848
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ec620abb0b60f94ba6ae977dbe1c5ba
+      internalID: -1586268760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_017
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1848
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfa039ff76d366148ac3f644cd85973d
+      internalID: -807525907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_018
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1848
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a700466d32e602d47ab87fb8f32403d5
+      internalID: -471946609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_019
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1848
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36adae4b8c09f954688f070f52ae4edd
+      internalID: -1951087304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_020
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1848
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e00bb83f3e5e12841953cc9f907a4e38
+      internalID: -1484753563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_021
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1848
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 400c314c78f707849bd4426561f338ab
+      internalID: 1333886484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_022
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1848
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a929a12798e1c74a9128adcf130eee9
+      internalID: -1696695988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_023
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1848
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd91965bec643d34286ae6e5cc8b1eab
+      internalID: -547477149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1680
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8225a95463c6bc94b941f7a68261dc10
+      internalID: 1404296409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_025
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1680
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2235237987f86204a9bcd2a19a31ef56
+      internalID: 2022623059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_026
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1680
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4305957b66a5e5c4caafe68a227ffff5
+      internalID: 1476881406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_027
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1680
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb50d1e87bdea9143a5b608dc70c89cf
+      internalID: 1799823957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_028
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1680
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e41c13982d0ef9d48a5d787e2614596a
+      internalID: 1081792125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_029
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1680
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f95db351adab77245915477e5dea3794
+      internalID: -1677407699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_030
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1680
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d486d8ee7e9d95b4fa026cb3771833e8
+      internalID: 929449185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_031
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1680
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dfeadb54f45f684fa76e3b5edb92f5e
+      internalID: 94476066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_032
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1680
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1c6dc8180e28d04b923cf58ff99f2fd
+      internalID: -148307698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_033
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1680
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba0ed4f9a4ddc244a94b616af31c9226
+      internalID: -929670120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_034
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1680
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93dfbb6890b4ab0448d1e1c2f89588fa
+      internalID: -899917617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_035
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1680
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03543de509c98ea4584c951e506b1ba9
+      internalID: -147542558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1512
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d54f366cd5c14d74b80e2e4985351b6f
+      internalID: -1406746269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_037
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1512
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe239e16f70586e4a86876a7527c3093
+      internalID: 1041125474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_038
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1512
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d130587d3101d5141ae712f04dd99fab
+      internalID: 1684185659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_039
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1512
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb192dc40a31be24ead53b725b17252c
+      internalID: 2098407531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_040
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1512
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a0b26d6364ceec42b3a722a15192730
+      internalID: 2120403346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_041
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1512
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75c88b6c8237f314099f40b1555f9b6e
+      internalID: -1615345346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_042
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1512
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b6eaccb6828da4caad1f726f4748b9
+      internalID: 1393028230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_043
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1512
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 316aeb5f0edd8eb44be63a207bfaa753
+      internalID: -1915458318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_044
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1512
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2a757821703c5b4ebacaa1b43ad7737
+      internalID: 1280073754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_045
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1512
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e876b0c65f3d874c954694e8760e2e2
+      internalID: 1815213694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_046
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1512
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9393dec63cdc2644af03913e306c1f0
+      internalID: 1944750244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_047
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1512
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b77367d144212d9479aeed4c5d6634d7
+      internalID: -989690237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aba1242d2ffc76f41a77ee3a86c97188
+      internalID: 613541638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_049
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6c6741939812e54d97016d2e501a248
+      internalID: -1995651774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_050
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30e93781c0dc2764daea14056b2317fc
+      internalID: 973249667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_051
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ba93654b0b1e5245bca7d3f175a48b3
+      internalID: -1344104875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_052
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a636ddd060a987546bf1f2fad407c90b
+      internalID: -1808280230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_053
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 768561fe629354f4ebce008bfd509bc2
+      internalID: -1995904234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_054
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a43db43876136e646a5084a3c7d872ee
+      internalID: -649835216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_055
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7973266182623a84c8c2cb204ba00434
+      internalID: 1134869078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_056
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4651c298ac93a54f9c21e7fdffef33e
+      internalID: 879473623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_057
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4052189206b271044a129d2ca73b6b4d
+      internalID: 984881283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_058
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea5439dda19419644bcdb771763a407d
+      internalID: -557003321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_059
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e222a9af4acf8c149bb13aad780c9b92
+      internalID: 983516053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a0f3c61132e43f49866494e6e63d7eb
+      internalID: -552245163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_061
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f1447caa2515d3469862875d624aa3b
+      internalID: 407605953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_062
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ae18b272a2af6041bd2e2c8bb312c15
+      internalID: 432665326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_063
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5fcbe30413bfc440b59ce3f6bcf6b6f
+      internalID: -551536568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_064
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbfa0b30b06a0ba4bb80212255ada94c
+      internalID: 1919829301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_065
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 661ac6c8f5e4280489edbfdd4d2c3fe7
+      internalID: -1353543321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_066
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f737f6847d60ccd40852164db7bcc839
+      internalID: -53615118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_067
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d977d4e45eb5fe643a35a5d8b73b86c4
+      internalID: -1044049592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_068
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f19fc246d8f2664f96c314dd127a84b
+      internalID: -1592481208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_069
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7825e4554925604d85a6c5c81caeac0
+      internalID: -633800500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_070
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8008397b649333541bebd1a8c15a2152
+      internalID: -671149886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_071
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 810eb6e15d2149e4fa0ef1d953820193
+      internalID: -1024223078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f24b71fa483404885fd74ed3a5a4db
+      internalID: -871713511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_073
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e24f8b94fa0c9de41a911b532f3d5201
+      internalID: 1030710799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_074
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a676d91f0a476d94081ae46e91cc5bb2
+      internalID: -501596358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_075
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6cc6320c408852448771520443d80bf
+      internalID: -752336031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_076
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfc162aa34c0ac24c84a95758154b2ee
+      internalID: -1555646387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_077
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78d991f4661c7414b8181f0f3c45187c
+      internalID: -439454005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_078
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 219096a9abdcbde4ba2f43afd5914d5c
+      internalID: -1618690003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_079
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3bf081fa5a75db4cba92aebabf31f20
+      internalID: -432229496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_080
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3af32c1cd10132c4d8e58a95fb0a1566
+      internalID: 1326946952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_081
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af25e4dd62784d469b5ee4059b6c7e2
+      internalID: 1763852922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_082
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a92575c3104564daaf5bdfe75c8fc8
+      internalID: 1839436005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_083
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd75ee7fc51467d4bb0c3f4d468a6cdd
+      internalID: 1133096391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb4d709fd15d2cd49a0f164b01c4626a
+      internalID: -2118892131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_085
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1962ecdb344bff4891d7d0eceaef505
+      internalID: 648490501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_086
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b15218684d1c4d42b10830051653821
+      internalID: 1362608117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_087
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8861a8f0bc6a04042a0f0b6134943f96
+      internalID: -1974130888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_088
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e8bffbb1b199ef43b9b6dad43286ca5
+      internalID: 1540876963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_089
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ac791c1245d0b740ae916a4bc4318a5
+      internalID: -815705814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_090
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1611c7a68adf1649abe7bf7f6003960
+      internalID: 1565874740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_091
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a88f46c4b104bc44889670812348c56
+      internalID: -999878297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_092
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3150c106ded64042ba5852bea76bb29
+      internalID: -1995527658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_093
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02f26ad4523511742b753a55598b94b0
+      internalID: -567429880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_094
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 942b640f35956d947875046428c2ff6a
+      internalID: 762254207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_095
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffb4852c49059244fb35b628ad746c08
+      internalID: 529007745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_096
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47a854fa483be5c4e8fc47a6553a5da0
+      internalID: -422012208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_097
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29b80d9cafd23af46896e1c61eff1dde
+      internalID: 205019773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_098
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 699699bf6c9480f49868d14129eead2e
+      internalID: -537008137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_099
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0c45344bea3bd14eb74e42a771bd1bd
+      internalID: 713633792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_100
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 573692f648b8c00479ff72ff72c19236
+      internalID: 5868599062940218678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_101
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf1aec75ae10fa24dbeb0a27d1725e4c
+      internalID: 1620064918328075874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_102
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f1a7d32cfaa52748b8464c5a7d03794
+      internalID: -2618865370222598348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_103
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9344240fb6c1921419c61ae744118060
+      internalID: 5662759441639126939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_104
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c82400fea5ed18a459258e1be375cd72
+      internalID: 6848983358753422646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_105
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c492d30177ac39d428f623a67ac0dbe2
+      internalID: 1645058845598088233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_106
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7347f1dfa50a79f4987e0a32ee783244
+      internalID: -6728281053956425432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_107
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d4804695c684aa48b95258d5e525756
+      internalID: -6172707885420253693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75bb1f6e7c760fe4fb9385491fdb001a
+      internalID: 9000015991992838718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_109
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c53ceac30318c7e4fb36a3a829bb01e1
+      internalID: -8666439442379422293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_110
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53d95537d918fa743b94a4a97f18dbfd
+      internalID: -4080083815615369853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_111
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25d95ff8861d90547a9a0b1de7a6dad7
+      internalID: -5729997777170132669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_112
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72c36da918c37314ead8c9e332a1b65e
+      internalID: -1014258163135521776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_113
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 438e24e8487756440a1a273569e3e23a
+      internalID: -1058615092261484047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_114
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f31d63f264bb2934ca88b9dc8c804af0
+      internalID: -4049272774627637925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_115
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a5cc7345f84d6f448ac52d10d01ee3e
+      internalID: -4766321657627316432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_116
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11242019de72ff049873b50659bf711e
+      internalID: 7412110978215351765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_117
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 915e1df5b628a4044b3501a74f79c372
+      internalID: 833735415674017185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_118
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ac032ed29b1ab41b80332248fc9269
+      internalID: 2605259061048250793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_119
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf58c6af98ad7774a8b31da41aa5d799
+      internalID: -1328305230477528690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5819a2c816975204783da55b7dabb8f8
+      internalID: 8841804111146077993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_121
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 083de1dd652464648ac8e6ee27028fdb
+      internalID: -5450111640064990443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_122
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29d70fbcf0749ea499a1cefc28ee63da
+      internalID: 1083939785844602590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_123
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce936823b7fca7b43a1d24aa6a672718
+      internalID: 4509976347404857444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_124
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4843df78c9e78854fb5479b93283a558
+      internalID: 4088915430192664572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_125
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65a64b8d1d765104cbef5d93a63e214f
+      internalID: -6955929588388206790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_126
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c81a4324adb9aa4ea9a804533bfd1fd
+      internalID: 7142216589232873860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_127
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04ab77df2f1126544ac54d33b871ad1a
+      internalID: 778445251711693758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_128
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 117735df5580d884e84c45cbbe8f6b8a
+      internalID: -7446182608845851055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_129
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d0c74bad2fdb4d4ea33b9b8b5913ef8
+      internalID: 3575763632168627158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_130
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae095b71198ac74468e6aa2b2f8a9743
+      internalID: 1252542831471489823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_131
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90470801a6d757f43af3edab3c5419e7
+      internalID: 7099950531164825508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_132
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ca29bfcf19886149b4cea55374549f0
+      internalID: 5984541772391384676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_133
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52e7351d739dbe44a825b6e5214705bc
+      internalID: 5511140459530817627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_134
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9bb846fd09e34642b15abbcd7d59f0f
+      internalID: 2381293642794667007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_135
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5656b5d9765266746ab76a2c160ce916
+      internalID: 352111058717990195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_136
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4015f50bb9bab64aacc6aef38e528af
+      internalID: -7540843242607803163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_137
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80ac9bd9e89faf942976b85a8a2f5463
+      internalID: 7076333186723015834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_138
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83bbac7dc732c5746991f8e1d4e8bab4
+      internalID: 232187582627917864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_139
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49164617ee092854db9beac4cbf32a8d
+      internalID: -2128609087051695296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_140
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e115c8acc669e154a83f55341c407281
+      internalID: 8812923645556923317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_141
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2327a552dc9e9d24aa1947329a9753a4
+      internalID: 4606603516502249423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_142
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47747e1f18720c34994b297b4ee2391d
+      internalID: -2405960958364383690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_143
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9642c6b61b86ea448ae2a56a41d4527e
+      internalID: 429301825185035311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_144
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 366d4417cbbff3945b7a38f1ecdc3ef1
+      internalID: 147036542974949837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_145
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc39a8be31dcc684d99ae7043485e73c
+      internalID: 1619125870834613333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_146
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6736762a56b88b4458f7da0e7e6862da
+      internalID: -4440499184670040258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_147
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1aa81ff562defa644a336479f68691fd
+      internalID: -7497068355639741999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_148
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 948f55f51a3278848826fc6a57909f48
+      internalID: 740964188992635174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_149
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fda5d6ad4da1dd429030797f1c635a4
+      internalID: -7373640247962523820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: geyser_wind_150
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13095239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0c6b744679480a4abaf5ee5f695e4fc
+      internalID: -3195856760648554206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 895f4f30f83846549bb8da7c119041a9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      geyser_wind_0: -1397804756116138842
+      geyser_wind_000: -1123777903
+      geyser_wind_001: -10040662
+      geyser_wind_002: 831627415
+      geyser_wind_003: 1325497541
+      geyser_wind_004: 813266411
+      geyser_wind_005: -1251280854
+      geyser_wind_006: 314866250
+      geyser_wind_007: -2020935407
+      geyser_wind_008: -925955381
+      geyser_wind_009: -238150466
+      geyser_wind_010: 351473274
+      geyser_wind_011: -1732731354
+      geyser_wind_012: -1601877908
+      geyser_wind_013: 481320911
+      geyser_wind_014: -42726178
+      geyser_wind_015: -1231016608
+      geyser_wind_016: -1586268760
+      geyser_wind_017: -807525907
+      geyser_wind_018: -471946609
+      geyser_wind_019: -1951087304
+      geyser_wind_020: -1484753563
+      geyser_wind_021: 1333886484
+      geyser_wind_022: -1696695988
+      geyser_wind_023: -547477149
+      geyser_wind_024: 1404296409
+      geyser_wind_025: 2022623059
+      geyser_wind_026: 1476881406
+      geyser_wind_027: 1799823957
+      geyser_wind_028: 1081792125
+      geyser_wind_029: -1677407699
+      geyser_wind_030: 929449185
+      geyser_wind_031: 94476066
+      geyser_wind_032: -148307698
+      geyser_wind_033: -929670120
+      geyser_wind_034: -899917617
+      geyser_wind_035: -147542558
+      geyser_wind_036: -1406746269
+      geyser_wind_037: 1041125474
+      geyser_wind_038: 1684185659
+      geyser_wind_039: 2098407531
+      geyser_wind_040: 2120403346
+      geyser_wind_041: -1615345346
+      geyser_wind_042: 1393028230
+      geyser_wind_043: -1915458318
+      geyser_wind_044: 1280073754
+      geyser_wind_045: 1815213694
+      geyser_wind_046: 1944750244
+      geyser_wind_047: -989690237
+      geyser_wind_048: 613541638
+      geyser_wind_049: -1995651774
+      geyser_wind_050: 973249667
+      geyser_wind_051: -1344104875
+      geyser_wind_052: -1808280230
+      geyser_wind_053: -1995904234
+      geyser_wind_054: -649835216
+      geyser_wind_055: 1134869078
+      geyser_wind_056: 879473623
+      geyser_wind_057: 984881283
+      geyser_wind_058: -557003321
+      geyser_wind_059: 983516053
+      geyser_wind_060: -552245163
+      geyser_wind_061: 407605953
+      geyser_wind_062: 432665326
+      geyser_wind_063: -551536568
+      geyser_wind_064: 1919829301
+      geyser_wind_065: -1353543321
+      geyser_wind_066: -53615118
+      geyser_wind_067: -1044049592
+      geyser_wind_068: -1592481208
+      geyser_wind_069: -633800500
+      geyser_wind_070: -671149886
+      geyser_wind_071: -1024223078
+      geyser_wind_072: -871713511
+      geyser_wind_073: 1030710799
+      geyser_wind_074: -501596358
+      geyser_wind_075: -752336031
+      geyser_wind_076: -1555646387
+      geyser_wind_077: -439454005
+      geyser_wind_078: -1618690003
+      geyser_wind_079: -432229496
+      geyser_wind_080: 1326946952
+      geyser_wind_081: 1763852922
+      geyser_wind_082: 1839436005
+      geyser_wind_083: 1133096391
+      geyser_wind_084: -2118892131
+      geyser_wind_085: 648490501
+      geyser_wind_086: 1362608117
+      geyser_wind_087: -1974130888
+      geyser_wind_088: 1540876963
+      geyser_wind_089: -815705814
+      geyser_wind_090: 1565874740
+      geyser_wind_091: -999878297
+      geyser_wind_092: -1995527658
+      geyser_wind_093: -567429880
+      geyser_wind_094: 762254207
+      geyser_wind_095: 529007745
+      geyser_wind_096: -422012208
+      geyser_wind_097: 205019773
+      geyser_wind_098: -537008137
+      geyser_wind_099: 713633792
+      geyser_wind_1: -318856087636130306
+      geyser_wind_10: 2165199798094547952
+      geyser_wind_100: 5868599062940218678
+      geyser_wind_101: 1620064918328075874
+      geyser_wind_102: -2618865370222598348
+      geyser_wind_103: 5662759441639126939
+      geyser_wind_104: 6848983358753422646
+      geyser_wind_105: 1645058845598088233
+      geyser_wind_106: -6728281053956425432
+      geyser_wind_107: -6172707885420253693
+      geyser_wind_108: 9000015991992838718
+      geyser_wind_109: -8666439442379422293
+      geyser_wind_11: 7107301039005053292
+      geyser_wind_110: -4080083815615369853
+      geyser_wind_111: -5729997777170132669
+      geyser_wind_112: -1014258163135521776
+      geyser_wind_113: -1058615092261484047
+      geyser_wind_114: -4049272774627637925
+      geyser_wind_115: -4766321657627316432
+      geyser_wind_116: 7412110978215351765
+      geyser_wind_117: 833735415674017185
+      geyser_wind_118: 2605259061048250793
+      geyser_wind_119: -1328305230477528690
+      geyser_wind_12: 5746541382345746523
+      geyser_wind_120: 8841804111146077993
+      geyser_wind_121: -5450111640064990443
+      geyser_wind_122: 1083939785844602590
+      geyser_wind_123: 4509976347404857444
+      geyser_wind_124: 4088915430192664572
+      geyser_wind_125: -6955929588388206790
+      geyser_wind_126: 7142216589232873860
+      geyser_wind_127: 778445251711693758
+      geyser_wind_128: -7446182608845851055
+      geyser_wind_129: 3575763632168627158
+      geyser_wind_13: -2500091440592116960
+      geyser_wind_130: 1252542831471489823
+      geyser_wind_131: 7099950531164825508
+      geyser_wind_132: 5984541772391384676
+      geyser_wind_133: 5511140459530817627
+      geyser_wind_134: 2381293642794667007
+      geyser_wind_135: 352111058717990195
+      geyser_wind_136: -7540843242607803163
+      geyser_wind_137: 7076333186723015834
+      geyser_wind_138: 232187582627917864
+      geyser_wind_139: -2128609087051695296
+      geyser_wind_14: -8487406012950341614
+      geyser_wind_140: 8812923645556923317
+      geyser_wind_141: 4606603516502249423
+      geyser_wind_142: -2405960958364383690
+      geyser_wind_143: 429301825185035311
+      geyser_wind_144: 147036542974949837
+      geyser_wind_145: 1619125870834613333
+      geyser_wind_146: -4440499184670040258
+      geyser_wind_147: -7497068355639741999
+      geyser_wind_148: 740964188992635174
+      geyser_wind_149: -7373640247962523820
+      geyser_wind_15: 3104253790841603961
+      geyser_wind_150: -3195856760648554206
+      geyser_wind_151: -1833821531845737913
+      geyser_wind_152: -5377191288007540760
+      geyser_wind_153: 5446042005017845505
+      geyser_wind_154: 632220998582196829
+      geyser_wind_155: -2654248917991014148
+      geyser_wind_156: -7266259219623657321
+      geyser_wind_157: 1586321802658178174
+      geyser_wind_158: -2227210387585313625
+      geyser_wind_159: -561261066789363782
+      geyser_wind_16: -5469514944406053573
+      geyser_wind_160: 1483700036915275403
+      geyser_wind_161: 5498761885461591017
+      geyser_wind_162: -416226241881008047
+      geyser_wind_163: 5970875825085828378
+      geyser_wind_164: -4037543799493240078
+      geyser_wind_165: -4154926975841232901
+      geyser_wind_166: -2410192041976369588
+      geyser_wind_167: 14004953213164970
+      geyser_wind_168: 6901406736632594837
+      geyser_wind_169: -7513465016708527224
+      geyser_wind_17: -8524211800357371968
+      geyser_wind_170: 6431132169857503547
+      geyser_wind_171: 106262881514661306
+      geyser_wind_172: 1809467258593447606
+      geyser_wind_173: -2280593676539013403
+      geyser_wind_174: 2711662372506261287
+      geyser_wind_175: 5265885233824620255
+      geyser_wind_176: 6229062224935222233
+      geyser_wind_177: 8274359124812015076
+      geyser_wind_178: -4008176108951375954
+      geyser_wind_179: 2908200602864919815
+      geyser_wind_18: -5248325807063171230
+      geyser_wind_180: -6159568083920125435
+      geyser_wind_181: 4657238482268762300
+      geyser_wind_182: 905073837523896736
+      geyser_wind_183: 101875546960824509
+      geyser_wind_184: 8356414605638109104
+      geyser_wind_185: -8986919957000848932
+      geyser_wind_186: -875246801890472855
+      geyser_wind_187: 5562846624297853811
+      geyser_wind_188: 9148757457547574809
+      geyser_wind_189: 4535475832402444671
+      geyser_wind_19: -6188220707358893547
+      geyser_wind_190: -4022382945839156987
+      geyser_wind_191: 3957940195402697994
+      geyser_wind_192: 2543125302405766829
+      geyser_wind_193: 4753905500543653730
+      geyser_wind_194: -6199221116586684619
+      geyser_wind_195: 1854683871774577439
+      geyser_wind_196: 780558313390286751
+      geyser_wind_197: -5797646646833570807
+      geyser_wind_198: 6432069864384118322
+      geyser_wind_199: 5681829421970475679
+      geyser_wind_2: -5430078345683944852
+      geyser_wind_20: 3307763144532708723
+      geyser_wind_200: -2457212853572472176
+      geyser_wind_201: -7427279103297336675
+      geyser_wind_202: 2961714980563507867
+      geyser_wind_203: -3124281179143864574
+      geyser_wind_204: -8930591792984459203
+      geyser_wind_205: 2363510041863491723
+      geyser_wind_206: 1537308584513689808
+      geyser_wind_207: 6153152647065008754
+      geyser_wind_208: 3961692026278901362
+      geyser_wind_209: -7816408357888612169
+      geyser_wind_21: -6945653122364810477
+      geyser_wind_210: -4364337964399330399
+      geyser_wind_211: 2824552946336481934
+      geyser_wind_212: -7184212516021651431
+      geyser_wind_213: 1069929903905891236
+      geyser_wind_214: 1938568594862922279
+      geyser_wind_215: -3658658794920378715
+      geyser_wind_216: -1963203883130835433
+      geyser_wind_217: 2237071682902075199
+      geyser_wind_218: 9023982854275793435
+      geyser_wind_219: 3105362497381211127
+      geyser_wind_22: -910804583534721927
+      geyser_wind_220: 391862056355288454
+      geyser_wind_221: -6297171156390819509
+      geyser_wind_222: -7982347346337374964
+      geyser_wind_223: 5096746025520656525
+      geyser_wind_224: 180018097790937298
+      geyser_wind_225: 1203370148361966759
+      geyser_wind_226: 8034171088116765405
+      geyser_wind_227: 6214951953812999650
+      geyser_wind_228: 2507781565157628092
+      geyser_wind_229: 1733647428462121468
+      geyser_wind_23: 3540285197112307027
+      geyser_wind_230: 1059457814136315443
+      geyser_wind_231: 6830766143830259323
+      geyser_wind_232: -5558790320832359200
+      geyser_wind_233: -2594018952896446307
+      geyser_wind_234: 6117081851771520735
+      geyser_wind_235: -8388197176163684431
+      geyser_wind_236: -782711336774779040
+      geyser_wind_237: -6307695828977122368
+      geyser_wind_238: 1184311166875187290
+      geyser_wind_239: 9017717578246639909
+      geyser_wind_24: 5695968147607526687
+      geyser_wind_240: -2186366149629030819
+      geyser_wind_241: 6327085946169025574
+      geyser_wind_242: 8376714638486985447
+      geyser_wind_243: 8981043569110653288
+      geyser_wind_25: -3591832223192575077
+      geyser_wind_26: -1560618143726412049
+      geyser_wind_27: 3932835748105153058
+      geyser_wind_28: 704996026388281535
+      geyser_wind_29: -3049743888522944042
+      geyser_wind_3: -196290846562894306
+      geyser_wind_30: 8373979509098900112
+      geyser_wind_31: 6053610835928775800
+      geyser_wind_32: 4996633983591149278
+      geyser_wind_33: 2408789850354091621
+      geyser_wind_34: -4563797840621206513
+      geyser_wind_35: -7492064861497756036
+      geyser_wind_36: -8162938503674957687
+      geyser_wind_37: 6148997584377415515
+      geyser_wind_38: -2448636488542620068
+      geyser_wind_39: 3705951498377905669
+      geyser_wind_4: 8134442254411296704
+      geyser_wind_40: 341769685682098940
+      geyser_wind_41: -8404101367401472711
+      geyser_wind_42: -7519373925054376528
+      geyser_wind_43: 5744601221384542455
+      geyser_wind_44: 1452131421888848852
+      geyser_wind_45: 2754361330539704702
+      geyser_wind_46: 1892784671398657460
+      geyser_wind_47: 313697182095661656
+      geyser_wind_48: -1122891763964346100
+      geyser_wind_49: 2026381050568543322
+      geyser_wind_5: -6416447108643088676
+      geyser_wind_50: -2983057300499679011
+      geyser_wind_51: -9039599669252470441
+      geyser_wind_52: -2908376161856092358
+      geyser_wind_53: -6615926483237561915
+      geyser_wind_54: 794963690567106932
+      geyser_wind_55: -998358799410841484
+      geyser_wind_56: -4951843650703076539
+      geyser_wind_57: 7686968840435178337
+      geyser_wind_58: -4676980223021978660
+      geyser_wind_59: 1203572251836204242
+      geyser_wind_6: -6658644680374959927
+      geyser_wind_60: -3557554783435539511
+      geyser_wind_61: 6417261680801074874
+      geyser_wind_62: -5544559581781395100
+      geyser_wind_63: 5046465320624638202
+      geyser_wind_64: 4432475553114073739
+      geyser_wind_65: -7009929968765044635
+      geyser_wind_66: -7524170626644511420
+      geyser_wind_67: 8379176359122740769
+      geyser_wind_68: -3522150646779904938
+      geyser_wind_69: -635446843826181389
+      geyser_wind_7: -5197375101802387059
+      geyser_wind_70: -568633740224450265
+      geyser_wind_71: 3042551011314038546
+      geyser_wind_72: 7844553127612848219
+      geyser_wind_73: 2380408360129202723
+      geyser_wind_74: 8689034673019082559
+      geyser_wind_75: -3571678305799924911
+      geyser_wind_76: 8479443015935834921
+      geyser_wind_77: 5123114349561019990
+      geyser_wind_78: -4511600419136681980
+      geyser_wind_79: -8318952692238498822
+      geyser_wind_8: 6808459594038654258
+      geyser_wind_80: 5915323050379130220
+      geyser_wind_81: 6153626802543623420
+      geyser_wind_82: 6568422985381451072
+      geyser_wind_83: -873458115480691372
+      geyser_wind_84: 6335768828106895521
+      geyser_wind_85: -7980577534115708977
+      geyser_wind_86: 1753161808233884889
+      geyser_wind_87: 308272444722845029
+      geyser_wind_88: -7210774061720020208
+      geyser_wind_89: 9081815294371828926
+      geyser_wind_9: 1692240250980907035
+      geyser_wind_90: 4711696452435158845
+      geyser_wind_91: 2506584771448007387
+      geyser_wind_92: -787961447300382348
+      geyser_wind_93: 7362701050957101340
+      geyser_wind_94: 3753093387901128694
+      geyser_wind_95: 6762210412466596260
+      geyser_wind_96: 8526832169584738122
+      geyser_wind_97: -8059392193576370697
+      geyser_wind_98: 3440769351377660224
+      geyser_wind_99: -685714749297948555
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

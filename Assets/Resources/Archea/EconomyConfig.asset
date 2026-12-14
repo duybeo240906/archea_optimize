@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 372803213a5e7b1449cbf224557d167e, type: 3}
+  m_Name: EconomyConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.EconomyConfig
+  mineEnemyGold: 18
+  forestEnemyGold: 24
+  dungeonEnemyGold: 32
+  mineClearGold: 50
+  forestClearGold: 65
+  dungeonClearGold: 90
+  bossClearGold: 320
+  campaignClearGold: 140
+  firstClearGoldBonusRatio: 0.5
+  itemSellRefundRatio: 0.5
+  runTierTable:
+  - runTier: 1
+    levelBand: Lv 5-18
+    goldMultiplier: 1
+    combatMapMinGold: 220
+    combatMapMaxGold: 280
+    bossClearGold: 400
+  - runTier: 2
+    levelBand: Lv 18-30
+    goldMultiplier: 1.4
+    combatMapMinGold: 320
+    combatMapMaxGold: 400
+    bossClearGold: 600
+  - runTier: 3
+    levelBand: Lv 30-45
+    goldMultiplier: 1.9
+    combatMapMinGold: 450
+    combatMapMaxGold: 550
+    bossClearGold: 850
+  - runTier: 4
+    levelBand: Lv 45-58
+    goldMultiplier: 2.5
+    combatMapMinGold: 600
+    combatMapMaxGold: 750
+    bossClearGold: 1150
+  - runTier: 5
+    levelBand: Lv 58-70
+    goldMultiplier: 3.3
+    combatMapMinGold: 800
+    combatMapMaxGold: 1000
+    bossClearGold: 1600

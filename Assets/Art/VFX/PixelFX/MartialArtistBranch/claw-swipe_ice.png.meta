@@ -1,0 +1,900 @@
+fileFormatVersion: 2
+guid: f821288231f5bdd439d2ad64d2b77ef0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5458863921866993337
+    second: claw-swipe_ice_0
+  - first:
+      213: 4361633057772836448
+    second: claw-swipe_ice_1
+  - first:
+      213: -8625029579731736174
+    second: claw-swipe_ice_2
+  - first:
+      213: -1006847138640879289
+    second: claw-swipe_ice_3
+  - first:
+      213: 9117427921785295923
+    second: claw-swipe_ice_4
+  - first:
+      213: -6652726337555646366
+    second: claw-swipe_ice_5
+  - first:
+      213: 6955287503980513825
+    second: claw-swipe_ice_6
+  - first:
+      213: -7558373301202878881
+    second: claw-swipe_ice_7
+  - first:
+      213: 5041225225507098997
+    second: claw-swipe_ice_8
+  - first:
+      213: -3532044167302024959
+    second: claw-swipe_ice_9
+  - first:
+      213: 3746495607264123509
+    second: claw-swipe_ice_10
+  - first:
+      213: 2190063571451174011
+    second: claw-swipe_ice_11
+  - first:
+      213: -932032157128187164
+    second: claw-swipe_ice_12
+  - first:
+      213: 297805282753548978
+    second: claw-swipe_ice_13
+  - first:
+      213: 617066587000689182
+    second: claw-swipe_ice_14
+  - first:
+      213: -2841985437047587358
+    second: claw-swipe_ice_15
+  - first:
+      213: 6927588740086366855
+    second: claw-swipe_ice_16
+  - first:
+      213: 7859808103921925132
+    second: claw-swipe_ice_17
+  - first:
+      213: -4362078119063110399
+    second: claw-swipe_ice_18
+  - first:
+      213: 4022123817249157349
+    second: claw-swipe_ice_19
+  - first:
+      213: 5163174427017134265
+    second: claw-swipe_ice_20
+  - first:
+      213: -8393579448131704319
+    second: claw-swipe_ice_21
+  - first:
+      213: 5159316745377152466
+    second: claw-swipe_ice_22
+  - first:
+      213: -2357686607936302750
+    second: claw-swipe_ice_23
+  - first:
+      213: 8192002510039868585
+    second: claw-swipe_ice_24
+  - first:
+      213: 6502141611637083368
+    second: claw-swipe_ice_25
+  - first:
+      213: -2129462759320528624
+    second: claw-swipe_ice_26
+  - first:
+      213: 3702935873021523130
+    second: claw-swipe_ice_27
+  - first:
+      213: -7673750053573510520
+    second: claw-swipe_ice_28
+  - first:
+      213: -1802735573652403219
+    second: claw-swipe_ice_29
+  - first:
+      213: 3540409364278272027
+    second: claw-swipe_ice_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: claw-swipe_ice_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 623ced7806415b641b223ce27d5bcd3b
+      internalID: -792557053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_001
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 450db934a73fd0846ac66b4fd4a41c96
+      internalID: 841138246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_002
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 170d4b55dae535743bd7bed8948fb4a3
+      internalID: 1244522000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8015b7a63cc45ef478850c206b734ccf
+      internalID: -896787866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_004
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36e0fd172ef9ce047b53c185bc7470a2
+      internalID: 65520533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4c2864843bc34b479e817c158109960
+      internalID: -570218666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_006
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0996b2e3f3e89d4082be51c0c376f5d
+      internalID: 1971950426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_007
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b50059c52825dfc49968d26cc0e87e37
+      internalID: -1470066892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_008
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fda4fdfa2b1ee94db23ecc7680a152a
+      internalID: -864432313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_009
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c12f8c2f25432644ae2847873b3f9de
+      internalID: 769563902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd66ebca0a9fb1a46a5de743175d06ef
+      internalID: -87971832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_011
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77899503f93f6e349a92194c0bc4a12c
+      internalID: 1061325431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_012
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f89f99fdac7f75541bedaff4eb88b8e8
+      internalID: -319485897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_013
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8e3cb7848a8c5d46816b63cfd578e24
+      internalID: 830212113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_014
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec8040567736e294d857526ace62ea18
+      internalID: -20560048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e084e019f5cb6841ae91de0e20b04cd
+      internalID: -280385113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_016
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f28124753ce065640bf75ae60cf7f741
+      internalID: 585897589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_017
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85eb8246add8ef1439324363568ea4fa
+      internalID: 100581391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_018
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b24d6bcccfb73f74296c27f63fa6224f
+      internalID: 886296663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_019
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6600337b1533b8d4092b3486af68ae3f
+      internalID: -601455607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7ac64bffcf36ad4ab618b945b8de015
+      internalID: 1161707825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_021
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cc310f292c4dd1428805a8383593012
+      internalID: -518594687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_022
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75bbf32fc32c86e41be7add36ee4694d
+      internalID: 883665515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_023
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23c5942cfaea6174b964bb36755966f8
+      internalID: -1850598841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_024
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6beee8df4af5cbe49b6854a259b2216b
+      internalID: -1659320359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c637e35f20aa692479c8fc7d499536be
+      internalID: -1579322396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_026
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7d60672266115c40b6e8329526de11c
+      internalID: 1585467748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ice_027
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88faa5ed8b48b2a498712b45fc8bf65d
+      internalID: -1834286881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4ce3c2e1f133dd244860a9ddf71e4a9b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      claw-swipe_ice_0: -5458863921866993337
+      claw-swipe_ice_000: -792557053
+      claw-swipe_ice_001: 841138246
+      claw-swipe_ice_002: 1244522000
+      claw-swipe_ice_003: -896787866
+      claw-swipe_ice_004: 65520533
+      claw-swipe_ice_005: -570218666
+      claw-swipe_ice_006: 1971950426
+      claw-swipe_ice_007: -1470066892
+      claw-swipe_ice_008: -864432313
+      claw-swipe_ice_009: 769563902
+      claw-swipe_ice_010: -87971832
+      claw-swipe_ice_011: 1061325431
+      claw-swipe_ice_012: -319485897
+      claw-swipe_ice_013: 830212113
+      claw-swipe_ice_014: -20560048
+      claw-swipe_ice_015: -280385113
+      claw-swipe_ice_016: 585897589
+      claw-swipe_ice_017: 100581391
+      claw-swipe_ice_018: 886296663
+      claw-swipe_ice_019: -601455607
+      claw-swipe_ice_020: 1161707825
+      claw-swipe_ice_021: -518594687
+      claw-swipe_ice_022: 883665515
+      claw-swipe_ice_023: -1850598841
+      claw-swipe_ice_024: -1659320359
+      claw-swipe_ice_025: -1579322396
+      claw-swipe_ice_026: 1585467748
+      claw-swipe_ice_027: -1834286881
+      claw-swipe_ice_1: 4361633057772836448
+      claw-swipe_ice_10: 3746495607264123509
+      claw-swipe_ice_11: 2190063571451174011
+      claw-swipe_ice_12: -932032157128187164
+      claw-swipe_ice_13: 297805282753548978
+      claw-swipe_ice_14: 617066587000689182
+      claw-swipe_ice_15: -2841985437047587358
+      claw-swipe_ice_16: 6927588740086366855
+      claw-swipe_ice_17: 7859808103921925132
+      claw-swipe_ice_18: -4362078119063110399
+      claw-swipe_ice_19: 4022123817249157349
+      claw-swipe_ice_2: -8625029579731736174
+      claw-swipe_ice_20: 5163174427017134265
+      claw-swipe_ice_21: -8393579448131704319
+      claw-swipe_ice_22: 5159316745377152466
+      claw-swipe_ice_23: -2357686607936302750
+      claw-swipe_ice_24: 8192002510039868585
+      claw-swipe_ice_25: 6502141611637083368
+      claw-swipe_ice_26: -2129462759320528624
+      claw-swipe_ice_27: 3702935873021523130
+      claw-swipe_ice_28: -7673750053573510520
+      claw-swipe_ice_29: -1802735573652403219
+      claw-swipe_ice_3: -1006847138640879289
+      claw-swipe_ice_30: 3540409364278272027
+      claw-swipe_ice_4: 9117427921785295923
+      claw-swipe_ice_5: -6652726337555646366
+      claw-swipe_ice_6: 6955287503980513825
+      claw-swipe_ice_7: -7558373301202878881
+      claw-swipe_ice_8: 5041225225507098997
+      claw-swipe_ice_9: -3532044167302024959
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

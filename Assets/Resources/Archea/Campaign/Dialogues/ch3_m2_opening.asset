@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch3_m2_opening
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch3_m2_opening
+  entries:
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "C\u1ED5ng l\xEAn Ch\xEDnh \u0110i\u1EC7n Song Y\xEAu b\u1ECB kh\xF3a b\u1EDFi K\u1EBFt Gi\u1EDBi Y\xEAu Kh\xED. B\xF9a Gi\u1EA3i \u1EA4n \u0111\u01B0\u1EE3c gi\u1EA5u t\u1EA1i 1 trong 4 mi\u1EBFu c\u1ED5 d\u1ECDc d\u1ED1c r\u1EEBng tr\xFAc 3 t\u1EA7ng \u2014 h\xE3y h\u1EA1 T\u01B0\u1EDBng Samurai tr\u1EA5n mi\u1EBFu, \u0111o\u1EA1t B\xF9a v\xE0 r\xFAt qua C\u1ED5ng Th\u1EDDi Gian \u1EDF \u0111\u1EC9nh d\u1ED1c!"
+    commsDuration: 4.8

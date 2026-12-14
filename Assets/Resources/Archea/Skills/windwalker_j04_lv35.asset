@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: windwalker_j04_lv35
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: windwalker_j04_lv35
+  displayName: "To\xE0n Phong Quy\u1EC3n"
+  description: "1.8 AD + 1.1 AP, t\u1EA7m 9.0m. Ph\xF3ng 1 c\u1ED9t l\u1ED1c xo\xE1y di chuy\u1EC3n v\u1EC1 ph\xEDa tr\u01B0\u1EDBc, h\u1EA5t tung m\u1ECDi k\u1EBB \u0111\u1ECBch ch\u1EA1m ph\u1EA3i."
+  icon: {fileID: 21300000, guid: 8f317c08fabfda7459da829d2353389e, type: 3}
+  ownerClass: 1
+  ownerJob: 5
+  requiredLevel: 35
+  category: 0
+  baseCooldown: 8.5
+  adRatio: 1.8
+  apRatio: 1.1
+  damageType: 2
+  executionArchetype: 1
+  scalingPerLevel: 0.13
+  range: 9
+  vfxColor: {r: 0.45, g: 1, b: 0.78, a: 1}
+  vfxAssetId: nature/tornado
+  windup: 0.12
+  hitStop: 0.05
+  shake: 0.08
+  recovery: 0.16
+  allowAirCast: 0
+  requiresTargetPoint: 0

@@ -1,0 +1,4166 @@
+fileFormatVersion: 2
+guid: 95b50f0749d74d44dbf55fc830552cc8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4424480729019299116
+    second: hex-sigil_shadow_0
+  - first:
+      213: 1102780199913578877
+    second: hex-sigil_shadow_1
+  - first:
+      213: -8412497561749875863
+    second: hex-sigil_shadow_2
+  - first:
+      213: 3419904300909644371
+    second: hex-sigil_shadow_3
+  - first:
+      213: 8902921479938225270
+    second: hex-sigil_shadow_4
+  - first:
+      213: -3208961784162308640
+    second: hex-sigil_shadow_5
+  - first:
+      213: 2952115018327461788
+    second: hex-sigil_shadow_6
+  - first:
+      213: -5501794008985260460
+    second: hex-sigil_shadow_7
+  - first:
+      213: -2246584751473125847
+    second: hex-sigil_shadow_8
+  - first:
+      213: -6345083594901947750
+    second: hex-sigil_shadow_9
+  - first:
+      213: 693275300667060902
+    second: hex-sigil_shadow_10
+  - first:
+      213: -1578957155369321836
+    second: hex-sigil_shadow_11
+  - first:
+      213: -1806460540003775332
+    second: hex-sigil_shadow_12
+  - first:
+      213: 1723475457700218732
+    second: hex-sigil_shadow_13
+  - first:
+      213: 3313228599397198869
+    second: hex-sigil_shadow_14
+  - first:
+      213: -1311549275190284002
+    second: hex-sigil_shadow_15
+  - first:
+      213: -7957251636814970
+    second: hex-sigil_shadow_16
+  - first:
+      213: -7537718267677796418
+    second: hex-sigil_shadow_17
+  - first:
+      213: 8183173447742583955
+    second: hex-sigil_shadow_18
+  - first:
+      213: -9073444243747210605
+    second: hex-sigil_shadow_19
+  - first:
+      213: 3512287400404779282
+    second: hex-sigil_shadow_20
+  - first:
+      213: -5878910948396600373
+    second: hex-sigil_shadow_21
+  - first:
+      213: 2233429034846871701
+    second: hex-sigil_shadow_22
+  - first:
+      213: 5614624307607166156
+    second: hex-sigil_shadow_23
+  - first:
+      213: -7530531833818945961
+    second: hex-sigil_shadow_24
+  - first:
+      213: 4307314390866836147
+    second: hex-sigil_shadow_25
+  - first:
+      213: -149100589512127450
+    second: hex-sigil_shadow_26
+  - first:
+      213: -4143789210949064215
+    second: hex-sigil_shadow_27
+  - first:
+      213: 4719443988890847145
+    second: hex-sigil_shadow_28
+  - first:
+      213: -6777664631424476613
+    second: hex-sigil_shadow_29
+  - first:
+      213: 4250056886647359959
+    second: hex-sigil_shadow_30
+  - first:
+      213: -6106838880669198641
+    second: hex-sigil_shadow_31
+  - first:
+      213: -471258328752048750
+    second: hex-sigil_shadow_32
+  - first:
+      213: 4698808043578677879
+    second: hex-sigil_shadow_33
+  - first:
+      213: 4579281555432631696
+    second: hex-sigil_shadow_34
+  - first:
+      213: 5243869068737575012
+    second: hex-sigil_shadow_35
+  - first:
+      213: 5231905837618116333
+    second: hex-sigil_shadow_36
+  - first:
+      213: 552580379600938826
+    second: hex-sigil_shadow_37
+  - first:
+      213: -2761351048666693385
+    second: hex-sigil_shadow_38
+  - first:
+      213: 4178870010027660778
+    second: hex-sigil_shadow_39
+  - first:
+      213: -1512864696214675669
+    second: hex-sigil_shadow_40
+  - first:
+      213: -4445782806193391858
+    second: hex-sigil_shadow_41
+  - first:
+      213: 2674397468934736898
+    second: hex-sigil_shadow_42
+  - first:
+      213: 8873237232359125203
+    second: hex-sigil_shadow_43
+  - first:
+      213: -3929190685379666198
+    second: hex-sigil_shadow_44
+  - first:
+      213: 3340765640205738605
+    second: hex-sigil_shadow_45
+  - first:
+      213: 6419277813187023416
+    second: hex-sigil_shadow_46
+  - first:
+      213: 7553538475100083097
+    second: hex-sigil_shadow_47
+  - first:
+      213: 1439383176683791021
+    second: hex-sigil_shadow_48
+  - first:
+      213: -8959066642648921734
+    second: hex-sigil_shadow_49
+  - first:
+      213: 890277456317441183
+    second: hex-sigil_shadow_50
+  - first:
+      213: 7807716718261974848
+    second: hex-sigil_shadow_51
+  - first:
+      213: -5827453114667822184
+    second: hex-sigil_shadow_52
+  - first:
+      213: 4641431134603077141
+    second: hex-sigil_shadow_53
+  - first:
+      213: -501505141834204904
+    second: hex-sigil_shadow_54
+  - first:
+      213: -6817018767538374365
+    second: hex-sigil_shadow_55
+  - first:
+      213: 7278946473994675066
+    second: hex-sigil_shadow_56
+  - first:
+      213: 5604719056952338673
+    second: hex-sigil_shadow_57
+  - first:
+      213: 6338297490347676881
+    second: hex-sigil_shadow_58
+  - first:
+      213: -4648215240244375533
+    second: hex-sigil_shadow_59
+  - first:
+      213: 8751196669992291006
+    second: hex-sigil_shadow_60
+  - first:
+      213: -1202768845001100980
+    second: hex-sigil_shadow_61
+  - first:
+      213: 1931812632452670952
+    second: hex-sigil_shadow_62
+  - first:
+      213: 4997512534055617395
+    second: hex-sigil_shadow_63
+  - first:
+      213: 6296524852995364279
+    second: hex-sigil_shadow_64
+  - first:
+      213: -5350397780045335584
+    second: hex-sigil_shadow_65
+  - first:
+      213: 7154230747770681060
+    second: hex-sigil_shadow_66
+  - first:
+      213: -1841645738984555881
+    second: hex-sigil_shadow_67
+  - first:
+      213: -7166567675029534544
+    second: hex-sigil_shadow_68
+  - first:
+      213: 530721711477350699
+    second: hex-sigil_shadow_69
+  - first:
+      213: -7364142212451019335
+    second: hex-sigil_shadow_70
+  - first:
+      213: -6807208356010103406
+    second: hex-sigil_shadow_71
+  - first:
+      213: -2982172572531347925
+    second: hex-sigil_shadow_72
+  - first:
+      213: 7270698467440029066
+    second: hex-sigil_shadow_73
+  - first:
+      213: 6878218519776268857
+    second: hex-sigil_shadow_74
+  - first:
+      213: 4392524289293842509
+    second: hex-sigil_shadow_75
+  - first:
+      213: 7031357276373637661
+    second: hex-sigil_shadow_76
+  - first:
+      213: -1797062383956847773
+    second: hex-sigil_shadow_77
+  - first:
+      213: -4790502813658477726
+    second: hex-sigil_shadow_78
+  - first:
+      213: 6408704402208853920
+    second: hex-sigil_shadow_79
+  - first:
+      213: 634810249851347181
+    second: hex-sigil_shadow_80
+  - first:
+      213: -5590335989591333486
+    second: hex-sigil_shadow_81
+  - first:
+      213: 646035811926882359
+    second: hex-sigil_shadow_82
+  - first:
+      213: -1976532906663422940
+    second: hex-sigil_shadow_83
+  - first:
+      213: 4862362150758446389
+    second: hex-sigil_shadow_84
+  - first:
+      213: -3507019447652819946
+    second: hex-sigil_shadow_85
+  - first:
+      213: 2649219445398310146
+    second: hex-sigil_shadow_86
+  - first:
+      213: -5982000265856988174
+    second: hex-sigil_shadow_87
+  - first:
+      213: -3322736632221304750
+    second: hex-sigil_shadow_88
+  - first:
+      213: 4785803542315052314
+    second: hex-sigil_shadow_89
+  - first:
+      213: -5282890176384113172
+    second: hex-sigil_shadow_90
+  - first:
+      213: 5956328902996488753
+    second: hex-sigil_shadow_91
+  - first:
+      213: 565075193403386753
+    second: hex-sigil_shadow_92
+  - first:
+      213: 8745391371639756555
+    second: hex-sigil_shadow_93
+  - first:
+      213: -3580063857261471018
+    second: hex-sigil_shadow_94
+  - first:
+      213: 4806308177284017324
+    second: hex-sigil_shadow_95
+  - first:
+      213: 4444638730126252235
+    second: hex-sigil_shadow_96
+  - first:
+      213: -318335442403603656
+    second: hex-sigil_shadow_97
+  - first:
+      213: -3135441489594219510
+    second: hex-sigil_shadow_98
+  - first:
+      213: 5335424891107662168
+    second: hex-sigil_shadow_99
+  - first:
+      213: 447599795418086460
+    second: hex-sigil_shadow_100
+  - first:
+      213: 717086006925257703
+    second: hex-sigil_shadow_101
+  - first:
+      213: -5176605869367307402
+    second: hex-sigil_shadow_102
+  - first:
+      213: -2036109675707997064
+    second: hex-sigil_shadow_103
+  - first:
+      213: 7816136811874611229
+    second: hex-sigil_shadow_104
+  - first:
+      213: 4370113195410853789
+    second: hex-sigil_shadow_105
+  - first:
+      213: -1545156888903505873
+    second: hex-sigil_shadow_106
+  - first:
+      213: -3202363477645592419
+    second: hex-sigil_shadow_107
+  - first:
+      213: 3506592255439837127
+    second: hex-sigil_shadow_108
+  - first:
+      213: 5311962781971961561
+    second: hex-sigil_shadow_109
+  - first:
+      213: -9008047371798909975
+    second: hex-sigil_shadow_110
+  - first:
+      213: 6784376530142862065
+    second: hex-sigil_shadow_111
+  - first:
+      213: -9166096124763774279
+    second: hex-sigil_shadow_112
+  - first:
+      213: 1914852311915537266
+    second: hex-sigil_shadow_113
+  - first:
+      213: 6150371671818920903
+    second: hex-sigil_shadow_114
+  - first:
+      213: 4226214199865824068
+    second: hex-sigil_shadow_115
+  - first:
+      213: 6192442593296683379
+    second: hex-sigil_shadow_116
+  - first:
+      213: 765197746519205698
+    second: hex-sigil_shadow_117
+  - first:
+      213: -7382715029193963116
+    second: hex-sigil_shadow_118
+  - first:
+      213: 858009320891015292
+    second: hex-sigil_shadow_119
+  - first:
+      213: 7487451473177301052
+    second: hex-sigil_shadow_120
+  - first:
+      213: -7312458662375076469
+    second: hex-sigil_shadow_121
+  - first:
+      213: 2051107357850674525
+    second: hex-sigil_shadow_122
+  - first:
+      213: -1215803459012914710
+    second: hex-sigil_shadow_123
+  - first:
+      213: 2365232126038133136
+    second: hex-sigil_shadow_124
+  - first:
+      213: 7504778836335851983
+    second: hex-sigil_shadow_125
+  - first:
+      213: -2213801677050120597
+    second: hex-sigil_shadow_126
+  - first:
+      213: -4418633713593563919
+    second: hex-sigil_shadow_127
+  - first:
+      213: -6172929144139631007
+    second: hex-sigil_shadow_128
+  - first:
+      213: 6553960305834177323
+    second: hex-sigil_shadow_129
+  - first:
+      213: -8211239364933268141
+    second: hex-sigil_shadow_130
+  - first:
+      213: 3840132387881249731
+    second: hex-sigil_shadow_131
+  - first:
+      213: 7815398862721423582
+    second: hex-sigil_shadow_132
+  - first:
+      213: 8911551810405391828
+    second: hex-sigil_shadow_133
+  - first:
+      213: 9096428731315309024
+    second: hex-sigil_shadow_134
+  - first:
+      213: 265409238589741711
+    second: hex-sigil_shadow_135
+  - first:
+      213: -2016957769283018276
+    second: hex-sigil_shadow_136
+  - first:
+      213: -597412170993070293
+    second: hex-sigil_shadow_137
+  - first:
+      213: 7679767295111754997
+    second: hex-sigil_shadow_138
+  - first:
+      213: 6343301300445066166
+    second: hex-sigil_shadow_139
+  - first:
+      213: 4858932443912010567
+    second: hex-sigil_shadow_140
+  - first:
+      213: 8861935563386233073
+    second: hex-sigil_shadow_141
+  - first:
+      213: -8185245151460144910
+    second: hex-sigil_shadow_142
+  - first:
+      213: 1598690297426191991
+    second: hex-sigil_shadow_143
+  - first:
+      213: -9137860691409118498
+    second: hex-sigil_shadow_144
+  - first:
+      213: 3287331845197576104
+    second: hex-sigil_shadow_145
+  - first:
+      213: 1410731165069863729
+    second: hex-sigil_shadow_146
+  - first:
+      213: -3634583689364061624
+    second: hex-sigil_shadow_147
+  - first:
+      213: 8334527783774987584
+    second: hex-sigil_shadow_148
+  - first:
+      213: 196774750486522861
+    second: hex-sigil_shadow_149
+  - first:
+      213: 7074967135637079066
+    second: hex-sigil_shadow_150
+  - first:
+      213: -8784626053702517019
+    second: hex-sigil_shadow_151
+  - first:
+      213: 1008310055924511497
+    second: hex-sigil_shadow_152
+  - first:
+      213: 6600903359527403604
+    second: hex-sigil_shadow_153
+  - first:
+      213: -4424076243061263432
+    second: hex-sigil_shadow_154
+  - first:
+      213: -5489863150421951649
+    second: hex-sigil_shadow_155
+  - first:
+      213: -3180411208173972045
+    second: hex-sigil_shadow_156
+  - first:
+      213: 9209895886969527976
+    second: hex-sigil_shadow_157
+  - first:
+      213: 5455517351386287948
+    second: hex-sigil_shadow_158
+  - first:
+      213: -6280397839444908841
+    second: hex-sigil_shadow_159
+  - first:
+      213: 6186094515024235461
+    second: hex-sigil_shadow_160
+  - first:
+      213: 193905170619300887
+    second: hex-sigil_shadow_161
+  - first:
+      213: 8991063354764552502
+    second: hex-sigil_shadow_162
+  - first:
+      213: 5345022160337466548
+    second: hex-sigil_shadow_163
+  - first:
+      213: -9175298700064717759
+    second: hex-sigil_shadow_164
+  - first:
+      213: 9175174715172276814
+    second: hex-sigil_shadow_165
+  - first:
+      213: 3593730664647554954
+    second: hex-sigil_shadow_166
+  - first:
+      213: 4281184700242144620
+    second: hex-sigil_shadow_167
+  - first:
+      213: -3201251621439834615
+    second: hex-sigil_shadow_168
+  - first:
+      213: -2891392688735411673
+    second: hex-sigil_shadow_169
+  - first:
+      213: -6361642082441563005
+    second: hex-sigil_shadow_170
+  - first:
+      213: -7974189305006592975
+    second: hex-sigil_shadow_171
+  - first:
+      213: -2118601275512078648
+    second: hex-sigil_shadow_172
+  - first:
+      213: -9072160313033962671
+    second: hex-sigil_shadow_173
+  - first:
+      213: 8860510207700443375
+    second: hex-sigil_shadow_174
+  - first:
+      213: -3125059566044816201
+    second: hex-sigil_shadow_175
+  - first:
+      213: -1517969356718520234
+    second: hex-sigil_shadow_176
+  - first:
+      213: 6780269543084452528
+    second: hex-sigil_shadow_177
+  - first:
+      213: -2589408759327322357
+    second: hex-sigil_shadow_178
+  - first:
+      213: 4383290040121948684
+    second: hex-sigil_shadow_179
+  - first:
+      213: 3859600191205301507
+    second: hex-sigil_shadow_180
+  - first:
+      213: -1636768224110506769
+    second: hex-sigil_shadow_181
+  - first:
+      213: 3996243753178797791
+    second: hex-sigil_shadow_182
+  - first:
+      213: 306454021553615031
+    second: hex-sigil_shadow_183
+  - first:
+      213: -4365601800691606407
+    second: hex-sigil_shadow_184
+  - first:
+      213: -570921796322397222
+    second: hex-sigil_shadow_185
+  - first:
+      213: 5328553846994344348
+    second: hex-sigil_shadow_186
+  - first:
+      213: -1222667502594874579
+    second: hex-sigil_shadow_187
+  - first:
+      213: -6088440646211635562
+    second: hex-sigil_shadow_188
+  - first:
+      213: 8743492490335863689
+    second: hex-sigil_shadow_189
+  - first:
+      213: -5617994474158992551
+    second: hex-sigil_shadow_190
+  - first:
+      213: 2887728048640693936
+    second: hex-sigil_shadow_191
+  - first:
+      213: 3678900542170701361
+    second: hex-sigil_shadow_192
+  - first:
+      213: -3603149526801879759
+    second: hex-sigil_shadow_193
+  - first:
+      213: -8394421411834215310
+    second: hex-sigil_shadow_194
+  - first:
+      213: -3884822884777852817
+    second: hex-sigil_shadow_195
+  - first:
+      213: 1422956644730397197
+    second: hex-sigil_shadow_196
+  - first:
+      213: 8268549411590391881
+    second: hex-sigil_shadow_197
+  - first:
+      213: -1192647680935592784
+    second: hex-sigil_shadow_198
+  - first:
+      213: 6078292491049790909
+    second: hex-sigil_shadow_199
+  - first:
+      213: 3213752885154755035
+    second: hex-sigil_shadow_200
+  - first:
+      213: 3126446879329330288
+    second: hex-sigil_shadow_201
+  - first:
+      213: 6078446532120411567
+    second: hex-sigil_shadow_202
+  - first:
+      213: -8229739079586447963
+    second: hex-sigil_shadow_203
+  - first:
+      213: -7079174448073468098
+    second: hex-sigil_shadow_204
+  - first:
+      213: 5446908051266901389
+    second: hex-sigil_shadow_205
+  - first:
+      213: 6889622757324354489
+    second: hex-sigil_shadow_206
+  - first:
+      213: -7141011742642668106
+    second: hex-sigil_shadow_207
+  - first:
+      213: -7003758046803652742
+    second: hex-sigil_shadow_208
+  - first:
+      213: 4524368512690023141
+    second: hex-sigil_shadow_209
+  - first:
+      213: -2028368847631189604
+    second: hex-sigil_shadow_210
+  - first:
+      213: 4927578573423054229
+    second: hex-sigil_shadow_211
+  - first:
+      213: 3050610957470287675
+    second: hex-sigil_shadow_212
+  - first:
+      213: 8678966019044031256
+    second: hex-sigil_shadow_213
+  - first:
+      213: -3816560979129404057
+    second: hex-sigil_shadow_214
+  - first:
+      213: 9863741529699517
+    second: hex-sigil_shadow_215
+  - first:
+      213: 514065741560504494
+    second: hex-sigil_shadow_216
+  - first:
+      213: 4694949798761976493
+    second: hex-sigil_shadow_217
+  - first:
+      213: -5051116057064998647
+    second: hex-sigil_shadow_218
+  - first:
+      213: 4261461041353603486
+    second: hex-sigil_shadow_219
+  - first:
+      213: -264058173914001720
+    second: hex-sigil_shadow_220
+  - first:
+      213: 6299058931034983954
+    second: hex-sigil_shadow_221
+  - first:
+      213: -343103826010938847
+    second: hex-sigil_shadow_222
+  - first:
+      213: -1850310673446837882
+    second: hex-sigil_shadow_223
+  - first:
+      213: 757197968555189473
+    second: hex-sigil_shadow_224
+  - first:
+      213: -2591048430799329829
+    second: hex-sigil_shadow_225
+  - first:
+      213: -6627017190201210706
+    second: hex-sigil_shadow_226
+  - first:
+      213: 5484179748637200632
+    second: hex-sigil_shadow_227
+  - first:
+      213: 3392647447968110688
+    second: hex-sigil_shadow_228
+  - first:
+      213: 5758265385369294240
+    second: hex-sigil_shadow_229
+  - first:
+      213: -2069388070805464177
+    second: hex-sigil_shadow_230
+  - first:
+      213: -2856394043366787490
+    second: hex-sigil_shadow_231
+  - first:
+      213: -1989925409916681335
+    second: hex-sigil_shadow_232
+  - first:
+      213: 6330182363871004538
+    second: hex-sigil_shadow_233
+  - first:
+      213: -8852251335927121780
+    second: hex-sigil_shadow_234
+  - first:
+      213: 5639245378983633650
+    second: hex-sigil_shadow_235
+  - first:
+      213: -6309796659059949552
+    second: hex-sigil_shadow_236
+  - first:
+      213: -3805464789018837849
+    second: hex-sigil_shadow_237
+  - first:
+      213: -345286583587426071
+    second: hex-sigil_shadow_238
+  - first:
+      213: -8662986981723820316
+    second: hex-sigil_shadow_239
+  - first:
+      213: -5894917420353431532
+    second: hex-sigil_shadow_240
+  - first:
+      213: 2636066209654180483
+    second: hex-sigil_shadow_241
+  - first:
+      213: -4923482631549852977
+    second: hex-sigil_shadow_242
+  - first:
+      213: -1137084545245146778
+    second: hex-sigil_shadow_243
+  - first:
+      213: 4397195560338524520
+    second: hex-sigil_shadow_244
+  - first:
+      213: -4190989172741687298
+    second: hex-sigil_shadow_245
+  - first:
+      213: -9049150316605658725
+    second: hex-sigil_shadow_246
+  - first:
+      213: 7726417292757493522
+    second: hex-sigil_shadow_247
+  - first:
+      213: -8715048368031127356
+    second: hex-sigil_shadow_248
+  - first:
+      213: -2772152692027882909
+    second: hex-sigil_shadow_249
+  - first:
+      213: -8187168121561345592
+    second: hex-sigil_shadow_250
+  - first:
+      213: 9204644242224043785
+    second: hex-sigil_shadow_251
+  - first:
+      213: -6090230016560886360
+    second: hex-sigil_shadow_252
+  - first:
+      213: 702912635020464018
+    second: hex-sigil_shadow_253
+  - first:
+      213: -4523136902351010792
+    second: hex-sigil_shadow_254
+  - first:
+      213: 3569244781205745939
+    second: hex-sigil_shadow_255
+  - first:
+      213: 3109040789623911500
+    second: hex-sigil_shadow_256
+  - first:
+      213: 4420069116963585532
+    second: hex-sigil_shadow_257
+  - first:
+      213: -1771326818938332730
+    second: hex-sigil_shadow_258
+  - first:
+      213: -6343442790425497995
+    second: hex-sigil_shadow_259
+  - first:
+      213: 3118605687970655320
+    second: hex-sigil_shadow_260
+  - first:
+      213: 8875726324337889499
+    second: hex-sigil_shadow_261
+  - first:
+      213: -7838134499614147142
+    second: hex-sigil_shadow_262
+  - first:
+      213: 3937033732826285555
+    second: hex-sigil_shadow_263
+  - first:
+      213: -6590331444470807911
+    second: hex-sigil_shadow_264
+  - first:
+      213: -3006969840750301748
+    second: hex-sigil_shadow_265
+  - first:
+      213: -6391878582040212270
+    second: hex-sigil_shadow_266
+  - first:
+      213: 8287354568471969012
+    second: hex-sigil_shadow_267
+  - first:
+      213: -7642757173172536908
+    second: hex-sigil_shadow_268
+  - first:
+      213: -8900132929164520282
+    second: hex-sigil_shadow_269
+  - first:
+      213: 6880445236749240300
+    second: hex-sigil_shadow_270
+  - first:
+      213: -765677516033342882
+    second: hex-sigil_shadow_271
+  - first:
+      213: -6629316460456711106
+    second: hex-sigil_shadow_272
+  - first:
+      213: 6172075453747903223
+    second: hex-sigil_shadow_273
+  - first:
+      213: 4977084329423606834
+    second: hex-sigil_shadow_274
+  - first:
+      213: 2845556121367985955
+    second: hex-sigil_shadow_275
+  - first:
+      213: -6191715595044279656
+    second: hex-sigil_shadow_276
+  - first:
+      213: -6441507370281197905
+    second: hex-sigil_shadow_277
+  - first:
+      213: 4254756453184110458
+    second: hex-sigil_shadow_278
+  - first:
+      213: 629985872770760181
+    second: hex-sigil_shadow_279
+  - first:
+      213: -2280667785973815629
+    second: hex-sigil_shadow_280
+  - first:
+      213: 2518976087167556497
+    second: hex-sigil_shadow_281
+  - first:
+      213: -9216425235079876864
+    second: hex-sigil_shadow_282
+  - first:
+      213: -4749357400398448510
+    second: hex-sigil_shadow_283
+  - first:
+      213: -7104526831436821064
+    second: hex-sigil_shadow_284
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hex-sigil_shadow_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a041018fc20d14546b32b445616a9c06
+      internalID: 920063943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_001
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c73fd9aa74708342a884c8a2f71ecc7
+      internalID: 12582142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_002
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0b1c71eb90faab45afced2931fea650
+      internalID: -1850530218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_003
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c457d34c70927c4397b81df11f840a5
+      internalID: 1060561850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_004
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9e23132a5ee6ae40acedf58f90d5c6e
+      internalID: 2102561661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_005
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e5dc3d26fda74f4596b8dc4dbb0ef9e
+      internalID: 2064677965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_006
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0724d30ef6bdb14db5d23159e11ac8b
+      internalID: -2053394459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_007
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c589e8c08cc124a46993f29a566ddd31
+      internalID: -360912788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_008
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bb4f336edd075e42af32f95d52987b0
+      internalID: 782432142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_009
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0921a2a07e8a084ca9bb0db90aaed05
+      internalID: 489063948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0289bd3001ca64a41b7c1060e000dffc
+      internalID: 501532511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_011
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7d86f41344ddb43ac366766b7974f7
+      internalID: -1318196112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_012
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91f31f7af3b13544fa0dbe991b5141b1
+      internalID: -2107721046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_013
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fc5154e228fca6469506f7482b9db69
+      internalID: -548603160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_014
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32ca95ce49be54d49b7f3184ed83f678
+      internalID: -784373519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_015
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfc94ecfcf3b71f4b99bdbc027afb3ec
+      internalID: -2085545354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_016
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffdf5ce8ac8b371408b3496eccf4dbc7
+      internalID: -948933121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_017
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f7e86f05e6f5ff459790a033c8b7e2d
+      internalID: -1136198930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_018
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bb93394d42ca1340bce48fa4b515ab1
+      internalID: -1555389618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_019
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf2bd49d85ee08b4aafbdd21729fde91
+      internalID: -986400331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7364edda52e2cd240b1180343f955f37
+      internalID: 2006727768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_021
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52512f77e31630440ba993673d03b9ab
+      internalID: -986479223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_022
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a346150abbd1c924ca68c17bc002e21a
+      internalID: 1479607962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_023
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cbef77b48fad72439b44709f8758283
+      internalID: -1942677820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_024
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c921383c82b8df44920696d98adb933
+      internalID: 90495997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_025
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c585c1315b6f6042aecf9246a5e9126
+      internalID: -1656782789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_026
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1b99204d0eb74d46867b5e2a28bfb2c
+      internalID: 392575722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_027
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f25e358eeb4f2bc45838c536aaa2de6c
+      internalID: 509064609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_028
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38583e1f8211d6544b2a9a142ceb30f5
+      internalID: -854320004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_029
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f72d6710f06ebf4fbef3216995f74b5
+      internalID: -651642593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac33cc5b06ffac47aacff63207277f8
+      internalID: 282424481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_031
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1ab5df8e6956394e8be0019d15269b0
+      internalID: -1179279242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_032
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0836518062c5f1143b40477699a1f4fb
+      internalID: 400192501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_033
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a45cb9b235e85d74a949519cc401c9df
+      internalID: 1709399630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_034
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5d70a02f0ca1b2439df4e14b36137c4
+      internalID: -447731125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_035
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc06d2b339131a749900abdcbbf3564c
+      internalID: -243178530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_036
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6151a3e32a0fd154e860e7e12e86578a
+      internalID: 1399994107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_037
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c77b33fd9a7e084fa45c5cd218ac8ef
+      internalID: 1958467817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_038
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90029b4fd6566734c82c8910a2bab887
+      internalID: 23319958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_039
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 966ef55e7cd77f5498cdf1b67452e8a3
+      internalID: -1757828637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e64bb9580ec361149b9191cbdaa586b8
+      internalID: -1748633071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_041
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0cef6f7d9f8cd443b69814cabd3a167
+      internalID: -526102848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_042
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 724bb6c5340884d4a93fab3bdb28983d
+      internalID: 659680507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_043
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca1e0f5dce39c3a44b79b0c5585a5574
+      internalID: -117298536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_044
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b7233624933bdb4cbca7aa6d3c4bb29
+      internalID: 1292671565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_045
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac36dadc120e2144c82453118f7d4b11
+      internalID: -1804878426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_046
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a530c80109456e41af7adb686b192f3
+      internalID: -1049399604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_047
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a9796600c13cfa4b85c2d1f933e1bce
+      internalID: -616010291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_048
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 271b023b7fe43124689f18a8822e3200
+      internalID: 214889211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_049
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75af6e576d75d45499f0358be671e2e3
+      internalID: 999203147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2af90fb431423d14caa017b5f68889b9
+      internalID: -1200825968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_051
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 714d5997d3fe77f47a099ae99ed6ec5c
+      internalID: 1671169804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_052
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a5eaa86e2ff4df4897f55fd7714ae6f
+      internalID: 1672623742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_053
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d398e9105ef5fc4bac2d9f4444dba1b
+      internalID: -1783696960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_054
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 538437299f8299e4c84b1f879e3a7c18
+      internalID: -1536852172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_055
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ac96630c35dca4ba943009a0ef3342
+      internalID: 1121223467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_056
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95094d28c7ba7694cba13a0a7cd2b170
+      internalID: 697065714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_057
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ed32acb3913e2c48916f65b477e6e1b
+      internalID: -898969808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_058
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21366373eb435ae40baf69c03d1e3a62
+      internalID: 592604324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_059
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce3a5fddfdc29ff498f24b2fd49e8a68
+      internalID: 693992774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fcfb2a7feeee744b968479f774829a6
+      internalID: -2126693484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_061
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c4fe259e944bc9448d1260537a0691c
+      internalID: -375398544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_062
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7496b59c8295f8e4a992c4aec3041aa4
+      internalID: -368496844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_063
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b5ae41d6198ef640ba05d7481c4fe90
+      internalID: -1362571771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_064
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9af2a6ec4580e7479a64734c5d2e69a
+      internalID: 605394865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_065
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6ff96384c7f5db43b423e61450d38e4
+      internalID: -339717806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_066
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60045ced1fbe22b4d9c01609e6d6a221
+      internalID: 294764255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_067
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4865b57206821fe449efebc32ff51980
+      internalID: 651246078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_068
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e773e39ab92630d4c9e442e0bc3611cf
+      internalID: -879996354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_069
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a79429c65553c464b9b79c563091fc77
+      internalID: 1848415780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3729f1f3faa64ab459778f44398e2f9b
+      internalID: -431103724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_071
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d4da640239da5a4c8cde40d3f17e62b
+      internalID: 1075204503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_072
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11da61825c297364fa817722b9e85499
+      internalID: 988315380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_073
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: addece4976e248849b919f3c7835a26b
+      internalID: -2035927598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_074
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c2b7224d9db4494f88a8d0b2871b8ee
+      internalID: -1562717523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_075
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 857b2a6d939cc6245b348c385830428a
+      internalID: -1193101828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_076
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe2125deb80abcf4b9576bc70c3bbaa6
+      internalID: -1509114085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_077
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f191e24dfd07a14d99bebb658983251
+      internalID: -516304992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_078
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 983d227326e66c345a93325291f983a3
+      internalID: 2134886257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_079
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c29b0b722466fa46aba8f142c7f18c5
+      internalID: -1862494525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6488cc950a6397c45be5acf64ed5723a
+      internalID: 668000919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_081
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7762f1336ef14ff4c9839b077f026a61
+      internalID: 1061205357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_082
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a39f8159fac644846b17f285a0862d26
+      internalID: 50665420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_083
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64ae8790534b84543bb3b28859e2fad5
+      internalID: -928751856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_084
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a13507c871b8f404fbb761bfa05c93f0
+      internalID: -34426458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_085
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95fe1bd06b2ee084983f19ba6559c448
+      internalID: 1500830737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_086
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fdca3e781bf1544dabb37ec860418d5
+      internalID: -2032611609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_087
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4597ab2ce66b5df4481e2fc6771175d0
+      internalID: 217436624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_088
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 327681f4d19fe064194cdc4705336555
+      internalID: -1352843547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_089
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22b7fd0d1d5178b45a8314a6eae06fdd
+      internalID: -1654868983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bf51e4115f603a4bb4394d017273b4f
+      internalID: 1814420654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_091
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8db324e5c460e5241bb5cb1ffb3446aa
+      internalID: 2081209751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_092
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 042e7d401add2a44f87ed14a793bbd3d
+      internalID: 649173801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_093
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 184d3d35d986c5c4dadfd56cf2ae176e
+      internalID: -1180026745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_094
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 599131196e743da43b8abc2a055f8fd8
+      internalID: 971749025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_095
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6e19660cb6d39b48bf72c378ad4fb7e
+      internalID: -1656369821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_096
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0da0bc0221727614c9b27fea65ce089c
+      internalID: -1385942485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_097
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff9a5fe009ecf5046b9057ee8768a26a
+      internalID: 13304224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_098
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79d79a537d075ce4fb79b5605b4ecc64
+      internalID: 1895441390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_099
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0961f3d8cffd00d4e9d303b6c8329c5e
+      internalID: 1800085824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b867dac783176114fbdcb33049b25f32
+      internalID: 447599795418086460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_101
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85eae0e12226b764c996451f2ff2c1dc
+      internalID: 717086006925257703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_102
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06f0803b694370a4398ee09c33c29cad
+      internalID: -5176605869367307402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_103
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7579ff763dd4c66419ebf37689428dc9
+      internalID: -2036109675707997064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_104
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae052487a6cf6bd439f560acc8dac37f
+      internalID: 7816136811874611229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_105
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb6644d166f3d3b4a8db0bef05b45906
+      internalID: 4370113195410853789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_106
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf0a3a153e0521459c6ff5314aa426f
+      internalID: -1545156888903505873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_107
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c134356d9bd2da54e9ed5b7695459cdc
+      internalID: -3202363477645592419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_108
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d141963bd52f8349974d54c9dc3dc82
+      internalID: 3506592255439837127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_109
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b42aecbd167bfa944a403436f4c330c4
+      internalID: 5311962781971961561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25723a56f1b6f0d4a9845c004edf41b4
+      internalID: -9008047371798909975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_111
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ad99d74f7b2fc34088ab0810a148ac2
+      internalID: 6784376530142862065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_112
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9d12d8991824c840b324ed2f5c7a2c6
+      internalID: -9166096124763774279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_113
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3213b249821b914997b1b2f66fe86e0
+      internalID: 1914852311915537266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_114
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc3c4b1efc070ab4da82946c7b946bbd
+      internalID: 6150371671818920903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_115
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f414493e7eec88240a5baf24bcea04b5
+      internalID: 4226214199865824068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_116
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b35539833bd0c447bf9fe062b4b958d
+      internalID: 6192442593296683379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_117
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4b4e9a78a429bd44ba83ca268645c47
+      internalID: 765197746519205698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_118
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6a7a0acc3f31614a8a0a1e54db59ab3
+      internalID: -7382715029193963116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_119
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f187c93f2bf88aa4f92f6de5bab0c7be
+      internalID: 858009320891015292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6576d085e66aea4b81e7aa81581d6d9
+      internalID: 7487451473177301052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_121
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b19ae6f035fa97f4889b8fe2670c643e
+      internalID: -7312458662375076469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_122
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42c4c5cacd278d44589d31b88588d60c
+      internalID: 2051107357850674525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_123
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09a2c6f8b5ec7b843a8aec81f9bf9f9d
+      internalID: -1215803459012914710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_124
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c93bd0de77000c4db0af5bc874779bb
+      internalID: 2365232126038133136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_125
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3541102bc4a35b743bf59b517e6bd2c1
+      internalID: 7504778836335851983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex-sigil_shadow_126
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b58cd022b7ffbdf4996f73d25a267c48
+      internalID: -2213801677050120597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5ddb778ff0f4f2d4d986d78b2d81486a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hex-sigil_shadow_0: -4424480729019299116
+      hex-sigil_shadow_000: 920063943
+      hex-sigil_shadow_001: 12582142
+      hex-sigil_shadow_002: -1850530218
+      hex-sigil_shadow_003: 1060561850
+      hex-sigil_shadow_004: 2102561661
+      hex-sigil_shadow_005: 2064677965
+      hex-sigil_shadow_006: -2053394459
+      hex-sigil_shadow_007: -360912788
+      hex-sigil_shadow_008: 782432142
+      hex-sigil_shadow_009: 489063948
+      hex-sigil_shadow_010: 501532511
+      hex-sigil_shadow_011: -1318196112
+      hex-sigil_shadow_012: -2107721046
+      hex-sigil_shadow_013: -548603160
+      hex-sigil_shadow_014: -784373519
+      hex-sigil_shadow_015: -2085545354
+      hex-sigil_shadow_016: -948933121
+      hex-sigil_shadow_017: -1136198930
+      hex-sigil_shadow_018: -1555389618
+      hex-sigil_shadow_019: -986400331
+      hex-sigil_shadow_020: 2006727768
+      hex-sigil_shadow_021: -986479223
+      hex-sigil_shadow_022: 1479607962
+      hex-sigil_shadow_023: -1942677820
+      hex-sigil_shadow_024: 90495997
+      hex-sigil_shadow_025: -1656782789
+      hex-sigil_shadow_026: 392575722
+      hex-sigil_shadow_027: 509064609
+      hex-sigil_shadow_028: -854320004
+      hex-sigil_shadow_029: -651642593
+      hex-sigil_shadow_030: 282424481
+      hex-sigil_shadow_031: -1179279242
+      hex-sigil_shadow_032: 400192501
+      hex-sigil_shadow_033: 1709399630
+      hex-sigil_shadow_034: -447731125
+      hex-sigil_shadow_035: -243178530
+      hex-sigil_shadow_036: 1399994107
+      hex-sigil_shadow_037: 1958467817
+      hex-sigil_shadow_038: 23319958
+      hex-sigil_shadow_039: -1757828637
+      hex-sigil_shadow_040: -1748633071
+      hex-sigil_shadow_041: -526102848
+      hex-sigil_shadow_042: 659680507
+      hex-sigil_shadow_043: -117298536
+      hex-sigil_shadow_044: 1292671565
+      hex-sigil_shadow_045: -1804878426
+      hex-sigil_shadow_046: -1049399604
+      hex-sigil_shadow_047: -616010291
+      hex-sigil_shadow_048: 214889211
+      hex-sigil_shadow_049: 999203147
+      hex-sigil_shadow_050: -1200825968
+      hex-sigil_shadow_051: 1671169804
+      hex-sigil_shadow_052: 1672623742
+      hex-sigil_shadow_053: -1783696960
+      hex-sigil_shadow_054: -1536852172
+      hex-sigil_shadow_055: 1121223467
+      hex-sigil_shadow_056: 697065714
+      hex-sigil_shadow_057: -898969808
+      hex-sigil_shadow_058: 592604324
+      hex-sigil_shadow_059: 693992774
+      hex-sigil_shadow_060: -2126693484
+      hex-sigil_shadow_061: -375398544
+      hex-sigil_shadow_062: -368496844
+      hex-sigil_shadow_063: -1362571771
+      hex-sigil_shadow_064: 605394865
+      hex-sigil_shadow_065: -339717806
+      hex-sigil_shadow_066: 294764255
+      hex-sigil_shadow_067: 651246078
+      hex-sigil_shadow_068: -879996354
+      hex-sigil_shadow_069: 1848415780
+      hex-sigil_shadow_070: -431103724
+      hex-sigil_shadow_071: 1075204503
+      hex-sigil_shadow_072: 988315380
+      hex-sigil_shadow_073: -2035927598
+      hex-sigil_shadow_074: -1562717523
+      hex-sigil_shadow_075: -1193101828
+      hex-sigil_shadow_076: -1509114085
+      hex-sigil_shadow_077: -516304992
+      hex-sigil_shadow_078: 2134886257
+      hex-sigil_shadow_079: -1862494525
+      hex-sigil_shadow_080: 668000919
+      hex-sigil_shadow_081: 1061205357
+      hex-sigil_shadow_082: 50665420
+      hex-sigil_shadow_083: -928751856
+      hex-sigil_shadow_084: -34426458
+      hex-sigil_shadow_085: 1500830737
+      hex-sigil_shadow_086: -2032611609
+      hex-sigil_shadow_087: 217436624
+      hex-sigil_shadow_088: -1352843547
+      hex-sigil_shadow_089: -1654868983
+      hex-sigil_shadow_090: 1814420654
+      hex-sigil_shadow_091: 2081209751
+      hex-sigil_shadow_092: 649173801
+      hex-sigil_shadow_093: -1180026745
+      hex-sigil_shadow_094: 971749025
+      hex-sigil_shadow_095: -1656369821
+      hex-sigil_shadow_096: -1385942485
+      hex-sigil_shadow_097: 13304224
+      hex-sigil_shadow_098: 1895441390
+      hex-sigil_shadow_099: 1800085824
+      hex-sigil_shadow_1: 1102780199913578877
+      hex-sigil_shadow_10: 693275300667060902
+      hex-sigil_shadow_100: 447599795418086460
+      hex-sigil_shadow_101: 717086006925257703
+      hex-sigil_shadow_102: -5176605869367307402
+      hex-sigil_shadow_103: -2036109675707997064
+      hex-sigil_shadow_104: 7816136811874611229
+      hex-sigil_shadow_105: 4370113195410853789
+      hex-sigil_shadow_106: -1545156888903505873
+      hex-sigil_shadow_107: -3202363477645592419
+      hex-sigil_shadow_108: 3506592255439837127
+      hex-sigil_shadow_109: 5311962781971961561
+      hex-sigil_shadow_11: -1578957155369321836
+      hex-sigil_shadow_110: -9008047371798909975
+      hex-sigil_shadow_111: 6784376530142862065
+      hex-sigil_shadow_112: -9166096124763774279
+      hex-sigil_shadow_113: 1914852311915537266
+      hex-sigil_shadow_114: 6150371671818920903
+      hex-sigil_shadow_115: 4226214199865824068
+      hex-sigil_shadow_116: 6192442593296683379
+      hex-sigil_shadow_117: 765197746519205698
+      hex-sigil_shadow_118: -7382715029193963116
+      hex-sigil_shadow_119: 858009320891015292
+      hex-sigil_shadow_12: -1806460540003775332
+      hex-sigil_shadow_120: 7487451473177301052
+      hex-sigil_shadow_121: -7312458662375076469
+      hex-sigil_shadow_122: 2051107357850674525
+      hex-sigil_shadow_123: -1215803459012914710
+      hex-sigil_shadow_124: 2365232126038133136
+      hex-sigil_shadow_125: 7504778836335851983
+      hex-sigil_shadow_126: -2213801677050120597
+      hex-sigil_shadow_127: -4418633713593563919
+      hex-sigil_shadow_128: -6172929144139631007
+      hex-sigil_shadow_129: 6553960305834177323
+      hex-sigil_shadow_13: 1723475457700218732
+      hex-sigil_shadow_130: -8211239364933268141
+      hex-sigil_shadow_131: 3840132387881249731
+      hex-sigil_shadow_132: 7815398862721423582
+      hex-sigil_shadow_133: 8911551810405391828
+      hex-sigil_shadow_134: 9096428731315309024
+      hex-sigil_shadow_135: 265409238589741711
+      hex-sigil_shadow_136: -2016957769283018276
+      hex-sigil_shadow_137: -597412170993070293
+      hex-sigil_shadow_138: 7679767295111754997
+      hex-sigil_shadow_139: 6343301300445066166
+      hex-sigil_shadow_14: 3313228599397198869
+      hex-sigil_shadow_140: 4858932443912010567
+      hex-sigil_shadow_141: 8861935563386233073
+      hex-sigil_shadow_142: -8185245151460144910
+      hex-sigil_shadow_143: 1598690297426191991
+      hex-sigil_shadow_144: -9137860691409118498
+      hex-sigil_shadow_145: 3287331845197576104
+      hex-sigil_shadow_146: 1410731165069863729
+      hex-sigil_shadow_147: -3634583689364061624
+      hex-sigil_shadow_148: 8334527783774987584
+      hex-sigil_shadow_149: 196774750486522861
+      hex-sigil_shadow_15: -1311549275190284002
+      hex-sigil_shadow_150: 7074967135637079066
+      hex-sigil_shadow_151: -8784626053702517019
+      hex-sigil_shadow_152: 1008310055924511497
+      hex-sigil_shadow_153: 6600903359527403604
+      hex-sigil_shadow_154: -4424076243061263432
+      hex-sigil_shadow_155: -5489863150421951649
+      hex-sigil_shadow_156: -3180411208173972045
+      hex-sigil_shadow_157: 9209895886969527976
+      hex-sigil_shadow_158: 5455517351386287948
+      hex-sigil_shadow_159: -6280397839444908841
+      hex-sigil_shadow_16: -7957251636814970
+      hex-sigil_shadow_160: 6186094515024235461
+      hex-sigil_shadow_161: 193905170619300887
+      hex-sigil_shadow_162: 8991063354764552502
+      hex-sigil_shadow_163: 5345022160337466548
+      hex-sigil_shadow_164: -9175298700064717759
+      hex-sigil_shadow_165: 9175174715172276814
+      hex-sigil_shadow_166: 3593730664647554954
+      hex-sigil_shadow_167: 4281184700242144620
+      hex-sigil_shadow_168: -3201251621439834615
+      hex-sigil_shadow_169: -2891392688735411673
+      hex-sigil_shadow_17: -7537718267677796418
+      hex-sigil_shadow_170: -6361642082441563005
+      hex-sigil_shadow_171: -7974189305006592975
+      hex-sigil_shadow_172: -2118601275512078648
+      hex-sigil_shadow_173: -9072160313033962671
+      hex-sigil_shadow_174: 8860510207700443375
+      hex-sigil_shadow_175: -3125059566044816201
+      hex-sigil_shadow_176: -1517969356718520234
+      hex-sigil_shadow_177: 6780269543084452528
+      hex-sigil_shadow_178: -2589408759327322357
+      hex-sigil_shadow_179: 4383290040121948684
+      hex-sigil_shadow_18: 8183173447742583955
+      hex-sigil_shadow_180: 3859600191205301507
+      hex-sigil_shadow_181: -1636768224110506769
+      hex-sigil_shadow_182: 3996243753178797791
+      hex-sigil_shadow_183: 306454021553615031
+      hex-sigil_shadow_184: -4365601800691606407
+      hex-sigil_shadow_185: -570921796322397222
+      hex-sigil_shadow_186: 5328553846994344348
+      hex-sigil_shadow_187: -1222667502594874579
+      hex-sigil_shadow_188: -6088440646211635562
+      hex-sigil_shadow_189: 8743492490335863689
+      hex-sigil_shadow_19: -9073444243747210605
+      hex-sigil_shadow_190: -5617994474158992551
+      hex-sigil_shadow_191: 2887728048640693936
+      hex-sigil_shadow_192: 3678900542170701361
+      hex-sigil_shadow_193: -3603149526801879759
+      hex-sigil_shadow_194: -8394421411834215310
+      hex-sigil_shadow_195: -3884822884777852817
+      hex-sigil_shadow_196: 1422956644730397197
+      hex-sigil_shadow_197: 8268549411590391881
+      hex-sigil_shadow_198: -1192647680935592784
+      hex-sigil_shadow_199: 6078292491049790909
+      hex-sigil_shadow_2: -8412497561749875863
+      hex-sigil_shadow_20: 3512287400404779282
+      hex-sigil_shadow_200: 3213752885154755035
+      hex-sigil_shadow_201: 3126446879329330288
+      hex-sigil_shadow_202: 6078446532120411567
+      hex-sigil_shadow_203: -8229739079586447963
+      hex-sigil_shadow_204: -7079174448073468098
+      hex-sigil_shadow_205: 5446908051266901389
+      hex-sigil_shadow_206: 6889622757324354489
+      hex-sigil_shadow_207: -7141011742642668106
+      hex-sigil_shadow_208: -7003758046803652742
+      hex-sigil_shadow_209: 4524368512690023141
+      hex-sigil_shadow_21: -5878910948396600373
+      hex-sigil_shadow_210: -2028368847631189604
+      hex-sigil_shadow_211: 4927578573423054229
+      hex-sigil_shadow_212: 3050610957470287675
+      hex-sigil_shadow_213: 8678966019044031256
+      hex-sigil_shadow_214: -3816560979129404057
+      hex-sigil_shadow_215: 9863741529699517
+      hex-sigil_shadow_216: 514065741560504494
+      hex-sigil_shadow_217: 4694949798761976493
+      hex-sigil_shadow_218: -5051116057064998647
+      hex-sigil_shadow_219: 4261461041353603486
+      hex-sigil_shadow_22: 2233429034846871701
+      hex-sigil_shadow_220: -264058173914001720
+      hex-sigil_shadow_221: 6299058931034983954
+      hex-sigil_shadow_222: -343103826010938847
+      hex-sigil_shadow_223: -1850310673446837882
+      hex-sigil_shadow_224: 757197968555189473
+      hex-sigil_shadow_225: -2591048430799329829
+      hex-sigil_shadow_226: -6627017190201210706
+      hex-sigil_shadow_227: 5484179748637200632
+      hex-sigil_shadow_228: 3392647447968110688
+      hex-sigil_shadow_229: 5758265385369294240
+      hex-sigil_shadow_23: 5614624307607166156
+      hex-sigil_shadow_230: -2069388070805464177
+      hex-sigil_shadow_231: -2856394043366787490
+      hex-sigil_shadow_232: -1989925409916681335
+      hex-sigil_shadow_233: 6330182363871004538
+      hex-sigil_shadow_234: -8852251335927121780
+      hex-sigil_shadow_235: 5639245378983633650
+      hex-sigil_shadow_236: -6309796659059949552
+      hex-sigil_shadow_237: -3805464789018837849
+      hex-sigil_shadow_238: -345286583587426071
+      hex-sigil_shadow_239: -8662986981723820316
+      hex-sigil_shadow_24: -7530531833818945961
+      hex-sigil_shadow_240: -5894917420353431532
+      hex-sigil_shadow_241: 2636066209654180483
+      hex-sigil_shadow_242: -4923482631549852977
+      hex-sigil_shadow_243: -1137084545245146778
+      hex-sigil_shadow_244: 4397195560338524520
+      hex-sigil_shadow_245: -4190989172741687298
+      hex-sigil_shadow_246: -9049150316605658725
+      hex-sigil_shadow_247: 7726417292757493522
+      hex-sigil_shadow_248: -8715048368031127356
+      hex-sigil_shadow_249: -2772152692027882909
+      hex-sigil_shadow_25: 4307314390866836147
+      hex-sigil_shadow_250: -8187168121561345592
+      hex-sigil_shadow_251: 9204644242224043785
+      hex-sigil_shadow_252: -6090230016560886360
+      hex-sigil_shadow_253: 702912635020464018
+      hex-sigil_shadow_254: -4523136902351010792
+      hex-sigil_shadow_255: 3569244781205745939
+      hex-sigil_shadow_256: 3109040789623911500
+      hex-sigil_shadow_257: 4420069116963585532
+      hex-sigil_shadow_258: -1771326818938332730
+      hex-sigil_shadow_259: -6343442790425497995
+      hex-sigil_shadow_26: -149100589512127450
+      hex-sigil_shadow_260: 3118605687970655320
+      hex-sigil_shadow_261: 8875726324337889499
+      hex-sigil_shadow_262: -7838134499614147142
+      hex-sigil_shadow_263: 3937033732826285555
+      hex-sigil_shadow_264: -6590331444470807911
+      hex-sigil_shadow_265: -3006969840750301748
+      hex-sigil_shadow_266: -6391878582040212270
+      hex-sigil_shadow_267: 8287354568471969012
+      hex-sigil_shadow_268: -7642757173172536908
+      hex-sigil_shadow_269: -8900132929164520282
+      hex-sigil_shadow_27: -4143789210949064215
+      hex-sigil_shadow_270: 6880445236749240300
+      hex-sigil_shadow_271: -765677516033342882
+      hex-sigil_shadow_272: -6629316460456711106
+      hex-sigil_shadow_273: 6172075453747903223
+      hex-sigil_shadow_274: 4977084329423606834
+      hex-sigil_shadow_275: 2845556121367985955
+      hex-sigil_shadow_276: -6191715595044279656
+      hex-sigil_shadow_277: -6441507370281197905
+      hex-sigil_shadow_278: 4254756453184110458
+      hex-sigil_shadow_279: 629985872770760181
+      hex-sigil_shadow_28: 4719443988890847145
+      hex-sigil_shadow_280: -2280667785973815629
+      hex-sigil_shadow_281: 2518976087167556497
+      hex-sigil_shadow_282: -9216425235079876864
+      hex-sigil_shadow_283: -4749357400398448510
+      hex-sigil_shadow_284: -7104526831436821064
+      hex-sigil_shadow_29: -6777664631424476613
+      hex-sigil_shadow_3: 3419904300909644371
+      hex-sigil_shadow_30: 4250056886647359959
+      hex-sigil_shadow_31: -6106838880669198641
+      hex-sigil_shadow_32: -471258328752048750
+      hex-sigil_shadow_33: 4698808043578677879
+      hex-sigil_shadow_34: 4579281555432631696
+      hex-sigil_shadow_35: 5243869068737575012
+      hex-sigil_shadow_36: 5231905837618116333
+      hex-sigil_shadow_37: 552580379600938826
+      hex-sigil_shadow_38: -2761351048666693385
+      hex-sigil_shadow_39: 4178870010027660778
+      hex-sigil_shadow_4: 8902921479938225270
+      hex-sigil_shadow_40: -1512864696214675669
+      hex-sigil_shadow_41: -4445782806193391858
+      hex-sigil_shadow_42: 2674397468934736898
+      hex-sigil_shadow_43: 8873237232359125203
+      hex-sigil_shadow_44: -3929190685379666198
+      hex-sigil_shadow_45: 3340765640205738605
+      hex-sigil_shadow_46: 6419277813187023416
+      hex-sigil_shadow_47: 7553538475100083097
+      hex-sigil_shadow_48: 1439383176683791021
+      hex-sigil_shadow_49: -8959066642648921734
+      hex-sigil_shadow_5: -3208961784162308640
+      hex-sigil_shadow_50: 890277456317441183
+      hex-sigil_shadow_51: 7807716718261974848
+      hex-sigil_shadow_52: -5827453114667822184
+      hex-sigil_shadow_53: 4641431134603077141
+      hex-sigil_shadow_54: -501505141834204904
+      hex-sigil_shadow_55: -6817018767538374365
+      hex-sigil_shadow_56: 7278946473994675066
+      hex-sigil_shadow_57: 5604719056952338673
+      hex-sigil_shadow_58: 6338297490347676881
+      hex-sigil_shadow_59: -4648215240244375533
+      hex-sigil_shadow_6: 2952115018327461788
+      hex-sigil_shadow_60: 8751196669992291006
+      hex-sigil_shadow_61: -1202768845001100980
+      hex-sigil_shadow_62: 1931812632452670952
+      hex-sigil_shadow_63: 4997512534055617395
+      hex-sigil_shadow_64: 6296524852995364279
+      hex-sigil_shadow_65: -5350397780045335584
+      hex-sigil_shadow_66: 7154230747770681060
+      hex-sigil_shadow_67: -1841645738984555881
+      hex-sigil_shadow_68: -7166567675029534544
+      hex-sigil_shadow_69: 530721711477350699
+      hex-sigil_shadow_7: -5501794008985260460
+      hex-sigil_shadow_70: -7364142212451019335
+      hex-sigil_shadow_71: -6807208356010103406
+      hex-sigil_shadow_72: -2982172572531347925
+      hex-sigil_shadow_73: 7270698467440029066
+      hex-sigil_shadow_74: 6878218519776268857
+      hex-sigil_shadow_75: 4392524289293842509
+      hex-sigil_shadow_76: 7031357276373637661
+      hex-sigil_shadow_77: -1797062383956847773
+      hex-sigil_shadow_78: -4790502813658477726
+      hex-sigil_shadow_79: 6408704402208853920
+      hex-sigil_shadow_8: -2246584751473125847
+      hex-sigil_shadow_80: 634810249851347181
+      hex-sigil_shadow_81: -5590335989591333486
+      hex-sigil_shadow_82: 646035811926882359
+      hex-sigil_shadow_83: -1976532906663422940
+      hex-sigil_shadow_84: 4862362150758446389
+      hex-sigil_shadow_85: -3507019447652819946
+      hex-sigil_shadow_86: 2649219445398310146
+      hex-sigil_shadow_87: -5982000265856988174
+      hex-sigil_shadow_88: -3322736632221304750
+      hex-sigil_shadow_89: 4785803542315052314
+      hex-sigil_shadow_9: -6345083594901947750
+      hex-sigil_shadow_90: -5282890176384113172
+      hex-sigil_shadow_91: 5956328902996488753
+      hex-sigil_shadow_92: 565075193403386753
+      hex-sigil_shadow_93: 8745391371639756555
+      hex-sigil_shadow_94: -3580063857261471018
+      hex-sigil_shadow_95: 4806308177284017324
+      hex-sigil_shadow_96: 4444638730126252235
+      hex-sigil_shadow_97: -318335442403603656
+      hex-sigil_shadow_98: -3135441489594219510
+      hex-sigil_shadow_99: 5335424891107662168
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

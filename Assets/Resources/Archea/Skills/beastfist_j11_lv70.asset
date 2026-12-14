@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: beastfist_j11_lv70
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: beastfist_j11_lv70
+  displayName: "B\xE1ch Th\xFA Tri\u1EC1u T\xF4ng \xB7 Thanh Long"
+  description: "3.8 AD + 3.2 AP, d\xE0i 10m ph\xEDa tr\u01B0\u1EDBc. T\u1EE5 l\u1EF1c ph\xF3ng H\u01B0 \u1EA2nh Thanh Long kh\u1ED5ng l\u1ED3 lao xo\u1EAFn \u1ED1c c\xE0n qu\xE9t to\xE0n m\xE0n h\xECnh, k\xEDch ho\u1EA1t \u0111\xF2n ph\u1ED1i h\u1EE3p c\u1EE7a m\u1ECDi Linh Th\xFA \u0111ang c\xF3 m\u1EB7t."
+  icon: {fileID: 21300000, guid: 9dea8a77c9aa2a64fb3ed6092c9bf598, type: 3}
+  ownerClass: 1
+  ownerJob: 6
+  requiredLevel: 70
+  category: 1
+  baseCooldown: 31
+  adRatio: 3.8
+  apRatio: 3.2
+  damageType: 4
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 10
+  vfxColor: {r: 0.98, g: 0.55, b: 0.28, a: 1}
+  vfxAssetId: nature/dragon-surge
+  windup: 0.28
+  hitStop: 0.18
+  shake: 0.28
+  recovery: 0.32
+  allowAirCast: 0
+  requiresTargetPoint: 0

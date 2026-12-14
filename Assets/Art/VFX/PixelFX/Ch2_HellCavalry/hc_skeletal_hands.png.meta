@@ -1,0 +1,1025 @@
+fileFormatVersion: 2
+guid: 692b832177a54164eaddcfc748a9ab07
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2753915258555886872
+    second: hc_skeletal_hands_0
+  - first:
+      213: -998686878559016980
+    second: hc_skeletal_hands_1
+  - first:
+      213: 5213742430051444009
+    second: hc_skeletal_hands_2
+  - first:
+      213: -5753289982996227933
+    second: hc_skeletal_hands_3
+  - first:
+      213: 516785769186532158
+    second: hc_skeletal_hands_4
+  - first:
+      213: -7976793918804464110
+    second: hc_skeletal_hands_5
+  - first:
+      213: -7337493239580669546
+    second: hc_skeletal_hands_6
+  - first:
+      213: 4864064309033503590
+    second: hc_skeletal_hands_7
+  - first:
+      213: -2727565030289153115
+    second: hc_skeletal_hands_8
+  - first:
+      213: -3579065848049393737
+    second: hc_skeletal_hands_9
+  - first:
+      213: 5505033951528361307
+    second: hc_skeletal_hands_10
+  - first:
+      213: 717742712489973265
+    second: hc_skeletal_hands_11
+  - first:
+      213: -7150449810927166794
+    second: hc_skeletal_hands_12
+  - first:
+      213: -6301690974838077686
+    second: hc_skeletal_hands_13
+  - first:
+      213: 8196858886769253848
+    second: hc_skeletal_hands_14
+  - first:
+      213: 2163678250675112033
+    second: hc_skeletal_hands_15
+  - first:
+      213: 5125366229360639144
+    second: hc_skeletal_hands_16
+  - first:
+      213: -7687517564574909776
+    second: hc_skeletal_hands_17
+  - first:
+      213: -745750802278659256
+    second: hc_skeletal_hands_18
+  - first:
+      213: -8649160655505734107
+    second: hc_skeletal_hands_19
+  - first:
+      213: 308815994235998938
+    second: hc_skeletal_hands_20
+  - first:
+      213: -8963372130061312436
+    second: hc_skeletal_hands_21
+  - first:
+      213: 240421191082149399
+    second: hc_skeletal_hands_22
+  - first:
+      213: -5907728046057873266
+    second: hc_skeletal_hands_23
+  - first:
+      213: -2620832279110409019
+    second: hc_skeletal_hands_24
+  - first:
+      213: 7959591281089520946
+    second: hc_skeletal_hands_25
+  - first:
+      213: 9188160398878439050
+    second: hc_skeletal_hands_26
+  - first:
+      213: 1809355131707130244
+    second: hc_skeletal_hands_27
+  - first:
+      213: -5432828028356062689
+    second: hc_skeletal_hands_28
+  - first:
+      213: 902508374877247927
+    second: hc_skeletal_hands_29
+  - first:
+      213: -4051978485445920239
+    second: hc_skeletal_hands_30
+  - first:
+      213: 2804308185715204753
+    second: hc_skeletal_hands_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hc_skeletal_hands_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e70a2d5ba9bfc418d8c3f0d5cb6c8f
+      internalID: 1325878820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_001
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 720
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 073c3fab435c24345aa95cebf1aeb41e
+      internalID: -1687973615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_002
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 720
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0951118705a3c0245ace4841d53d0e8b
+      internalID: -1758209712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_003
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 720
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d8f9bafe15d6fc40a9356e8d0abea2a
+      internalID: 510710263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_004
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 720
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b646115d119642e48ba5f78e5dbf8833
+      internalID: 567062401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_005
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 720
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e219a565f5e3164ea01cf4bb690c9c6
+      internalID: -1039093978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48033677107a9bc4bb5aec95ad3a0805
+      internalID: -529260468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_007
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75e077ca5a6d9334596a942dc2752055
+      internalID: -1267871138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_008
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eea674e9275be644b52ec8d7e92d792
+      internalID: 1854655245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_009
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 262d0e665b9cdb84d94616260c9ba73f
+      internalID: 435072897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_010
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1b4eaa3794ef5d42905b8931efff450
+      internalID: 800530170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_011
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb5120394efba964ba08f84c5536fd61
+      internalID: 6570712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55cac2a8d8b392742ac320898afab50d
+      internalID: -117261896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_013
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc94fa01d2023e34e8f83815396d8157
+      internalID: 924060316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_014
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c29293ea575b71f48b8d10a7b0cbbfb5
+      internalID: 402740222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_015
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20a4407a6ec390a44b0809933151b110
+      internalID: -1658899979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_016
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86a22a0899c07b44185cc9a29211fbc5
+      internalID: 353410925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_017
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0036624d3e35e84b810a086c8f3de92
+      internalID: -6882069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9295f71a8a1e474448200d34ddb070a2
+      internalID: -1503784653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_019
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99ff5404064027840a5e2d4708e8a940
+      internalID: -131951165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_020
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d561dd45b713937498a7a05406f28a1a
+      internalID: 563701847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_021
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68b4f82e8adbc7049b16118f5e3d04d6
+      internalID: -534684961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_022
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64b8953a06e53fc489cdf4eefec422ae
+      internalID: -2054017824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_023
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5793d50bc6310804f984cf12155b2a91
+      internalID: 1433930519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d9c2ec3cb34049468a1dc96de232dde
+      internalID: -1821544709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_025
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65320c7cc889ac641862a8fd465bb4ce
+      internalID: 1056480751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_026
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3194e23eee9fe9b4a9418ea83651481f
+      internalID: -1506193220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_027
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c132660102fcf094bb4e809427a3247a
+      internalID: -968258879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_028
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f4f5ac64d47ff54a8ff41058358f84f
+      internalID: 1797079020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_029
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bb3c826bf1d65345a7e6e02f4ebaf9c
+      internalID: 392268426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86ceaae42281d41458948612bd945d86
+      internalID: -1715260735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_031
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c93b2868fc3b77347bc4c0805d0378bf
+      internalID: -1355341734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_skeletal_hands_032
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12a38c3c8e1c18f4491f3d616104d3a6
+      internalID: -1079137020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5b5da0f0f43de8948916582a1cd0f5ee
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hc_skeletal_hands_0: -2753915258555886872
+      hc_skeletal_hands_000: 1325878820
+      hc_skeletal_hands_001: -1687973615
+      hc_skeletal_hands_002: -1758209712
+      hc_skeletal_hands_003: 510710263
+      hc_skeletal_hands_004: 567062401
+      hc_skeletal_hands_005: -1039093978
+      hc_skeletal_hands_006: -529260468
+      hc_skeletal_hands_007: -1267871138
+      hc_skeletal_hands_008: 1854655245
+      hc_skeletal_hands_009: 435072897
+      hc_skeletal_hands_010: 800530170
+      hc_skeletal_hands_011: 6570712
+      hc_skeletal_hands_012: -117261896
+      hc_skeletal_hands_013: 924060316
+      hc_skeletal_hands_014: 402740222
+      hc_skeletal_hands_015: -1658899979
+      hc_skeletal_hands_016: 353410925
+      hc_skeletal_hands_017: -6882069
+      hc_skeletal_hands_018: -1503784653
+      hc_skeletal_hands_019: -131951165
+      hc_skeletal_hands_020: 563701847
+      hc_skeletal_hands_021: -534684961
+      hc_skeletal_hands_022: -2054017824
+      hc_skeletal_hands_023: 1433930519
+      hc_skeletal_hands_024: -1821544709
+      hc_skeletal_hands_025: 1056480751
+      hc_skeletal_hands_026: -1506193220
+      hc_skeletal_hands_027: -968258879
+      hc_skeletal_hands_028: 1797079020
+      hc_skeletal_hands_029: 392268426
+      hc_skeletal_hands_030: -1715260735
+      hc_skeletal_hands_031: -1355341734
+      hc_skeletal_hands_032: -1079137020
+      hc_skeletal_hands_033: -1507795777
+      hc_skeletal_hands_034: -1448024061
+      hc_skeletal_hands_035: -1632414344
+      hc_skeletal_hands_036: 1438715576
+      hc_skeletal_hands_037: -1437133624
+      hc_skeletal_hands_038: 1173082806
+      hc_skeletal_hands_1: -998686878559016980
+      hc_skeletal_hands_10: 5505033951528361307
+      hc_skeletal_hands_11: 717742712489973265
+      hc_skeletal_hands_12: -7150449810927166794
+      hc_skeletal_hands_13: -6301690974838077686
+      hc_skeletal_hands_14: 8196858886769253848
+      hc_skeletal_hands_15: 2163678250675112033
+      hc_skeletal_hands_16: 5125366229360639144
+      hc_skeletal_hands_17: -7687517564574909776
+      hc_skeletal_hands_18: -745750802278659256
+      hc_skeletal_hands_19: -8649160655505734107
+      hc_skeletal_hands_2: 5213742430051444009
+      hc_skeletal_hands_20: 308815994235998938
+      hc_skeletal_hands_21: -8963372130061312436
+      hc_skeletal_hands_22: 240421191082149399
+      hc_skeletal_hands_23: -5907728046057873266
+      hc_skeletal_hands_24: -2620832279110409019
+      hc_skeletal_hands_25: 7959591281089520946
+      hc_skeletal_hands_26: 9188160398878439050
+      hc_skeletal_hands_27: 1809355131707130244
+      hc_skeletal_hands_28: -5432828028356062689
+      hc_skeletal_hands_29: 902508374877247927
+      hc_skeletal_hands_3: -5753289982996227933
+      hc_skeletal_hands_30: -4051978485445920239
+      hc_skeletal_hands_31: 2804308185715204753
+      hc_skeletal_hands_4: 516785769186532158
+      hc_skeletal_hands_5: -7976793918804464110
+      hc_skeletal_hands_6: -7337493239580669546
+      hc_skeletal_hands_7: 4864064309033503590
+      hc_skeletal_hands_8: -2727565030289153115
+      hc_skeletal_hands_9: -3579065848049393737
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

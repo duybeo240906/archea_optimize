@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf1ba729f8244c8479495510b8313916, type: 3}
+  m_Name: Job_Warlock
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.JobGrowthProfile
+  jobId: 7
+  parentClass: 2
+  displayName: "Thu\u1EADt S\u0129 (Warlock)"
+  isSecretJob: 0
+  summary: "M\u1EA1nh AP + MDF + CD, nguy\u1EC1n ch\xFA b\xF3ng t\u1ED1i."
+  accentColor: {r: 0.76, g: 0.46, b: 1, a: 1}
+  hpPerLevel: 15
+  adPerLevel: 1.4
+  apPerLevel: 4.6
+  pdfPerLevel: 1.8
+  mdfPerLevel: 4.2
+  agiPerLevel: 1.8
+  cdPerLevel: 3.8

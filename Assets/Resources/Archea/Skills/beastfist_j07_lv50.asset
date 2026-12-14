@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: beastfist_j07_lv50
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: beastfist_j07_lv50
+  displayName: "Th\xFA H\u1ED3n Nh\u1EADp Th\u1EC3"
+  description: "2.6 AD + 2.2 AP, b\xE1n k\xEDnh 5.5m. Gi\u1EA3i ph\xF3ng Th\xFA H\u1ED3n b\xF9ng n\u1ED5 xung quanh, \u0111\u1ED3ng th\u1EDDi c\u01B0\u1EDDng h\xF3a b\u1EA3n th\xE2n & m\u1ECDi Linh Th\xFA \u0111ang s\u1ED1ng (+35% AD/AP, +25% t\u1ED1c \u0111\xE1nh trong 8s)."
+  icon: {fileID: 21300000, guid: f00091063d3a1b343bfa2640593001ef, type: 3}
+  ownerClass: 1
+  ownerJob: 6
+  requiredLevel: 50
+  category: 1
+  baseCooldown: 25
+  adRatio: 2.6
+  apRatio: 2.2
+  damageType: 2
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 5.5
+  vfxColor: {r: 0.98, g: 0.55, b: 0.28, a: 1}
+  vfxAssetId: explosions/small-explosion
+  windup: 0.24
+  hitStop: 0.14
+  shake: 0.22
+  recovery: 0.26
+  allowAirCast: 0
+  requiresTargetPoint: 0

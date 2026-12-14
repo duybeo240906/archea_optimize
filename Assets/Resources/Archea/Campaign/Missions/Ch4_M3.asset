@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb2c21d6f016b44d8437b48e66b136a, type: 3}
+  m_Name: Ch4_M3
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.HistoricalMissionData
+  missionId: Ch4_M3
+  chapterNumber: 4
+  missionIndexInChapter: 3
+  chapterTitle: "Ch\u01B0\u01A1ng 4 \u2014 V\u1EF1c \u0110\u1ECBa Ng\u1EE5c & L\xF2 R\xE8n Nham Th\u1EA1ch"
+  missionTitle: "V\u1EF1c S\xE2u \u0110\u1ECBa Ng\u1EE5c"
+  historicalDate: "Ng\xE0y 11/07/N\u0103m 420 K\u1EF7 Nguy\xEAn Tro T\xE0n"
+  historicalSubtitle: "Tr\u1EADn Quy\u1EBFt Chi\u1EBFn V\u1EF1c S\xE2u \u0110\u1ECBa Ng\u1EE5c"
+  missionMode: 3
+  sceneName: Ch4_M3_InfernalAbyss
+  recommendedMinLevel: 53
+  recommendedMaxLevel: 58
+  rewardExp: 3900
+  rewardGold: 1950
+  rewardRelicId: relic_ch4_infernal_seal
+  rewardRelicName: "M\u1EA3nh C\u1ED5 V\u1EADt 4/4 \u2014 M\u1EA3nh K\xFD \u1EE8c H\u1ECFa \u1EA4n"
+  requiredMissionIds:
+  - Ch4_M2
+  requiredRelicCount: 0
+  storySummary: "H\u1EA1 g\u1EE5c Qu\xE1i T\u01B0\u1EE3ng \u0110\xE1 C\u1ED5 Gollux r\u1ED3i ti\u1EBFn s\xE2u v\xE0o l\xF5i dung nham \u0111\xE1nh b\u1EA1i Ch\xFAa T\u1EC3 B\u1EA7y Dung Nham (2 giai \u0111o\u1EA1n) \u0111\u1EC3 \u0111o\u1EA1t M\u1EA3nh C\u1ED5 V\u1EADt cu\u1ED1i c\xF9ng m\u1EDF C\u1ED5ng Thi\xEAn \u0110\u01B0\u1EDDng."
+  preMissionDialogue: "Uriel: \"H\u1EA1 g\u1EE5c Ch\xFAa T\u1EC3 Slime \u0110\u1ECBa Ng\u1EE5c, v\xE0 C\u1ED5ng Thi\xEAn \u0110\u01B0\u1EDDng s\u1EBD m\u1EDF ra m\xE3i m\xE3i.\""
+  postMissionDialogue: "Uriel: \"B\u1ED1n M\u1EA3nh C\u1ED5 V\u1EADt \u0111\xE3 h\u1EE3p nh\u1EA5t... Cu\u1ED1i c\xF9ng C\u1ED5ng Thi\xEAn \u0110\u01B0\u1EDDng c\u0169ng m\u1EDF! Ta s\u1EBD \u0111\u1EE3i c\xE1c ng\u01B0\u01A1i \u1EDF \u0110\u1EA1i S\u1EA3nh.\""

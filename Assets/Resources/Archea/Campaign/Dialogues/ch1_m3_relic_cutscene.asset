@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch1_m3_relic_cutscene
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch1_m3_relic_cutscene
+  entries:
+  - speakerName: "C\u1ED5 \u1EA4n Th\u1EA1ch X\xE0 (1/4)"
+    portrait: {fileID: 0}
+    side: 0
+    text: "\xC1nh s\xE1ng l\u1EE5c b\u1EA3o v\xE0 th\u1EA1ch anh t\u1EEB C\u1ED5 \u1EA4n b\u1EEBng s\xE1ng gi\u1EEFa h\u1EA7m \u0111\xE1 \u2014 l\u1EDDi nguy\u1EC1n h\xF3a \u0111\xE1 tr\xEAn to\xE0n R\u1EEBng \u0110\u1ECF b\u1EAFt \u0111\u1EA7u r\u1EA1n v\u1EE1."
+    commsDuration: 4.2
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "Tuy\u1EC7t v\u1EDDi. M\u1EA3nh C\u1ED5 V\u1EADt 1/4 \u0111\xE3 thu\u1ED9c v\u1EC1 ch\xFAng ta. \u0110\xEAm gi\u1EA3i \u1EA5n Ch\u01B0\u01A1ng 1 \u0111\xE3 ho\xE0n t\u1EA5t \u2014 h\xE3y tr\u1EDF v\u1EC1 Th\xE1nh \u0110i\u1EC7n \u0111\u1EC3 m\u1EDF \u0111\u01B0\u1EDDng sang Cao Nguy\xEAn Ph\u1EBF T\xEDch (Ch\u01B0\u01A1ng 2)!"
+    commsDuration: 4.6

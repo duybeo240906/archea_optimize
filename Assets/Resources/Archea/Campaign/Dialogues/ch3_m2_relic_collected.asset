@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch3_m2_relic_collected
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch3_m2_relic_collected
+  entries:
+  - speakerName: "Bia C\u1ED5 Mi\u1EBFu \u0110\u1EC1n Y\xEAu"
+    portrait: {fileID: 0}
+    side: 0
+    text: "\"...Thi\xEAn C\u1EA9u v\xE0 C\u1EEDu V\u0129 v\u1ED1n kh\xF4ng chi\u1EBFm \u0111o\u1EA1t c\u1ED5 v\u1EADt \u0111\u1EC3 th\u1ED1ng tr\u1ECB nh\xE2n gian; ch\xFAng l\u1EADp k\u1EBFt gi\u1EDBi quanh ng\u1ECDn n\xFAi n\xE0y \u0111\u1EC3 ng\u0103n m\u1ED9t v\u1ECB kh\xE1ch c\u0169 quay l\u1EA1i \u0111\xF2i m\xF3n n\u1EE3 b\u1ED1n tr\u0103m n\u0103m tr\u01B0\u1EDBc...\""
+    commsDuration: 5
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "Y\xEAu ma lu\xF4n bi\u1EBFt c\xE1ch vi\u1EBFt l\u1EA1i bia \u0111\xE1 \u0111\u1EC3 t\u1EF1 bi\u1EC7n minh. Khe n\u1EE9t truy \u0111u\u1ED5i \u0111\xE3 m\u1EDF \u2014 d\u1ECDn s\u1EA1ch qu\xE2n ch\u1EB7n \u0111\u01B0\u1EDDng v\xE0 ti\u1EBFn v\u1EC1 C\u1ED5ng Th\u1EDDi Gian ph\xEDa \u0110\xF4ng!"
+    commsDuration: 4.4

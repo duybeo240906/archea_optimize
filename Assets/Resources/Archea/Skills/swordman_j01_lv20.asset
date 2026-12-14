@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: swordman_j01_lv20
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: swordman_j01_lv20
+  displayName: "Thu\u1EABn K\xEDch"
+  description: "1.5 AD + 0.4 PDF, t\u1EA7m 3.4m. \u0110\u1EADp khi\xEAn v\u1EC1 tr\u01B0\u1EDBc g\xE2y cho\xE1ng 0.8s v\xE0 ng\u1EAFt chi\xEAu qu\xE1i."
+  icon: {fileID: 21300000, guid: 48dca805b29be5d48ac871cd0ce49ae5, type: 3}
+  ownerClass: 0
+  ownerJob: 1
+  requiredLevel: 20
+  category: 0
+  baseCooldown: 5.5
+  adRatio: 1.5
+  apRatio: 0
+  damageType: 0
+  executionArchetype: 0
+  scalingPerLevel: 0.13
+  range: 3.4
+  vfxColor: {r: 0.68, g: 0.88, b: 1, a: 1}
+  vfxAssetId: impacts/shield-block
+  windup: 0.1
+  hitStop: 0.08
+  shake: 0.1
+  recovery: 0.16
+  allowAirCast: 0
+  requiresTargetPoint: 0

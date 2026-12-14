@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: bard_j01_lv20
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: bard_j01_lv20
+  displayName: "Giai \u0110i\u1EC7u Kh\u1EDFi Kh\xFAc"
+  description: "1.8 AP, t\u1EA7m 11.0m. G\u1EA3y \u0111\xE0n h\u1EA1c b\u1EAFn 2 n\u1ED1t nh\u1EA1c u\u1ED1n l\u01B0\u1EE3n theo h\xECnh sin xuy\xEAn \u0111\u1ECBch, ch\u1EA1m m\u1EE5c ti\xEAu ng\xE2n vang."
+  icon: {fileID: 21300000, guid: 09d788c046941294ab8ed08982ea037e, type: 3}
+  ownerClass: 2
+  ownerJob: 10
+  requiredLevel: 20
+  category: 0
+  baseCooldown: 4.5
+  adRatio: 0
+  apRatio: 1.8
+  damageType: 1
+  executionArchetype: 1
+  scalingPerLevel: 0.13
+  range: 11
+  vfxColor: {r: 0.98, g: 0.72, b: 1, a: 1}
+  vfxAssetId: arcane/music-notes
+  windup: 0.1
+  hitStop: 0.04
+  shake: 0.05
+  recovery: 0.14
+  allowAirCast: 1
+  requiresTargetPoint: 0

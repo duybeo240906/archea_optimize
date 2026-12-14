@@ -1,0 +1,448 @@
+fileFormatVersion: 2
+guid: 2957037b9039c75469a7d94fd013c34d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6654393532803324573
+    second: hc_dark_lance_beam_0
+  - first:
+      213: 7808431041827441630
+    second: hc_dark_lance_beam_1
+  - first:
+      213: 6743153408304996375
+    second: hc_dark_lance_beam_2
+  - first:
+      213: 1312539883011038629
+    second: hc_dark_lance_beam_3
+  - first:
+      213: -1927879874449841783
+    second: hc_dark_lance_beam_4
+  - first:
+      213: 5318765001493655220
+    second: hc_dark_lance_beam_5
+  - first:
+      213: -9165573610967282808
+    second: hc_dark_lance_beam_6
+  - first:
+      213: -4598275505370420123
+    second: hc_dark_lance_beam_7
+  - first:
+      213: -5561658917216400559
+    second: hc_dark_lance_beam_8
+  - first:
+      213: 1126861124665713468
+    second: hc_dark_lance_beam_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hc_dark_lance_beam_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 184
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 009b90732dc1e214f8847cbe37a2a7f9
+      internalID: 940828837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_dark_lance_beam_001
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 216
+        width: 184
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5dfe9ba611ef7a44bddec54f4794183
+      internalID: -975586450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_dark_lance_beam_002
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 216
+        width: 184
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a7f63ad2bb88146b752c2e853c605d
+      internalID: 63276083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_dark_lance_beam_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 184
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3491e7d4052d714c983d90c18ee490f
+      internalID: -1792306872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_dark_lance_beam_004
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 144
+        width: 184
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64e9fd12c6a439740b467ef88b4638a0
+      internalID: -1600846045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_dark_lance_beam_005
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 144
+        width: 184
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64f9f5da2d6cb9346b18ed2008e27ce1
+      internalID: -1011104555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_dark_lance_beam_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 184
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb460a027522e384b8336fceb4041aeb
+      internalID: 492789763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_dark_lance_beam_007
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 72
+        width: 184
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 438d60e21abc0c94bafa0833493e230c
+      internalID: 1827197799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_dark_lance_beam_008
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 72
+        width: 184
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7267c1e4a95909b47a12880e0d3e5723
+      internalID: 1093296131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_dark_lance_beam_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 184
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64434c249c0099c4aa7bae309918473b
+      internalID: -1092510310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_dark_lance_beam_010
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 184
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba04d6014d332074cbe2e21fcbe2dc02
+      internalID: -1472446821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hc_dark_lance_beam_011
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 184
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df6c5b620a957b242be36bb83804344e
+      internalID: 829925800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 138cfadea11f0a14085ede57a0b237ee
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hc_dark_lance_beam_0: -6654393532803324573
+      hc_dark_lance_beam_000: 940828837
+      hc_dark_lance_beam_001: -975586450
+      hc_dark_lance_beam_002: 63276083
+      hc_dark_lance_beam_003: -1792306872
+      hc_dark_lance_beam_004: -1600846045
+      hc_dark_lance_beam_005: -1011104555
+      hc_dark_lance_beam_006: 492789763
+      hc_dark_lance_beam_007: 1827197799
+      hc_dark_lance_beam_008: 1093296131
+      hc_dark_lance_beam_009: -1092510310
+      hc_dark_lance_beam_010: -1472446821
+      hc_dark_lance_beam_011: 829925800
+      hc_dark_lance_beam_1: 7808431041827441630
+      hc_dark_lance_beam_2: 6743153408304996375
+      hc_dark_lance_beam_3: 1312539883011038629
+      hc_dark_lance_beam_4: -1927879874449841783
+      hc_dark_lance_beam_5: 5318765001493655220
+      hc_dark_lance_beam_6: -9165573610967282808
+      hc_dark_lance_beam_7: -4598275505370420123
+      hc_dark_lance_beam_8: -5561658917216400559
+      hc_dark_lance_beam_9: 1126861124665713468
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

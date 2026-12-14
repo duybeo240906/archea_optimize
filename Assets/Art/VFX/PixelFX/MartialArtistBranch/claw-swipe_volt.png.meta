@@ -1,0 +1,900 @@
+fileFormatVersion: 2
+guid: 78a568d707182994f878c410f2b649b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5438585355660915855
+    second: claw-swipe_volt_0
+  - first:
+      213: -5754901459211058660
+    second: claw-swipe_volt_1
+  - first:
+      213: -8786724238004428734
+    second: claw-swipe_volt_2
+  - first:
+      213: -1262867395257902399
+    second: claw-swipe_volt_3
+  - first:
+      213: -1071318879537731184
+    second: claw-swipe_volt_4
+  - first:
+      213: -3318403549698496895
+    second: claw-swipe_volt_5
+  - first:
+      213: -3095027512276448385
+    second: claw-swipe_volt_6
+  - first:
+      213: 297362976536082762
+    second: claw-swipe_volt_7
+  - first:
+      213: 6281836113637110817
+    second: claw-swipe_volt_8
+  - first:
+      213: -2078467550840974842
+    second: claw-swipe_volt_9
+  - first:
+      213: -5904334280152453286
+    second: claw-swipe_volt_10
+  - first:
+      213: 497770943621168178
+    second: claw-swipe_volt_11
+  - first:
+      213: 3007329087762922805
+    second: claw-swipe_volt_12
+  - first:
+      213: 1723393158207971334
+    second: claw-swipe_volt_13
+  - first:
+      213: 33950876270395141
+    second: claw-swipe_volt_14
+  - first:
+      213: 1522015504286028791
+    second: claw-swipe_volt_15
+  - first:
+      213: -1662332076494904155
+    second: claw-swipe_volt_16
+  - first:
+      213: 7486777884446715480
+    second: claw-swipe_volt_17
+  - first:
+      213: 3799234065345140390
+    second: claw-swipe_volt_18
+  - first:
+      213: 5941205289925612639
+    second: claw-swipe_volt_19
+  - first:
+      213: -3326207480615865044
+    second: claw-swipe_volt_20
+  - first:
+      213: 316969759541337347
+    second: claw-swipe_volt_21
+  - first:
+      213: -4337249394385572110
+    second: claw-swipe_volt_22
+  - first:
+      213: 5507840461859262034
+    second: claw-swipe_volt_23
+  - first:
+      213: 4771381571639538300
+    second: claw-swipe_volt_24
+  - first:
+      213: 6228892686210086370
+    second: claw-swipe_volt_25
+  - first:
+      213: 6118427012981049648
+    second: claw-swipe_volt_26
+  - first:
+      213: -8249999212358905102
+    second: claw-swipe_volt_27
+  - first:
+      213: -5846362477023704441
+    second: claw-swipe_volt_28
+  - first:
+      213: 7296729797193066390
+    second: claw-swipe_volt_29
+  - first:
+      213: -5697458195445747492
+    second: claw-swipe_volt_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: claw-swipe_volt_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 175430e6824dba64399c16569f0e8be5
+      internalID: -1074387760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_001
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 039a91f45a2b44b42afed7acb9d4bfb0
+      internalID: -789766615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_002
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75ad784c1fde7b7488d18dff7ead92ab
+      internalID: 1052452101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c7b6a12fb302f04abbbdd0b2e8fd5f8
+      internalID: -155092087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_004
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f47e1b71fa4bb44ba85da49355af118
+      internalID: -571200522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0ca32eff15d4054cbac05f006f29559
+      internalID: -102341401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_006
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19da9db21f1d6af418d0524f46501301
+      internalID: -215347108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_007
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dd87bf630a18cf4c8f045f5b7f30b9d
+      internalID: -1191934891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_008
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1de1472fd300b64584c0650d3019f93
+      internalID: -636720158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_009
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eda5ded2363bba345bebecdd9101a432
+      internalID: 566186119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8599579b597f4944e985f6bf4e8d0fd2
+      internalID: 280722192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_011
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 340398ebb0b969548aa18916363f49e6
+      internalID: -337909231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_012
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fe3c60d7302eaa44aa6eb5fb5755c36
+      internalID: 1796605768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_013
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8396e3886200b08428c539196c310db7
+      internalID: -1349257549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_014
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8724f6c6d61b7714e82d099348adb01b
+      internalID: -1790320712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 623466780faeac240897d53bbe02c1ca
+      internalID: -1328212184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_016
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1f416680c49b9d49a290b1a22425019
+      internalID: -1999287515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_017
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8eaa2689635f594d9db2803536ac5d1
+      internalID: -248247454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_018
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4ec32036ceab6a4eb5fc184f69d587a
+      internalID: 2119199876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_019
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 729d3b31c1adcd14ab23ce9aeef962d2
+      internalID: 1632961161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d16f80b0578cfb44abaf96fdcdab13c0
+      internalID: 1036982301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_021
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f41568d217ae8994f810552c43d1e1b6
+      internalID: 185711262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_022
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b39c9a2eb746f334187f14e638039dc1
+      internalID: 95884517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_023
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce4be589ff2c53148a943a88ddee2c48
+      internalID: 536998037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_024
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9cfddc5a10d7174d9149c9db25075da
+      internalID: 950793953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25ed7ba41c2d8b7439aa2009d45d66ee
+      internalID: 1541565801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_026
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 352dab9072867cd4b81f2e85c23ae045
+      internalID: 1366410892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_volt_027
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99378205afd6657418b6606143032ef5
+      internalID: 881657628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 128d6d8e159486a49925b0e14f7892c4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      claw-swipe_volt_0: -5438585355660915855
+      claw-swipe_volt_000: -1074387760
+      claw-swipe_volt_001: -789766615
+      claw-swipe_volt_002: 1052452101
+      claw-swipe_volt_003: -155092087
+      claw-swipe_volt_004: -571200522
+      claw-swipe_volt_005: -102341401
+      claw-swipe_volt_006: -215347108
+      claw-swipe_volt_007: -1191934891
+      claw-swipe_volt_008: -636720158
+      claw-swipe_volt_009: 566186119
+      claw-swipe_volt_010: 280722192
+      claw-swipe_volt_011: -337909231
+      claw-swipe_volt_012: 1796605768
+      claw-swipe_volt_013: -1349257549
+      claw-swipe_volt_014: -1790320712
+      claw-swipe_volt_015: -1328212184
+      claw-swipe_volt_016: -1999287515
+      claw-swipe_volt_017: -248247454
+      claw-swipe_volt_018: 2119199876
+      claw-swipe_volt_019: 1632961161
+      claw-swipe_volt_020: 1036982301
+      claw-swipe_volt_021: 185711262
+      claw-swipe_volt_022: 95884517
+      claw-swipe_volt_023: 536998037
+      claw-swipe_volt_024: 950793953
+      claw-swipe_volt_025: 1541565801
+      claw-swipe_volt_026: 1366410892
+      claw-swipe_volt_027: 881657628
+      claw-swipe_volt_1: -5754901459211058660
+      claw-swipe_volt_10: -5904334280152453286
+      claw-swipe_volt_11: 497770943621168178
+      claw-swipe_volt_12: 3007329087762922805
+      claw-swipe_volt_13: 1723393158207971334
+      claw-swipe_volt_14: 33950876270395141
+      claw-swipe_volt_15: 1522015504286028791
+      claw-swipe_volt_16: -1662332076494904155
+      claw-swipe_volt_17: 7486777884446715480
+      claw-swipe_volt_18: 3799234065345140390
+      claw-swipe_volt_19: 5941205289925612639
+      claw-swipe_volt_2: -8786724238004428734
+      claw-swipe_volt_20: -3326207480615865044
+      claw-swipe_volt_21: 316969759541337347
+      claw-swipe_volt_22: -4337249394385572110
+      claw-swipe_volt_23: 5507840461859262034
+      claw-swipe_volt_24: 4771381571639538300
+      claw-swipe_volt_25: 6228892686210086370
+      claw-swipe_volt_26: 6118427012981049648
+      claw-swipe_volt_27: -8249999212358905102
+      claw-swipe_volt_28: -5846362477023704441
+      claw-swipe_volt_29: 7296729797193066390
+      claw-swipe_volt_3: -1262867395257902399
+      claw-swipe_volt_30: -5697458195445747492
+      claw-swipe_volt_4: -1071318879537731184
+      claw-swipe_volt_5: -3318403549698496895
+      claw-swipe_volt_6: -3095027512276448385
+      claw-swipe_volt_7: 297362976536082762
+      claw-swipe_volt_8: 6281836113637110817
+      claw-swipe_volt_9: -2078467550840974842
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

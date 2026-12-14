@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: ar_b4_ult
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: ar_b4_ult
+  displayName: "Thi\xEAn Tinh Gi\xE1ng"
+  description: "3.6 AP, v\xF9ng 5.5m ph\xEDa tr\u01B0\u1EDBc. G\u1ECDi m\u01B0a 5 ng\xF4i sao ph\xE9p gi\xE1ng li\xEAn ti\u1EBFp xu\u1ED1ng khu v\u1EF1c tr\u01B0\u1EDBc m\u1EB7t."
+  icon: {fileID: 21300000, guid: 90dc641dc22d870468a3d41f44defb9c, type: 3}
+  ownerClass: 2
+  ownerJob: 0
+  requiredLevel: 16
+  category: 1
+  baseCooldown: 22
+  adRatio: 0
+  apRatio: 3.6
+  damageType: 1
+  executionArchetype: 3
+  scalingPerLevel: 0.12
+  range: 5.5
+  vfxColor: {r: 0.88, g: 0.62, b: 1, a: 1}
+  vfxAssetId: arcane/magic-circle-cast
+  windup: 0.24
+  hitStop: 0.12
+  shake: 0.08
+  recovery: 0.28
+  allowAirCast: 0
+  requiresTargetPoint: 1

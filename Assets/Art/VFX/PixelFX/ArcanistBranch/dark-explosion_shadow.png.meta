@@ -1,0 +1,6082 @@
+fileFormatVersion: 2
+guid: d6ec8ee59668aec4e9466c2bd9304eb7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8032894449712755313
+    second: dark-explosion_shadow_0
+  - first:
+      213: -2406347648791745698
+    second: dark-explosion_shadow_1
+  - first:
+      213: -5914147177081558189
+    second: dark-explosion_shadow_2
+  - first:
+      213: -967044286074830945
+    second: dark-explosion_shadow_3
+  - first:
+      213: 8798407114864934099
+    second: dark-explosion_shadow_4
+  - first:
+      213: -4511611867948079512
+    second: dark-explosion_shadow_5
+  - first:
+      213: -4684971611396957521
+    second: dark-explosion_shadow_6
+  - first:
+      213: -7816109729252119501
+    second: dark-explosion_shadow_7
+  - first:
+      213: -338580649089804333
+    second: dark-explosion_shadow_8
+  - first:
+      213: 8500284693003855627
+    second: dark-explosion_shadow_9
+  - first:
+      213: 7537503494472123264
+    second: dark-explosion_shadow_10
+  - first:
+      213: 6440549704680057060
+    second: dark-explosion_shadow_11
+  - first:
+      213: 7175312787864656855
+    second: dark-explosion_shadow_12
+  - first:
+      213: 459064490680960183
+    second: dark-explosion_shadow_13
+  - first:
+      213: 6339755411457079642
+    second: dark-explosion_shadow_14
+  - first:
+      213: 6419348529473859924
+    second: dark-explosion_shadow_15
+  - first:
+      213: -2097761727558488323
+    second: dark-explosion_shadow_16
+  - first:
+      213: 4276537674166948176
+    second: dark-explosion_shadow_17
+  - first:
+      213: 8502243900676953700
+    second: dark-explosion_shadow_18
+  - first:
+      213: 197721814368804412
+    second: dark-explosion_shadow_19
+  - first:
+      213: 5260252483706403109
+    second: dark-explosion_shadow_20
+  - first:
+      213: 7310068587609590175
+    second: dark-explosion_shadow_21
+  - first:
+      213: -4452613169081101123
+    second: dark-explosion_shadow_22
+  - first:
+      213: -2642287763067870903
+    second: dark-explosion_shadow_23
+  - first:
+      213: -4668303390942615032
+    second: dark-explosion_shadow_24
+  - first:
+      213: 8043511090786993258
+    second: dark-explosion_shadow_25
+  - first:
+      213: -5629918000110805609
+    second: dark-explosion_shadow_26
+  - first:
+      213: 6864240845829170875
+    second: dark-explosion_shadow_27
+  - first:
+      213: -6574852487203479489
+    second: dark-explosion_shadow_28
+  - first:
+      213: 8727173497333214941
+    second: dark-explosion_shadow_29
+  - first:
+      213: 4300461819724127467
+    second: dark-explosion_shadow_30
+  - first:
+      213: 6881395814349740631
+    second: dark-explosion_shadow_31
+  - first:
+      213: -1679763906759073887
+    second: dark-explosion_shadow_32
+  - first:
+      213: -6629927229032917384
+    second: dark-explosion_shadow_33
+  - first:
+      213: -8990781322658037285
+    second: dark-explosion_shadow_34
+  - first:
+      213: 8841049578010675815
+    second: dark-explosion_shadow_35
+  - first:
+      213: 86290982038972393
+    second: dark-explosion_shadow_36
+  - first:
+      213: 6192337504805157831
+    second: dark-explosion_shadow_37
+  - first:
+      213: 6978921615006584558
+    second: dark-explosion_shadow_38
+  - first:
+      213: -6821730016868427990
+    second: dark-explosion_shadow_39
+  - first:
+      213: 7554966345212489726
+    second: dark-explosion_shadow_40
+  - first:
+      213: 538007657856608968
+    second: dark-explosion_shadow_41
+  - first:
+      213: -1740980504846307550
+    second: dark-explosion_shadow_42
+  - first:
+      213: -436405056211239966
+    second: dark-explosion_shadow_43
+  - first:
+      213: -7043938396712908790
+    second: dark-explosion_shadow_44
+  - first:
+      213: 9135001413004152334
+    second: dark-explosion_shadow_45
+  - first:
+      213: 6186341572958412023
+    second: dark-explosion_shadow_46
+  - first:
+      213: -7705544535773597193
+    second: dark-explosion_shadow_47
+  - first:
+      213: -7676953621910467455
+    second: dark-explosion_shadow_48
+  - first:
+      213: -6236356716032363569
+    second: dark-explosion_shadow_49
+  - first:
+      213: 3112983772619182854
+    second: dark-explosion_shadow_50
+  - first:
+      213: -4444272277780955296
+    second: dark-explosion_shadow_51
+  - first:
+      213: -4903486194996300952
+    second: dark-explosion_shadow_52
+  - first:
+      213: -2261676980670975736
+    second: dark-explosion_shadow_53
+  - first:
+      213: 6543634945125146056
+    second: dark-explosion_shadow_54
+  - first:
+      213: -1061271295793896567
+    second: dark-explosion_shadow_55
+  - first:
+      213: -683831183236718482
+    second: dark-explosion_shadow_56
+  - first:
+      213: 8630266474786168868
+    second: dark-explosion_shadow_57
+  - first:
+      213: -6293412076930718787
+    second: dark-explosion_shadow_58
+  - first:
+      213: -3064224334337379667
+    second: dark-explosion_shadow_59
+  - first:
+      213: -531942600062796428
+    second: dark-explosion_shadow_60
+  - first:
+      213: 7196271507689532346
+    second: dark-explosion_shadow_61
+  - first:
+      213: -7725556792274566614
+    second: dark-explosion_shadow_62
+  - first:
+      213: 9180782549442221657
+    second: dark-explosion_shadow_63
+  - first:
+      213: -1078531559037314474
+    second: dark-explosion_shadow_64
+  - first:
+      213: 4665099877947189216
+    second: dark-explosion_shadow_65
+  - first:
+      213: 3148134752700843990
+    second: dark-explosion_shadow_66
+  - first:
+      213: 5967663570359844455
+    second: dark-explosion_shadow_67
+  - first:
+      213: -3969224310277816117
+    second: dark-explosion_shadow_68
+  - first:
+      213: 6246123131182098548
+    second: dark-explosion_shadow_69
+  - first:
+      213: -950999536273783533
+    second: dark-explosion_shadow_70
+  - first:
+      213: 3821062149930310740
+    second: dark-explosion_shadow_71
+  - first:
+      213: 1995889812768998423
+    second: dark-explosion_shadow_72
+  - first:
+      213: -3105806339968341116
+    second: dark-explosion_shadow_73
+  - first:
+      213: 8465795705622491037
+    second: dark-explosion_shadow_74
+  - first:
+      213: 6857910488185973864
+    second: dark-explosion_shadow_75
+  - first:
+      213: -2595977560619473800
+    second: dark-explosion_shadow_76
+  - first:
+      213: -3385684595683335783
+    second: dark-explosion_shadow_77
+  - first:
+      213: -8311675264498601834
+    second: dark-explosion_shadow_78
+  - first:
+      213: -176204695046075408
+    second: dark-explosion_shadow_79
+  - first:
+      213: -1394020160666467596
+    second: dark-explosion_shadow_80
+  - first:
+      213: -5630760883199643422
+    second: dark-explosion_shadow_81
+  - first:
+      213: -1593760214868815708
+    second: dark-explosion_shadow_82
+  - first:
+      213: 2195843777628366355
+    second: dark-explosion_shadow_83
+  - first:
+      213: 2273661138444363487
+    second: dark-explosion_shadow_84
+  - first:
+      213: -2337185050792860960
+    second: dark-explosion_shadow_85
+  - first:
+      213: 796692450301297742
+    second: dark-explosion_shadow_86
+  - first:
+      213: -4588340825661545232
+    second: dark-explosion_shadow_87
+  - first:
+      213: 2744600867857152837
+    second: dark-explosion_shadow_88
+  - first:
+      213: -4708738634092586618
+    second: dark-explosion_shadow_89
+  - first:
+      213: -317639881582934360
+    second: dark-explosion_shadow_90
+  - first:
+      213: -4203004276104634458
+    second: dark-explosion_shadow_91
+  - first:
+      213: -3380069902543078371
+    second: dark-explosion_shadow_92
+  - first:
+      213: 6574528912768218924
+    second: dark-explosion_shadow_93
+  - first:
+      213: -4146708764991069057
+    second: dark-explosion_shadow_94
+  - first:
+      213: 758076437213446688
+    second: dark-explosion_shadow_95
+  - first:
+      213: 7948963087727386528
+    second: dark-explosion_shadow_96
+  - first:
+      213: 3775549193511956463
+    second: dark-explosion_shadow_97
+  - first:
+      213: 1164459376993878918
+    second: dark-explosion_shadow_98
+  - first:
+      213: 7239439985670691462
+    second: dark-explosion_shadow_99
+  - first:
+      213: -3248352303168758307
+    second: dark-explosion_shadow_100
+  - first:
+      213: -8260125272714850483
+    second: dark-explosion_shadow_101
+  - first:
+      213: -6593030684992837756
+    second: dark-explosion_shadow_102
+  - first:
+      213: -965165429419545653
+    second: dark-explosion_shadow_103
+  - first:
+      213: -4012593722136279503
+    second: dark-explosion_shadow_104
+  - first:
+      213: -3714390540526214799
+    second: dark-explosion_shadow_105
+  - first:
+      213: 433105646480142188
+    second: dark-explosion_shadow_106
+  - first:
+      213: -7319480081629726744
+    second: dark-explosion_shadow_107
+  - first:
+      213: -2428946598151591606
+    second: dark-explosion_shadow_108
+  - first:
+      213: 7301963640766821203
+    second: dark-explosion_shadow_109
+  - first:
+      213: 3840615491708677670
+    second: dark-explosion_shadow_110
+  - first:
+      213: 3693147259976974529
+    second: dark-explosion_shadow_111
+  - first:
+      213: 8780367211129657382
+    second: dark-explosion_shadow_112
+  - first:
+      213: -5423617738778526958
+    second: dark-explosion_shadow_113
+  - first:
+      213: -1765120973165320906
+    second: dark-explosion_shadow_114
+  - first:
+      213: 5097214108391653161
+    second: dark-explosion_shadow_115
+  - first:
+      213: 659194814282843190
+    second: dark-explosion_shadow_116
+  - first:
+      213: -7092416693230962525
+    second: dark-explosion_shadow_117
+  - first:
+      213: 4307949627916330764
+    second: dark-explosion_shadow_118
+  - first:
+      213: 4485515804380826878
+    second: dark-explosion_shadow_119
+  - first:
+      213: -4622920770937815312
+    second: dark-explosion_shadow_120
+  - first:
+      213: -9004564908852610918
+    second: dark-explosion_shadow_121
+  - first:
+      213: -7080324570555335902
+    second: dark-explosion_shadow_122
+  - first:
+      213: 1948875441680345965
+    second: dark-explosion_shadow_123
+  - first:
+      213: -7260409329140991375
+    second: dark-explosion_shadow_124
+  - first:
+      213: -8387938833996792512
+    second: dark-explosion_shadow_125
+  - first:
+      213: -4454121057035845295
+    second: dark-explosion_shadow_126
+  - first:
+      213: 8967169258364261397
+    second: dark-explosion_shadow_127
+  - first:
+      213: -7854010256455332384
+    second: dark-explosion_shadow_128
+  - first:
+      213: 3554475716123147870
+    second: dark-explosion_shadow_129
+  - first:
+      213: -267971197139877431
+    second: dark-explosion_shadow_130
+  - first:
+      213: -7203317853388499467
+    second: dark-explosion_shadow_131
+  - first:
+      213: 1820295746637324365
+    second: dark-explosion_shadow_132
+  - first:
+      213: 4504118854140013438
+    second: dark-explosion_shadow_133
+  - first:
+      213: 7372474755666466538
+    second: dark-explosion_shadow_134
+  - first:
+      213: 1567927567860923234
+    second: dark-explosion_shadow_135
+  - first:
+      213: -4351696947614982173
+    second: dark-explosion_shadow_136
+  - first:
+      213: -6311761835922268801
+    second: dark-explosion_shadow_137
+  - first:
+      213: -8247112625503338585
+    second: dark-explosion_shadow_138
+  - first:
+      213: -6524782573824084492
+    second: dark-explosion_shadow_139
+  - first:
+      213: 4692897477177103790
+    second: dark-explosion_shadow_140
+  - first:
+      213: -1304218717788091768
+    second: dark-explosion_shadow_141
+  - first:
+      213: -8587625487269589497
+    second: dark-explosion_shadow_142
+  - first:
+      213: -1347673405092526505
+    second: dark-explosion_shadow_143
+  - first:
+      213: -6542097522140660514
+    second: dark-explosion_shadow_144
+  - first:
+      213: 8304892392126882238
+    second: dark-explosion_shadow_145
+  - first:
+      213: 135023117944999176
+    second: dark-explosion_shadow_146
+  - first:
+      213: -7251136156880496804
+    second: dark-explosion_shadow_147
+  - first:
+      213: 8339017893130234741
+    second: dark-explosion_shadow_148
+  - first:
+      213: 2336598093647554716
+    second: dark-explosion_shadow_149
+  - first:
+      213: 6046152443621112565
+    second: dark-explosion_shadow_150
+  - first:
+      213: 8618931311828043724
+    second: dark-explosion_shadow_151
+  - first:
+      213: 1066342540511594491
+    second: dark-explosion_shadow_152
+  - first:
+      213: 7268381272368409910
+    second: dark-explosion_shadow_153
+  - first:
+      213: 8169852979387673036
+    second: dark-explosion_shadow_154
+  - first:
+      213: -3659549225162607405
+    second: dark-explosion_shadow_155
+  - first:
+      213: 5591074411558425656
+    second: dark-explosion_shadow_156
+  - first:
+      213: 8348194673264336721
+    second: dark-explosion_shadow_157
+  - first:
+      213: -754560425559563829
+    second: dark-explosion_shadow_158
+  - first:
+      213: -7515120450476459036
+    second: dark-explosion_shadow_159
+  - first:
+      213: 3175409919394749196
+    second: dark-explosion_shadow_160
+  - first:
+      213: -7520258087309148101
+    second: dark-explosion_shadow_161
+  - first:
+      213: 5922832862796764350
+    second: dark-explosion_shadow_162
+  - first:
+      213: -172234822349660951
+    second: dark-explosion_shadow_163
+  - first:
+      213: -1878228956633298002
+    second: dark-explosion_shadow_164
+  - first:
+      213: -2299410503101282688
+    second: dark-explosion_shadow_165
+  - first:
+      213: -1338492892668972949
+    second: dark-explosion_shadow_166
+  - first:
+      213: 7258640974379170067
+    second: dark-explosion_shadow_167
+  - first:
+      213: 2378786364730799172
+    second: dark-explosion_shadow_168
+  - first:
+      213: 5748526837057196187
+    second: dark-explosion_shadow_169
+  - first:
+      213: -2191375729357145989
+    second: dark-explosion_shadow_170
+  - first:
+      213: 3057448681394620391
+    second: dark-explosion_shadow_171
+  - first:
+      213: -1298149941257298926
+    second: dark-explosion_shadow_172
+  - first:
+      213: -514820328640918177
+    second: dark-explosion_shadow_173
+  - first:
+      213: 8405526900505986357
+    second: dark-explosion_shadow_174
+  - first:
+      213: -553589256272040878
+    second: dark-explosion_shadow_175
+  - first:
+      213: -796339065330628220
+    second: dark-explosion_shadow_176
+  - first:
+      213: 5382119817449594424
+    second: dark-explosion_shadow_177
+  - first:
+      213: 2185096585858579654
+    second: dark-explosion_shadow_178
+  - first:
+      213: 1404802490159228300
+    second: dark-explosion_shadow_179
+  - first:
+      213: 2928997765563942378
+    second: dark-explosion_shadow_180
+  - first:
+      213: 1873321494306961083
+    second: dark-explosion_shadow_181
+  - first:
+      213: -8072921690984751061
+    second: dark-explosion_shadow_182
+  - first:
+      213: 5437770468316668496
+    second: dark-explosion_shadow_183
+  - first:
+      213: -3811006191874804847
+    second: dark-explosion_shadow_184
+  - first:
+      213: 2627150794566068123
+    second: dark-explosion_shadow_185
+  - first:
+      213: -1998172964111848598
+    second: dark-explosion_shadow_186
+  - first:
+      213: -4622236622432769537
+    second: dark-explosion_shadow_187
+  - first:
+      213: -8733669512056582745
+    second: dark-explosion_shadow_188
+  - first:
+      213: -5883121636963326225
+    second: dark-explosion_shadow_189
+  - first:
+      213: 4529160452475069787
+    second: dark-explosion_shadow_190
+  - first:
+      213: 2741349139205292989
+    second: dark-explosion_shadow_191
+  - first:
+      213: 4001908021046234695
+    second: dark-explosion_shadow_192
+  - first:
+      213: 6756273592970200899
+    second: dark-explosion_shadow_193
+  - first:
+      213: -5200555992736627219
+    second: dark-explosion_shadow_194
+  - first:
+      213: -5093514376085625600
+    second: dark-explosion_shadow_195
+  - first:
+      213: -8017815185016604484
+    second: dark-explosion_shadow_196
+  - first:
+      213: 9216981963873126128
+    second: dark-explosion_shadow_197
+  - first:
+      213: 3941776399938364639
+    second: dark-explosion_shadow_198
+  - first:
+      213: -5921499360426375979
+    second: dark-explosion_shadow_199
+  - first:
+      213: -8210550195041401876
+    second: dark-explosion_shadow_200
+  - first:
+      213: 1467903472595731686
+    second: dark-explosion_shadow_201
+  - first:
+      213: -8072443172259075620
+    second: dark-explosion_shadow_202
+  - first:
+      213: 6094243276140005371
+    second: dark-explosion_shadow_203
+  - first:
+      213: 8257581623311388061
+    second: dark-explosion_shadow_204
+  - first:
+      213: 8882961230835042678
+    second: dark-explosion_shadow_205
+  - first:
+      213: 6910574462420145133
+    second: dark-explosion_shadow_206
+  - first:
+      213: 8710786635361598854
+    second: dark-explosion_shadow_207
+  - first:
+      213: -3705551728891623489
+    second: dark-explosion_shadow_208
+  - first:
+      213: 6480380419730159725
+    second: dark-explosion_shadow_209
+  - first:
+      213: -4530074902644210900
+    second: dark-explosion_shadow_210
+  - first:
+      213: 9103895225551701502
+    second: dark-explosion_shadow_211
+  - first:
+      213: 3319462764292064827
+    second: dark-explosion_shadow_212
+  - first:
+      213: -8929417508043932783
+    second: dark-explosion_shadow_213
+  - first:
+      213: 7713627806571207085
+    second: dark-explosion_shadow_214
+  - first:
+      213: 7760575797703025114
+    second: dark-explosion_shadow_215
+  - first:
+      213: -6194174743397303455
+    second: dark-explosion_shadow_216
+  - first:
+      213: 3545220917114849953
+    second: dark-explosion_shadow_217
+  - first:
+      213: 6635268588481655499
+    second: dark-explosion_shadow_218
+  - first:
+      213: -7472057874159550051
+    second: dark-explosion_shadow_219
+  - first:
+      213: 3531285772258042063
+    second: dark-explosion_shadow_220
+  - first:
+      213: 593694498328817672
+    second: dark-explosion_shadow_221
+  - first:
+      213: -4590585947325250578
+    second: dark-explosion_shadow_222
+  - first:
+      213: -3116418532164124651
+    second: dark-explosion_shadow_223
+  - first:
+      213: 1836025992432678890
+    second: dark-explosion_shadow_224
+  - first:
+      213: 4141654161474388823
+    second: dark-explosion_shadow_225
+  - first:
+      213: 4171152734710622584
+    second: dark-explosion_shadow_226
+  - first:
+      213: 6438426257406081643
+    second: dark-explosion_shadow_227
+  - first:
+      213: 2035104894497280911
+    second: dark-explosion_shadow_228
+  - first:
+      213: -7695586320126496325
+    second: dark-explosion_shadow_229
+  - first:
+      213: 7607855944385023066
+    second: dark-explosion_shadow_230
+  - first:
+      213: 3556190790225128204
+    second: dark-explosion_shadow_231
+  - first:
+      213: 8749613783764809450
+    second: dark-explosion_shadow_232
+  - first:
+      213: 7692876763668322662
+    second: dark-explosion_shadow_233
+  - first:
+      213: -6375745260572863373
+    second: dark-explosion_shadow_234
+  - first:
+      213: -8743774194943860490
+    second: dark-explosion_shadow_235
+  - first:
+      213: 8295625616928980349
+    second: dark-explosion_shadow_236
+  - first:
+      213: -222981245029799994
+    second: dark-explosion_shadow_237
+  - first:
+      213: -7966232180546878167
+    second: dark-explosion_shadow_238
+  - first:
+      213: 5764234284370859004
+    second: dark-explosion_shadow_239
+  - first:
+      213: -279455655469401312
+    second: dark-explosion_shadow_240
+  - first:
+      213: -7703173776320416793
+    second: dark-explosion_shadow_241
+  - first:
+      213: 575700007342747578
+    second: dark-explosion_shadow_242
+  - first:
+      213: -8463146538627252703
+    second: dark-explosion_shadow_243
+  - first:
+      213: -6879961665840099049
+    second: dark-explosion_shadow_244
+  - first:
+      213: 6447461551231846326
+    second: dark-explosion_shadow_245
+  - first:
+      213: -5771972030158273144
+    second: dark-explosion_shadow_246
+  - first:
+      213: -533261697656349700
+    second: dark-explosion_shadow_247
+  - first:
+      213: -4561196230051532833
+    second: dark-explosion_shadow_248
+  - first:
+      213: 8246681527956805513
+    second: dark-explosion_shadow_249
+  - first:
+      213: -7195031288491540613
+    second: dark-explosion_shadow_250
+  - first:
+      213: -5418097155612117986
+    second: dark-explosion_shadow_251
+  - first:
+      213: 8306416267902637363
+    second: dark-explosion_shadow_252
+  - first:
+      213: -2293043495694827086
+    second: dark-explosion_shadow_253
+  - first:
+      213: 4598266075958399844
+    second: dark-explosion_shadow_254
+  - first:
+      213: -8548681096396239413
+    second: dark-explosion_shadow_255
+  - first:
+      213: 6024322527540622031
+    second: dark-explosion_shadow_256
+  - first:
+      213: 613215223397540026
+    second: dark-explosion_shadow_257
+  - first:
+      213: -3870131193775567545
+    second: dark-explosion_shadow_258
+  - first:
+      213: -4405018136732981925
+    second: dark-explosion_shadow_259
+  - first:
+      213: 3121580372709999057
+    second: dark-explosion_shadow_260
+  - first:
+      213: 2523786339755406222
+    second: dark-explosion_shadow_261
+  - first:
+      213: 5546984276275630216
+    second: dark-explosion_shadow_262
+  - first:
+      213: -3288877429449922314
+    second: dark-explosion_shadow_263
+  - first:
+      213: -7406784931452983782
+    second: dark-explosion_shadow_264
+  - first:
+      213: 3286941247996509772
+    second: dark-explosion_shadow_265
+  - first:
+      213: 4652913268415522512
+    second: dark-explosion_shadow_266
+  - first:
+      213: -5362247227212088872
+    second: dark-explosion_shadow_267
+  - first:
+      213: 590226005298272576
+    second: dark-explosion_shadow_268
+  - first:
+      213: 5879711914703764534
+    second: dark-explosion_shadow_269
+  - first:
+      213: -4556327804658169631
+    second: dark-explosion_shadow_270
+  - first:
+      213: -1092676122679842682
+    second: dark-explosion_shadow_271
+  - first:
+      213: 6638865643785723609
+    second: dark-explosion_shadow_272
+  - first:
+      213: 244863879565102259
+    second: dark-explosion_shadow_273
+  - first:
+      213: 7003128700782534049
+    second: dark-explosion_shadow_274
+  - first:
+      213: -8931769053344483948
+    second: dark-explosion_shadow_275
+  - first:
+      213: -5283699996102478242
+    second: dark-explosion_shadow_276
+  - first:
+      213: -1442570826904798356
+    second: dark-explosion_shadow_277
+  - first:
+      213: -1436291441370278932
+    second: dark-explosion_shadow_278
+  - first:
+      213: 8851738919041295924
+    second: dark-explosion_shadow_279
+  - first:
+      213: -3401889345046604347
+    second: dark-explosion_shadow_280
+  - first:
+      213: -3793870770221270944
+    second: dark-explosion_shadow_281
+  - first:
+      213: -7568895773143138607
+    second: dark-explosion_shadow_282
+  - first:
+      213: 2435463958155664245
+    second: dark-explosion_shadow_283
+  - first:
+      213: -5309643254120127394
+    second: dark-explosion_shadow_284
+  - first:
+      213: -1503753098843661903
+    second: dark-explosion_shadow_285
+  - first:
+      213: 668561128712944691
+    second: dark-explosion_shadow_286
+  - first:
+      213: 1163844335912227914
+    second: dark-explosion_shadow_287
+  - first:
+      213: -8564855860761227008
+    second: dark-explosion_shadow_288
+  - first:
+      213: -323131839073136558
+    second: dark-explosion_shadow_289
+  - first:
+      213: 7104218721571569158
+    second: dark-explosion_shadow_290
+  - first:
+      213: -5778890953040618515
+    second: dark-explosion_shadow_291
+  - first:
+      213: -5649069602864524725
+    second: dark-explosion_shadow_292
+  - first:
+      213: 4777903208011306703
+    second: dark-explosion_shadow_293
+  - first:
+      213: 6462333301049725719
+    second: dark-explosion_shadow_294
+  - first:
+      213: 6336164191211092049
+    second: dark-explosion_shadow_295
+  - first:
+      213: -7994892876732548881
+    second: dark-explosion_shadow_296
+  - first:
+      213: -5220568601341805753
+    second: dark-explosion_shadow_297
+  - first:
+      213: -4580073949501370398
+    second: dark-explosion_shadow_298
+  - first:
+      213: 4370072276844297978
+    second: dark-explosion_shadow_299
+  - first:
+      213: -770147562437687491
+    second: dark-explosion_shadow_300
+  - first:
+      213: 2421282367737845105
+    second: dark-explosion_shadow_301
+  - first:
+      213: 4931437134359676917
+    second: dark-explosion_shadow_302
+  - first:
+      213: -4587569589821531453
+    second: dark-explosion_shadow_303
+  - first:
+      213: -7032722267891531660
+    second: dark-explosion_shadow_304
+  - first:
+      213: -2345536747766485669
+    second: dark-explosion_shadow_305
+  - first:
+      213: -1795842911643681723
+    second: dark-explosion_shadow_306
+  - first:
+      213: -4305798217337848757
+    second: dark-explosion_shadow_307
+  - first:
+      213: -8306162202796705629
+    second: dark-explosion_shadow_308
+  - first:
+      213: -6771125716717724486
+    second: dark-explosion_shadow_309
+  - first:
+      213: -4364371293493735189
+    second: dark-explosion_shadow_310
+  - first:
+      213: 3928332519398766311
+    second: dark-explosion_shadow_311
+  - first:
+      213: 1420176393136833711
+    second: dark-explosion_shadow_312
+  - first:
+      213: 1603474339994285516
+    second: dark-explosion_shadow_313
+  - first:
+      213: -8892812665425239327
+    second: dark-explosion_shadow_314
+  - first:
+      213: -6420060851619224629
+    second: dark-explosion_shadow_315
+  - first:
+      213: 7296843923645237438
+    second: dark-explosion_shadow_316
+  - first:
+      213: -3841254024599340899
+    second: dark-explosion_shadow_317
+  - first:
+      213: -7092197987402269746
+    second: dark-explosion_shadow_318
+  - first:
+      213: -6930942655243792049
+    second: dark-explosion_shadow_319
+  - first:
+      213: -9119003898104127411
+    second: dark-explosion_shadow_320
+  - first:
+      213: -6417097626498674374
+    second: dark-explosion_shadow_321
+  - first:
+      213: 4951296677124379905
+    second: dark-explosion_shadow_322
+  - first:
+      213: 1285935825768301565
+    second: dark-explosion_shadow_323
+  - first:
+      213: 1045443566450292685
+    second: dark-explosion_shadow_324
+  - first:
+      213: 8391931319047333121
+    second: dark-explosion_shadow_325
+  - first:
+      213: -8332270212687137141
+    second: dark-explosion_shadow_326
+  - first:
+      213: 7153682690252139268
+    second: dark-explosion_shadow_327
+  - first:
+      213: -6077654230960216239
+    second: dark-explosion_shadow_328
+  - first:
+      213: 3669854011152584159
+    second: dark-explosion_shadow_329
+  - first:
+      213: -8450669169923684165
+    second: dark-explosion_shadow_330
+  - first:
+      213: -5348705346069326172
+    second: dark-explosion_shadow_331
+  - first:
+      213: -2255705925943810146
+    second: dark-explosion_shadow_332
+  - first:
+      213: 9036911505905396397
+    second: dark-explosion_shadow_333
+  - first:
+      213: -5237592443304746371
+    second: dark-explosion_shadow_334
+  - first:
+      213: -2422572109239264125
+    second: dark-explosion_shadow_335
+  - first:
+      213: -9111464276970750845
+    second: dark-explosion_shadow_336
+  - first:
+      213: -7256302707780666127
+    second: dark-explosion_shadow_337
+  - first:
+      213: 2394216763797789068
+    second: dark-explosion_shadow_338
+  - first:
+      213: 9095911330143813886
+    second: dark-explosion_shadow_339
+  - first:
+      213: 2767179642050017969
+    second: dark-explosion_shadow_340
+  - first:
+      213: -4373522467531908398
+    second: dark-explosion_shadow_341
+  - first:
+      213: 4329024473844775805
+    second: dark-explosion_shadow_342
+  - first:
+      213: 4076638997500078111
+    second: dark-explosion_shadow_343
+  - first:
+      213: 5236011796894215867
+    second: dark-explosion_shadow_344
+  - first:
+      213: -6058205164587254800
+    second: dark-explosion_shadow_345
+  - first:
+      213: -2764102089115839000
+    second: dark-explosion_shadow_346
+  - first:
+      213: 3488354242299944805
+    second: dark-explosion_shadow_347
+  - first:
+      213: 37525206207420156
+    second: dark-explosion_shadow_348
+  - first:
+      213: -6771862649156830342
+    second: dark-explosion_shadow_349
+  - first:
+      213: 1355744131829498953
+    second: dark-explosion_shadow_350
+  - first:
+      213: -8116698720955209952
+    second: dark-explosion_shadow_351
+  - first:
+      213: -8035111929276401604
+    second: dark-explosion_shadow_352
+  - first:
+      213: 2836843051519835402
+    second: dark-explosion_shadow_353
+  - first:
+      213: 4989181368869689623
+    second: dark-explosion_shadow_354
+  - first:
+      213: 888649426872904948
+    second: dark-explosion_shadow_355
+  - first:
+      213: -6417480125775959872
+    second: dark-explosion_shadow_356
+  - first:
+      213: 7462286858282075609
+    second: dark-explosion_shadow_357
+  - first:
+      213: -282244728570059963
+    second: dark-explosion_shadow_358
+  - first:
+      213: -1826672500816940013
+    second: dark-explosion_shadow_359
+  - first:
+      213: -6831069231378317314
+    second: dark-explosion_shadow_360
+  - first:
+      213: 4171955988540653778
+    second: dark-explosion_shadow_361
+  - first:
+      213: 2127847409827271005
+    second: dark-explosion_shadow_362
+  - first:
+      213: 965365147398491726
+    second: dark-explosion_shadow_363
+  - first:
+      213: -8865200917377051644
+    second: dark-explosion_shadow_364
+  - first:
+      213: 7106251048923844565
+    second: dark-explosion_shadow_365
+  - first:
+      213: 3294029238033145678
+    second: dark-explosion_shadow_366
+  - first:
+      213: 8167881863821687711
+    second: dark-explosion_shadow_367
+  - first:
+      213: -2503710454247514260
+    second: dark-explosion_shadow_368
+  - first:
+      213: -6445512212471409917
+    second: dark-explosion_shadow_369
+  - first:
+      213: 6470831042246710661
+    second: dark-explosion_shadow_370
+  - first:
+      213: -7189919494804079351
+    second: dark-explosion_shadow_371
+  - first:
+      213: 381651004092210707
+    second: dark-explosion_shadow_372
+  - first:
+      213: -398780016541059530
+    second: dark-explosion_shadow_373
+  - first:
+      213: -6584001548086039117
+    second: dark-explosion_shadow_374
+  - first:
+      213: -3402990771557048846
+    second: dark-explosion_shadow_375
+  - first:
+      213: 1462890007306414811
+    second: dark-explosion_shadow_376
+  - first:
+      213: -8575547226785568904
+    second: dark-explosion_shadow_377
+  - first:
+      213: -6059591196480234097
+    second: dark-explosion_shadow_378
+  - first:
+      213: 4371831283773268564
+    second: dark-explosion_shadow_379
+  - first:
+      213: 4160343901836369539
+    second: dark-explosion_shadow_380
+  - first:
+      213: 5592996810224818783
+    second: dark-explosion_shadow_381
+  - first:
+      213: 8821673373729416465
+    second: dark-explosion_shadow_382
+  - first:
+      213: -8590926584433603773
+    second: dark-explosion_shadow_383
+  - first:
+      213: -4418802910079403018
+    second: dark-explosion_shadow_384
+  - first:
+      213: 7967480403642105290
+    second: dark-explosion_shadow_385
+  - first:
+      213: -7769181273475017934
+    second: dark-explosion_shadow_386
+  - first:
+      213: -1455824894556482478
+    second: dark-explosion_shadow_387
+  - first:
+      213: -6935140156657222240
+    second: dark-explosion_shadow_388
+  - first:
+      213: 4499669170801685062
+    second: dark-explosion_shadow_389
+  - first:
+      213: 7346664742955423372
+    second: dark-explosion_shadow_390
+  - first:
+      213: -1133987041329491057
+    second: dark-explosion_shadow_391
+  - first:
+      213: 9148768093557897722
+    second: dark-explosion_shadow_392
+  - first:
+      213: 5014702771407669322
+    second: dark-explosion_shadow_393
+  - first:
+      213: 1275995572849397750
+    second: dark-explosion_shadow_394
+  - first:
+      213: -9061363454531734731
+    second: dark-explosion_shadow_395
+  - first:
+      213: 8338372321783116074
+    second: dark-explosion_shadow_396
+  - first:
+      213: -1908964908071771867
+    second: dark-explosion_shadow_397
+  - first:
+      213: -8967923294659122788
+    second: dark-explosion_shadow_398
+  - first:
+      213: 5598362976794102249
+    second: dark-explosion_shadow_399
+  - first:
+      213: -3413015510132203951
+    second: dark-explosion_shadow_400
+  - first:
+      213: 970397135248400728
+    second: dark-explosion_shadow_401
+  - first:
+      213: -4262933039559687298
+    second: dark-explosion_shadow_402
+  - first:
+      213: -5222434185842422000
+    second: dark-explosion_shadow_403
+  - first:
+      213: -7470788043600559364
+    second: dark-explosion_shadow_404
+  - first:
+      213: 3712684820765234883
+    second: dark-explosion_shadow_405
+  - first:
+      213: 2710362244904786982
+    second: dark-explosion_shadow_406
+  - first:
+      213: 3709684912317064048
+    second: dark-explosion_shadow_407
+  - first:
+      213: -7019426851139092269
+    second: dark-explosion_shadow_408
+  - first:
+      213: -3173560866965103241
+    second: dark-explosion_shadow_409
+  - first:
+      213: -5204993769377225697
+    second: dark-explosion_shadow_410
+  - first:
+      213: 1231533262315684844
+    second: dark-explosion_shadow_411
+  - first:
+      213: 785869145988413021
+    second: dark-explosion_shadow_412
+  - first:
+      213: -9022116650274983455
+    second: dark-explosion_shadow_413
+  - first:
+      213: -3703547748304244892
+    second: dark-explosion_shadow_414
+  - first:
+      213: -769022095547872442
+    second: dark-explosion_shadow_415
+  - first:
+      213: -2799652910600374735
+    second: dark-explosion_shadow_416
+  - first:
+      213: -3453304535143963845
+    second: dark-explosion_shadow_417
+  - first:
+      213: 5087055326773200449
+    second: dark-explosion_shadow_418
+  - first:
+      213: -7444727148195434950
+    second: dark-explosion_shadow_419
+  - first:
+      213: -3163813218784011361
+    second: dark-explosion_shadow_420
+  - first:
+      213: 6307003444994609891
+    second: dark-explosion_shadow_421
+  - first:
+      213: -6673331033157634875
+    second: dark-explosion_shadow_422
+  - first:
+      213: 1895653617530560858
+    second: dark-explosion_shadow_423
+  - first:
+      213: -6169557182072052068
+    second: dark-explosion_shadow_424
+  - first:
+      213: 3491899621178211314
+    second: dark-explosion_shadow_425
+  - first:
+      213: -321493895438766089
+    second: dark-explosion_shadow_426
+  - first:
+      213: -2918101872382483241
+    second: dark-explosion_shadow_427
+  - first:
+      213: 1770057681255791121
+    second: dark-explosion_shadow_428
+  - first:
+      213: 2566507903508019609
+    second: dark-explosion_shadow_429
+  - first:
+      213: 7706385361435264907
+    second: dark-explosion_shadow_430
+  - first:
+      213: 2990989344730376047
+    second: dark-explosion_shadow_431
+  - first:
+      213: 6706727992614418824
+    second: dark-explosion_shadow_432
+  - first:
+      213: -2592864777317840316
+    second: dark-explosion_shadow_433
+  - first:
+      213: 1781771628934295449
+    second: dark-explosion_shadow_434
+  - first:
+      213: -1598554769178107679
+    second: dark-explosion_shadow_435
+  - first:
+      213: 5721742437368758886
+    second: dark-explosion_shadow_436
+  - first:
+      213: 726314885198308256
+    second: dark-explosion_shadow_437
+  - first:
+      213: 5838448180847263642
+    second: dark-explosion_shadow_438
+  - first:
+      213: -4443339235599062161
+    second: dark-explosion_shadow_439
+  - first:
+      213: 3328622621985498094
+    second: dark-explosion_shadow_440
+  - first:
+      213: -6375414140386021200
+    second: dark-explosion_shadow_441
+  - first:
+      213: -1031848067868706468
+    second: dark-explosion_shadow_442
+  - first:
+      213: 3894763102461215320
+    second: dark-explosion_shadow_443
+  - first:
+      213: -4791980537865866419
+    second: dark-explosion_shadow_444
+  - first:
+      213: 1378192062082531812
+    second: dark-explosion_shadow_445
+  - first:
+      213: -598444793206699046
+    second: dark-explosion_shadow_446
+  - first:
+      213: -8900184267206177945
+    second: dark-explosion_shadow_447
+  - first:
+      213: -6405111840635197625
+    second: dark-explosion_shadow_448
+  - first:
+      213: 6086059787954542062
+    second: dark-explosion_shadow_449
+  - first:
+      213: 8106669242532095460
+    second: dark-explosion_shadow_450
+  - first:
+      213: 8436922117619761384
+    second: dark-explosion_shadow_451
+  - first:
+      213: 4843455669152018108
+    second: dark-explosion_shadow_452
+  - first:
+      213: -8860339668763498552
+    second: dark-explosion_shadow_453
+  - first:
+      213: 8692935783591952999
+    second: dark-explosion_shadow_454
+  - first:
+      213: -2889308141263934330
+    second: dark-explosion_shadow_455
+  - first:
+      213: -5090421576562267817
+    second: dark-explosion_shadow_456
+  - first:
+      213: 6086671911136211109
+    second: dark-explosion_shadow_457
+  - first:
+      213: 1157202940152418458
+    second: dark-explosion_shadow_458
+  - first:
+      213: -3938835635731504396
+    second: dark-explosion_shadow_459
+  - first:
+      213: 4952025079237931477
+    second: dark-explosion_shadow_460
+  - first:
+      213: 7949849779718741329
+    second: dark-explosion_shadow_461
+  - first:
+      213: 6999563212429828962
+    second: dark-explosion_shadow_462
+  - first:
+      213: -216949335354590271
+    second: dark-explosion_shadow_463
+  - first:
+      213: 5185802638904188468
+    second: dark-explosion_shadow_464
+  - first:
+      213: 7816214184765355150
+    second: dark-explosion_shadow_465
+  - first:
+      213: 7064883084551985735
+    second: dark-explosion_shadow_466
+  - first:
+      213: 7251958173441548460
+    second: dark-explosion_shadow_467
+  - first:
+      213: -4181993627488033242
+    second: dark-explosion_shadow_468
+  - first:
+      213: -3097564916905888679
+    second: dark-explosion_shadow_469
+  - first:
+      213: -3083891821390873611
+    second: dark-explosion_shadow_470
+  - first:
+      213: 79762230191671743
+    second: dark-explosion_shadow_471
+  - first:
+      213: 1979377769961432945
+    second: dark-explosion_shadow_472
+  - first:
+      213: -6980961993447070174
+    second: dark-explosion_shadow_473
+  - first:
+      213: -5277205352669633667
+    second: dark-explosion_shadow_474
+  - first:
+      213: -5786836018427559407
+    second: dark-explosion_shadow_475
+  - first:
+      213: -2660975285457816054
+    second: dark-explosion_shadow_476
+  - first:
+      213: 7990766896246427556
+    second: dark-explosion_shadow_477
+  - first:
+      213: 5346835346013428664
+    second: dark-explosion_shadow_478
+  - first:
+      213: 8648784895637209575
+    second: dark-explosion_shadow_479
+  - first:
+      213: -4094131160346587128
+    second: dark-explosion_shadow_480
+  - first:
+      213: -4744068387633710266
+    second: dark-explosion_shadow_481
+  - first:
+      213: -8979506877642154929
+    second: dark-explosion_shadow_482
+  - first:
+      213: -4984628845444856860
+    second: dark-explosion_shadow_483
+  - first:
+      213: -330440797432933140
+    second: dark-explosion_shadow_484
+  - first:
+      213: -2802768909667046598
+    second: dark-explosion_shadow_485
+  - first:
+      213: 2780908726887960362
+    second: dark-explosion_shadow_486
+  - first:
+      213: -2880657214844826832
+    second: dark-explosion_shadow_487
+  - first:
+      213: 6306378374135407969
+    second: dark-explosion_shadow_488
+  - first:
+      213: 5140580326853680992
+    second: dark-explosion_shadow_489
+  - first:
+      213: 8034303286832416392
+    second: dark-explosion_shadow_490
+  - first:
+      213: 4681802416978178322
+    second: dark-explosion_shadow_491
+  - first:
+      213: 3857636594532621158
+    second: dark-explosion_shadow_492
+  - first:
+      213: 5219895367416792516
+    second: dark-explosion_shadow_493
+  - first:
+      213: -3063737448910638464
+    second: dark-explosion_shadow_494
+  - first:
+      213: -1180336988117597518
+    second: dark-explosion_shadow_495
+  - first:
+      213: 3666161937241032387
+    second: dark-explosion_shadow_496
+  - first:
+      213: -6954872642865436186
+    second: dark-explosion_shadow_497
+  - first:
+      213: -7831225924077745398
+    second: dark-explosion_shadow_498
+  - first:
+      213: 2824686942798522174
+    second: dark-explosion_shadow_499
+  - first:
+      213: -7214840555754902620
+    second: dark-explosion_shadow_500
+  - first:
+      213: -872470459287686818
+    second: dark-explosion_shadow_501
+  - first:
+      213: 3842669282453344482
+    second: dark-explosion_shadow_502
+  - first:
+      213: 4345122992793568230
+    second: dark-explosion_shadow_503
+  - first:
+      213: -1267506594778882221
+    second: dark-explosion_shadow_504
+  - first:
+      213: -3950912474641821712
+    second: dark-explosion_shadow_505
+  - first:
+      213: 4360345266444561600
+    second: dark-explosion_shadow_506
+  - first:
+      213: -5897814891637342051
+    second: dark-explosion_shadow_507
+  - first:
+      213: 5733109527266442019
+    second: dark-explosion_shadow_508
+  - first:
+      213: -727620537949836625
+    second: dark-explosion_shadow_509
+  - first:
+      213: -6753434716175470610
+    second: dark-explosion_shadow_510
+  - first:
+      213: 5442865832311943729
+    second: dark-explosion_shadow_511
+  - first:
+      213: 3387972910640349547
+    second: dark-explosion_shadow_512
+  - first:
+      213: 212603058320155164
+    second: dark-explosion_shadow_513
+  - first:
+      213: 8490716802522248713
+    second: dark-explosion_shadow_514
+  - first:
+      213: 3578218400402827420
+    second: dark-explosion_shadow_515
+  - first:
+      213: 4756551179286013856
+    second: dark-explosion_shadow_516
+  - first:
+      213: 262329421017949660
+    second: dark-explosion_shadow_517
+  - first:
+      213: 1960015750014863859
+    second: dark-explosion_shadow_518
+  - first:
+      213: -658468349031427957
+    second: dark-explosion_shadow_519
+  - first:
+      213: 4722961402464681755
+    second: dark-explosion_shadow_520
+  - first:
+      213: 7468743540274228379
+    second: dark-explosion_shadow_521
+  - first:
+      213: 2142276473716276776
+    second: dark-explosion_shadow_522
+  - first:
+      213: 8305942072051989790
+    second: dark-explosion_shadow_523
+  - first:
+      213: 1189318335558758029
+    second: dark-explosion_shadow_524
+  - first:
+      213: 1524668466912407881
+    second: dark-explosion_shadow_525
+  - first:
+      213: 503929269460811116
+    second: dark-explosion_shadow_526
+  - first:
+      213: -8233171778093271756
+    second: dark-explosion_shadow_527
+  - first:
+      213: 3138307320813035174
+    second: dark-explosion_shadow_528
+  - first:
+      213: -8322677030314972020
+    second: dark-explosion_shadow_529
+  - first:
+      213: 4271590391637445032
+    second: dark-explosion_shadow_530
+  - first:
+      213: -3650880100574572185
+    second: dark-explosion_shadow_531
+  - first:
+      213: -3896500011043624995
+    second: dark-explosion_shadow_532
+  - first:
+      213: 1204135238904536260
+    second: dark-explosion_shadow_533
+  - first:
+      213: -8093678363296532095
+    second: dark-explosion_shadow_534
+  - first:
+      213: -6858608170441248020
+    second: dark-explosion_shadow_535
+  - first:
+      213: -3708027027329700693
+    second: dark-explosion_shadow_536
+  - first:
+      213: -3708912956079353967
+    second: dark-explosion_shadow_537
+  - first:
+      213: -6587776371489535731
+    second: dark-explosion_shadow_538
+  - first:
+      213: 6222079322842854469
+    second: dark-explosion_shadow_539
+  - first:
+      213: -7747834097959580488
+    second: dark-explosion_shadow_540
+  - first:
+      213: -2269415604332230319
+    second: dark-explosion_shadow_541
+  - first:
+      213: -484291764687216879
+    second: dark-explosion_shadow_542
+  - first:
+      213: 4841782641074395683
+    second: dark-explosion_shadow_543
+  - first:
+      213: 445081630581508151
+    second: dark-explosion_shadow_544
+  - first:
+      213: -1226893382723312367
+    second: dark-explosion_shadow_545
+  - first:
+      213: 2085546766234157394
+    second: dark-explosion_shadow_546
+  - first:
+      213: -4734897228827349925
+    second: dark-explosion_shadow_547
+  - first:
+      213: -4767974479574958595
+    second: dark-explosion_shadow_548
+  - first:
+      213: -2977964172920241237
+    second: dark-explosion_shadow_549
+  - first:
+      213: 1861939680088186304
+    second: dark-explosion_shadow_550
+  - first:
+      213: 3989036652363075374
+    second: dark-explosion_shadow_551
+  - first:
+      213: 5855131113116838096
+    second: dark-explosion_shadow_552
+  - first:
+      213: 4266056615576749313
+    second: dark-explosion_shadow_553
+  - first:
+      213: 6683000942556112372
+    second: dark-explosion_shadow_554
+  - first:
+      213: 6706182544593290106
+    second: dark-explosion_shadow_555
+  - first:
+      213: -1187109866826470447
+    second: dark-explosion_shadow_556
+  - first:
+      213: -8181555984393077002
+    second: dark-explosion_shadow_557
+  - first:
+      213: 3077762702488295704
+    second: dark-explosion_shadow_558
+  - first:
+      213: 146121142867416069
+    second: dark-explosion_shadow_559
+  - first:
+      213: -5795707227079609961
+    second: dark-explosion_shadow_560
+  - first:
+      213: -616868341414393632
+    second: dark-explosion_shadow_561
+  - first:
+      213: -9087972768216853350
+    second: dark-explosion_shadow_562
+  - first:
+      213: -8650354334074022501
+    second: dark-explosion_shadow_563
+  - first:
+      213: 5869793742990727112
+    second: dark-explosion_shadow_564
+  - first:
+      213: -7162932992480099589
+    second: dark-explosion_shadow_565
+  - first:
+      213: 3893551794035638510
+    second: dark-explosion_shadow_566
+  - first:
+      213: -1594143801628750047
+    second: dark-explosion_shadow_567
+  - first:
+      213: 1727453160060428705
+    second: dark-explosion_shadow_568
+  - first:
+      213: -1791652790835105355
+    second: dark-explosion_shadow_569
+  - first:
+      213: -4349273021793728345
+    second: dark-explosion_shadow_570
+  - first:
+      213: 2447831326651017922
+    second: dark-explosion_shadow_571
+  - first:
+      213: 8349692267318799355
+    second: dark-explosion_shadow_572
+  - first:
+      213: -5354717944475526757
+    second: dark-explosion_shadow_573
+  - first:
+      213: 4100996638894935962
+    second: dark-explosion_shadow_574
+  - first:
+      213: 578726721773664323
+    second: dark-explosion_shadow_575
+  - first:
+      213: 7427979229609593837
+    second: dark-explosion_shadow_576
+  - first:
+      213: -860787086616628566
+    second: dark-explosion_shadow_577
+  - first:
+      213: 3958364439795177697
+    second: dark-explosion_shadow_578
+  - first:
+      213: 6946103738287852268
+    second: dark-explosion_shadow_579
+  - first:
+      213: 2501056734875904628
+    second: dark-explosion_shadow_580
+  - first:
+      213: 4561807235149492417
+    second: dark-explosion_shadow_581
+  - first:
+      213: -6340842384601856658
+    second: dark-explosion_shadow_582
+  - first:
+      213: 5356070974456349602
+    second: dark-explosion_shadow_583
+  - first:
+      213: 4687680172152709111
+    second: dark-explosion_shadow_584
+  - first:
+      213: -8182226383535199197
+    second: dark-explosion_shadow_585
+  - first:
+      213: -1157319703259436426
+    second: dark-explosion_shadow_586
+  - first:
+      213: 288699631570306456
+    second: dark-explosion_shadow_587
+  - first:
+      213: 7897368377703007435
+    second: dark-explosion_shadow_588
+  - first:
+      213: -5511060242074844458
+    second: dark-explosion_shadow_589
+  - first:
+      213: 3518784717217621251
+    second: dark-explosion_shadow_590
+  - first:
+      213: 514147102970078627
+    second: dark-explosion_shadow_591
+  - first:
+      213: -429429813575067293
+    second: dark-explosion_shadow_592
+  - first:
+      213: 1286152953268422989
+    second: dark-explosion_shadow_593
+  - first:
+      213: -5406388980317278351
+    second: dark-explosion_shadow_594
+  - first:
+      213: 2382544732039578835
+    second: dark-explosion_shadow_595
+  - first:
+      213: 2926412865527581673
+    second: dark-explosion_shadow_596
+  - first:
+      213: 5869743099625883822
+    second: dark-explosion_shadow_597
+  - first:
+      213: -2643072373274905825
+    second: dark-explosion_shadow_598
+  - first:
+      213: -933864502849705019
+    second: dark-explosion_shadow_599
+  - first:
+      213: -7876668880209673637
+    second: dark-explosion_shadow_600
+  - first:
+      213: -7883207208220385266
+    second: dark-explosion_shadow_601
+  - first:
+      213: -8549128039453146552
+    second: dark-explosion_shadow_602
+  - first:
+      213: -8976702714594439179
+    second: dark-explosion_shadow_603
+  - first:
+      213: -6450393447306045086
+    second: dark-explosion_shadow_604
+  - first:
+      213: 7066539797236362777
+    second: dark-explosion_shadow_605
+  - first:
+      213: -1891834014729974065
+    second: dark-explosion_shadow_606
+  - first:
+      213: 2119876569447686987
+    second: dark-explosion_shadow_607
+  - first:
+      213: 4473434180190937995
+    second: dark-explosion_shadow_608
+  - first:
+      213: -3266624433578031225
+    second: dark-explosion_shadow_609
+  - first:
+      213: 7996252097625777962
+    second: dark-explosion_shadow_610
+  - first:
+      213: 4184774642704119660
+    second: dark-explosion_shadow_611
+  - first:
+      213: 5279301569599015159
+    second: dark-explosion_shadow_612
+  - first:
+      213: -2670955086857130959
+    second: dark-explosion_shadow_613
+  - first:
+      213: 2993641402605618171
+    second: dark-explosion_shadow_614
+  - first:
+      213: -2149606624869716879
+    second: dark-explosion_shadow_615
+  - first:
+      213: 4718459450126801236
+    second: dark-explosion_shadow_616
+  - first:
+      213: 5625338994448620797
+    second: dark-explosion_shadow_617
+  - first:
+      213: 942592402510489482
+    second: dark-explosion_shadow_618
+  - first:
+      213: 5073018243853441340
+    second: dark-explosion_shadow_619
+  - first:
+      213: -603142603737637446
+    second: dark-explosion_shadow_620
+  - first:
+      213: 1727637658716466057
+    second: dark-explosion_shadow_621
+  - first:
+      213: 4033191463070650707
+    second: dark-explosion_shadow_622
+  - first:
+      213: -2905325801432006401
+    second: dark-explosion_shadow_623
+  - first:
+      213: 8394242813569841342
+    second: dark-explosion_shadow_624
+  - first:
+      213: 8783422315592164102
+    second: dark-explosion_shadow_625
+  - first:
+      213: -4962478163622677212
+    second: dark-explosion_shadow_626
+  - first:
+      213: -8079341643784225546
+    second: dark-explosion_shadow_627
+  - first:
+      213: -4102982888357744357
+    second: dark-explosion_shadow_628
+  - first:
+      213: -4531434186275227403
+    second: dark-explosion_shadow_629
+  - first:
+      213: -1509671112062979502
+    second: dark-explosion_shadow_630
+  - first:
+      213: 5500637417214142802
+    second: dark-explosion_shadow_631
+  - first:
+      213: -4449350883734375006
+    second: dark-explosion_shadow_632
+  - first:
+      213: -6244354490610475163
+    second: dark-explosion_shadow_633
+  - first:
+      213: 107231599578218925
+    second: dark-explosion_shadow_634
+  - first:
+      213: -2628271138207558606
+    second: dark-explosion_shadow_635
+  - first:
+      213: -1312259356663283642
+    second: dark-explosion_shadow_636
+  - first:
+      213: -4455898473125488719
+    second: dark-explosion_shadow_637
+  - first:
+      213: -7445855519476513935
+    second: dark-explosion_shadow_638
+  - first:
+      213: -4996967910667954411
+    second: dark-explosion_shadow_639
+  - first:
+      213: 2003716488143837828
+    second: dark-explosion_shadow_640
+  - first:
+      213: 394312961332168767
+    second: dark-explosion_shadow_641
+  - first:
+      213: 4216775149329956817
+    second: dark-explosion_shadow_642
+  - first:
+      213: -4714398495736502834
+    second: dark-explosion_shadow_643
+  - first:
+      213: -4986352212072143190
+    second: dark-explosion_shadow_644
+  - first:
+      213: -9062702249222021924
+    second: dark-explosion_shadow_645
+  - first:
+      213: -2826908544059546537
+    second: dark-explosion_shadow_646
+  - first:
+      213: 5963312629440259289
+    second: dark-explosion_shadow_647
+  - first:
+      213: -8777183607132925837
+    second: dark-explosion_shadow_648
+  - first:
+      213: 22490898548607399
+    second: dark-explosion_shadow_649
+  - first:
+      213: 4886432543848251559
+    second: dark-explosion_shadow_650
+  - first:
+      213: 267074519059253822
+    second: dark-explosion_shadow_651
+  - first:
+      213: -4168615472999040312
+    second: dark-explosion_shadow_652
+  - first:
+      213: 8742624064592168144
+    second: dark-explosion_shadow_653
+  - first:
+      213: -3757248708001440887
+    second: dark-explosion_shadow_654
+  - first:
+      213: -6800683489681093706
+    second: dark-explosion_shadow_655
+  - first:
+      213: -3873608475359896995
+    second: dark-explosion_shadow_656
+  - first:
+      213: -6273672651387228487
+    second: dark-explosion_shadow_657
+  - first:
+      213: -6015340050563292633
+    second: dark-explosion_shadow_658
+  - first:
+      213: -8914581792051530711
+    second: dark-explosion_shadow_659
+  - first:
+      213: -4033556978371312227
+    second: dark-explosion_shadow_660
+  - first:
+      213: -6816793432996988827
+    second: dark-explosion_shadow_661
+  - first:
+      213: -4874540132936264044
+    second: dark-explosion_shadow_662
+  - first:
+      213: 6649806627285225048
+    second: dark-explosion_shadow_663
+  - first:
+      213: -4807617228196711458
+    second: dark-explosion_shadow_664
+  - first:
+      213: 2624617848486366013
+    second: dark-explosion_shadow_665
+  - first:
+      213: 839021811892422800
+    second: dark-explosion_shadow_666
+  - first:
+      213: 145087049640031419
+    second: dark-explosion_shadow_667
+  - first:
+      213: 3796817062457792286
+    second: dark-explosion_shadow_668
+  - first:
+      213: -4822970176948301771
+    second: dark-explosion_shadow_669
+  - first:
+      213: 6565266959095883071
+    second: dark-explosion_shadow_670
+  - first:
+      213: 415337795077810456
+    second: dark-explosion_shadow_671
+  - first:
+      213: 973479472178318150
+    second: dark-explosion_shadow_672
+  - first:
+      213: -8307970823718256399
+    second: dark-explosion_shadow_673
+  - first:
+      213: -4089198394168778758
+    second: dark-explosion_shadow_674
+  - first:
+      213: 8926238920945803477
+    second: dark-explosion_shadow_675
+  - first:
+      213: 7175043772709895399
+    second: dark-explosion_shadow_676
+  - first:
+      213: 7559410645101434987
+    second: dark-explosion_shadow_677
+  - first:
+      213: -478873225346368724
+    second: dark-explosion_shadow_678
+  - first:
+      213: -2487184742035143702
+    second: dark-explosion_shadow_679
+  - first:
+      213: 9221000189797235111
+    second: dark-explosion_shadow_680
+  - first:
+      213: 4174184781522842495
+    second: dark-explosion_shadow_681
+  - first:
+      213: -5518227768264759598
+    second: dark-explosion_shadow_682
+  - first:
+      213: 712577810887341347
+    second: dark-explosion_shadow_683
+  - first:
+      213: 7196694592509582166
+    second: dark-explosion_shadow_684
+  - first:
+      213: 6996549877662293730
+    second: dark-explosion_shadow_685
+  - first:
+      213: 5552753143452944070
+    second: dark-explosion_shadow_686
+  - first:
+      213: -2508929359234800590
+    second: dark-explosion_shadow_687
+  - first:
+      213: 6009352335712811875
+    second: dark-explosion_shadow_688
+  - first:
+      213: -9056631050459584648
+    second: dark-explosion_shadow_689
+  - first:
+      213: -7058665437977201107
+    second: dark-explosion_shadow_690
+  - first:
+      213: -5533800734568024556
+    second: dark-explosion_shadow_691
+  - first:
+      213: 646241186160409696
+    second: dark-explosion_shadow_692
+  - first:
+      213: -2618301872276317104
+    second: dark-explosion_shadow_693
+  - first:
+      213: -5208236156418178413
+    second: dark-explosion_shadow_694
+  - first:
+      213: 6524924100083563905
+    second: dark-explosion_shadow_695
+  - first:
+      213: -7619303350362432396
+    second: dark-explosion_shadow_696
+  - first:
+      213: -824515264974193414
+    second: dark-explosion_shadow_697
+  - first:
+      213: -8363416917094340618
+    second: dark-explosion_shadow_698
+  - first:
+      213: -5311552710764013053
+    second: dark-explosion_shadow_699
+  - first:
+      213: 2135570633490311309
+    second: dark-explosion_shadow_700
+  - first:
+      213: -2821730405505940347
+    second: dark-explosion_shadow_701
+  - first:
+      213: 2149231376263070972
+    second: dark-explosion_shadow_702
+  - first:
+      213: 2812063757870906366
+    second: dark-explosion_shadow_703
+  - first:
+      213: -5801583819418183624
+    second: dark-explosion_shadow_704
+  - first:
+      213: -7085349738511299116
+    second: dark-explosion_shadow_705
+  - first:
+      213: -2412479003633748798
+    second: dark-explosion_shadow_706
+  - first:
+      213: 284152586191953512
+    second: dark-explosion_shadow_707
+  - first:
+      213: 6938405276337032505
+    second: dark-explosion_shadow_708
+  - first:
+      213: -9072826644820297289
+    second: dark-explosion_shadow_709
+  - first:
+      213: 8892518716766143839
+    second: dark-explosion_shadow_710
+  - first:
+      213: -3909296038769067150
+    second: dark-explosion_shadow_711
+  - first:
+      213: 3682921942184682950
+    second: dark-explosion_shadow_712
+  - first:
+      213: -843668497371617320
+    second: dark-explosion_shadow_713
+  - first:
+      213: 712681915205358458
+    second: dark-explosion_shadow_714
+  - first:
+      213: -4899992538076885349
+    second: dark-explosion_shadow_715
+  - first:
+      213: 8012429513526009516
+    second: dark-explosion_shadow_716
+  - first:
+      213: 8555944171458760881
+    second: dark-explosion_shadow_717
+  - first:
+      213: -8431916907043061118
+    second: dark-explosion_shadow_718
+  - first:
+      213: 5279218762517983308
+    second: dark-explosion_shadow_719
+  - first:
+      213: -6668780261347238774
+    second: dark-explosion_shadow_720
+  - first:
+      213: 977850238642258795
+    second: dark-explosion_shadow_721
+  - first:
+      213: -5642935336913521783
+    second: dark-explosion_shadow_722
+  - first:
+      213: 5209240935175944256
+    second: dark-explosion_shadow_723
+  - first:
+      213: -5721116794103348612
+    second: dark-explosion_shadow_724
+  - first:
+      213: 5064613046614057314
+    second: dark-explosion_shadow_725
+  - first:
+      213: -4169756935608965961
+    second: dark-explosion_shadow_726
+  - first:
+      213: 7391346295510688509
+    second: dark-explosion_shadow_727
+  - first:
+      213: -7472158450952497154
+    second: dark-explosion_shadow_728
+  - first:
+      213: -8855963835689132560
+    second: dark-explosion_shadow_729
+  - first:
+      213: -8607295744095567079
+    second: dark-explosion_shadow_730
+  - first:
+      213: 4876089990195388120
+    second: dark-explosion_shadow_731
+  - first:
+      213: 6999756019947265237
+    second: dark-explosion_shadow_732
+  - first:
+      213: 8734941113353032774
+    second: dark-explosion_shadow_733
+  - first:
+      213: 8628284747087899265
+    second: dark-explosion_shadow_734
+  - first:
+      213: 4915874550913036982
+    second: dark-explosion_shadow_735
+  - first:
+      213: -516394283394362396
+    second: dark-explosion_shadow_736
+  - first:
+      213: 2240356051616069596
+    second: dark-explosion_shadow_737
+  - first:
+      213: -2778415844048087717
+    second: dark-explosion_shadow_738
+  - first:
+      213: 8226262056495122527
+    second: dark-explosion_shadow_739
+  - first:
+      213: -351366140914600149
+    second: dark-explosion_shadow_740
+  - first:
+      213: -1816013282104030542
+    second: dark-explosion_shadow_741
+  - first:
+      213: -4450481870934847335
+    second: dark-explosion_shadow_742
+  - first:
+      213: -979890234168796228
+    second: dark-explosion_shadow_743
+  - first:
+      213: -1187862932084356681
+    second: dark-explosion_shadow_744
+  - first:
+      213: 4028432090502447865
+    second: dark-explosion_shadow_745
+  - first:
+      213: -8348424196197437881
+    second: dark-explosion_shadow_746
+  - first:
+      213: 4696140748284998142
+    second: dark-explosion_shadow_747
+  - first:
+      213: -4585967264022022993
+    second: dark-explosion_shadow_748
+  - first:
+      213: -5330269333692592604
+    second: dark-explosion_shadow_749
+  - first:
+      213: -7410228630043058121
+    second: dark-explosion_shadow_750
+  - first:
+      213: 8263552744665267880
+    second: dark-explosion_shadow_751
+  - first:
+      213: 8561125305384130393
+    second: dark-explosion_shadow_752
+  - first:
+      213: 3442818327898859475
+    second: dark-explosion_shadow_753
+  - first:
+      213: 6172744565170350109
+    second: dark-explosion_shadow_754
+  - first:
+      213: 1529892236141068659
+    second: dark-explosion_shadow_755
+  - first:
+      213: -7483456816585454414
+    second: dark-explosion_shadow_756
+  - first:
+      213: 7244244611515152851
+    second: dark-explosion_shadow_757
+  - first:
+      213: -5709920085635400224
+    second: dark-explosion_shadow_758
+  - first:
+      213: 7067269881823641066
+    second: dark-explosion_shadow_759
+  - first:
+      213: -8126592312588455273
+    second: dark-explosion_shadow_760
+  - first:
+      213: 9130376499302144051
+    second: dark-explosion_shadow_761
+  - first:
+      213: -6250238375703332522
+    second: dark-explosion_shadow_762
+  - first:
+      213: -1162404439214855065
+    second: dark-explosion_shadow_763
+  - first:
+      213: -3494377368014161962
+    second: dark-explosion_shadow_764
+  - first:
+      213: 6699968557833012130
+    second: dark-explosion_shadow_765
+  - first:
+      213: 8522932358201132827
+    second: dark-explosion_shadow_766
+  - first:
+      213: 6525874007528805903
+    second: dark-explosion_shadow_767
+  - first:
+      213: -4313868737197273782
+    second: dark-explosion_shadow_768
+  - first:
+      213: 1056190207273586394
+    second: dark-explosion_shadow_769
+  - first:
+      213: -7090388753210445173
+    second: dark-explosion_shadow_770
+  - first:
+      213: -1511162362897502407
+    second: dark-explosion_shadow_771
+  - first:
+      213: 3392038593821572411
+    second: dark-explosion_shadow_772
+  - first:
+      213: -8852921618715894341
+    second: dark-explosion_shadow_773
+  - first:
+      213: -9072017483954075111
+    second: dark-explosion_shadow_774
+  - first:
+      213: 3693851659541597090
+    second: dark-explosion_shadow_775
+  - first:
+      213: -7182878710439820000
+    second: dark-explosion_shadow_776
+  - first:
+      213: -5173656880923236266
+    second: dark-explosion_shadow_777
+  - first:
+      213: -6469780397936068980
+    second: dark-explosion_shadow_778
+  - first:
+      213: 4570671784703599507
+    second: dark-explosion_shadow_779
+  - first:
+      213: -1819081493768276763
+    second: dark-explosion_shadow_780
+  - first:
+      213: -117989921886942583
+    second: dark-explosion_shadow_781
+  - first:
+      213: 4755829142041777859
+    second: dark-explosion_shadow_782
+  - first:
+      213: -7619927502715552618
+    second: dark-explosion_shadow_783
+  - first:
+      213: 3560910714876330439
+    second: dark-explosion_shadow_784
+  - first:
+      213: 1275158685813017589
+    second: dark-explosion_shadow_785
+  - first:
+      213: 5632677752397635020
+    second: dark-explosion_shadow_786
+  - first:
+      213: -327503233340123573
+    second: dark-explosion_shadow_787
+  - first:
+      213: -8473465465618399226
+    second: dark-explosion_shadow_788
+  - first:
+      213: 622119540105671683
+    second: dark-explosion_shadow_789
+  - first:
+      213: -6268890776104111925
+    second: dark-explosion_shadow_790
+  - first:
+      213: 8994503303335100750
+    second: dark-explosion_shadow_791
+  - first:
+      213: -7968207142846638281
+    second: dark-explosion_shadow_792
+  - first:
+      213: 4528468491237970531
+    second: dark-explosion_shadow_793
+  - first:
+      213: -7828217325653566605
+    second: dark-explosion_shadow_794
+  - first:
+      213: 7970907369147934203
+    second: dark-explosion_shadow_795
+  - first:
+      213: 3050209191829747089
+    second: dark-explosion_shadow_796
+  - first:
+      213: -8878457476685294945
+    second: dark-explosion_shadow_797
+  - first:
+      213: 4709533388575902162
+    second: dark-explosion_shadow_798
+  - first:
+      213: 1962062357272023240
+    second: dark-explosion_shadow_799
+  - first:
+      213: -6987606366792543010
+    second: dark-explosion_shadow_800
+  - first:
+      213: -1848321406688204076
+    second: dark-explosion_shadow_801
+  - first:
+      213: 2941782187166259223
+    second: dark-explosion_shadow_802
+  - first:
+      213: -5073481635216836570
+    second: dark-explosion_shadow_803
+  - first:
+      213: 760524708370709365
+    second: dark-explosion_shadow_804
+  - first:
+      213: -5082293279203300031
+    second: dark-explosion_shadow_805
+  - first:
+      213: -8395102868973788
+    second: dark-explosion_shadow_806
+  - first:
+      213: 2539677021811011923
+    second: dark-explosion_shadow_807
+  - first:
+      213: 3056207975215574975
+    second: dark-explosion_shadow_808
+  - first:
+      213: 2171115853151253041
+    second: dark-explosion_shadow_809
+  - first:
+      213: 9159021752339099936
+    second: dark-explosion_shadow_810
+  - first:
+      213: 3183592557720296590
+    second: dark-explosion_shadow_811
+  - first:
+      213: 6306131217590018852
+    second: dark-explosion_shadow_812
+  - first:
+      213: -7874635625365460408
+    second: dark-explosion_shadow_813
+  - first:
+      213: -1933626634009830774
+    second: dark-explosion_shadow_814
+  - first:
+      213: 7442603226154517000
+    second: dark-explosion_shadow_815
+  - first:
+      213: -9146379126417348373
+    second: dark-explosion_shadow_816
+  - first:
+      213: -1625927179511417370
+    second: dark-explosion_shadow_817
+  - first:
+      213: 3852657180607095767
+    second: dark-explosion_shadow_818
+  - first:
+      213: 1955417082618131298
+    second: dark-explosion_shadow_819
+  - first:
+      213: -5137018274788311086
+    second: dark-explosion_shadow_820
+  - first:
+      213: -8825006494293032085
+    second: dark-explosion_shadow_821
+  - first:
+      213: -7675406889005783302
+    second: dark-explosion_shadow_822
+  - first:
+      213: -7432019093515884040
+    second: dark-explosion_shadow_823
+  - first:
+      213: 5623002283075150522
+    second: dark-explosion_shadow_824
+  - first:
+      213: -5186960327187748458
+    second: dark-explosion_shadow_825
+  - first:
+      213: 674991815671315850
+    second: dark-explosion_shadow_826
+  - first:
+      213: 8511520638040432828
+    second: dark-explosion_shadow_827
+  - first:
+      213: -1080359324090712315
+    second: dark-explosion_shadow_828
+  - first:
+      213: -7812364816777432523
+    second: dark-explosion_shadow_829
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dark-explosion_shadow_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32f61fa3ae6722d488131b5ef06a72b8
+      internalID: 176115925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_001
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 540cb5272a46f9540ae9ae122ec8dead
+      internalID: 141524340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_002
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8379e9715f3bb1542ba8a52115b8aec9
+      internalID: 1178356796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_003
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eed57b7396c744a4fa842badceb80614
+      internalID: 1105744958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_004
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fe4442fb898d0c48ba01f1dd944a5ba
+      internalID: 1505236256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_005
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d16c777a8fa7b34a95361dad2f5ff9d
+      internalID: 1232389683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_006
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89959f3850f19bf4289a3288c8754f83
+      internalID: 304197840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_007
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 921aaa4f3a3ec1d48adf85876b9f6e93
+      internalID: 1157023094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_008
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0ae74f00bf676f4190083bf0e363bc8
+      internalID: 516839661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_009
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77918e341a3ae16418a7e74b40bb7d82
+      internalID: -227644084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_010
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0841bb4e3d5bef34fb6fa777e20b9c80
+      internalID: -1980361880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee46f47bdd71c53478c7a674c3c09c6b
+      internalID: -1386580853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_012
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f80522a149218664580e4f532f9118bc
+      internalID: 64212317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_013
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42029514ca058d1409f407c743480b9f
+      internalID: 1922529981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_014
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab8acfcab5c11a549939d4a19b13ed7e
+      internalID: 474432134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_015
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60ace310ee1d97f40a3ffcdc217d35c2
+      internalID: -869974721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_016
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8520044429eb26742956e1fdb6f77b23
+      internalID: -805050984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_017
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd3aac466ebb61643866154e55d73a13
+      internalID: -53296124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_018
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 562c4f61c7b8abf48bfa45eec18a476d
+      internalID: 1735641551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_019
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a138090eb686c794dab7af6f8315300e
+      internalID: -469497202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_020
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4017b7739bb2ff4eb57bdbc2e180cec
+      internalID: -591380279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_021
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02d9b9e3890b973438f070e6bf3cf17e
+      internalID: 1931861431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c149f9a56c6f2bf4e9b68b7edeea7471
+      internalID: -1863952467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_023
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14e1b9a85f5367043bdb0aebbec76e2a
+      internalID: -1672437746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_024
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8878e9b135577234cab7e07dbfe4d671
+      internalID: -489457248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_025
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16fcab1a3a7baa3418eb518c0abeb1dc
+      internalID: -1690442109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_026
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02c780a41ddc53142806b3636a6301da
+      internalID: -1031802811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_027
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dcbd7cd661c8764085c8a86de79d6c3
+      internalID: 2144320018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_028
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 388d3ea8339d85c40b1b8e044a732a62
+      internalID: 1218995402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_029
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a4f78c842bbcb1429caad0da049be39
+      internalID: -1142602598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_030
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5839c6112936374fa80d0b9c3eb52b0
+      internalID: -678888751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_031
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a6696941fe24c740a79acd3e951e999
+      internalID: -730720697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_032
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d7b6801d530b804dab0631f17f4612c
+      internalID: -1452029667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_033
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 084fc91bdabe2c644ad9482a83359544
+      internalID: -137882397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_034
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b80d74b10edd3d49a025bf91a194f75
+      internalID: -397862287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_035
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aee634f7461c74042a94a938ccec2968
+      internalID: -641855261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_036
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f0bac7922e306b45a2a56dc6735fc4c
+      internalID: -209354200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_037
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a193521ef2573284cb2a07eca9db0997
+      internalID: -296914965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_038
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb54f437955cab34c8498ee7bab74362
+      internalID: -197680465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_039
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d8be43813179fa40981df84339b6c3e
+      internalID: 1368910758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_040
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3bd4c283ed092646b22fd44c2ad0cd0
+      internalID: 1197932809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_041
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d93aa673a4a8b6b47a5dd56b7efa897b
+      internalID: 1883874652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_042
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 272aa91325e9f3545b9d9707b4de8288
+      internalID: 689698989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_043
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac0af6229fdc6f341b3e68829e40398f
+      internalID: -339233378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_044
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9664f626357c4274a89010722d4aa86f
+      internalID: -203978228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_045
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb80a8db0c6f0b848993fff48a54660c
+      internalID: -374475078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_046
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e7e72137025f5d45b118a359f9f266c
+      internalID: 695550162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_047
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1483a38b36e15fb49a2b3586b1f310ad
+      internalID: 29466454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_048
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f40fe80813a474499cfd82d86e8d188
+      internalID: -2092005122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_049
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c5f4dcd11a175a488d521df46fe95cc
+      internalID: -748704806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_050
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8de47b5095ba15a4d9beac9b1a864e24
+      internalID: -285085903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_051
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47b4b298d963b9b4990c9f3e97427cc3
+      internalID: 203229018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_052
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59775d2942dc76145b9f3ce25be77169
+      internalID: 996230393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_053
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9b962e874b0e8a4495d1931e81a6107
+      internalID: -475000530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_054
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab0e33bff0b598345ba1e1f9183402a5
+      internalID: 1627087607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f78de47ebaba6f1449a53cf8dffc395a
+      internalID: -713261712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_056
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a90d1e81e173919408d2b6cad3cb69ba
+      internalID: -1309259874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_057
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f575937fb99bd934c996180c7744406b
+      internalID: -1654832174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_058
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20025b3e4cfacb54c831c598b4ef124b
+      internalID: 2007719920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_059
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9cfd6bffcaae9d439dfeff97d2f16f3
+      internalID: 1382475098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_060
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69e5780d892062243b31a2993a94a5d3
+      internalID: -582566230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_061
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b2c302d12dbae543926ece5fb342584
+      internalID: -1209359047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_062
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c0f38e497eee0c4095cf0aa2919eb5d
+      internalID: 64854033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_063
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1e4b426f7282f2428ce6a79af7408b6
+      internalID: -928478850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_064
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49139b2bdf9482f4a909fc71c7645248
+      internalID: -1485307423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_065
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0617b6be53765a14783f367be9ca6aa3
+      internalID: 852469179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1093583a0b7323449992501d51253654
+      internalID: 1109689495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_067
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fc68686e6601424ca339c7e110080ea
+      internalID: -133204453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_068
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff0a545949a824d4abc51d5d4228d4fa
+      internalID: -1013572652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_069
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b614802478b9cc498e0de668e05d9f8
+      internalID: 1011276038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_070
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f334ea1b1dd292a4b9d1bcd556902b85
+      internalID: 87033533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_071
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1eb61ea4cd10ae45bbdf1bf39033b26
+      internalID: -1373597475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_072
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1d066c678ca8d34ba6c1f1c61c43dc6
+      internalID: -1409792265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_073
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53f3eb43deb08404690e2a3d40f233c0
+      internalID: -780462128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_074
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9cd155a5c887ba4aafe382130582c41
+      internalID: -57764968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_075
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62b9b4b695d95324c8a5f95f94bacb5b
+      internalID: 1969843512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_076
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74760053edb6e31489592df0be01e490
+      internalID: -1448721536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88345808e8f683d4999c4433cb04f988
+      internalID: 915014818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_078
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d677ad4b012582442afb0b76768934e0
+      internalID: 371282715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_079
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57fcb30478e1c104dbcdd30da446d09d
+      internalID: -1459650982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_080
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fde5445ae26a2c44088984f444e9c6f7
+      internalID: -1841707773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_081
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 160fae7974fb3cb458b3af138169960f
+      internalID: -1692892612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_082
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d98498573d1f6458fd77256c9f84c8
+      internalID: -1574479785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_083
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a851e5832cda8794980696db0602634c
+      internalID: 152247330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_084
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4db929d1c802d940aca82a0a736446d
+      internalID: -954347056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_085
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba55dbd99c16b1c49a950dc8f929d6bf
+      internalID: 1048312778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_086
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61bc1c78bf2a88145ad25cc2547d32d1
+      internalID: 82363834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_087
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9edcdf0220793594f9922cd2bbc902d2
+      internalID: -1299605347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51c2d70fb8be347479ab6791fc87faad
+      internalID: -1197896805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_089
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd7db01f73405064fb5491e86737ef37
+      internalID: -2046093422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_090
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8deb94e76a4c00d4196b57ac044e7596
+      internalID: -1986866121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_091
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1f54d8e8cfa0048a8c5d96b998f53d
+      internalID: -1429004548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_092
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5a25f7817ae23b43bdc1fae09779051
+      internalID: -63119813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_093
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10961f61203b0da4a94422f972be1ebb
+      internalID: -230190568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_094
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3789d7b8d40f52e4bbd7c85a4c51fa65
+      internalID: 170513309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_095
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8212e7e5a1f20954595b93bac797045a
+      internalID: -672709252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_096
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb6fcc0f69ae6814496f719cd6ee2473
+      internalID: 1184205537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_097
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7400eecec340c2245a37a1cd71fe2e47
+      internalID: -114954592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_098
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d2e20bab42130948a854dcae14b55d1
+      internalID: -62822483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_099
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bfb8aff200217941b7d13766b4bb5c2
+      internalID: -1938637116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_100
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77fa3abe662678d418a4096baa5cdaa0
+      internalID: -3248352303168758307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_101
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c5cf94166f99114a964b0d910fdd5a9
+      internalID: -8260125272714850483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_102
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8be970753bee0134f95ca4e9f5b02395
+      internalID: -6593030684992837756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_103
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20f416ca3554edd43be32596b7683835
+      internalID: -965165429419545653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_104
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fe377fd84c76ac4694d0e529b5cdef1
+      internalID: -4012593722136279503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_105
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0465202261b9fcb45a512ba90ff8ca89
+      internalID: -3714390540526214799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_106
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36921a577ea76bd4cab869baca507913
+      internalID: 433105646480142188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_107
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02daa849657639d48a9f80f087bd5492
+      internalID: -7319480081629726744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_108
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e32b0c7273f80ce44b33e2d1f0a26dfa
+      internalID: -2428946598151591606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_109
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6faaee2b3b001dc438e91e76915796db
+      internalID: 7301963640766821203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3180b94136b699409f55c7a6b6a6549
+      internalID: 3840615491708677670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_111
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82cba715d4c223341931fee9eadacc8c
+      internalID: 3693147259976974529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_112
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abb6d56820d597541baaf7e026ef7d55
+      internalID: 8780367211129657382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_113
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54f7304d61127b94da75b4df9c36e787
+      internalID: -5423617738778526958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-explosion_shadow_114
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e01d46306436014e89798faada82416
+      internalID: -1765120973165320906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: eebeb05e0f1ae3e499c48cbd7317c3dd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dark-explosion_shadow_0: 8032894449712755313
+      dark-explosion_shadow_000: 176115925
+      dark-explosion_shadow_001: 141524340
+      dark-explosion_shadow_002: 1178356796
+      dark-explosion_shadow_003: 1105744958
+      dark-explosion_shadow_004: 1505236256
+      dark-explosion_shadow_005: 1232389683
+      dark-explosion_shadow_006: 304197840
+      dark-explosion_shadow_007: 1157023094
+      dark-explosion_shadow_008: 516839661
+      dark-explosion_shadow_009: -227644084
+      dark-explosion_shadow_010: -1980361880
+      dark-explosion_shadow_011: -1386580853
+      dark-explosion_shadow_012: 64212317
+      dark-explosion_shadow_013: 1922529981
+      dark-explosion_shadow_014: 474432134
+      dark-explosion_shadow_015: -869974721
+      dark-explosion_shadow_016: -805050984
+      dark-explosion_shadow_017: -53296124
+      dark-explosion_shadow_018: 1735641551
+      dark-explosion_shadow_019: -469497202
+      dark-explosion_shadow_020: -591380279
+      dark-explosion_shadow_021: 1931861431
+      dark-explosion_shadow_022: -1863952467
+      dark-explosion_shadow_023: -1672437746
+      dark-explosion_shadow_024: -489457248
+      dark-explosion_shadow_025: -1690442109
+      dark-explosion_shadow_026: -1031802811
+      dark-explosion_shadow_027: 2144320018
+      dark-explosion_shadow_028: 1218995402
+      dark-explosion_shadow_029: -1142602598
+      dark-explosion_shadow_030: -678888751
+      dark-explosion_shadow_031: -730720697
+      dark-explosion_shadow_032: -1452029667
+      dark-explosion_shadow_033: -137882397
+      dark-explosion_shadow_034: -397862287
+      dark-explosion_shadow_035: -641855261
+      dark-explosion_shadow_036: -209354200
+      dark-explosion_shadow_037: -296914965
+      dark-explosion_shadow_038: -197680465
+      dark-explosion_shadow_039: 1368910758
+      dark-explosion_shadow_040: 1197932809
+      dark-explosion_shadow_041: 1883874652
+      dark-explosion_shadow_042: 689698989
+      dark-explosion_shadow_043: -339233378
+      dark-explosion_shadow_044: -203978228
+      dark-explosion_shadow_045: -374475078
+      dark-explosion_shadow_046: 695550162
+      dark-explosion_shadow_047: 29466454
+      dark-explosion_shadow_048: -2092005122
+      dark-explosion_shadow_049: -748704806
+      dark-explosion_shadow_050: -285085903
+      dark-explosion_shadow_051: 203229018
+      dark-explosion_shadow_052: 996230393
+      dark-explosion_shadow_053: -475000530
+      dark-explosion_shadow_054: 1627087607
+      dark-explosion_shadow_055: -713261712
+      dark-explosion_shadow_056: -1309259874
+      dark-explosion_shadow_057: -1654832174
+      dark-explosion_shadow_058: 2007719920
+      dark-explosion_shadow_059: 1382475098
+      dark-explosion_shadow_060: -582566230
+      dark-explosion_shadow_061: -1209359047
+      dark-explosion_shadow_062: 64854033
+      dark-explosion_shadow_063: -928478850
+      dark-explosion_shadow_064: -1485307423
+      dark-explosion_shadow_065: 852469179
+      dark-explosion_shadow_066: 1109689495
+      dark-explosion_shadow_067: -133204453
+      dark-explosion_shadow_068: -1013572652
+      dark-explosion_shadow_069: 1011276038
+      dark-explosion_shadow_070: 87033533
+      dark-explosion_shadow_071: -1373597475
+      dark-explosion_shadow_072: -1409792265
+      dark-explosion_shadow_073: -780462128
+      dark-explosion_shadow_074: -57764968
+      dark-explosion_shadow_075: 1969843512
+      dark-explosion_shadow_076: -1448721536
+      dark-explosion_shadow_077: 915014818
+      dark-explosion_shadow_078: 371282715
+      dark-explosion_shadow_079: -1459650982
+      dark-explosion_shadow_080: -1841707773
+      dark-explosion_shadow_081: -1692892612
+      dark-explosion_shadow_082: -1574479785
+      dark-explosion_shadow_083: 152247330
+      dark-explosion_shadow_084: -954347056
+      dark-explosion_shadow_085: 1048312778
+      dark-explosion_shadow_086: 82363834
+      dark-explosion_shadow_087: -1299605347
+      dark-explosion_shadow_088: -1197896805
+      dark-explosion_shadow_089: -2046093422
+      dark-explosion_shadow_090: -1986866121
+      dark-explosion_shadow_091: -1429004548
+      dark-explosion_shadow_092: -63119813
+      dark-explosion_shadow_093: -230190568
+      dark-explosion_shadow_094: 170513309
+      dark-explosion_shadow_095: -672709252
+      dark-explosion_shadow_096: 1184205537
+      dark-explosion_shadow_097: -114954592
+      dark-explosion_shadow_098: -62822483
+      dark-explosion_shadow_099: -1938637116
+      dark-explosion_shadow_1: -2406347648791745698
+      dark-explosion_shadow_10: 7537503494472123264
+      dark-explosion_shadow_100: -3248352303168758307
+      dark-explosion_shadow_101: -8260125272714850483
+      dark-explosion_shadow_102: -6593030684992837756
+      dark-explosion_shadow_103: -965165429419545653
+      dark-explosion_shadow_104: -4012593722136279503
+      dark-explosion_shadow_105: -3714390540526214799
+      dark-explosion_shadow_106: 433105646480142188
+      dark-explosion_shadow_107: -7319480081629726744
+      dark-explosion_shadow_108: -2428946598151591606
+      dark-explosion_shadow_109: 7301963640766821203
+      dark-explosion_shadow_11: 6440549704680057060
+      dark-explosion_shadow_110: 3840615491708677670
+      dark-explosion_shadow_111: 3693147259976974529
+      dark-explosion_shadow_112: 8780367211129657382
+      dark-explosion_shadow_113: -5423617738778526958
+      dark-explosion_shadow_114: -1765120973165320906
+      dark-explosion_shadow_115: 5097214108391653161
+      dark-explosion_shadow_116: 659194814282843190
+      dark-explosion_shadow_117: -7092416693230962525
+      dark-explosion_shadow_118: 4307949627916330764
+      dark-explosion_shadow_119: 4485515804380826878
+      dark-explosion_shadow_12: 7175312787864656855
+      dark-explosion_shadow_120: -4622920770937815312
+      dark-explosion_shadow_121: -9004564908852610918
+      dark-explosion_shadow_122: -7080324570555335902
+      dark-explosion_shadow_123: 1948875441680345965
+      dark-explosion_shadow_124: -7260409329140991375
+      dark-explosion_shadow_125: -8387938833996792512
+      dark-explosion_shadow_126: -4454121057035845295
+      dark-explosion_shadow_127: 8967169258364261397
+      dark-explosion_shadow_128: -7854010256455332384
+      dark-explosion_shadow_129: 3554475716123147870
+      dark-explosion_shadow_13: 459064490680960183
+      dark-explosion_shadow_130: -267971197139877431
+      dark-explosion_shadow_131: -7203317853388499467
+      dark-explosion_shadow_132: 1820295746637324365
+      dark-explosion_shadow_133: 4504118854140013438
+      dark-explosion_shadow_134: 7372474755666466538
+      dark-explosion_shadow_135: 1567927567860923234
+      dark-explosion_shadow_136: -4351696947614982173
+      dark-explosion_shadow_137: -6311761835922268801
+      dark-explosion_shadow_138: -8247112625503338585
+      dark-explosion_shadow_139: -6524782573824084492
+      dark-explosion_shadow_14: 6339755411457079642
+      dark-explosion_shadow_140: 4692897477177103790
+      dark-explosion_shadow_141: -1304218717788091768
+      dark-explosion_shadow_142: -8587625487269589497
+      dark-explosion_shadow_143: -1347673405092526505
+      dark-explosion_shadow_144: -6542097522140660514
+      dark-explosion_shadow_145: 8304892392126882238
+      dark-explosion_shadow_146: 135023117944999176
+      dark-explosion_shadow_147: -7251136156880496804
+      dark-explosion_shadow_148: 8339017893130234741
+      dark-explosion_shadow_149: 2336598093647554716
+      dark-explosion_shadow_15: 6419348529473859924
+      dark-explosion_shadow_150: 6046152443621112565
+      dark-explosion_shadow_151: 8618931311828043724
+      dark-explosion_shadow_152: 1066342540511594491
+      dark-explosion_shadow_153: 7268381272368409910
+      dark-explosion_shadow_154: 8169852979387673036
+      dark-explosion_shadow_155: -3659549225162607405
+      dark-explosion_shadow_156: 5591074411558425656
+      dark-explosion_shadow_157: 8348194673264336721
+      dark-explosion_shadow_158: -754560425559563829
+      dark-explosion_shadow_159: -7515120450476459036
+      dark-explosion_shadow_16: -2097761727558488323
+      dark-explosion_shadow_160: 3175409919394749196
+      dark-explosion_shadow_161: -7520258087309148101
+      dark-explosion_shadow_162: 5922832862796764350
+      dark-explosion_shadow_163: -172234822349660951
+      dark-explosion_shadow_164: -1878228956633298002
+      dark-explosion_shadow_165: -2299410503101282688
+      dark-explosion_shadow_166: -1338492892668972949
+      dark-explosion_shadow_167: 7258640974379170067
+      dark-explosion_shadow_168: 2378786364730799172
+      dark-explosion_shadow_169: 5748526837057196187
+      dark-explosion_shadow_17: 4276537674166948176
+      dark-explosion_shadow_170: -2191375729357145989
+      dark-explosion_shadow_171: 3057448681394620391
+      dark-explosion_shadow_172: -1298149941257298926
+      dark-explosion_shadow_173: -514820328640918177
+      dark-explosion_shadow_174: 8405526900505986357
+      dark-explosion_shadow_175: -553589256272040878
+      dark-explosion_shadow_176: -796339065330628220
+      dark-explosion_shadow_177: 5382119817449594424
+      dark-explosion_shadow_178: 2185096585858579654
+      dark-explosion_shadow_179: 1404802490159228300
+      dark-explosion_shadow_18: 8502243900676953700
+      dark-explosion_shadow_180: 2928997765563942378
+      dark-explosion_shadow_181: 1873321494306961083
+      dark-explosion_shadow_182: -8072921690984751061
+      dark-explosion_shadow_183: 5437770468316668496
+      dark-explosion_shadow_184: -3811006191874804847
+      dark-explosion_shadow_185: 2627150794566068123
+      dark-explosion_shadow_186: -1998172964111848598
+      dark-explosion_shadow_187: -4622236622432769537
+      dark-explosion_shadow_188: -8733669512056582745
+      dark-explosion_shadow_189: -5883121636963326225
+      dark-explosion_shadow_19: 197721814368804412
+      dark-explosion_shadow_190: 4529160452475069787
+      dark-explosion_shadow_191: 2741349139205292989
+      dark-explosion_shadow_192: 4001908021046234695
+      dark-explosion_shadow_193: 6756273592970200899
+      dark-explosion_shadow_194: -5200555992736627219
+      dark-explosion_shadow_195: -5093514376085625600
+      dark-explosion_shadow_196: -8017815185016604484
+      dark-explosion_shadow_197: 9216981963873126128
+      dark-explosion_shadow_198: 3941776399938364639
+      dark-explosion_shadow_199: -5921499360426375979
+      dark-explosion_shadow_2: -5914147177081558189
+      dark-explosion_shadow_20: 5260252483706403109
+      dark-explosion_shadow_200: -8210550195041401876
+      dark-explosion_shadow_201: 1467903472595731686
+      dark-explosion_shadow_202: -8072443172259075620
+      dark-explosion_shadow_203: 6094243276140005371
+      dark-explosion_shadow_204: 8257581623311388061
+      dark-explosion_shadow_205: 8882961230835042678
+      dark-explosion_shadow_206: 6910574462420145133
+      dark-explosion_shadow_207: 8710786635361598854
+      dark-explosion_shadow_208: -3705551728891623489
+      dark-explosion_shadow_209: 6480380419730159725
+      dark-explosion_shadow_21: 7310068587609590175
+      dark-explosion_shadow_210: -4530074902644210900
+      dark-explosion_shadow_211: 9103895225551701502
+      dark-explosion_shadow_212: 3319462764292064827
+      dark-explosion_shadow_213: -8929417508043932783
+      dark-explosion_shadow_214: 7713627806571207085
+      dark-explosion_shadow_215: 7760575797703025114
+      dark-explosion_shadow_216: -6194174743397303455
+      dark-explosion_shadow_217: 3545220917114849953
+      dark-explosion_shadow_218: 6635268588481655499
+      dark-explosion_shadow_219: -7472057874159550051
+      dark-explosion_shadow_22: -4452613169081101123
+      dark-explosion_shadow_220: 3531285772258042063
+      dark-explosion_shadow_221: 593694498328817672
+      dark-explosion_shadow_222: -4590585947325250578
+      dark-explosion_shadow_223: -3116418532164124651
+      dark-explosion_shadow_224: 1836025992432678890
+      dark-explosion_shadow_225: 4141654161474388823
+      dark-explosion_shadow_226: 4171152734710622584
+      dark-explosion_shadow_227: 6438426257406081643
+      dark-explosion_shadow_228: 2035104894497280911
+      dark-explosion_shadow_229: -7695586320126496325
+      dark-explosion_shadow_23: -2642287763067870903
+      dark-explosion_shadow_230: 7607855944385023066
+      dark-explosion_shadow_231: 3556190790225128204
+      dark-explosion_shadow_232: 8749613783764809450
+      dark-explosion_shadow_233: 7692876763668322662
+      dark-explosion_shadow_234: -6375745260572863373
+      dark-explosion_shadow_235: -8743774194943860490
+      dark-explosion_shadow_236: 8295625616928980349
+      dark-explosion_shadow_237: -222981245029799994
+      dark-explosion_shadow_238: -7966232180546878167
+      dark-explosion_shadow_239: 5764234284370859004
+      dark-explosion_shadow_24: -4668303390942615032
+      dark-explosion_shadow_240: -279455655469401312
+      dark-explosion_shadow_241: -7703173776320416793
+      dark-explosion_shadow_242: 575700007342747578
+      dark-explosion_shadow_243: -8463146538627252703
+      dark-explosion_shadow_244: -6879961665840099049
+      dark-explosion_shadow_245: 6447461551231846326
+      dark-explosion_shadow_246: -5771972030158273144
+      dark-explosion_shadow_247: -533261697656349700
+      dark-explosion_shadow_248: -4561196230051532833
+      dark-explosion_shadow_249: 8246681527956805513
+      dark-explosion_shadow_25: 8043511090786993258
+      dark-explosion_shadow_250: -7195031288491540613
+      dark-explosion_shadow_251: -5418097155612117986
+      dark-explosion_shadow_252: 8306416267902637363
+      dark-explosion_shadow_253: -2293043495694827086
+      dark-explosion_shadow_254: 4598266075958399844
+      dark-explosion_shadow_255: -8548681096396239413
+      dark-explosion_shadow_256: 6024322527540622031
+      dark-explosion_shadow_257: 613215223397540026
+      dark-explosion_shadow_258: -3870131193775567545
+      dark-explosion_shadow_259: -4405018136732981925
+      dark-explosion_shadow_26: -5629918000110805609
+      dark-explosion_shadow_260: 3121580372709999057
+      dark-explosion_shadow_261: 2523786339755406222
+      dark-explosion_shadow_262: 5546984276275630216
+      dark-explosion_shadow_263: -3288877429449922314
+      dark-explosion_shadow_264: -7406784931452983782
+      dark-explosion_shadow_265: 3286941247996509772
+      dark-explosion_shadow_266: 4652913268415522512
+      dark-explosion_shadow_267: -5362247227212088872
+      dark-explosion_shadow_268: 590226005298272576
+      dark-explosion_shadow_269: 5879711914703764534
+      dark-explosion_shadow_27: 6864240845829170875
+      dark-explosion_shadow_270: -4556327804658169631
+      dark-explosion_shadow_271: -1092676122679842682
+      dark-explosion_shadow_272: 6638865643785723609
+      dark-explosion_shadow_273: 244863879565102259
+      dark-explosion_shadow_274: 7003128700782534049
+      dark-explosion_shadow_275: -8931769053344483948
+      dark-explosion_shadow_276: -5283699996102478242
+      dark-explosion_shadow_277: -1442570826904798356
+      dark-explosion_shadow_278: -1436291441370278932
+      dark-explosion_shadow_279: 8851738919041295924
+      dark-explosion_shadow_28: -6574852487203479489
+      dark-explosion_shadow_280: -3401889345046604347
+      dark-explosion_shadow_281: -3793870770221270944
+      dark-explosion_shadow_282: -7568895773143138607
+      dark-explosion_shadow_283: 2435463958155664245
+      dark-explosion_shadow_284: -5309643254120127394
+      dark-explosion_shadow_285: -1503753098843661903
+      dark-explosion_shadow_286: 668561128712944691
+      dark-explosion_shadow_287: 1163844335912227914
+      dark-explosion_shadow_288: -8564855860761227008
+      dark-explosion_shadow_289: -323131839073136558
+      dark-explosion_shadow_29: 8727173497333214941
+      dark-explosion_shadow_290: 7104218721571569158
+      dark-explosion_shadow_291: -5778890953040618515
+      dark-explosion_shadow_292: -5649069602864524725
+      dark-explosion_shadow_293: 4777903208011306703
+      dark-explosion_shadow_294: 6462333301049725719
+      dark-explosion_shadow_295: 6336164191211092049
+      dark-explosion_shadow_296: -7994892876732548881
+      dark-explosion_shadow_297: -5220568601341805753
+      dark-explosion_shadow_298: -4580073949501370398
+      dark-explosion_shadow_299: 4370072276844297978
+      dark-explosion_shadow_3: -967044286074830945
+      dark-explosion_shadow_30: 4300461819724127467
+      dark-explosion_shadow_300: -770147562437687491
+      dark-explosion_shadow_301: 2421282367737845105
+      dark-explosion_shadow_302: 4931437134359676917
+      dark-explosion_shadow_303: -4587569589821531453
+      dark-explosion_shadow_304: -7032722267891531660
+      dark-explosion_shadow_305: -2345536747766485669
+      dark-explosion_shadow_306: -1795842911643681723
+      dark-explosion_shadow_307: -4305798217337848757
+      dark-explosion_shadow_308: -8306162202796705629
+      dark-explosion_shadow_309: -6771125716717724486
+      dark-explosion_shadow_31: 6881395814349740631
+      dark-explosion_shadow_310: -4364371293493735189
+      dark-explosion_shadow_311: 3928332519398766311
+      dark-explosion_shadow_312: 1420176393136833711
+      dark-explosion_shadow_313: 1603474339994285516
+      dark-explosion_shadow_314: -8892812665425239327
+      dark-explosion_shadow_315: -6420060851619224629
+      dark-explosion_shadow_316: 7296843923645237438
+      dark-explosion_shadow_317: -3841254024599340899
+      dark-explosion_shadow_318: -7092197987402269746
+      dark-explosion_shadow_319: -6930942655243792049
+      dark-explosion_shadow_32: -1679763906759073887
+      dark-explosion_shadow_320: -9119003898104127411
+      dark-explosion_shadow_321: -6417097626498674374
+      dark-explosion_shadow_322: 4951296677124379905
+      dark-explosion_shadow_323: 1285935825768301565
+      dark-explosion_shadow_324: 1045443566450292685
+      dark-explosion_shadow_325: 8391931319047333121
+      dark-explosion_shadow_326: -8332270212687137141
+      dark-explosion_shadow_327: 7153682690252139268
+      dark-explosion_shadow_328: -6077654230960216239
+      dark-explosion_shadow_329: 3669854011152584159
+      dark-explosion_shadow_33: -6629927229032917384
+      dark-explosion_shadow_330: -8450669169923684165
+      dark-explosion_shadow_331: -5348705346069326172
+      dark-explosion_shadow_332: -2255705925943810146
+      dark-explosion_shadow_333: 9036911505905396397
+      dark-explosion_shadow_334: -5237592443304746371
+      dark-explosion_shadow_335: -2422572109239264125
+      dark-explosion_shadow_336: -9111464276970750845
+      dark-explosion_shadow_337: -7256302707780666127
+      dark-explosion_shadow_338: 2394216763797789068
+      dark-explosion_shadow_339: 9095911330143813886
+      dark-explosion_shadow_34: -8990781322658037285
+      dark-explosion_shadow_340: 2767179642050017969
+      dark-explosion_shadow_341: -4373522467531908398
+      dark-explosion_shadow_342: 4329024473844775805
+      dark-explosion_shadow_343: 4076638997500078111
+      dark-explosion_shadow_344: 5236011796894215867
+      dark-explosion_shadow_345: -6058205164587254800
+      dark-explosion_shadow_346: -2764102089115839000
+      dark-explosion_shadow_347: 3488354242299944805
+      dark-explosion_shadow_348: 37525206207420156
+      dark-explosion_shadow_349: -6771862649156830342
+      dark-explosion_shadow_35: 8841049578010675815
+      dark-explosion_shadow_350: 1355744131829498953
+      dark-explosion_shadow_351: -8116698720955209952
+      dark-explosion_shadow_352: -8035111929276401604
+      dark-explosion_shadow_353: 2836843051519835402
+      dark-explosion_shadow_354: 4989181368869689623
+      dark-explosion_shadow_355: 888649426872904948
+      dark-explosion_shadow_356: -6417480125775959872
+      dark-explosion_shadow_357: 7462286858282075609
+      dark-explosion_shadow_358: -282244728570059963
+      dark-explosion_shadow_359: -1826672500816940013
+      dark-explosion_shadow_36: 86290982038972393
+      dark-explosion_shadow_360: -6831069231378317314
+      dark-explosion_shadow_361: 4171955988540653778
+      dark-explosion_shadow_362: 2127847409827271005
+      dark-explosion_shadow_363: 965365147398491726
+      dark-explosion_shadow_364: -8865200917377051644
+      dark-explosion_shadow_365: 7106251048923844565
+      dark-explosion_shadow_366: 3294029238033145678
+      dark-explosion_shadow_367: 8167881863821687711
+      dark-explosion_shadow_368: -2503710454247514260
+      dark-explosion_shadow_369: -6445512212471409917
+      dark-explosion_shadow_37: 6192337504805157831
+      dark-explosion_shadow_370: 6470831042246710661
+      dark-explosion_shadow_371: -7189919494804079351
+      dark-explosion_shadow_372: 381651004092210707
+      dark-explosion_shadow_373: -398780016541059530
+      dark-explosion_shadow_374: -6584001548086039117
+      dark-explosion_shadow_375: -3402990771557048846
+      dark-explosion_shadow_376: 1462890007306414811
+      dark-explosion_shadow_377: -8575547226785568904
+      dark-explosion_shadow_378: -6059591196480234097
+      dark-explosion_shadow_379: 4371831283773268564
+      dark-explosion_shadow_38: 6978921615006584558
+      dark-explosion_shadow_380: 4160343901836369539
+      dark-explosion_shadow_381: 5592996810224818783
+      dark-explosion_shadow_382: 8821673373729416465
+      dark-explosion_shadow_383: -8590926584433603773
+      dark-explosion_shadow_384: -4418802910079403018
+      dark-explosion_shadow_385: 7967480403642105290
+      dark-explosion_shadow_386: -7769181273475017934
+      dark-explosion_shadow_387: -1455824894556482478
+      dark-explosion_shadow_388: -6935140156657222240
+      dark-explosion_shadow_389: 4499669170801685062
+      dark-explosion_shadow_39: -6821730016868427990
+      dark-explosion_shadow_390: 7346664742955423372
+      dark-explosion_shadow_391: -1133987041329491057
+      dark-explosion_shadow_392: 9148768093557897722
+      dark-explosion_shadow_393: 5014702771407669322
+      dark-explosion_shadow_394: 1275995572849397750
+      dark-explosion_shadow_395: -9061363454531734731
+      dark-explosion_shadow_396: 8338372321783116074
+      dark-explosion_shadow_397: -1908964908071771867
+      dark-explosion_shadow_398: -8967923294659122788
+      dark-explosion_shadow_399: 5598362976794102249
+      dark-explosion_shadow_4: 8798407114864934099
+      dark-explosion_shadow_40: 7554966345212489726
+      dark-explosion_shadow_400: -3413015510132203951
+      dark-explosion_shadow_401: 970397135248400728
+      dark-explosion_shadow_402: -4262933039559687298
+      dark-explosion_shadow_403: -5222434185842422000
+      dark-explosion_shadow_404: -7470788043600559364
+      dark-explosion_shadow_405: 3712684820765234883
+      dark-explosion_shadow_406: 2710362244904786982
+      dark-explosion_shadow_407: 3709684912317064048
+      dark-explosion_shadow_408: -7019426851139092269
+      dark-explosion_shadow_409: -3173560866965103241
+      dark-explosion_shadow_41: 538007657856608968
+      dark-explosion_shadow_410: -5204993769377225697
+      dark-explosion_shadow_411: 1231533262315684844
+      dark-explosion_shadow_412: 785869145988413021
+      dark-explosion_shadow_413: -9022116650274983455
+      dark-explosion_shadow_414: -3703547748304244892
+      dark-explosion_shadow_415: -769022095547872442
+      dark-explosion_shadow_416: -2799652910600374735
+      dark-explosion_shadow_417: -3453304535143963845
+      dark-explosion_shadow_418: 5087055326773200449
+      dark-explosion_shadow_419: -7444727148195434950
+      dark-explosion_shadow_42: -1740980504846307550
+      dark-explosion_shadow_420: -3163813218784011361
+      dark-explosion_shadow_421: 6307003444994609891
+      dark-explosion_shadow_422: -6673331033157634875
+      dark-explosion_shadow_423: 1895653617530560858
+      dark-explosion_shadow_424: -6169557182072052068
+      dark-explosion_shadow_425: 3491899621178211314
+      dark-explosion_shadow_426: -321493895438766089
+      dark-explosion_shadow_427: -2918101872382483241
+      dark-explosion_shadow_428: 1770057681255791121
+      dark-explosion_shadow_429: 2566507903508019609
+      dark-explosion_shadow_43: -436405056211239966
+      dark-explosion_shadow_430: 7706385361435264907
+      dark-explosion_shadow_431: 2990989344730376047
+      dark-explosion_shadow_432: 6706727992614418824
+      dark-explosion_shadow_433: -2592864777317840316
+      dark-explosion_shadow_434: 1781771628934295449
+      dark-explosion_shadow_435: -1598554769178107679
+      dark-explosion_shadow_436: 5721742437368758886
+      dark-explosion_shadow_437: 726314885198308256
+      dark-explosion_shadow_438: 5838448180847263642
+      dark-explosion_shadow_439: -4443339235599062161
+      dark-explosion_shadow_44: -7043938396712908790
+      dark-explosion_shadow_440: 3328622621985498094
+      dark-explosion_shadow_441: -6375414140386021200
+      dark-explosion_shadow_442: -1031848067868706468
+      dark-explosion_shadow_443: 3894763102461215320
+      dark-explosion_shadow_444: -4791980537865866419
+      dark-explosion_shadow_445: 1378192062082531812
+      dark-explosion_shadow_446: -598444793206699046
+      dark-explosion_shadow_447: -8900184267206177945
+      dark-explosion_shadow_448: -6405111840635197625
+      dark-explosion_shadow_449: 6086059787954542062
+      dark-explosion_shadow_45: 9135001413004152334
+      dark-explosion_shadow_450: 8106669242532095460
+      dark-explosion_shadow_451: 8436922117619761384
+      dark-explosion_shadow_452: 4843455669152018108
+      dark-explosion_shadow_453: -8860339668763498552
+      dark-explosion_shadow_454: 8692935783591952999
+      dark-explosion_shadow_455: -2889308141263934330
+      dark-explosion_shadow_456: -5090421576562267817
+      dark-explosion_shadow_457: 6086671911136211109
+      dark-explosion_shadow_458: 1157202940152418458
+      dark-explosion_shadow_459: -3938835635731504396
+      dark-explosion_shadow_46: 6186341572958412023
+      dark-explosion_shadow_460: 4952025079237931477
+      dark-explosion_shadow_461: 7949849779718741329
+      dark-explosion_shadow_462: 6999563212429828962
+      dark-explosion_shadow_463: -216949335354590271
+      dark-explosion_shadow_464: 5185802638904188468
+      dark-explosion_shadow_465: 7816214184765355150
+      dark-explosion_shadow_466: 7064883084551985735
+      dark-explosion_shadow_467: 7251958173441548460
+      dark-explosion_shadow_468: -4181993627488033242
+      dark-explosion_shadow_469: -3097564916905888679
+      dark-explosion_shadow_47: -7705544535773597193
+      dark-explosion_shadow_470: -3083891821390873611
+      dark-explosion_shadow_471: 79762230191671743
+      dark-explosion_shadow_472: 1979377769961432945
+      dark-explosion_shadow_473: -6980961993447070174
+      dark-explosion_shadow_474: -5277205352669633667
+      dark-explosion_shadow_475: -5786836018427559407
+      dark-explosion_shadow_476: -2660975285457816054
+      dark-explosion_shadow_477: 7990766896246427556
+      dark-explosion_shadow_478: 5346835346013428664
+      dark-explosion_shadow_479: 8648784895637209575
+      dark-explosion_shadow_48: -7676953621910467455
+      dark-explosion_shadow_480: -4094131160346587128
+      dark-explosion_shadow_481: -4744068387633710266
+      dark-explosion_shadow_482: -8979506877642154929
+      dark-explosion_shadow_483: -4984628845444856860
+      dark-explosion_shadow_484: -330440797432933140
+      dark-explosion_shadow_485: -2802768909667046598
+      dark-explosion_shadow_486: 2780908726887960362
+      dark-explosion_shadow_487: -2880657214844826832
+      dark-explosion_shadow_488: 6306378374135407969
+      dark-explosion_shadow_489: 5140580326853680992
+      dark-explosion_shadow_49: -6236356716032363569
+      dark-explosion_shadow_490: 8034303286832416392
+      dark-explosion_shadow_491: 4681802416978178322
+      dark-explosion_shadow_492: 3857636594532621158
+      dark-explosion_shadow_493: 5219895367416792516
+      dark-explosion_shadow_494: -3063737448910638464
+      dark-explosion_shadow_495: -1180336988117597518
+      dark-explosion_shadow_496: 3666161937241032387
+      dark-explosion_shadow_497: -6954872642865436186
+      dark-explosion_shadow_498: -7831225924077745398
+      dark-explosion_shadow_499: 2824686942798522174
+      dark-explosion_shadow_5: -4511611867948079512
+      dark-explosion_shadow_50: 3112983772619182854
+      dark-explosion_shadow_500: -7214840555754902620
+      dark-explosion_shadow_501: -872470459287686818
+      dark-explosion_shadow_502: 3842669282453344482
+      dark-explosion_shadow_503: 4345122992793568230
+      dark-explosion_shadow_504: -1267506594778882221
+      dark-explosion_shadow_505: -3950912474641821712
+      dark-explosion_shadow_506: 4360345266444561600
+      dark-explosion_shadow_507: -5897814891637342051
+      dark-explosion_shadow_508: 5733109527266442019
+      dark-explosion_shadow_509: -727620537949836625
+      dark-explosion_shadow_51: -4444272277780955296
+      dark-explosion_shadow_510: -6753434716175470610
+      dark-explosion_shadow_511: 5442865832311943729
+      dark-explosion_shadow_512: 3387972910640349547
+      dark-explosion_shadow_513: 212603058320155164
+      dark-explosion_shadow_514: 8490716802522248713
+      dark-explosion_shadow_515: 3578218400402827420
+      dark-explosion_shadow_516: 4756551179286013856
+      dark-explosion_shadow_517: 262329421017949660
+      dark-explosion_shadow_518: 1960015750014863859
+      dark-explosion_shadow_519: -658468349031427957
+      dark-explosion_shadow_52: -4903486194996300952
+      dark-explosion_shadow_520: 4722961402464681755
+      dark-explosion_shadow_521: 7468743540274228379
+      dark-explosion_shadow_522: 2142276473716276776
+      dark-explosion_shadow_523: 8305942072051989790
+      dark-explosion_shadow_524: 1189318335558758029
+      dark-explosion_shadow_525: 1524668466912407881
+      dark-explosion_shadow_526: 503929269460811116
+      dark-explosion_shadow_527: -8233171778093271756
+      dark-explosion_shadow_528: 3138307320813035174
+      dark-explosion_shadow_529: -8322677030314972020
+      dark-explosion_shadow_53: -2261676980670975736
+      dark-explosion_shadow_530: 4271590391637445032
+      dark-explosion_shadow_531: -3650880100574572185
+      dark-explosion_shadow_532: -3896500011043624995
+      dark-explosion_shadow_533: 1204135238904536260
+      dark-explosion_shadow_534: -8093678363296532095
+      dark-explosion_shadow_535: -6858608170441248020
+      dark-explosion_shadow_536: -3708027027329700693
+      dark-explosion_shadow_537: -3708912956079353967
+      dark-explosion_shadow_538: -6587776371489535731
+      dark-explosion_shadow_539: 6222079322842854469
+      dark-explosion_shadow_54: 6543634945125146056
+      dark-explosion_shadow_540: -7747834097959580488
+      dark-explosion_shadow_541: -2269415604332230319
+      dark-explosion_shadow_542: -484291764687216879
+      dark-explosion_shadow_543: 4841782641074395683
+      dark-explosion_shadow_544: 445081630581508151
+      dark-explosion_shadow_545: -1226893382723312367
+      dark-explosion_shadow_546: 2085546766234157394
+      dark-explosion_shadow_547: -4734897228827349925
+      dark-explosion_shadow_548: -4767974479574958595
+      dark-explosion_shadow_549: -2977964172920241237
+      dark-explosion_shadow_55: -1061271295793896567
+      dark-explosion_shadow_550: 1861939680088186304
+      dark-explosion_shadow_551: 3989036652363075374
+      dark-explosion_shadow_552: 5855131113116838096
+      dark-explosion_shadow_553: 4266056615576749313
+      dark-explosion_shadow_554: 6683000942556112372
+      dark-explosion_shadow_555: 6706182544593290106
+      dark-explosion_shadow_556: -1187109866826470447
+      dark-explosion_shadow_557: -8181555984393077002
+      dark-explosion_shadow_558: 3077762702488295704
+      dark-explosion_shadow_559: 146121142867416069
+      dark-explosion_shadow_56: -683831183236718482
+      dark-explosion_shadow_560: -5795707227079609961
+      dark-explosion_shadow_561: -616868341414393632
+      dark-explosion_shadow_562: -9087972768216853350
+      dark-explosion_shadow_563: -8650354334074022501
+      dark-explosion_shadow_564: 5869793742990727112
+      dark-explosion_shadow_565: -7162932992480099589
+      dark-explosion_shadow_566: 3893551794035638510
+      dark-explosion_shadow_567: -1594143801628750047
+      dark-explosion_shadow_568: 1727453160060428705
+      dark-explosion_shadow_569: -1791652790835105355
+      dark-explosion_shadow_57: 8630266474786168868
+      dark-explosion_shadow_570: -4349273021793728345
+      dark-explosion_shadow_571: 2447831326651017922
+      dark-explosion_shadow_572: 8349692267318799355
+      dark-explosion_shadow_573: -5354717944475526757
+      dark-explosion_shadow_574: 4100996638894935962
+      dark-explosion_shadow_575: 578726721773664323
+      dark-explosion_shadow_576: 7427979229609593837
+      dark-explosion_shadow_577: -860787086616628566
+      dark-explosion_shadow_578: 3958364439795177697
+      dark-explosion_shadow_579: 6946103738287852268
+      dark-explosion_shadow_58: -6293412076930718787
+      dark-explosion_shadow_580: 2501056734875904628
+      dark-explosion_shadow_581: 4561807235149492417
+      dark-explosion_shadow_582: -6340842384601856658
+      dark-explosion_shadow_583: 5356070974456349602
+      dark-explosion_shadow_584: 4687680172152709111
+      dark-explosion_shadow_585: -8182226383535199197
+      dark-explosion_shadow_586: -1157319703259436426
+      dark-explosion_shadow_587: 288699631570306456
+      dark-explosion_shadow_588: 7897368377703007435
+      dark-explosion_shadow_589: -5511060242074844458
+      dark-explosion_shadow_59: -3064224334337379667
+      dark-explosion_shadow_590: 3518784717217621251
+      dark-explosion_shadow_591: 514147102970078627
+      dark-explosion_shadow_592: -429429813575067293
+      dark-explosion_shadow_593: 1286152953268422989
+      dark-explosion_shadow_594: -5406388980317278351
+      dark-explosion_shadow_595: 2382544732039578835
+      dark-explosion_shadow_596: 2926412865527581673
+      dark-explosion_shadow_597: 5869743099625883822
+      dark-explosion_shadow_598: -2643072373274905825
+      dark-explosion_shadow_599: -933864502849705019
+      dark-explosion_shadow_6: -4684971611396957521
+      dark-explosion_shadow_60: -531942600062796428
+      dark-explosion_shadow_600: -7876668880209673637
+      dark-explosion_shadow_601: -7883207208220385266
+      dark-explosion_shadow_602: -8549128039453146552
+      dark-explosion_shadow_603: -8976702714594439179
+      dark-explosion_shadow_604: -6450393447306045086
+      dark-explosion_shadow_605: 7066539797236362777
+      dark-explosion_shadow_606: -1891834014729974065
+      dark-explosion_shadow_607: 2119876569447686987
+      dark-explosion_shadow_608: 4473434180190937995
+      dark-explosion_shadow_609: -3266624433578031225
+      dark-explosion_shadow_61: 7196271507689532346
+      dark-explosion_shadow_610: 7996252097625777962
+      dark-explosion_shadow_611: 4184774642704119660
+      dark-explosion_shadow_612: 5279301569599015159
+      dark-explosion_shadow_613: -2670955086857130959
+      dark-explosion_shadow_614: 2993641402605618171
+      dark-explosion_shadow_615: -2149606624869716879
+      dark-explosion_shadow_616: 4718459450126801236
+      dark-explosion_shadow_617: 5625338994448620797
+      dark-explosion_shadow_618: 942592402510489482
+      dark-explosion_shadow_619: 5073018243853441340
+      dark-explosion_shadow_62: -7725556792274566614
+      dark-explosion_shadow_620: -603142603737637446
+      dark-explosion_shadow_621: 1727637658716466057
+      dark-explosion_shadow_622: 4033191463070650707
+      dark-explosion_shadow_623: -2905325801432006401
+      dark-explosion_shadow_624: 8394242813569841342
+      dark-explosion_shadow_625: 8783422315592164102
+      dark-explosion_shadow_626: -4962478163622677212
+      dark-explosion_shadow_627: -8079341643784225546
+      dark-explosion_shadow_628: -4102982888357744357
+      dark-explosion_shadow_629: -4531434186275227403
+      dark-explosion_shadow_63: 9180782549442221657
+      dark-explosion_shadow_630: -1509671112062979502
+      dark-explosion_shadow_631: 5500637417214142802
+      dark-explosion_shadow_632: -4449350883734375006
+      dark-explosion_shadow_633: -6244354490610475163
+      dark-explosion_shadow_634: 107231599578218925
+      dark-explosion_shadow_635: -2628271138207558606
+      dark-explosion_shadow_636: -1312259356663283642
+      dark-explosion_shadow_637: -4455898473125488719
+      dark-explosion_shadow_638: -7445855519476513935
+      dark-explosion_shadow_639: -4996967910667954411
+      dark-explosion_shadow_64: -1078531559037314474
+      dark-explosion_shadow_640: 2003716488143837828
+      dark-explosion_shadow_641: 394312961332168767
+      dark-explosion_shadow_642: 4216775149329956817
+      dark-explosion_shadow_643: -4714398495736502834
+      dark-explosion_shadow_644: -4986352212072143190
+      dark-explosion_shadow_645: -9062702249222021924
+      dark-explosion_shadow_646: -2826908544059546537
+      dark-explosion_shadow_647: 5963312629440259289
+      dark-explosion_shadow_648: -8777183607132925837
+      dark-explosion_shadow_649: 22490898548607399
+      dark-explosion_shadow_65: 4665099877947189216
+      dark-explosion_shadow_650: 4886432543848251559
+      dark-explosion_shadow_651: 267074519059253822
+      dark-explosion_shadow_652: -4168615472999040312
+      dark-explosion_shadow_653: 8742624064592168144
+      dark-explosion_shadow_654: -3757248708001440887
+      dark-explosion_shadow_655: -6800683489681093706
+      dark-explosion_shadow_656: -3873608475359896995
+      dark-explosion_shadow_657: -6273672651387228487
+      dark-explosion_shadow_658: -6015340050563292633
+      dark-explosion_shadow_659: -8914581792051530711
+      dark-explosion_shadow_66: 3148134752700843990
+      dark-explosion_shadow_660: -4033556978371312227
+      dark-explosion_shadow_661: -6816793432996988827
+      dark-explosion_shadow_662: -4874540132936264044
+      dark-explosion_shadow_663: 6649806627285225048
+      dark-explosion_shadow_664: -4807617228196711458
+      dark-explosion_shadow_665: 2624617848486366013
+      dark-explosion_shadow_666: 839021811892422800
+      dark-explosion_shadow_667: 145087049640031419
+      dark-explosion_shadow_668: 3796817062457792286
+      dark-explosion_shadow_669: -4822970176948301771
+      dark-explosion_shadow_67: 5967663570359844455
+      dark-explosion_shadow_670: 6565266959095883071
+      dark-explosion_shadow_671: 415337795077810456
+      dark-explosion_shadow_672: 973479472178318150
+      dark-explosion_shadow_673: -8307970823718256399
+      dark-explosion_shadow_674: -4089198394168778758
+      dark-explosion_shadow_675: 8926238920945803477
+      dark-explosion_shadow_676: 7175043772709895399
+      dark-explosion_shadow_677: 7559410645101434987
+      dark-explosion_shadow_678: -478873225346368724
+      dark-explosion_shadow_679: -2487184742035143702
+      dark-explosion_shadow_68: -3969224310277816117
+      dark-explosion_shadow_680: 9221000189797235111
+      dark-explosion_shadow_681: 4174184781522842495
+      dark-explosion_shadow_682: -5518227768264759598
+      dark-explosion_shadow_683: 712577810887341347
+      dark-explosion_shadow_684: 7196694592509582166
+      dark-explosion_shadow_685: 6996549877662293730
+      dark-explosion_shadow_686: 5552753143452944070
+      dark-explosion_shadow_687: -2508929359234800590
+      dark-explosion_shadow_688: 6009352335712811875
+      dark-explosion_shadow_689: -9056631050459584648
+      dark-explosion_shadow_69: 6246123131182098548
+      dark-explosion_shadow_690: -7058665437977201107
+      dark-explosion_shadow_691: -5533800734568024556
+      dark-explosion_shadow_692: 646241186160409696
+      dark-explosion_shadow_693: -2618301872276317104
+      dark-explosion_shadow_694: -5208236156418178413
+      dark-explosion_shadow_695: 6524924100083563905
+      dark-explosion_shadow_696: -7619303350362432396
+      dark-explosion_shadow_697: -824515264974193414
+      dark-explosion_shadow_698: -8363416917094340618
+      dark-explosion_shadow_699: -5311552710764013053
+      dark-explosion_shadow_7: -7816109729252119501
+      dark-explosion_shadow_70: -950999536273783533
+      dark-explosion_shadow_700: 2135570633490311309
+      dark-explosion_shadow_701: -2821730405505940347
+      dark-explosion_shadow_702: 2149231376263070972
+      dark-explosion_shadow_703: 2812063757870906366
+      dark-explosion_shadow_704: -5801583819418183624
+      dark-explosion_shadow_705: -7085349738511299116
+      dark-explosion_shadow_706: -2412479003633748798
+      dark-explosion_shadow_707: 284152586191953512
+      dark-explosion_shadow_708: 6938405276337032505
+      dark-explosion_shadow_709: -9072826644820297289
+      dark-explosion_shadow_71: 3821062149930310740
+      dark-explosion_shadow_710: 8892518716766143839
+      dark-explosion_shadow_711: -3909296038769067150
+      dark-explosion_shadow_712: 3682921942184682950
+      dark-explosion_shadow_713: -843668497371617320
+      dark-explosion_shadow_714: 712681915205358458
+      dark-explosion_shadow_715: -4899992538076885349
+      dark-explosion_shadow_716: 8012429513526009516
+      dark-explosion_shadow_717: 8555944171458760881
+      dark-explosion_shadow_718: -8431916907043061118
+      dark-explosion_shadow_719: 5279218762517983308
+      dark-explosion_shadow_72: 1995889812768998423
+      dark-explosion_shadow_720: -6668780261347238774
+      dark-explosion_shadow_721: 977850238642258795
+      dark-explosion_shadow_722: -5642935336913521783
+      dark-explosion_shadow_723: 5209240935175944256
+      dark-explosion_shadow_724: -5721116794103348612
+      dark-explosion_shadow_725: 5064613046614057314
+      dark-explosion_shadow_726: -4169756935608965961
+      dark-explosion_shadow_727: 7391346295510688509
+      dark-explosion_shadow_728: -7472158450952497154
+      dark-explosion_shadow_729: -8855963835689132560
+      dark-explosion_shadow_73: -3105806339968341116
+      dark-explosion_shadow_730: -8607295744095567079
+      dark-explosion_shadow_731: 4876089990195388120
+      dark-explosion_shadow_732: 6999756019947265237
+      dark-explosion_shadow_733: 8734941113353032774
+      dark-explosion_shadow_734: 8628284747087899265
+      dark-explosion_shadow_735: 4915874550913036982
+      dark-explosion_shadow_736: -516394283394362396
+      dark-explosion_shadow_737: 2240356051616069596
+      dark-explosion_shadow_738: -2778415844048087717
+      dark-explosion_shadow_739: 8226262056495122527
+      dark-explosion_shadow_74: 8465795705622491037
+      dark-explosion_shadow_740: -351366140914600149
+      dark-explosion_shadow_741: -1816013282104030542
+      dark-explosion_shadow_742: -4450481870934847335
+      dark-explosion_shadow_743: -979890234168796228
+      dark-explosion_shadow_744: -1187862932084356681
+      dark-explosion_shadow_745: 4028432090502447865
+      dark-explosion_shadow_746: -8348424196197437881
+      dark-explosion_shadow_747: 4696140748284998142
+      dark-explosion_shadow_748: -4585967264022022993
+      dark-explosion_shadow_749: -5330269333692592604
+      dark-explosion_shadow_75: 6857910488185973864
+      dark-explosion_shadow_750: -7410228630043058121
+      dark-explosion_shadow_751: 8263552744665267880
+      dark-explosion_shadow_752: 8561125305384130393
+      dark-explosion_shadow_753: 3442818327898859475
+      dark-explosion_shadow_754: 6172744565170350109
+      dark-explosion_shadow_755: 1529892236141068659
+      dark-explosion_shadow_756: -7483456816585454414
+      dark-explosion_shadow_757: 7244244611515152851
+      dark-explosion_shadow_758: -5709920085635400224
+      dark-explosion_shadow_759: 7067269881823641066
+      dark-explosion_shadow_76: -2595977560619473800
+      dark-explosion_shadow_760: -8126592312588455273
+      dark-explosion_shadow_761: 9130376499302144051
+      dark-explosion_shadow_762: -6250238375703332522
+      dark-explosion_shadow_763: -1162404439214855065
+      dark-explosion_shadow_764: -3494377368014161962
+      dark-explosion_shadow_765: 6699968557833012130
+      dark-explosion_shadow_766: 8522932358201132827
+      dark-explosion_shadow_767: 6525874007528805903
+      dark-explosion_shadow_768: -4313868737197273782
+      dark-explosion_shadow_769: 1056190207273586394
+      dark-explosion_shadow_77: -3385684595683335783
+      dark-explosion_shadow_770: -7090388753210445173
+      dark-explosion_shadow_771: -1511162362897502407
+      dark-explosion_shadow_772: 3392038593821572411
+      dark-explosion_shadow_773: -8852921618715894341
+      dark-explosion_shadow_774: -9072017483954075111
+      dark-explosion_shadow_775: 3693851659541597090
+      dark-explosion_shadow_776: -7182878710439820000
+      dark-explosion_shadow_777: -5173656880923236266
+      dark-explosion_shadow_778: -6469780397936068980
+      dark-explosion_shadow_779: 4570671784703599507
+      dark-explosion_shadow_78: -8311675264498601834
+      dark-explosion_shadow_780: -1819081493768276763
+      dark-explosion_shadow_781: -117989921886942583
+      dark-explosion_shadow_782: 4755829142041777859
+      dark-explosion_shadow_783: -7619927502715552618
+      dark-explosion_shadow_784: 3560910714876330439
+      dark-explosion_shadow_785: 1275158685813017589
+      dark-explosion_shadow_786: 5632677752397635020
+      dark-explosion_shadow_787: -327503233340123573
+      dark-explosion_shadow_788: -8473465465618399226
+      dark-explosion_shadow_789: 622119540105671683
+      dark-explosion_shadow_79: -176204695046075408
+      dark-explosion_shadow_790: -6268890776104111925
+      dark-explosion_shadow_791: 8994503303335100750
+      dark-explosion_shadow_792: -7968207142846638281
+      dark-explosion_shadow_793: 4528468491237970531
+      dark-explosion_shadow_794: -7828217325653566605
+      dark-explosion_shadow_795: 7970907369147934203
+      dark-explosion_shadow_796: 3050209191829747089
+      dark-explosion_shadow_797: -8878457476685294945
+      dark-explosion_shadow_798: 4709533388575902162
+      dark-explosion_shadow_799: 1962062357272023240
+      dark-explosion_shadow_8: -338580649089804333
+      dark-explosion_shadow_80: -1394020160666467596
+      dark-explosion_shadow_800: -6987606366792543010
+      dark-explosion_shadow_801: -1848321406688204076
+      dark-explosion_shadow_802: 2941782187166259223
+      dark-explosion_shadow_803: -5073481635216836570
+      dark-explosion_shadow_804: 760524708370709365
+      dark-explosion_shadow_805: -5082293279203300031
+      dark-explosion_shadow_806: -8395102868973788
+      dark-explosion_shadow_807: 2539677021811011923
+      dark-explosion_shadow_808: 3056207975215574975
+      dark-explosion_shadow_809: 2171115853151253041
+      dark-explosion_shadow_81: -5630760883199643422
+      dark-explosion_shadow_810: 9159021752339099936
+      dark-explosion_shadow_811: 3183592557720296590
+      dark-explosion_shadow_812: 6306131217590018852
+      dark-explosion_shadow_813: -7874635625365460408
+      dark-explosion_shadow_814: -1933626634009830774
+      dark-explosion_shadow_815: 7442603226154517000
+      dark-explosion_shadow_816: -9146379126417348373
+      dark-explosion_shadow_817: -1625927179511417370
+      dark-explosion_shadow_818: 3852657180607095767
+      dark-explosion_shadow_819: 1955417082618131298
+      dark-explosion_shadow_82: -1593760214868815708
+      dark-explosion_shadow_820: -5137018274788311086
+      dark-explosion_shadow_821: -8825006494293032085
+      dark-explosion_shadow_822: -7675406889005783302
+      dark-explosion_shadow_823: -7432019093515884040
+      dark-explosion_shadow_824: 5623002283075150522
+      dark-explosion_shadow_825: -5186960327187748458
+      dark-explosion_shadow_826: 674991815671315850
+      dark-explosion_shadow_827: 8511520638040432828
+      dark-explosion_shadow_828: -1080359324090712315
+      dark-explosion_shadow_829: -7812364816777432523
+      dark-explosion_shadow_83: 2195843777628366355
+      dark-explosion_shadow_84: 2273661138444363487
+      dark-explosion_shadow_85: -2337185050792860960
+      dark-explosion_shadow_86: 796692450301297742
+      dark-explosion_shadow_87: -4588340825661545232
+      dark-explosion_shadow_88: 2744600867857152837
+      dark-explosion_shadow_89: -4708738634092586618
+      dark-explosion_shadow_9: 8500284693003855627
+      dark-explosion_shadow_90: -317639881582934360
+      dark-explosion_shadow_91: -4203004276104634458
+      dark-explosion_shadow_92: -3380069902543078371
+      dark-explosion_shadow_93: 6574528912768218924
+      dark-explosion_shadow_94: -4146708764991069057
+      dark-explosion_shadow_95: 758076437213446688
+      dark-explosion_shadow_96: 7948963087727386528
+      dark-explosion_shadow_97: 3775549193511956463
+      dark-explosion_shadow_98: 1164459376993878918
+      dark-explosion_shadow_99: 7239439985670691462
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

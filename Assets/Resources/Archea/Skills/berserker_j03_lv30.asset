@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: berserker_j03_lv30
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: berserker_j03_lv30
+  displayName: "Cu\u1ED3ng N\u1ED9 Huy\u1EBFt Kh\xED"
+  description: "Ti\xEAu hao 8% HP hi\u1EC7n t\u1EA1i \u0111\u1EC3 nh\u1EADn +35% AD, +20% t\u1ED1c \u0111\xE1nh v\xE0 mi\u1EC5n cho\xE1ng trong 6s."
+  icon: {fileID: 21300000, guid: d9e6b5d32a021f849a6ff5d415ba09ad, type: 3}
+  ownerClass: 0
+  ownerJob: 3
+  requiredLevel: 30
+  category: 0
+  baseCooldown: 13.5
+  adRatio: 0
+  apRatio: 0
+  damageType: 3
+  executionArchetype: 4
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 1, g: 0.42, b: 0.36, a: 1}
+  vfxAssetId: status/rage
+  windup: 0.16
+  hitStop: 0
+  shake: 0
+  recovery: 0.16
+  allowAirCast: 0
+  requiresTargetPoint: 0

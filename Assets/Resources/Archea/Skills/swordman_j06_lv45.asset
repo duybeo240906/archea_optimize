@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: swordman_j06_lv45
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: swordman_j06_lv45
+  displayName: "Ch\u1EA5n \u0110\u1ECBa Ki\u1EBFm"
+  description: "2.4 AD, b\xE1n k\xEDnh 4.8m. C\u1EAFm th\u1EB3ng tr\u01B0\u1EDDng ki\u1EBFm xu\u1ED1ng \u0111\u1EA5t l\xE0m n\u1EE9t n\u1EC1n, l\xE0m ch\u1EADm \u0111\u1ECBch 40% trong 3s."
+  icon: {fileID: 21300000, guid: 61fa35542a9b57b458fd221a63796a70, type: 3}
+  ownerClass: 0
+  ownerJob: 1
+  requiredLevel: 45
+  category: 0
+  baseCooldown: 11.5
+  adRatio: 2.4
+  apRatio: 0
+  damageType: 0
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 4.8
+  vfxColor: {r: 0.68, g: 0.88, b: 1, a: 1}
+  vfxAssetId: nature/quake
+  windup: 0.18
+  hitStop: 0.11
+  shake: 0.16
+  recovery: 0.24
+  allowAirCast: 0
+  requiresTargetPoint: 0

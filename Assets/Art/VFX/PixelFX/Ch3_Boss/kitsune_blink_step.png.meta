@@ -1,0 +1,909 @@
+fileFormatVersion: 2
+guid: 10e2520dc82485a48a581a46b06e84bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 293706131275969603
+    second: kitsune_blink_step_0
+  - first:
+      213: 6909566077268886543
+    second: kitsune_blink_step_1
+  - first:
+      213: 5698416147270965845
+    second: kitsune_blink_step_2
+  - first:
+      213: -1191141964364055667
+    second: kitsune_blink_step_3
+  - first:
+      213: -2248480917253056262
+    second: kitsune_blink_step_4
+  - first:
+      213: -5736336783889965248
+    second: kitsune_blink_step_5
+  - first:
+      213: -7388625643686307092
+    second: kitsune_blink_step_6
+  - first:
+      213: 6392650634437521520
+    second: kitsune_blink_step_7
+  - first:
+      213: -3726253771950895442
+    second: kitsune_blink_step_8
+  - first:
+      213: 5051196997582862730
+    second: kitsune_blink_step_9
+  - first:
+      213: -6841303272254211212
+    second: kitsune_blink_step_10
+  - first:
+      213: 5296198805056594052
+    second: kitsune_blink_step_11
+  - first:
+      213: 7100967551254326472
+    second: kitsune_blink_step_12
+  - first:
+      213: -3260771624152834147
+    second: kitsune_blink_step_13
+  - first:
+      213: -7266205264093175046
+    second: kitsune_blink_step_14
+  - first:
+      213: 8203572851849345796
+    second: kitsune_blink_step_15
+  - first:
+      213: 6951506654483099006
+    second: kitsune_blink_step_16
+  - first:
+      213: -6508770478388872575
+    second: kitsune_blink_step_17
+  - first:
+      213: 4970085887323091621
+    second: kitsune_blink_step_18
+  - first:
+      213: -6934925853200846626
+    second: kitsune_blink_step_19
+  - first:
+      213: -6088567468768126427
+    second: kitsune_blink_step_20
+  - first:
+      213: 8971863156636795744
+    second: kitsune_blink_step_21
+  - first:
+      213: 4024694239570487512
+    second: kitsune_blink_step_22
+  - first:
+      213: -3153555953579125674
+    second: kitsune_blink_step_23
+  - first:
+      213: 3609009978071620261
+    second: kitsune_blink_step_24
+  - first:
+      213: -8413811553491762683
+    second: kitsune_blink_step_25
+  - first:
+      213: 1567545949884009074
+    second: kitsune_blink_step_26
+  - first:
+      213: -6110148368473935864
+    second: kitsune_blink_step_27
+  - first:
+      213: 149594874793298235
+    second: kitsune_blink_step_28
+  - first:
+      213: -8021882066837543217
+    second: kitsune_blink_step_29
+  - first:
+      213: -7771099999497071736
+    second: kitsune_blink_step_30
+  - first:
+      213: -8426975776528281264
+    second: kitsune_blink_step_31
+  - first:
+      213: -6245657065544257511
+    second: kitsune_blink_step_32
+  - first:
+      213: 8799073821363861625
+    second: kitsune_blink_step_33
+  - first:
+      213: -8694615011670935567
+    second: kitsune_blink_step_34
+  - first:
+      213: -9212306053573943340
+    second: kitsune_blink_step_35
+  - first:
+      213: -3808344838144091439
+    second: kitsune_blink_step_36
+  - first:
+      213: -1188466121322188003
+    second: kitsune_blink_step_37
+  - first:
+      213: 7460761892180373543
+    second: kitsune_blink_step_38
+  - first:
+      213: 2634800056492807982
+    second: kitsune_blink_step_39
+  - first:
+      213: -3993343843309544915
+    second: kitsune_blink_step_40
+  - first:
+      213: -8342335179855908980
+    second: kitsune_blink_step_41
+  - first:
+      213: -5399490282040074614
+    second: kitsune_blink_step_42
+  - first:
+      213: 813162526100292527
+    second: kitsune_blink_step_43
+  - first:
+      213: 6919660546419552928
+    second: kitsune_blink_step_44
+  - first:
+      213: -8960490572563523567
+    second: kitsune_blink_step_45
+  - first:
+      213: 3388093443108144359
+    second: kitsune_blink_step_46
+  - first:
+      213: -905450264348345788
+    second: kitsune_blink_step_47
+  - first:
+      213: -8908984527994368548
+    second: kitsune_blink_step_48
+  - first:
+      213: 7044805202797105557
+    second: kitsune_blink_step_49
+  - first:
+      213: 5118371272135457934
+    second: kitsune_blink_step_50
+  - first:
+      213: 2543702971878435921
+    second: kitsune_blink_step_51
+  - first:
+      213: -2677528296408541363
+    second: kitsune_blink_step_52
+  - first:
+      213: 2916609848246819660
+    second: kitsune_blink_step_53
+  - first:
+      213: 3145397635939500221
+    second: kitsune_blink_step_54
+  - first:
+      213: -5141907920136992385
+    second: kitsune_blink_step_55
+  - first:
+      213: -1153440103518577404
+    second: kitsune_blink_step_56
+  - first:
+      213: 8166415385361096355
+    second: kitsune_blink_step_57
+  - first:
+      213: -2783155567816966227
+    second: kitsune_blink_step_58
+  - first:
+      213: 6216002861829605712
+    second: kitsune_blink_step_59
+  - first:
+      213: 8115932366052145544
+    second: kitsune_blink_step_60
+  - first:
+      213: -275293719247194322
+    second: kitsune_blink_step_61
+  - first:
+      213: 9109980734464684861
+    second: kitsune_blink_step_62
+  - first:
+      213: 2791848427476988493
+    second: kitsune_blink_step_63
+  - first:
+      213: -4176953103022583391
+    second: kitsune_blink_step_64
+  - first:
+      213: 4944298802851275638
+    second: kitsune_blink_step_65
+  - first:
+      213: -3477031349088147452
+    second: kitsune_blink_step_66
+  - first:
+      213: 602983204902860946
+    second: kitsune_blink_step_67
+  - first:
+      213: -1206921571131073183
+    second: kitsune_blink_step_68
+  - first:
+      213: 8723975551429410936
+    second: kitsune_blink_step_69
+  - first:
+      213: 5351448537040842000
+    second: kitsune_blink_step_70
+  - first:
+      213: -2800620876854131567
+    second: kitsune_blink_step_71
+  - first:
+      213: -8535063398025797060
+    second: kitsune_blink_step_72
+  - first:
+      213: -641937378136291885
+    second: kitsune_blink_step_73
+  - first:
+      213: 271246323369611424
+    second: kitsune_blink_step_74
+  - first:
+      213: 2147145662045627639
+    second: kitsune_blink_step_75
+  - first:
+      213: 8582758398021911531
+    second: kitsune_blink_step_76
+  - first:
+      213: -371163061464313718
+    second: kitsune_blink_step_77
+  - first:
+      213: -1869863290426461296
+    second: kitsune_blink_step_78
+  - first:
+      213: -125985766478575204
+    second: kitsune_blink_step_79
+  - first:
+      213: -3639176132231333393
+    second: kitsune_blink_step_80
+  - first:
+      213: 7608415843077925286
+    second: kitsune_blink_step_81
+  - first:
+      213: 1539174739422733704
+    second: kitsune_blink_step_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kitsune_blink_step_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 657dc1681a5f9c7428957f96cdb25402
+      internalID: 139852217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_001
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 408
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b54ae12edbaeb1443be57c89912c2665
+      internalID: -285793262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 408
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cea6889d75d0dac4987b75b883d7bab0
+      internalID: -519747273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_003
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 408
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d861ec60ca97e24792282336730a191
+      internalID: 114504408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_004
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 408
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55c4df38e2433eb4a9d5238c40347532
+      internalID: -1499083121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 433fb543b7b9ffa44aba3136ed7f61ad
+      internalID: 535542906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_006
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 272
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97cb976d3ce77c64a9f24ca08c04a07d
+      internalID: 879236964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_007
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 272
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30e4d0fdcb923414d9b66f8b5a989621
+      internalID: 650893254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_008
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 272
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e159d12a485525047924f7081b8115cc
+      internalID: -1872127833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_009
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 272
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f9e0f0f713641a4a9088076eecf028c
+      internalID: -1094787226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a94bd979d4cb164d97cfe4754cbe39d
+      internalID: -547194125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_011
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 136
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cfaf427caef8414f94dbd2db6c41e09
+      internalID: 1898845124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_012
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 136
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ebb4a656d3ea794a9c06ca4de602dc7
+      internalID: -611562431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_013
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 136
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1138ab296b8d7d643ba2a1108d4b57c4
+      internalID: 1021271331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_014
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 136
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e50181e5758d8b1459ca131f40f8820d
+      internalID: -1212172210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f6370e6ac91ea846a936482628b42ed
+      internalID: -191228612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_016
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e90ea1b18141a7442b18c8e1b570cd66
+      internalID: -669479446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_017
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 418dd1ad10c1ede469f3c784909cd3a5
+      internalID: 2012965561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_blink_step_018
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 136
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16176471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f084a97c7ad3c4d899e93ad01b3d74
+      internalID: 320213618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 21b10bed71f675344ad9231cb51c6f74
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kitsune_blink_step_0: 293706131275969603
+      kitsune_blink_step_000: 139852217
+      kitsune_blink_step_001: -285793262
+      kitsune_blink_step_002: -519747273
+      kitsune_blink_step_003: 114504408
+      kitsune_blink_step_004: -1499083121
+      kitsune_blink_step_005: 535542906
+      kitsune_blink_step_006: 879236964
+      kitsune_blink_step_007: 650893254
+      kitsune_blink_step_008: -1872127833
+      kitsune_blink_step_009: -1094787226
+      kitsune_blink_step_010: -547194125
+      kitsune_blink_step_011: 1898845124
+      kitsune_blink_step_012: -611562431
+      kitsune_blink_step_013: 1021271331
+      kitsune_blink_step_014: -1212172210
+      kitsune_blink_step_015: -191228612
+      kitsune_blink_step_016: -669479446
+      kitsune_blink_step_017: 2012965561
+      kitsune_blink_step_018: 320213618
+      kitsune_blink_step_019: -1403284976
+      kitsune_blink_step_020: 1319557907
+      kitsune_blink_step_021: -453297966
+      kitsune_blink_step_022: 718066106
+      kitsune_blink_step_023: -140967020
+      kitsune_blink_step_024: 1416111812
+      kitsune_blink_step_025: 1975186322
+      kitsune_blink_step_026: -2058655397
+      kitsune_blink_step_1: 6909566077268886543
+      kitsune_blink_step_10: -6841303272254211212
+      kitsune_blink_step_11: 5296198805056594052
+      kitsune_blink_step_12: 7100967551254326472
+      kitsune_blink_step_13: -3260771624152834147
+      kitsune_blink_step_14: -7266205264093175046
+      kitsune_blink_step_15: 8203572851849345796
+      kitsune_blink_step_16: 6951506654483099006
+      kitsune_blink_step_17: -6508770478388872575
+      kitsune_blink_step_18: 4970085887323091621
+      kitsune_blink_step_19: -6934925853200846626
+      kitsune_blink_step_2: 5698416147270965845
+      kitsune_blink_step_20: -6088567468768126427
+      kitsune_blink_step_21: 8971863156636795744
+      kitsune_blink_step_22: 4024694239570487512
+      kitsune_blink_step_23: -3153555953579125674
+      kitsune_blink_step_24: 3609009978071620261
+      kitsune_blink_step_25: -8413811553491762683
+      kitsune_blink_step_26: 1567545949884009074
+      kitsune_blink_step_27: -6110148368473935864
+      kitsune_blink_step_28: 149594874793298235
+      kitsune_blink_step_29: -8021882066837543217
+      kitsune_blink_step_3: -1191141964364055667
+      kitsune_blink_step_30: -7771099999497071736
+      kitsune_blink_step_31: -8426975776528281264
+      kitsune_blink_step_32: -6245657065544257511
+      kitsune_blink_step_33: 8799073821363861625
+      kitsune_blink_step_34: -8694615011670935567
+      kitsune_blink_step_35: -9212306053573943340
+      kitsune_blink_step_36: -3808344838144091439
+      kitsune_blink_step_37: -1188466121322188003
+      kitsune_blink_step_38: 7460761892180373543
+      kitsune_blink_step_39: 2634800056492807982
+      kitsune_blink_step_4: -2248480917253056262
+      kitsune_blink_step_40: -3993343843309544915
+      kitsune_blink_step_41: -8342335179855908980
+      kitsune_blink_step_42: -5399490282040074614
+      kitsune_blink_step_43: 813162526100292527
+      kitsune_blink_step_44: 6919660546419552928
+      kitsune_blink_step_45: -8960490572563523567
+      kitsune_blink_step_46: 3388093443108144359
+      kitsune_blink_step_47: -905450264348345788
+      kitsune_blink_step_48: -8908984527994368548
+      kitsune_blink_step_49: 7044805202797105557
+      kitsune_blink_step_5: -5736336783889965248
+      kitsune_blink_step_50: 5118371272135457934
+      kitsune_blink_step_51: 2543702971878435921
+      kitsune_blink_step_52: -2677528296408541363
+      kitsune_blink_step_53: 2916609848246819660
+      kitsune_blink_step_54: 3145397635939500221
+      kitsune_blink_step_55: -5141907920136992385
+      kitsune_blink_step_56: -1153440103518577404
+      kitsune_blink_step_57: 8166415385361096355
+      kitsune_blink_step_58: -2783155567816966227
+      kitsune_blink_step_59: 6216002861829605712
+      kitsune_blink_step_6: -7388625643686307092
+      kitsune_blink_step_60: 8115932366052145544
+      kitsune_blink_step_61: -275293719247194322
+      kitsune_blink_step_62: 9109980734464684861
+      kitsune_blink_step_63: 2791848427476988493
+      kitsune_blink_step_64: -4176953103022583391
+      kitsune_blink_step_65: 4944298802851275638
+      kitsune_blink_step_66: -3477031349088147452
+      kitsune_blink_step_67: 602983204902860946
+      kitsune_blink_step_68: -1206921571131073183
+      kitsune_blink_step_69: 8723975551429410936
+      kitsune_blink_step_7: 6392650634437521520
+      kitsune_blink_step_70: 5351448537040842000
+      kitsune_blink_step_71: -2800620876854131567
+      kitsune_blink_step_72: -8535063398025797060
+      kitsune_blink_step_73: -641937378136291885
+      kitsune_blink_step_74: 271246323369611424
+      kitsune_blink_step_75: 2147145662045627639
+      kitsune_blink_step_76: 8582758398021911531
+      kitsune_blink_step_77: -371163061464313718
+      kitsune_blink_step_78: -1869863290426461296
+      kitsune_blink_step_79: -125985766478575204
+      kitsune_blink_step_8: -3726253771950895442
+      kitsune_blink_step_80: -3639176132231333393
+      kitsune_blink_step_81: 7608415843077925286
+      kitsune_blink_step_82: 1539174739422733704
+      kitsune_blink_step_9: 5051196997582862730
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

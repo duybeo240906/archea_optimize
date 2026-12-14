@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: swordman_j09_lv60
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: swordman_j09_lv60
+  displayName: "Thanh Lam Ki\u1EBFm Kh\xED"
+  description: "Ph\u1EE7 ki\u1EBFm kh\xED xanh l\xEAn tr\u01B0\u1EDDng ki\u1EBFm trong 6s: t\u0103ng +25% AD, m\u1ECDi \u0111\xF2n \u0111\xE1nh th\u01B0\u1EDDng J ph\xF3ng th\xEAm s\xF3ng ki\u1EBFm ng\u1EAFn 0.7 AD."
+  icon: {fileID: 21300000, guid: 0879db43946c27a4a9ba98d8496ef603, type: 3}
+  ownerClass: 0
+  ownerJob: 1
+  requiredLevel: 60
+  category: 0
+  baseCooldown: 14.5
+  adRatio: 0.7
+  apRatio: 0
+  damageType: 3
+  executionArchetype: 4
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 0.68, g: 0.88, b: 1, a: 1}
+  vfxAssetId: fire/spirit-flame
+  windup: 0.16
+  hitStop: 0
+  shake: 0
+  recovery: 0.14
+  allowAirCast: 0
+  requiresTargetPoint: 0

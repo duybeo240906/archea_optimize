@@ -1,0 +1,2979 @@
+fileFormatVersion: 2
+guid: 78860ad028b0d8843a9ae5d993f79f4a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5144025141670847921
+    second: emp-blast_wind_0
+  - first:
+      213: 5476232704664456619
+    second: emp-blast_wind_1
+  - first:
+      213: 7173514526765714167
+    second: emp-blast_wind_2
+  - first:
+      213: 2625403975613870780
+    second: emp-blast_wind_3
+  - first:
+      213: 5414528920535820501
+    second: emp-blast_wind_4
+  - first:
+      213: -6061717655721711989
+    second: emp-blast_wind_5
+  - first:
+      213: 7528669118025144288
+    second: emp-blast_wind_6
+  - first:
+      213: -4604720053224393606
+    second: emp-blast_wind_7
+  - first:
+      213: 3250627757036679688
+    second: emp-blast_wind_8
+  - first:
+      213: 8547294762952055381
+    second: emp-blast_wind_9
+  - first:
+      213: 9008519267542655968
+    second: emp-blast_wind_10
+  - first:
+      213: 618120160554715624
+    second: emp-blast_wind_11
+  - first:
+      213: 4552478424789567666
+    second: emp-blast_wind_12
+  - first:
+      213: 2769368749661783003
+    second: emp-blast_wind_13
+  - first:
+      213: -6960623683311246677
+    second: emp-blast_wind_14
+  - first:
+      213: -46867274844441299
+    second: emp-blast_wind_15
+  - first:
+      213: 1408160182970683343
+    second: emp-blast_wind_16
+  - first:
+      213: -7823405405603082400
+    second: emp-blast_wind_17
+  - first:
+      213: 1168789361669887294
+    second: emp-blast_wind_18
+  - first:
+      213: 948002952243668483
+    second: emp-blast_wind_19
+  - first:
+      213: -2382145985563447491
+    second: emp-blast_wind_20
+  - first:
+      213: 7219871564423247822
+    second: emp-blast_wind_21
+  - first:
+      213: -8550558017207901852
+    second: emp-blast_wind_22
+  - first:
+      213: -1560422356063519033
+    second: emp-blast_wind_23
+  - first:
+      213: -5685189230687256582
+    second: emp-blast_wind_24
+  - first:
+      213: -6532976869519947393
+    second: emp-blast_wind_25
+  - first:
+      213: -7134857523028267577
+    second: emp-blast_wind_26
+  - first:
+      213: 6795892440016093223
+    second: emp-blast_wind_27
+  - first:
+      213: -9093697996162915995
+    second: emp-blast_wind_28
+  - first:
+      213: 3863195384739361780
+    second: emp-blast_wind_29
+  - first:
+      213: -4739247438229572984
+    second: emp-blast_wind_30
+  - first:
+      213: 396046381029383997
+    second: emp-blast_wind_31
+  - first:
+      213: 1901777894895214472
+    second: emp-blast_wind_32
+  - first:
+      213: -1318224346819310787
+    second: emp-blast_wind_33
+  - first:
+      213: 4448123851614270884
+    second: emp-blast_wind_34
+  - first:
+      213: -8516115444432514510
+    second: emp-blast_wind_35
+  - first:
+      213: 5177145125415909240
+    second: emp-blast_wind_36
+  - first:
+      213: -7897025870225697925
+    second: emp-blast_wind_37
+  - first:
+      213: 3883666869783443195
+    second: emp-blast_wind_38
+  - first:
+      213: 103837344415786949
+    second: emp-blast_wind_39
+  - first:
+      213: 7497172620574355350
+    second: emp-blast_wind_40
+  - first:
+      213: 4345987213218032250
+    second: emp-blast_wind_41
+  - first:
+      213: 1214221082683904275
+    second: emp-blast_wind_42
+  - first:
+      213: -832300400467561711
+    second: emp-blast_wind_43
+  - first:
+      213: 1471346061593182904
+    second: emp-blast_wind_44
+  - first:
+      213: -5076835809153248629
+    second: emp-blast_wind_45
+  - first:
+      213: 5595473180890966901
+    second: emp-blast_wind_46
+  - first:
+      213: -6334828710144510812
+    second: emp-blast_wind_47
+  - first:
+      213: 915735947520945225
+    second: emp-blast_wind_48
+  - first:
+      213: 7464149149202604577
+    second: emp-blast_wind_49
+  - first:
+      213: 4971294050425647437
+    second: emp-blast_wind_50
+  - first:
+      213: 1920713014482123627
+    second: emp-blast_wind_51
+  - first:
+      213: 2119168376865328071
+    second: emp-blast_wind_52
+  - first:
+      213: 8845899689187857558
+    second: emp-blast_wind_53
+  - first:
+      213: -2461562387022745978
+    second: emp-blast_wind_54
+  - first:
+      213: 1880148695548695102
+    second: emp-blast_wind_55
+  - first:
+      213: -8854164631483026893
+    second: emp-blast_wind_56
+  - first:
+      213: -8531220728306717018
+    second: emp-blast_wind_57
+  - first:
+      213: -8789078951658672502
+    second: emp-blast_wind_58
+  - first:
+      213: -342198060154724567
+    second: emp-blast_wind_59
+  - first:
+      213: 6155594063881481600
+    second: emp-blast_wind_60
+  - first:
+      213: 7351792721861249156
+    second: emp-blast_wind_61
+  - first:
+      213: -5254969700560578380
+    second: emp-blast_wind_62
+  - first:
+      213: -6711121476288852247
+    second: emp-blast_wind_63
+  - first:
+      213: -618681213025517071
+    second: emp-blast_wind_64
+  - first:
+      213: -1446294853515402737
+    second: emp-blast_wind_65
+  - first:
+      213: 8055625790003775082
+    second: emp-blast_wind_66
+  - first:
+      213: -1976587485702024528
+    second: emp-blast_wind_67
+  - first:
+      213: -860889124267889634
+    second: emp-blast_wind_68
+  - first:
+      213: -325149827995451829
+    second: emp-blast_wind_69
+  - first:
+      213: 4763224960250013423
+    second: emp-blast_wind_70
+  - first:
+      213: 6636930496779384163
+    second: emp-blast_wind_71
+  - first:
+      213: -4743823145163146857
+    second: emp-blast_wind_72
+  - first:
+      213: 1532618122684921849
+    second: emp-blast_wind_73
+  - first:
+      213: -827246370394832461
+    second: emp-blast_wind_74
+  - first:
+      213: 5444324900807295666
+    second: emp-blast_wind_75
+  - first:
+      213: -5487408019332244365
+    second: emp-blast_wind_76
+  - first:
+      213: -485832931432888446
+    second: emp-blast_wind_77
+  - first:
+      213: 8750374902662938036
+    second: emp-blast_wind_78
+  - first:
+      213: -3029560927940619089
+    second: emp-blast_wind_79
+  - first:
+      213: -5719068912107570619
+    second: emp-blast_wind_80
+  - first:
+      213: 8611263702690720204
+    second: emp-blast_wind_81
+  - first:
+      213: -7164436968061866033
+    second: emp-blast_wind_82
+  - first:
+      213: 2412990129333715877
+    second: emp-blast_wind_83
+  - first:
+      213: -4735671924054529709
+    second: emp-blast_wind_84
+  - first:
+      213: -520451286585822986
+    second: emp-blast_wind_85
+  - first:
+      213: -8527752104759596974
+    second: emp-blast_wind_86
+  - first:
+      213: 376177739612038254
+    second: emp-blast_wind_87
+  - first:
+      213: -3427775016022655622
+    second: emp-blast_wind_88
+  - first:
+      213: -5840153461433132206
+    second: emp-blast_wind_89
+  - first:
+      213: 1584301328906253104
+    second: emp-blast_wind_90
+  - first:
+      213: 8022627427010465405
+    second: emp-blast_wind_91
+  - first:
+      213: 7826396537946205167
+    second: emp-blast_wind_92
+  - first:
+      213: -3536668786869436255
+    second: emp-blast_wind_93
+  - first:
+      213: -5391196748843924376
+    second: emp-blast_wind_94
+  - first:
+      213: -8933418266044045952
+    second: emp-blast_wind_95
+  - first:
+      213: 905817561444163588
+    second: emp-blast_wind_96
+  - first:
+      213: -2078266687206516360
+    second: emp-blast_wind_97
+  - first:
+      213: -2145601451339592203
+    second: emp-blast_wind_98
+  - first:
+      213: 1061097537576251499
+    second: emp-blast_wind_99
+  - first:
+      213: -4641694323028674329
+    second: emp-blast_wind_100
+  - first:
+      213: -8803082654457070526
+    second: emp-blast_wind_101
+  - first:
+      213: -5239297312430684411
+    second: emp-blast_wind_102
+  - first:
+      213: 6918776392869967391
+    second: emp-blast_wind_103
+  - first:
+      213: 865905706283349940
+    second: emp-blast_wind_104
+  - first:
+      213: 5555977943113691585
+    second: emp-blast_wind_105
+  - first:
+      213: -8525271136500891937
+    second: emp-blast_wind_106
+  - first:
+      213: 1507351182583070786
+    second: emp-blast_wind_107
+  - first:
+      213: 8186426165054283529
+    second: emp-blast_wind_108
+  - first:
+      213: -5545666842725444464
+    second: emp-blast_wind_109
+  - first:
+      213: 2450606482557773218
+    second: emp-blast_wind_110
+  - first:
+      213: 4605083670749299285
+    second: emp-blast_wind_111
+  - first:
+      213: -8521032599720287322
+    second: emp-blast_wind_112
+  - first:
+      213: -3504434781466260085
+    second: emp-blast_wind_113
+  - first:
+      213: 5370262953442036998
+    second: emp-blast_wind_114
+  - first:
+      213: -4686395416638348758
+    second: emp-blast_wind_115
+  - first:
+      213: -8945653888650892442
+    second: emp-blast_wind_116
+  - first:
+      213: -4506774254840554053
+    second: emp-blast_wind_117
+  - first:
+      213: 1750345266947999561
+    second: emp-blast_wind_118
+  - first:
+      213: 7799782743427091093
+    second: emp-blast_wind_119
+  - first:
+      213: -3199381003077788187
+    second: emp-blast_wind_120
+  - first:
+      213: -5874487459603578839
+    second: emp-blast_wind_121
+  - first:
+      213: -2246434757486566938
+    second: emp-blast_wind_122
+  - first:
+      213: 6639983371227041743
+    second: emp-blast_wind_123
+  - first:
+      213: -1992497096283540290
+    second: emp-blast_wind_124
+  - first:
+      213: 6087046867456234411
+    second: emp-blast_wind_125
+  - first:
+      213: -1293440848274845525
+    second: emp-blast_wind_126
+  - first:
+      213: -962909740096233756
+    second: emp-blast_wind_127
+  - first:
+      213: -8335311422188538735
+    second: emp-blast_wind_128
+  - first:
+      213: -2015792428903911023
+    second: emp-blast_wind_129
+  - first:
+      213: -7805746673900741788
+    second: emp-blast_wind_130
+  - first:
+      213: 9125779385946435864
+    second: emp-blast_wind_131
+  - first:
+      213: 2419938075411296182
+    second: emp-blast_wind_132
+  - first:
+      213: -605300941610182003
+    second: emp-blast_wind_133
+  - first:
+      213: 1088370119816331760
+    second: emp-blast_wind_134
+  - first:
+      213: 672713132248634331
+    second: emp-blast_wind_135
+  - first:
+      213: 7521394013891916964
+    second: emp-blast_wind_136
+  - first:
+      213: -6127005300119427454
+    second: emp-blast_wind_137
+  - first:
+      213: -7348966671235306745
+    second: emp-blast_wind_138
+  - first:
+      213: 2019789213202826666
+    second: emp-blast_wind_139
+  - first:
+      213: 7543617490406583568
+    second: emp-blast_wind_140
+  - first:
+      213: 4892417359497471793
+    second: emp-blast_wind_141
+  - first:
+      213: -3658897789033301352
+    second: emp-blast_wind_142
+  - first:
+      213: -158252824206516818
+    second: emp-blast_wind_143
+  - first:
+      213: 8633424925495878720
+    second: emp-blast_wind_144
+  - first:
+      213: -7882727395366443017
+    second: emp-blast_wind_145
+  - first:
+      213: -6672270777286635856
+    second: emp-blast_wind_146
+  - first:
+      213: 2368773698003437652
+    second: emp-blast_wind_147
+  - first:
+      213: -7680016391656555797
+    second: emp-blast_wind_148
+  - first:
+      213: 1716783263336530474
+    second: emp-blast_wind_149
+  - first:
+      213: -3637164445853154715
+    second: emp-blast_wind_150
+  - first:
+      213: -7204854383963166455
+    second: emp-blast_wind_151
+  - first:
+      213: -4365952454409544921
+    second: emp-blast_wind_152
+  - first:
+      213: -5829306527347600440
+    second: emp-blast_wind_153
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: emp-blast_wind_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1160
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b85e0b566a123b408e3d2dfd6920b39
+      internalID: -1857732993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_001
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1160
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdcd8ddbe47f2b84ba449487401320b4
+      internalID: -442233696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_002
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1160
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 349e6f1e626a93b49aa1c9fa9a6f6245
+      internalID: 585191671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_003
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1160
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8305027d1189d1a488d7a5628508973a
+      internalID: 1234010911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_004
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1160
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d66098658fd7760448e7b40401f78c2b
+      internalID: -828693465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_005
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1160
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edbfca71db1b1094d8b4cf5280ba53cc
+      internalID: 868479094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_006
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1160
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67e0a80157a42834691e32f78026d5c4
+      internalID: 51088067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_007
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1160
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71343c90c090b6b4cb886c7daf556f5e
+      internalID: 5464459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_008
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 1160
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbdc1b069dfd4b24594a8b5483fb5be4
+      internalID: 1483184550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1044
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdeb80ee7f7d36a419865d0a51370869
+      internalID: -2097017876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_010
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1044
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1add78c36f0410c4db885a4d00fd3afc
+      internalID: -260781790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_011
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1044
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cfff0399bd64b746854b2731ac5a82e
+      internalID: -2073854963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_012
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1044
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72178cb0ea9f11d4e8cc6744e4f3153b
+      internalID: -994145501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_013
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1044
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f406d5905e693404c93ae8ed17f95feb
+      internalID: -1873943440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_014
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1044
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e39141e5907cafe40a88e67a4f8f08ac
+      internalID: 1271262283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_015
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1044
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71088d31590a87642896ca0ccea4fafa
+      internalID: -509895098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_016
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1044
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9910a1383fc96e94698c105a8c10de7f
+      internalID: -851736550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_017
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 1044
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12f813e373ca8364daed3e56cd99c7d6
+      internalID: 636851962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ba99c4e2540c7149855e45b5508eb49
+      internalID: -858926918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_019
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 928
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86ad187c18ce9894891ab8bebf247e6f
+      internalID: 748381895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_020
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 928
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3b64305367d1004993bbab0aabc6566
+      internalID: -1500385867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_021
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 928
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2dfd448e3c8dfb4ca7f22507b84a7ec
+      internalID: -1034847247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_022
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 928
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e33242eaae8900c41bef139785f9a3a4
+      internalID: -594561680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_023
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 928
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22144a0f553617140952fa23e273b8d6
+      internalID: -133405766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_024
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 928
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56535b24cdf97fa49a4fbd1971edb188
+      internalID: -1885969706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_025
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 928
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b833f016a818e6748bf4e5215e79befd
+      internalID: -507439324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_026
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 928
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4602d4893e66e849ad3098e91888656
+      internalID: -1870606996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 812
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 814719e4f6e68b1419a7b6a7cb1c7ab0
+      internalID: -1166501000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_028
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 812
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b334916156fa5d64794f0919ce1b6e95
+      internalID: 1964348805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_029
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 812
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 033c3df1170076d4f931c1ab59eb5d89
+      internalID: -489418231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_030
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 812
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa1e3f6923939644e98432e630627b13
+      internalID: 346499679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_031
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 812
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef3ac98c67738234f9551784fad338d3
+      internalID: -1125835063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_032
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 812
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8d025f509f2fa847be6f73000199392
+      internalID: -1772852239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_033
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 812
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba07fc0d275e970478e513ee8e4641ba
+      internalID: -1568821659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_034
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 812
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19b26f3cc3c3edc4a82b01f116e834fe
+      internalID: -1858646415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_035
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 812
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c348b8e23cf05d42b16cb42a5662b31
+      internalID: 220669880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c359b6a8d0ce464598b8562e2ca99ea
+      internalID: 173585747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_037
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 696
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e97656a4d2974142aca8b917b95892f
+      internalID: 1424588573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_038
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 696
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1aae735197eb7274195b603c2d741006
+      internalID: 639923384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_039
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 696
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2842a0060bc34cd42b6d385399720c88
+      internalID: -1053574705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_040
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 696
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 959677f98438f584d870ea19fca12067
+      internalID: 289302231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_041
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 696
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 905c41a95ea991444907b82d2d5a3919
+      internalID: 1148618725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_042
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 696
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1da361e634ac84c47b6e938b4eda6051
+      internalID: 86503304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_043
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 696
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62f9bb6c268e42547a0b80d751d9ea71
+      internalID: 933106222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_044
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 696
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed935bde4f1a8c84e89abde4d73e6de5
+      internalID: 1092561395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b54964d9b15a0264c82a640dc8ab74ce
+      internalID: 1296721148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_046
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 580
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53a86cec0f19bcd4e8ad1df519e96092
+      internalID: -1386732025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_047
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 580
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 955b0a3536f2d47459812c75038fd9af
+      internalID: -913066089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_048
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 580
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bbcdc6a19416cc42bee20a8a57f5dce
+      internalID: -2112714901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_049
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 580
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57ac93704c5243245bd8c1ac39ea855d
+      internalID: -255127823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_050
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 580
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6852d9e131044b644a32dcb6e697a1b8
+      internalID: 197275358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_051
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 580
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b347c14e0e9aa84b87044a27b4efb8a
+      internalID: 1217168151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_052
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 580
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b42a58d36e58f4c4db5418da0f3273ed
+      internalID: -471116889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_053
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 580
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8ac2e632f2e5194eae9f73a03d0dc98
+      internalID: 1617147680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff44ad9ddceae894e93fa81baa1a30fb
+      internalID: 1949963427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_055
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 464
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a23d8644860a3294490c923c2b09e071
+      internalID: -510409151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_056
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 464
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f54a4bf096ee7134287499715f99089c
+      internalID: 1646136231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_057
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 464
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 001fa71ac8974384a998545622639266
+      internalID: -794714546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_058
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 464
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a6988de0de1e504d8be759507fda6f5
+      internalID: -1018689893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_059
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 464
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d098bff345350444a90b16e2e0699a5a
+      internalID: -808506438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_060
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 464
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5273b19a5347ee41a1da9ad2b0eef4a
+      internalID: -2077866354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_061
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 464
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f02c9d941fb9dc4cbd48befc881db93
+      internalID: 1985449780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_062
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 464
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97bd46e8435b4a947ace67bfc559cb48
+      internalID: -961776601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acd558fab92ad194d80ceeba71250753
+      internalID: -1368382117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_064
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 348
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d7809a44bf71d241b12ebc96477f515
+      internalID: 408839455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_065
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 348
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4df6443117dd824c82c6bd438efbf57
+      internalID: 484494447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_066
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 348
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 876b5e54249e7614180d190e23ea53fa
+      internalID: -1816692533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_067
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 348
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a34c56ef28a79ee4d84832eeccfdd058
+      internalID: -1198478789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_068
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 348
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cdd34a8b5bd1a843830ee521382b598
+      internalID: 581532812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_069
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 348
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b44535f6a5b9934f92f7e1a3e86d135
+      internalID: 248921359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_070
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 348
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a9878afbdc4d95429b48e14a0cd0ad6
+      internalID: -1885560255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_071
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 348
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8068c1f2b4aa5434b92740fd1365c633
+      internalID: -834300455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22d90c6b5595c5545a66bc4b949aefef
+      internalID: -1761827155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_073
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 232
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37ef1487c4717b543a40e792e33d80ff
+      internalID: 691787799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_074
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 232
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8f8d70b403ee054fbfd148cb87f301c
+      internalID: 1696768329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_075
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 232
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5664eb997de522f4699fd8d8f5d6be61
+      internalID: 683752864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_076
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 232
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bf30746212ef514592d939c63af9a3a
+      internalID: 772083038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_077
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 232
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3b029964160da54593518e96f50aaaf
+      internalID: -1679304172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_078
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 232
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d11e4e310ba7c241a1a6deae67b1a37
+      internalID: -413786229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_079
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 232
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 955849d521fc2bd49b08d96747aeab46
+      internalID: 364397371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_080
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 232
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faed23c6614befe478bda20a83dd3db6
+      internalID: -893526513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_081
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d92975b8c32d6704183c2b0a83b4f2b1
+      internalID: -1617332321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_082
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 116
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 876ef5ba323d2dd4c947cd5630ee38a3
+      internalID: 1398367096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_083
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 116
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5eac9a1d795991478dfe8fb3da9b8de
+      internalID: -1994523072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_084
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 116
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ba28b988aafa2441a546be58778a3da
+      internalID: 320944539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_085
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 116
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e60928d4763275a4a8018196f6a57959
+      internalID: 328291878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_086
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 116
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b89cef60ee374245ab251f846362c45
+      internalID: 348100619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_087
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 116
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e78b473782511648b37f2c80c980544
+      internalID: 974969415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_088
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 116
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8b7b25d9e5e463438d797d102e89886
+      internalID: 1569882333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_089
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 116
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74cd90b2d5e686a49a53752c431c4c32
+      internalID: -1175460212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c11530fe401b3e64987fcfe745805502
+      internalID: 1848300532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_091
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 0
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81bae539715b8d047a719e0abe7d4809
+      internalID: -1284628872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_092
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 0
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e5ad63716afe9941aee4f8d4e900aae
+      internalID: 1371488477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_093
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 0
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96f4b9ba8ccf2e5488bd5b95671d306b
+      internalID: -1188013801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_094
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad5f5bdf731a4294a9e94ba410a6c715
+      internalID: -781495742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_095
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 0
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6e7cc09ca4153f4c867bc0826a29305
+      internalID: 749603352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emp-blast_wind_096
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 0
+        width: 152
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 864aeb8ddac92da4da296545a5c84d76
+      internalID: 1450321430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3a9cd1f74be9af54eb7b0b97e3484fba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      emp-blast_wind_0: 5144025141670847921
+      emp-blast_wind_000: -1857732993
+      emp-blast_wind_001: -442233696
+      emp-blast_wind_002: 585191671
+      emp-blast_wind_003: 1234010911
+      emp-blast_wind_004: -828693465
+      emp-blast_wind_005: 868479094
+      emp-blast_wind_006: 51088067
+      emp-blast_wind_007: 5464459
+      emp-blast_wind_008: 1483184550
+      emp-blast_wind_009: -2097017876
+      emp-blast_wind_010: -260781790
+      emp-blast_wind_011: -2073854963
+      emp-blast_wind_012: -994145501
+      emp-blast_wind_013: -1873943440
+      emp-blast_wind_014: 1271262283
+      emp-blast_wind_015: -509895098
+      emp-blast_wind_016: -851736550
+      emp-blast_wind_017: 636851962
+      emp-blast_wind_018: -858926918
+      emp-blast_wind_019: 748381895
+      emp-blast_wind_020: -1500385867
+      emp-blast_wind_021: -1034847247
+      emp-blast_wind_022: -594561680
+      emp-blast_wind_023: -133405766
+      emp-blast_wind_024: -1885969706
+      emp-blast_wind_025: -507439324
+      emp-blast_wind_026: -1870606996
+      emp-blast_wind_027: -1166501000
+      emp-blast_wind_028: 1964348805
+      emp-blast_wind_029: -489418231
+      emp-blast_wind_030: 346499679
+      emp-blast_wind_031: -1125835063
+      emp-blast_wind_032: -1772852239
+      emp-blast_wind_033: -1568821659
+      emp-blast_wind_034: -1858646415
+      emp-blast_wind_035: 220669880
+      emp-blast_wind_036: 173585747
+      emp-blast_wind_037: 1424588573
+      emp-blast_wind_038: 639923384
+      emp-blast_wind_039: -1053574705
+      emp-blast_wind_040: 289302231
+      emp-blast_wind_041: 1148618725
+      emp-blast_wind_042: 86503304
+      emp-blast_wind_043: 933106222
+      emp-blast_wind_044: 1092561395
+      emp-blast_wind_045: 1296721148
+      emp-blast_wind_046: -1386732025
+      emp-blast_wind_047: -913066089
+      emp-blast_wind_048: -2112714901
+      emp-blast_wind_049: -255127823
+      emp-blast_wind_050: 197275358
+      emp-blast_wind_051: 1217168151
+      emp-blast_wind_052: -471116889
+      emp-blast_wind_053: 1617147680
+      emp-blast_wind_054: 1949963427
+      emp-blast_wind_055: -510409151
+      emp-blast_wind_056: 1646136231
+      emp-blast_wind_057: -794714546
+      emp-blast_wind_058: -1018689893
+      emp-blast_wind_059: -808506438
+      emp-blast_wind_060: -2077866354
+      emp-blast_wind_061: 1985449780
+      emp-blast_wind_062: -961776601
+      emp-blast_wind_063: -1368382117
+      emp-blast_wind_064: 408839455
+      emp-blast_wind_065: 484494447
+      emp-blast_wind_066: -1816692533
+      emp-blast_wind_067: -1198478789
+      emp-blast_wind_068: 581532812
+      emp-blast_wind_069: 248921359
+      emp-blast_wind_070: -1885560255
+      emp-blast_wind_071: -834300455
+      emp-blast_wind_072: -1761827155
+      emp-blast_wind_073: 691787799
+      emp-blast_wind_074: 1696768329
+      emp-blast_wind_075: 683752864
+      emp-blast_wind_076: 772083038
+      emp-blast_wind_077: -1679304172
+      emp-blast_wind_078: -413786229
+      emp-blast_wind_079: 364397371
+      emp-blast_wind_080: -893526513
+      emp-blast_wind_081: -1617332321
+      emp-blast_wind_082: 1398367096
+      emp-blast_wind_083: -1994523072
+      emp-blast_wind_084: 320944539
+      emp-blast_wind_085: 328291878
+      emp-blast_wind_086: 348100619
+      emp-blast_wind_087: 974969415
+      emp-blast_wind_088: 1569882333
+      emp-blast_wind_089: -1175460212
+      emp-blast_wind_090: 1848300532
+      emp-blast_wind_091: -1284628872
+      emp-blast_wind_092: 1371488477
+      emp-blast_wind_093: -1188013801
+      emp-blast_wind_094: -781495742
+      emp-blast_wind_095: 749603352
+      emp-blast_wind_096: 1450321430
+      emp-blast_wind_1: 5476232704664456619
+      emp-blast_wind_10: 9008519267542655968
+      emp-blast_wind_100: -4641694323028674329
+      emp-blast_wind_101: -8803082654457070526
+      emp-blast_wind_102: -5239297312430684411
+      emp-blast_wind_103: 6918776392869967391
+      emp-blast_wind_104: 865905706283349940
+      emp-blast_wind_105: 5555977943113691585
+      emp-blast_wind_106: -8525271136500891937
+      emp-blast_wind_107: 1507351182583070786
+      emp-blast_wind_108: 8186426165054283529
+      emp-blast_wind_109: -5545666842725444464
+      emp-blast_wind_11: 618120160554715624
+      emp-blast_wind_110: 2450606482557773218
+      emp-blast_wind_111: 4605083670749299285
+      emp-blast_wind_112: -8521032599720287322
+      emp-blast_wind_113: -3504434781466260085
+      emp-blast_wind_114: 5370262953442036998
+      emp-blast_wind_115: -4686395416638348758
+      emp-blast_wind_116: -8945653888650892442
+      emp-blast_wind_117: -4506774254840554053
+      emp-blast_wind_118: 1750345266947999561
+      emp-blast_wind_119: 7799782743427091093
+      emp-blast_wind_12: 4552478424789567666
+      emp-blast_wind_120: -3199381003077788187
+      emp-blast_wind_121: -5874487459603578839
+      emp-blast_wind_122: -2246434757486566938
+      emp-blast_wind_123: 6639983371227041743
+      emp-blast_wind_124: -1992497096283540290
+      emp-blast_wind_125: 6087046867456234411
+      emp-blast_wind_126: -1293440848274845525
+      emp-blast_wind_127: -962909740096233756
+      emp-blast_wind_128: -8335311422188538735
+      emp-blast_wind_129: -2015792428903911023
+      emp-blast_wind_13: 2769368749661783003
+      emp-blast_wind_130: -7805746673900741788
+      emp-blast_wind_131: 9125779385946435864
+      emp-blast_wind_132: 2419938075411296182
+      emp-blast_wind_133: -605300941610182003
+      emp-blast_wind_134: 1088370119816331760
+      emp-blast_wind_135: 672713132248634331
+      emp-blast_wind_136: 7521394013891916964
+      emp-blast_wind_137: -6127005300119427454
+      emp-blast_wind_138: -7348966671235306745
+      emp-blast_wind_139: 2019789213202826666
+      emp-blast_wind_14: -6960623683311246677
+      emp-blast_wind_140: 7543617490406583568
+      emp-blast_wind_141: 4892417359497471793
+      emp-blast_wind_142: -3658897789033301352
+      emp-blast_wind_143: -158252824206516818
+      emp-blast_wind_144: 8633424925495878720
+      emp-blast_wind_145: -7882727395366443017
+      emp-blast_wind_146: -6672270777286635856
+      emp-blast_wind_147: 2368773698003437652
+      emp-blast_wind_148: -7680016391656555797
+      emp-blast_wind_149: 1716783263336530474
+      emp-blast_wind_15: -46867274844441299
+      emp-blast_wind_150: -3637164445853154715
+      emp-blast_wind_151: -7204854383963166455
+      emp-blast_wind_152: -4365952454409544921
+      emp-blast_wind_153: -5829306527347600440
+      emp-blast_wind_16: 1408160182970683343
+      emp-blast_wind_17: -7823405405603082400
+      emp-blast_wind_18: 1168789361669887294
+      emp-blast_wind_19: 948002952243668483
+      emp-blast_wind_2: 7173514526765714167
+      emp-blast_wind_20: -2382145985563447491
+      emp-blast_wind_21: 7219871564423247822
+      emp-blast_wind_22: -8550558017207901852
+      emp-blast_wind_23: -1560422356063519033
+      emp-blast_wind_24: -5685189230687256582
+      emp-blast_wind_25: -6532976869519947393
+      emp-blast_wind_26: -7134857523028267577
+      emp-blast_wind_27: 6795892440016093223
+      emp-blast_wind_28: -9093697996162915995
+      emp-blast_wind_29: 3863195384739361780
+      emp-blast_wind_3: 2625403975613870780
+      emp-blast_wind_30: -4739247438229572984
+      emp-blast_wind_31: 396046381029383997
+      emp-blast_wind_32: 1901777894895214472
+      emp-blast_wind_33: -1318224346819310787
+      emp-blast_wind_34: 4448123851614270884
+      emp-blast_wind_35: -8516115444432514510
+      emp-blast_wind_36: 5177145125415909240
+      emp-blast_wind_37: -7897025870225697925
+      emp-blast_wind_38: 3883666869783443195
+      emp-blast_wind_39: 103837344415786949
+      emp-blast_wind_4: 5414528920535820501
+      emp-blast_wind_40: 7497172620574355350
+      emp-blast_wind_41: 4345987213218032250
+      emp-blast_wind_42: 1214221082683904275
+      emp-blast_wind_43: -832300400467561711
+      emp-blast_wind_44: 1471346061593182904
+      emp-blast_wind_45: -5076835809153248629
+      emp-blast_wind_46: 5595473180890966901
+      emp-blast_wind_47: -6334828710144510812
+      emp-blast_wind_48: 915735947520945225
+      emp-blast_wind_49: 7464149149202604577
+      emp-blast_wind_5: -6061717655721711989
+      emp-blast_wind_50: 4971294050425647437
+      emp-blast_wind_51: 1920713014482123627
+      emp-blast_wind_52: 2119168376865328071
+      emp-blast_wind_53: 8845899689187857558
+      emp-blast_wind_54: -2461562387022745978
+      emp-blast_wind_55: 1880148695548695102
+      emp-blast_wind_56: -8854164631483026893
+      emp-blast_wind_57: -8531220728306717018
+      emp-blast_wind_58: -8789078951658672502
+      emp-blast_wind_59: -342198060154724567
+      emp-blast_wind_6: 7528669118025144288
+      emp-blast_wind_60: 6155594063881481600
+      emp-blast_wind_61: 7351792721861249156
+      emp-blast_wind_62: -5254969700560578380
+      emp-blast_wind_63: -6711121476288852247
+      emp-blast_wind_64: -618681213025517071
+      emp-blast_wind_65: -1446294853515402737
+      emp-blast_wind_66: 8055625790003775082
+      emp-blast_wind_67: -1976587485702024528
+      emp-blast_wind_68: -860889124267889634
+      emp-blast_wind_69: -325149827995451829
+      emp-blast_wind_7: -4604720053224393606
+      emp-blast_wind_70: 4763224960250013423
+      emp-blast_wind_71: 6636930496779384163
+      emp-blast_wind_72: -4743823145163146857
+      emp-blast_wind_73: 1532618122684921849
+      emp-blast_wind_74: -827246370394832461
+      emp-blast_wind_75: 5444324900807295666
+      emp-blast_wind_76: -5487408019332244365
+      emp-blast_wind_77: -485832931432888446
+      emp-blast_wind_78: 8750374902662938036
+      emp-blast_wind_79: -3029560927940619089
+      emp-blast_wind_8: 3250627757036679688
+      emp-blast_wind_80: -5719068912107570619
+      emp-blast_wind_81: 8611263702690720204
+      emp-blast_wind_82: -7164436968061866033
+      emp-blast_wind_83: 2412990129333715877
+      emp-blast_wind_84: -4735671924054529709
+      emp-blast_wind_85: -520451286585822986
+      emp-blast_wind_86: -8527752104759596974
+      emp-blast_wind_87: 376177739612038254
+      emp-blast_wind_88: -3427775016022655622
+      emp-blast_wind_89: -5840153461433132206
+      emp-blast_wind_9: 8547294762952055381
+      emp-blast_wind_90: 1584301328906253104
+      emp-blast_wind_91: 8022627427010465405
+      emp-blast_wind_92: 7826396537946205167
+      emp-blast_wind_93: -3536668786869436255
+      emp-blast_wind_94: -5391196748843924376
+      emp-blast_wind_95: -8933418266044045952
+      emp-blast_wind_96: 905817561444163588
+      emp-blast_wind_97: -2078266687206516360
+      emp-blast_wind_98: -2145601451339592203
+      emp-blast_wind_99: 1061097537576251499
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

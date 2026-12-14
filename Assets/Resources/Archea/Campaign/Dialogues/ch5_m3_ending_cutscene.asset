@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch5_m3_ending_cutscene
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch5_m3_ending_cutscene
+  entries:
+  - speakerName: "Lucifer \u2014 Ma V\u01B0\u01A1ng B\u1EA5t T\u1EED"
+    portrait: {fileID: 21300000, guid: 2e9cd7b7e1379ea4686007195d0a9da6, type: 3}
+    side: 0
+    text: "Kh\xF4ng th\u1EC3 n\xE0o... C\u1EA3 ba t\u1EA7ng quy\u1EC1n n\u0103ng... c\u1EA3 xi\u1EC1ng x\xEDch th\u1EDDi gian tr\u0103m ki\u1EBFp... \u0111\u1EC1u b\u1ECB m\u1ED9t ph\xE0m nh\xE2n ch\xE9m v\u1EE1..."
+    commsDuration: 0
+  - speakerName: "Lucifer \u2014 Ma V\u01B0\u01A1ng B\u1EA5t T\u1EED"
+    portrait: {fileID: 21300000, guid: 2e9cd7b7e1379ea4686007195d0a9da6, type: 3}
+    side: 0
+    text: "H\u1EEB... N\u1EBFu \u0111\xE2y l\xE0 h\u1ED3i k\u1EBFt m\xE0 c\xE1c ng\u01B0\u01A1i t\u1EF1 vi\u1EBFt l\u1EA5y... th\xEC v\u1EDF di\u1EC5n cu\u1ED1i c\xF9ng n\xE0y... th\u1EADt s\u1EF1 r\u1EA5t x\u1EE9ng \u0111\xE1ng..."
+    commsDuration: 0
+  - speakerName: "Bi\xEAn Ni\xEAn S\u1EED Archea"
+    portrait: {fileID: 0}
+    side: 0
+    text: "\xC1nh m\u1EB7t tr\u1EDDi b\xECnh minh x\xE9 to\u1EA1c b\u1EA7u tr\u1EDDi Nh\u1EADt Th\u1EF1c \u0111\u1ECF r\u1EF1c! Ngai V\xE0ng Tr\u1ED1ng r\u0169 b\u1ECF xi\u1EC1ng x\xEDch b\xF3ng t\u1ED1i, t\u1ECFa s\xE1ng trong n\u1EAFng s\u1EDBm \u0111\u1EA7u ti\xEAn sau tr\u0103m n\u0103m."
+    commsDuration: 0
+  - speakerName: "Anh H\xF9ng"
+    portrait: {fileID: 0}
+    side: 0
+    text: "K\u1EBFt th\xFAc th\u1EADt r\u1ED3i... \xC1nh b\xECnh minh \u0111\xE3 tr\u1EDF l\u1EA1i. T\u1EEB gi\xE2y ph\xFAt n\xE0y, t\u01B0\u01A1ng lai c\u1EE7a Archea thu\u1ED9c v\u1EC1 ch\xEDnh ch\xFAng ta!"
+    commsDuration: 0

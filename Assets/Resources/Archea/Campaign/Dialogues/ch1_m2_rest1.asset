@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch1_m2_rest1
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch1_m2_rest1
+  entries:
+  - speakerName: "H\u1ECDc Gi\u1EA3 C\u1ED5 Ng\u1EEF"
+    portrait: {fileID: 21300000, guid: 8926159a1367017419352b2ee9d8a3a3, type: 3}
+    side: 0
+    text: "L\u1EA1 th\u1EADt... Trong c\u1ED5 th\u01B0 ta ch\xE9p t\u1EEB t\xE0ng kinh c\xE1c, 4 M\u1EA3nh C\u1ED5 V\u1EADt v\u1ED1n kh\xF4ng ph\u1EA3i b\xE1u v\u1EADt c\u1EE9u r\u1ED7i \u2014 m\xE0 l\xE0 b\u1ED1n \u1ED5 kh\xF3a \u0111\xFAc ri\xEAng \u0111\u1EC3 giam gi\u1EEF m\u1ED9t l\u1EDDi th\u1EC1 b\u1ECB ph\u1EA3n b\u1ED9i. Trang ghi t\xEAn k\u1EBB t\u1EEBng t\xECm c\xE1ch gom \u0111\u1EE7 ch\xFAng... \u0111\xE3 b\u1ECB ai \u0111\xF3 x\xE9 m\u1EA5t r\u1ED3i."
+    commsDuration: 4.8
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "S\xE1ch s\u1EED truy\u1EC1n qua m\u1EA5y tr\u0103m n\u0103m tro t\xE0n v\u1ED1n \u0111\u1EA7y trang th\u1EA5t l\u1EA1c. \u0110\u1EEBng b\u1EADn t\xE2m \u2014 \xE1nh l\u1EEDa xanh ph\xEDa \u0110\xF4ng l\xE0 ranh gi\u1EDBi \u0110i\u1EC7n Th\u1EDD r\u1ED3i."
+    commsDuration: 4.4

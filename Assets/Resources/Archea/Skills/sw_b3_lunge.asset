@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: sw_b3_lunge
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: sw_b3_lunge
+  displayName: "Xung Phong Ki\u1EBFm"
+  description: "2.0 AD + 0.2 AP, l\u01B0\u1EDBt 5.5m. Lao th\u1EB3ng v\u1EC1 tr\u01B0\u1EDBc \u0111\xE2m xuy\xEAn h\xE0ng \u0111\u1ECBch, c\xF3 0.15s si\xEAu gi\xE1p."
+  icon: {fileID: 21300000, guid: a94d24bd29011e3489dc1c816640ebf7, type: 3}
+  ownerClass: 0
+  ownerJob: 0
+  requiredLevel: 12
+  category: 0
+  baseCooldown: 9
+  adRatio: 2
+  apRatio: 0.2
+  damageType: 0
+  executionArchetype: 2
+  scalingPerLevel: 0.12
+  range: 5.5
+  vfxColor: {r: 0.85, g: 0.92, b: 1, a: 1}
+  vfxAssetId: melee/thrust
+  windup: 0.14
+  hitStop: 0.08
+  shake: 0.11
+  recovery: 0.2
+  allowAirCast: 0
+  requiresTargetPoint: 0

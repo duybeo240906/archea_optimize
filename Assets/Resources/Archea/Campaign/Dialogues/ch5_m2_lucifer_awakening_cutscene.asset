@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch5_m2_lucifer_awakening_cutscene
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch5_m2_lucifer_awakening_cutscene
+  entries:
+  - speakerName: "Uriel \u2014 Thi\xEAn Th\u1EA7n Sa Ng\xE3"
+    portrait: {fileID: 21300000, guid: 167a95cc41630ab4e8957c07f41889d6, type: 3}
+    side: 0
+    text: "Kh\u1EE5... Ha... ha ha... Cu\u1ED1i c\xF9ng c\xE1c ng\u01B0\u01A1i c\u0169ng h\u1EA1 \u0111\u01B0\u1EE3c k\u1EBB d\u1EABn k\u1ECBch... Nh\u01B0ng c\xE1nh c\u1EEDa Ngai V\xE0ng \u0111\xE3 m\u1EDF qu\xE1 mu\u1ED9n r\u1ED3i!"
+    commsDuration: 0
+  - speakerName: "Uriel \u2014 Thi\xEAn Th\u1EA7n Sa Ng\xE3"
+    portrait: {fileID: 21300000, guid: 167a95cc41630ab4e8957c07f41889d6, type: 3}
+    side: 0
+    text: "Nghe ti\u1EBFng s\u1EA5m x\xE9 to\u1EA1c b\u1EA7u tr\u1EDDi Nh\u1EADt Th\u1EF1c kia kh\xF4ng? Sinh l\u1EF1c cu\u1ED1i c\xF9ng c\u1EE7a ta v\u1EEBa \u0111\xE1nh th\u1EE9c ch\u1EE7 nh\xE2n th\u1EADt s\u1EF1 c\u1EE7a Archea..."
+    commsDuration: 0
+  - speakerName: "Lucifer \u2014 Ch\xFAa T\u1EC3 B\xF3ng \u0110\xEAm"
+    portrait: {fileID: 21300000, guid: 2e9cd7b7e1379ea4686007195d0a9da6, type: 3}
+    side: 0
+    text: "Tr\u0103m l\u1EA7n th\u1EA5t b\u1EA1i, tr\u0103m l\u1EA7n h\u1ED3i sinh... L\u1EA7n \u0111\u1EA7u ti\xEAn c\xF3 k\u1EBB gi\u1EBFt \u0111\u01B0\u1EE3c Uriel \u0111\u1EC3 leo t\u1EDBi t\u1EADn Ngai V\xE0ng Tr\u1ED1ng. Ta s\u1EBD ban cho c\xE1c ng\u01B0\u01A1i to\xE0n b\u1ED9 sinh l\u1EF1c \u2014 h\xE3y ti\u1EBFn v\xE0o v\xE0 cho ta xem v\u1EDF di\u1EC5n cu\u1ED1i c\xF9ng th\xFA v\u1ECB t\u1EDBi \u0111\xE2u!"
+    commsDuration: 0
+  - speakerName: "H\u1EC7 Th\u1ED1ng"
+    portrait: {fileID: 0}
+    side: 0
+    text: "\xC1nh s\xE1ng Nh\u1EADt Th\u1EF1c cu\u1ED9n xo\xE1y \u2014 to\xE0n \u0111\u1ED9i \u0111\u01B0\u1EE3c h\u1ED3i \u0111\u1EA7y 100% HP & x\xF3a h\u1ED3i chi\xEAu, l\u1EADp t\u1EE9c b\u1ECB cu\u1ED1n th\u1EB3ng v\xE0o Ngai V\xE0ng Tr\u1ED1ng \u0111\u1ED1i m\u1EB7t Boss Cu\u1ED1i: LUCIFER!"
+    commsDuration: 0

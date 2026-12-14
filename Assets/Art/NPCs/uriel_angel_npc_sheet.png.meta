@@ -1,0 +1,404 @@
+fileFormatVersion: 2
+guid: 5f3c0a46a9e00374593ab9fc83ce223b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5896857264811134022
+    second: uriel_angel_npc_sheet_0
+  - first:
+      213: 3281231470735114503
+    second: uriel_angel_npc_sheet_1
+  - first:
+      213: 1019843359578068120
+    second: uriel_angel_npc_sheet_2
+  - first:
+      213: -4097140243294785967
+    second: uriel_angel_npc_sheet_3
+  - first:
+      213: -4379769419982547844
+    second: uriel_angel_npc_sheet_4
+  - first:
+      213: 2086262750800052643
+    second: uriel_angel_npc_sheet_5
+  - first:
+      213: 5522629719820778468
+    second: uriel_angel_npc_sheet_6
+  - first:
+      213: 6416328233902607043
+    second: uriel_angel_npc_sheet_7
+  - first:
+      213: 4851704651612073158
+    second: uriel_angel_npc_sheet_8
+  - first:
+      213: -6059438808831118344
+    second: uriel_angel_npc_sheet_9
+  - first:
+      213: 7676136034260296959
+    second: uriel_angel_npc_sheet_10
+  - first:
+      213: -4652616098995690785
+    second: uriel_angel_npc_sheet_11
+  - first:
+      213: 9086283060205596081
+    second: uriel_angel_npc_sheet_12
+  - first:
+      213: -5308177126675436653
+    second: uriel_angel_npc_sheet_13
+  - first:
+      213: -5459313163122549226
+    second: uriel_angel_npc_sheet_14
+  - first:
+      213: 2263206816122186776
+    second: uriel_angel_npc_sheet_15
+  - first:
+      213: 4978993134606456318
+    second: uriel_angel_idle_0
+  - first:
+      213: 5537029296116303981
+    second: uriel_angel_idle_1
+  - first:
+      213: -3183642315433887715
+    second: uriel_angel_idle_2
+  - first:
+      213: -6816690754671624330
+    second: uriel_angel_idle_3
+  - first:
+      213: -8798873184187810639
+    second: uriel_angel_idle_4
+  - first:
+      213: -4098121990951320265
+    second: uriel_angel_idle_5
+  - first:
+      213: 2408181344715697553
+    second: uriel_angel_idle_6
+  - first:
+      213: -6487844526340006227
+    second: uriel_angel_idle_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: uriel_angel_idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5935740efe81540800000000000000
+      internalID: 4978993134606456318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uriel_angel_idle_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6881f1feca77dc40800000000000000
+      internalID: 5537029296116303981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uriel_angel_idle_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1839a88e2e61d3d0800000000000000
+      internalID: -3183642315433887715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uriel_angel_idle_3
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fbb1000ef3661a0800000000000000
+      internalID: -6816690754671624330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uriel_angel_idle_4
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 96
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc76c8157f14e580800000000000000
+      internalID: -8798873184187810639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uriel_angel_idle_5
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 96
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735412313cb8027c0800000000000000
+      internalID: -4098121990951320265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uriel_angel_idle_6
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 96
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d60868c249b6120800000000000000
+      internalID: 2408181344715697553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uriel_angel_idle_7
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 96
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae9a8107cb86f5a0800000000000000
+      internalID: -6487844526340006227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      uriel_angel_idle_0: 4978993134606456318
+      uriel_angel_idle_1: 5537029296116303981
+      uriel_angel_idle_2: -3183642315433887715
+      uriel_angel_idle_3: -6816690754671624330
+      uriel_angel_idle_4: -8798873184187810639
+      uriel_angel_idle_5: -4098121990951320265
+      uriel_angel_idle_6: 2408181344715697553
+      uriel_angel_idle_7: -6487844526340006227
+      uriel_angel_npc_sheet_0: -5896857264811134022
+      uriel_angel_npc_sheet_1: 3281231470735114503
+      uriel_angel_npc_sheet_10: 7676136034260296959
+      uriel_angel_npc_sheet_11: -4652616098995690785
+      uriel_angel_npc_sheet_12: 9086283060205596081
+      uriel_angel_npc_sheet_13: -5308177126675436653
+      uriel_angel_npc_sheet_14: -5459313163122549226
+      uriel_angel_npc_sheet_15: 2263206816122186776
+      uriel_angel_npc_sheet_2: 1019843359578068120
+      uriel_angel_npc_sheet_3: -4097140243294785967
+      uriel_angel_npc_sheet_4: -4379769419982547844
+      uriel_angel_npc_sheet_5: 2086262750800052643
+      uriel_angel_npc_sheet_6: 5522629719820778468
+      uriel_angel_npc_sheet_7: 6416328233902607043
+      uriel_angel_npc_sheet_8: 4851704651612073158
+      uriel_angel_npc_sheet_9: -6059438808831118344
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

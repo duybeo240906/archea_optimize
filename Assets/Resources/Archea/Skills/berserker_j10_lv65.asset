@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: berserker_j10_lv65
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: berserker_j10_lv65
+  displayName: "\u0110o\u1EA1t M\u1EC7nh Song Ph\u1EE7"
+  description: "3.4 AD (t\u0103ng th\xEAm +50% s\xE1t th\u01B0\u01A1ng n\u1EBFu m\u1EE5c ti\xEAu d\u01B0\u1EDBi 35% HP), t\u1EA7m 4.8m. Hai nh\xE1t b\u1ED5 r\xECu ch\u1EEF X k\u1EBFt li\u1EC5u t\xE0n b\u1EA1o."
+  icon: {fileID: 21300000, guid: 6b67853738bed8a47bef4a5f6f78b3cc, type: 3}
+  ownerClass: 0
+  ownerJob: 3
+  requiredLevel: 65
+  category: 0
+  baseCooldown: 11
+  adRatio: 3.4
+  apRatio: 0
+  damageType: 0
+  executionArchetype: 0
+  scalingPerLevel: 0.13
+  range: 4.8
+  vfxColor: {r: 1, g: 0.42, b: 0.36, a: 1}
+  vfxAssetId: melee/double-slash
+  windup: 0.12
+  hitStop: 0.12
+  shake: 0.18
+  recovery: 0.22
+  allowAirCast: 0
+  requiresTargetPoint: 0

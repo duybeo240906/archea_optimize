@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: sw_b1_crescent
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: sw_b1_crescent
+  displayName: "Nguy\u1EC7t Tr\u1EA3m"
+  description: "1.6 AD + 0.4 AP, t\u1EA7m 10m. Ph\xF3ng 1 l\xE0n s\xF3ng ki\u1EBFm kh\xED h\xECnh b\xE1n nguy\u1EC7t xuy\xEAn k\u1EBB \u0111\u1ECBch \u0111\u1EA7u ti\xEAn."
+  icon: {fileID: 21300000, guid: 505830941722a8640a59718cdb312e2c, type: 3}
+  ownerClass: 0
+  ownerJob: 0
+  requiredLevel: 4
+  category: 0
+  baseCooldown: 4.5
+  adRatio: 1.6
+  apRatio: 0.4
+  damageType: 0
+  executionArchetype: 1
+  scalingPerLevel: 0.12
+  range: 10
+  vfxColor: {r: 0.55, g: 0.88, b: 1, a: 1}
+  vfxAssetId: melee/sword-slash
+  windup: 0.1
+  hitStop: 0.04
+  shake: 0.06
+  recovery: 0.15
+  allowAirCast: 1
+  requiresTargetPoint: 0

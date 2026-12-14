@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: e22173fed6040c24a8bb218e1010d84e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2629447475481466881
+    second: crow_umbral_bolt_0
+  - first:
+      213: -1354217298830926948
+    second: crow_umbral_bolt_1
+  - first:
+      213: 8802513183859634839
+    second: crow_umbral_bolt_2
+  - first:
+      213: -2680106211985327030
+    second: crow_umbral_bolt_3
+  - first:
+      213: -1700489197734066337
+    second: crow_umbral_bolt_4
+  - first:
+      213: 1659811642936402398
+    second: crow_umbral_bolt_5
+  - first:
+      213: -6053896301545552991
+    second: crow_umbral_bolt_6
+  - first:
+      213: 3525192226024847978
+    second: crow_umbral_bolt_7
+  - first:
+      213: 3616667537510930023
+    second: crow_umbral_bolt_8
+  - first:
+      213: -3441453109339743327
+    second: crow_umbral_bolt_9
+  - first:
+      213: -789560145820856031
+    second: crow_umbral_bolt_10
+  - first:
+      213: -640388459079291164
+    second: crow_umbral_bolt_11
+  - first:
+      213: -7940845212204124186
+    second: crow_umbral_bolt_12
+  - first:
+      213: -2986532669068279904
+    second: crow_umbral_bolt_13
+  - first:
+      213: 57451763573518389
+    second: crow_umbral_bolt_14
+  - first:
+      213: 914034931367990294
+    second: crow_umbral_bolt_15
+  - first:
+      213: -8755266234675579127
+    second: crow_umbral_bolt_16
+  - first:
+      213: -1193956067030672418
+    second: crow_umbral_bolt_17
+  - first:
+      213: -5241684146650528874
+    second: crow_umbral_bolt_18
+  - first:
+      213: -8727552884981839038
+    second: crow_umbral_bolt_19
+  - first:
+      213: 1943653690451206836
+    second: crow_umbral_bolt_20
+  - first:
+      213: -3554900649150982104
+    second: crow_umbral_bolt_21
+  - first:
+      213: 1247388075861608166
+    second: crow_umbral_bolt_22
+  - first:
+      213: 7407578021791317744
+    second: crow_umbral_bolt_23
+  - first:
+      213: 5066667927060163620
+    second: crow_umbral_bolt_24
+  - first:
+      213: 4205213307197296309
+    second: crow_umbral_bolt_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crow_umbral_bolt_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caa674b762574af4ba274ecd5cd52e74
+      internalID: 1434364466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_001
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 320
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2478b0fa7d0a7a4ab5f597c174fed42
+      internalID: -53542142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 320
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a1f3878614bd5c438b6e5ced451715a
+      internalID: 1336521915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 604cea4dfd19e2c43aa7b7ff214f8041
+      internalID: 368236703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_004
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 256
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ce8ffd3c127f7346855256e5a0c2c95
+      internalID: -28596237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_005
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 256
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc3e6a0d3a1c31469ec3622abe66a5a
+      internalID: 1744413525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4565c95fa9a157e409e947044e65de92
+      internalID: -175953795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_007
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 192
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94b96bb6b04ebc74ebe48d1cc62c16a5
+      internalID: -2037062556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_008
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 192
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 265ab450147c23843b8a4666825c8475
+      internalID: -833164927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6d81234047210244a1813032e86fcfe
+      internalID: -1578185621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_010
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 128
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 744e0686ab69e7948a8700ea90fa0dc2
+      internalID: 1438602168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_011
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 128
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ee40360afdf43b48b91c9816dbd6b9a
+      internalID: -52524834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 106d93e86d7c5bf4694915c4c80b1b9d
+      internalID: -440888272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_013
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 64
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ea441769450bed4caa0dc543d90d77b
+      internalID: -791882802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_014
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 64
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ba13e3a570e6384abea7764914ef665
+      internalID: -174259152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7c8ab55e70a9aa429b2288c19c0f605
+      internalID: 761226684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_016
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ce24e8649260094d8b59cb9bb7eaeb4
+      internalID: 846736829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_umbral_bolt_017
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 136
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7794118, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b217c0d91fc0244490be0f8e7f65737
+      internalID: 1940431234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 21aa59b503043734cb01dde949716078
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      crow_umbral_bolt_0: 2629447475481466881
+      crow_umbral_bolt_000: 1434364466
+      crow_umbral_bolt_001: -53542142
+      crow_umbral_bolt_002: 1336521915
+      crow_umbral_bolt_003: 368236703
+      crow_umbral_bolt_004: -28596237
+      crow_umbral_bolt_005: 1744413525
+      crow_umbral_bolt_006: -175953795
+      crow_umbral_bolt_007: -2037062556
+      crow_umbral_bolt_008: -833164927
+      crow_umbral_bolt_009: -1578185621
+      crow_umbral_bolt_010: 1438602168
+      crow_umbral_bolt_011: -52524834
+      crow_umbral_bolt_012: -440888272
+      crow_umbral_bolt_013: -791882802
+      crow_umbral_bolt_014: -174259152
+      crow_umbral_bolt_015: 761226684
+      crow_umbral_bolt_016: 846736829
+      crow_umbral_bolt_017: 1940431234
+      crow_umbral_bolt_1: -1354217298830926948
+      crow_umbral_bolt_10: -789560145820856031
+      crow_umbral_bolt_11: -640388459079291164
+      crow_umbral_bolt_12: -7940845212204124186
+      crow_umbral_bolt_13: -2986532669068279904
+      crow_umbral_bolt_14: 57451763573518389
+      crow_umbral_bolt_15: 914034931367990294
+      crow_umbral_bolt_16: -8755266234675579127
+      crow_umbral_bolt_17: -1193956067030672418
+      crow_umbral_bolt_18: -5241684146650528874
+      crow_umbral_bolt_19: -8727552884981839038
+      crow_umbral_bolt_2: 8802513183859634839
+      crow_umbral_bolt_20: 1943653690451206836
+      crow_umbral_bolt_21: -3554900649150982104
+      crow_umbral_bolt_22: 1247388075861608166
+      crow_umbral_bolt_23: 7407578021791317744
+      crow_umbral_bolt_24: 5066667927060163620
+      crow_umbral_bolt_25: 4205213307197296309
+      crow_umbral_bolt_3: -2680106211985327030
+      crow_umbral_bolt_4: -1700489197734066337
+      crow_umbral_bolt_5: 1659811642936402398
+      crow_umbral_bolt_6: -6053896301545552991
+      crow_umbral_bolt_7: 3525192226024847978
+      crow_umbral_bolt_8: 3616667537510930023
+      crow_umbral_bolt_9: -3441453109339743327
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

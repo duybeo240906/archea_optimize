@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: berserker_j05_lv40
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: berserker_j05_lv40
+  displayName: "R\xECu X\u1EBB Th\u1ECBt"
+  description: "2.6 AD, t\u1EA7m 4.6m. Ch\xE9m ngang x\xE9 th\u1ECBt g\xE2y Ch\u1EA3y M\xE1u (0.8 AD trong 3s) v\xE0 h\u1ED3i l\u1EA1i 12% s\xE1t th\u01B0\u01A1ng th\xE0nh HP."
+  icon: {fileID: 21300000, guid: 6c913eeab96d87d4c86b5636e20ab55b, type: 3}
+  ownerClass: 0
+  ownerJob: 3
+  requiredLevel: 40
+  category: 0
+  baseCooldown: 10
+  adRatio: 2.6
+  apRatio: 0
+  damageType: 0
+  executionArchetype: 0
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 1, g: 0.42, b: 0.36, a: 1}
+  vfxAssetId: melee/scythe-reap
+  windup: 0.14
+  hitStop: 0.09
+  shake: 0.13
+  recovery: 0.18
+  allowAirCast: 0
+  requiresTargetPoint: 0

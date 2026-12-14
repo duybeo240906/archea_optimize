@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: windwalker_j06_lv45
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: windwalker_j06_lv45
+  displayName: "\u0110\u1EA1p Phong L\u0103ng H\u01B0"
+  description: "B\u1ECB \u0111\u1ED9ng (kh\xF4ng th\u1EC3 k\xEDch ho\u1EA1t): Khi trang b\u1ECB v\xE0o thanh k\u1EF9 n\u0103ng, cho ph\xE9p nh\u1EA3y 2 l\u1EA7n (Double Jump) v\xE0 thi tri\u1EC3n m\u1ECDi k\u1EF9 n\u0103ng ngay tr\xEAn kh\xF4ng."
+  icon: {fileID: 21300000, guid: fd69be36483fb5d479cc59bd26564d01, type: 3}
+  ownerClass: 1
+  ownerJob: 5
+  requiredLevel: 45
+  category: 0
+  baseCooldown: 0
+  adRatio: 0
+  apRatio: 0
+  damageType: 4
+  executionArchetype: 4
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 0.45, g: 1, b: 0.78, a: 1}
+  vfxAssetId: melee/windwalker-orbit-gale
+  windup: 0.08
+  hitStop: 0
+  shake: 0
+  recovery: 0.14
+  allowAirCast: 1
+  requiresTargetPoint: 0

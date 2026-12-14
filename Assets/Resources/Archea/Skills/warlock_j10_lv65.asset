@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: warlock_j10_lv65
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: warlock_j10_lv65
+  displayName: "B\xF9ng N\u1ED5 \xC1c Nguy\u1EC1n"
+  description: "3.2 AP (t\u0103ng +40% n\u1EBFu \u0111\u1ECBch \u0111ang d\xEDnh Nguy\u1EC1n R\u1EE7a/\u0110\u1ED9c), b\xE1n k\xEDnh 5.2m. K\xEDch n\u1ED5 to\xE0n b\u1ED9 \u1EA5n nguy\u1EC1n trong v\xF9ng th\xE0nh c\u1ED9t kh\xF3i \u0111\u1EA7u l\xE2u."
+  icon: {fileID: 21300000, guid: 5332fbe63394d60479da5a6f155abca0, type: 3}
+  ownerClass: 2
+  ownerJob: 7
+  requiredLevel: 65
+  category: 0
+  baseCooldown: 11
+  adRatio: 0
+  apRatio: 3.2
+  damageType: 1
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 5.2
+  vfxColor: {r: 0.76, g: 0.46, b: 1, a: 1}
+  vfxAssetId: shadow/dark-explosion
+  windup: 0.16
+  hitStop: 0.11
+  shake: 0.16
+  recovery: 0.2
+  allowAirCast: 0
+  requiresTargetPoint: 0

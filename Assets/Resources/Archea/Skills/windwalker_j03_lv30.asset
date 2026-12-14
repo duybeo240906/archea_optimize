@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: windwalker_j03_lv30
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: windwalker_j03_lv30
+  displayName: "T\u1EE5 Phong \u0110\u1EA9y Ch\u01B0\u1EDFng"
+  description: "1.6 AD + 1.0 AP, v\xF9ng 4.8m tr\u01B0\u1EDBc m\u1EB7t. H\xFAt g\u1ECDn qu\xE1i v\u1EC1 1 \u0111i\u1EC3m ph\xEDa tr\u01B0\u1EDBc r\u1ED3i \u0111\u1EA9y b\u1EADt ra b\u1EB1ng ch\u01B0\u1EDFng kh\xED."
+  icon: {fileID: 21300000, guid: 667d0f13fa13a3b49a584954e1701aa3, type: 3}
+  ownerClass: 1
+  ownerJob: 5
+  requiredLevel: 30
+  category: 0
+  baseCooldown: 7
+  adRatio: 1.6
+  apRatio: 1
+  damageType: 2
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 4.8
+  vfxColor: {r: 0.45, g: 1, b: 0.78, a: 1}
+  vfxAssetId: explosions/implosion
+  windup: 0.11
+  hitStop: 0.07
+  shake: 0.1
+  recovery: 0.15
+  allowAirCast: 0
+  requiresTargetPoint: 0

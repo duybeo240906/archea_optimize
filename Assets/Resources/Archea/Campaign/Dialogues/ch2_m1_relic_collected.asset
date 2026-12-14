@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch2_m1_relic_collected
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch2_m1_relic_collected
+  entries:
+  - speakerName: "Bia \u0110\xE1 C\u1ED5 Archea"
+    portrait: {fileID: 0}
+    side: 0
+    text: "\"...Khi Kh\u1EBF \u01AF\u1EDBc B\xECnh Minh b\u1ECB b\u1EBB g\xE3y, b\u1EA7u tr\u1EDDi kh\xF4ng s\u1EE5p xu\u1ED1ng v\xEC Ma V\u01B0\u01A1ng \u2014 m\xE0 v\xEC ch\xEDnh ng\u01B0\u1EDDi g\xE1c c\u1ED5ng \u0111\xE3 t\u1EF1 tay r\xFAt thanh ch\u1ED1t \u0111\u1EA7u ti\xEAn...\""
+    commsDuration: 4.8
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "Khe n\u1EE9t \u0111ang m\u1EDF sau l\u01B0ng c\xE1c ng\u01B0\u01A1i r\u1ED3i! Ghi nh\u1EDB d\xF2ng kh\u1EAFc \u1EA5y sau \u2014 mau ch\u1EA1y t\u1EDBi C\u1ED5ng Th\u1EDDi Gian ph\xEDa \u0110\xF4ng ngay!"
+    commsDuration: 4.4

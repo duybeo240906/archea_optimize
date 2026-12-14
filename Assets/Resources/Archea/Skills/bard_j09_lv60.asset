@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: bard_j09_lv60
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: bard_j09_lv60
+  displayName: "Kh\xFAc Kh\u1EA3i Ho\xE0n"
+  description: "Kh\xFAc ca c\u1ED5 v\u0169 trong 6s cho to\xE0n \u0111\u1ED9i: +30% t\u1ED1c \u0111\xE1nh, +25% AD/AP v\xE0 h\u1ED3i 1 l\u01B0\u1EE3t Dash m\u1ED7i 2s."
+  icon: {fileID: 21300000, guid: 092998b453c0f0d49a43397bbb7c3aa6, type: 3}
+  ownerClass: 2
+  ownerJob: 10
+  requiredLevel: 60
+  category: 0
+  baseCooldown: 15.5
+  adRatio: 0
+  apRatio: 0
+  damageType: 3
+  executionArchetype: 4
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 0.98, g: 0.72, b: 1, a: 1}
+  vfxAssetId: ui/level-up
+  windup: 0.16
+  hitStop: 0
+  shake: 0
+  recovery: 0.16
+  allowAirCast: 0
+  requiresTargetPoint: 0

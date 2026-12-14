@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d728184e948aa714691c0a04cd4ce22b, type: 3}
+  m_Name: ch3_m1_opening
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.DialogueSequenceData
+  sequenceId: ch3_m1_opening
+  entries:
+  - speakerName: "Thi\xEAn Th\u1EA7n Uriel"
+    portrait: {fileID: 21300000, guid: 737058dbf4078ad46889e4725c7432a1, type: 3}
+    side: 1
+    text: "\u0110\xEAm s\u01B0\u01A1ng m\xF9 n\u0103m 418... \u0110\xE8n Tr\u1EA5n Y\xEAu ngay d\u01B0\u1EDBi c\u1ED5ng Torii \u0111\u1ECF gi\u1EEFa C\u1ED5 Tr\u1EA5n \u0111ang k\xECm gi\u1EEF y\xEAu kh\xED. L\u0169 V\xF5 S\u0129 Tha H\xF3a s\u1EBD tr\xE0n xu\u1ED1ng t\u1EEB hai b\u1EADc ph\u1ED1 \u0111\xE1 v\xE0 c\u1EA7u g\u1ED7 \u2014 h\xE3y gi\u1EEF v\u1EEFng ng\u1ECDn \u0111\xE8n!"
+    commsDuration: 5.2

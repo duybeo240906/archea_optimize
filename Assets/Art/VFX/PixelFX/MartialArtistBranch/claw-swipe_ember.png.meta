@@ -1,0 +1,920 @@
+fileFormatVersion: 2
+guid: af1e9869059a8354e84eb77b930c4cc6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7987796960299543819
+    second: claw-swipe_ember_0
+  - first:
+      213: -3438324944619129239
+    second: claw-swipe_ember_1
+  - first:
+      213: 700527558313500727
+    second: claw-swipe_ember_2
+  - first:
+      213: -3436032568466984066
+    second: claw-swipe_ember_3
+  - first:
+      213: 6088502993405674820
+    second: claw-swipe_ember_4
+  - first:
+      213: -5572720138501745797
+    second: claw-swipe_ember_5
+  - first:
+      213: 3686267124140813542
+    second: claw-swipe_ember_6
+  - first:
+      213: 3095625781165101769
+    second: claw-swipe_ember_7
+  - first:
+      213: -2109961633625310499
+    second: claw-swipe_ember_8
+  - first:
+      213: 1750734673350985545
+    second: claw-swipe_ember_9
+  - first:
+      213: 4843206539377520186
+    second: claw-swipe_ember_10
+  - first:
+      213: 1171233975219695146
+    second: claw-swipe_ember_11
+  - first:
+      213: -3163112778356584978
+    second: claw-swipe_ember_12
+  - first:
+      213: 5316214675957290262
+    second: claw-swipe_ember_13
+  - first:
+      213: 2879624406788956171
+    second: claw-swipe_ember_14
+  - first:
+      213: -4565457454808301075
+    second: claw-swipe_ember_15
+  - first:
+      213: -3647764347071951705
+    second: claw-swipe_ember_16
+  - first:
+      213: -9056684373083509489
+    second: claw-swipe_ember_17
+  - first:
+      213: -7953240077780670586
+    second: claw-swipe_ember_18
+  - first:
+      213: -5822811549616443623
+    second: claw-swipe_ember_19
+  - first:
+      213: 2674177103464740639
+    second: claw-swipe_ember_20
+  - first:
+      213: 3403797590587414231
+    second: claw-swipe_ember_21
+  - first:
+      213: -6337638408954941835
+    second: claw-swipe_ember_22
+  - first:
+      213: 3019555666835983835
+    second: claw-swipe_ember_23
+  - first:
+      213: 6949989074397910903
+    second: claw-swipe_ember_24
+  - first:
+      213: -5188654240666689803
+    second: claw-swipe_ember_25
+  - first:
+      213: 3457996291806076925
+    second: claw-swipe_ember_26
+  - first:
+      213: 5780639405650431484
+    second: claw-swipe_ember_27
+  - first:
+      213: 7224980409031171304
+    second: claw-swipe_ember_28
+  - first:
+      213: -2071892605060528434
+    second: claw-swipe_ember_29
+  - first:
+      213: -325432465367808853
+    second: claw-swipe_ember_30
+  - first:
+      213: -8707661706863479493
+    second: claw-swipe_ember_31
+  - first:
+      213: 859989093762270667
+    second: claw-swipe_ember_32
+  - first:
+      213: 3843815681066797379
+    second: claw-swipe_ember_33
+  - first:
+      213: 1106101205190916529
+    second: claw-swipe_ember_34
+  - first:
+      213: -4370167598854748011
+    second: claw-swipe_ember_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: claw-swipe_ember_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeb5d85c2cbbc4546ba81c1bc7f1a29f
+      internalID: 1201049473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_001
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31823855ca9480440889cb11fa03feef
+      internalID: -1390003345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_002
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc4b732ba7bf85e43a7e97b942194ecc
+      internalID: -1291140031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07dbb9fb1caf9ac47aff85b7f39d29e3
+      internalID: -201125261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_004
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2171c21eda382e048acbea87ab3610ce
+      internalID: -1593081130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c056abc4fd0364f967d32a369aa018
+      internalID: 1099308980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_006
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cd63d1410f818f4e860506b91ad1f06
+      internalID: 1992244390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_007
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0f27d1dc7d7d964091513f37dc65566
+      internalID: 2012490750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_008
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65db15a72ef5fb7479232e85264c356c
+      internalID: 38085686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_009
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29880dec6e07ca34b8141a62070e2180
+      internalID: 1703984605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2b391d8865443e4587ad1868fa717ce
+      internalID: 206756272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_011
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcd50d87825b8d04f9214355a35fac43
+      internalID: -271941672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_012
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 466fc4bfb6ad5c7479b1ed9f25c42330
+      internalID: -1428562981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_013
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c9644b7c2528b24ba4b81fec8ff6021
+      internalID: -278817731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_014
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f3bd8225977d48469ce79bed22b5bf9
+      internalID: 1629476230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c09a7438c9f98d46bceee93b7fa5546
+      internalID: 567668459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_016
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab07b32e12ea9f944a320c0cb4f3f857
+      internalID: -323448661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_017
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9354c3a300f003742b6b41d18e7a0b39
+      internalID: -716595330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_018
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57aa76f89e0881043bfbd715a0baad56
+      internalID: 1426914350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_019
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b89bef1d9013f94a8791999e7556d7f
+      internalID: -813978940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59c2057c53e7dd24bbeb78c67a4e0866
+      internalID: -1748947443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_021
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 353638c73cd2a9e448eae2c77fb3885b
+      internalID: 634352755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_022
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07c5a425cc281ea4e8dd349bb0bd028f
+      internalID: -1334779790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_023
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d628910ae4f31d24ea72b14bce71fc62
+      internalID: 371180573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_024
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7d2c1d89d429004bbf07056aff04180
+      internalID: -763081650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a556598e5c06dd44a4b9b5e2b3961f6
+      internalID: -335559111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_026
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 715126beb88239441a5d5140eb05f1f9
+      internalID: 1692705230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw-swipe_ember_027
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c56dacb8651b3454087013528d415a1c
+      internalID: -435258855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fb33d0e1b1a89cc4d9c109b6ca40a4ad
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      claw-swipe_ember_0: 7987796960299543819
+      claw-swipe_ember_000: 1201049473
+      claw-swipe_ember_001: -1390003345
+      claw-swipe_ember_002: -1291140031
+      claw-swipe_ember_003: -201125261
+      claw-swipe_ember_004: -1593081130
+      claw-swipe_ember_005: 1099308980
+      claw-swipe_ember_006: 1992244390
+      claw-swipe_ember_007: 2012490750
+      claw-swipe_ember_008: 38085686
+      claw-swipe_ember_009: 1703984605
+      claw-swipe_ember_010: 206756272
+      claw-swipe_ember_011: -271941672
+      claw-swipe_ember_012: -1428562981
+      claw-swipe_ember_013: -278817731
+      claw-swipe_ember_014: 1629476230
+      claw-swipe_ember_015: 567668459
+      claw-swipe_ember_016: -323448661
+      claw-swipe_ember_017: -716595330
+      claw-swipe_ember_018: 1426914350
+      claw-swipe_ember_019: -813978940
+      claw-swipe_ember_020: -1748947443
+      claw-swipe_ember_021: 634352755
+      claw-swipe_ember_022: -1334779790
+      claw-swipe_ember_023: 371180573
+      claw-swipe_ember_024: -763081650
+      claw-swipe_ember_025: -335559111
+      claw-swipe_ember_026: 1692705230
+      claw-swipe_ember_027: -435258855
+      claw-swipe_ember_1: -3438324944619129239
+      claw-swipe_ember_10: 4843206539377520186
+      claw-swipe_ember_11: 1171233975219695146
+      claw-swipe_ember_12: -3163112778356584978
+      claw-swipe_ember_13: 5316214675957290262
+      claw-swipe_ember_14: 2879624406788956171
+      claw-swipe_ember_15: -4565457454808301075
+      claw-swipe_ember_16: -3647764347071951705
+      claw-swipe_ember_17: -9056684373083509489
+      claw-swipe_ember_18: -7953240077780670586
+      claw-swipe_ember_19: -5822811549616443623
+      claw-swipe_ember_2: 700527558313500727
+      claw-swipe_ember_20: 2674177103464740639
+      claw-swipe_ember_21: 3403797590587414231
+      claw-swipe_ember_22: -6337638408954941835
+      claw-swipe_ember_23: 3019555666835983835
+      claw-swipe_ember_24: 6949989074397910903
+      claw-swipe_ember_25: -5188654240666689803
+      claw-swipe_ember_26: 3457996291806076925
+      claw-swipe_ember_27: 5780639405650431484
+      claw-swipe_ember_28: 7224980409031171304
+      claw-swipe_ember_29: -2071892605060528434
+      claw-swipe_ember_3: -3436032568466984066
+      claw-swipe_ember_30: -325432465367808853
+      claw-swipe_ember_31: -8707661706863479493
+      claw-swipe_ember_32: 859989093762270667
+      claw-swipe_ember_33: 3843815681066797379
+      claw-swipe_ember_34: 1106101205190916529
+      claw-swipe_ember_35: -4370167598854748011
+      claw-swipe_ember_4: 6088502993405674820
+      claw-swipe_ember_5: -5572720138501745797
+      claw-swipe_ember_6: 3686267124140813542
+      claw-swipe_ember_7: 3095625781165101769
+      claw-swipe_ember_8: -2109961633625310499
+      claw-swipe_ember_9: 1750734673350985545
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

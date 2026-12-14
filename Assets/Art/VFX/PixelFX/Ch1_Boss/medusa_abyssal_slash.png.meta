@@ -1,0 +1,461 @@
+fileFormatVersion: 2
+guid: 58471afd03ffaff44822970cffd13390
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5248678247783393302
+    second: medusa_abyssal_slash_0
+  - first:
+      213: 9105000528100935396
+    second: medusa_abyssal_slash_1
+  - first:
+      213: 5103705690131958158
+    second: medusa_abyssal_slash_2
+  - first:
+      213: -2024590697691702357
+    second: medusa_abyssal_slash_3
+  - first:
+      213: 3624463581951231928
+    second: medusa_abyssal_slash_4
+  - first:
+      213: -7847744098577243261
+    second: medusa_abyssal_slash_5
+  - first:
+      213: -6733832865861376421
+    second: medusa_abyssal_slash_6
+  - first:
+      213: 6356870452810358329
+    second: medusa_abyssal_slash_7
+  - first:
+      213: -1401876317705234139
+    second: medusa_abyssal_slash_8
+  - first:
+      213: -2806389123947710205
+    second: medusa_abyssal_slash_9
+  - first:
+      213: 5751486831397616140
+    second: medusa_abyssal_slash_10
+  - first:
+      213: 5650503759466501476
+    second: medusa_abyssal_slash_11
+  - first:
+      213: -5256909189123297441
+    second: medusa_abyssal_slash_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: medusa_abyssal_slash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 228
+        width: 124
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c83230b6bb35c7e4a8688c9bdec57325
+      internalID: -452893083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_abyssal_slash_001
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 228
+        width: 124
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d60b3cbc8ab04f41b97d52699de3d9a
+      internalID: 2121865198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_abyssal_slash_002
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 228
+        width: 124
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da4752cb60cf432499a7c4febae954e2
+      internalID: -1819975937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_abyssal_slash_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 124
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 307633d20ea136347b06422dc701ac33
+      internalID: -283219512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_abyssal_slash_004
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 152
+        width: 124
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85ee93ee0140d214fb0a49fe86dff409
+      internalID: -864636638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_abyssal_slash_005
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 152
+        width: 124
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d3e7c1bfc657534f8d4b44e8a3adad1
+      internalID: 835926920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_abyssal_slash_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 124
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51e43a19be0eb4943bdff0d73ae89adf
+      internalID: 206507515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_abyssal_slash_007
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 76
+        width: 124
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a8ccc31098e4c4da8c5f214b98ac95
+      internalID: -846283572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_abyssal_slash_008
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 76
+        width: 124
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f253c4927a7c7a43b855f5fa5e6ffdb
+      internalID: -990012806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_abyssal_slash_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 124
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6536fda8ba9111747937149904ed7e1f
+      internalID: 1593813411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_abyssal_slash_010
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 124
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a9727f169fa92d47a6168471771bde8
+      internalID: -1371423380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medusa_abyssal_slash_011
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 124
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c9e053be44ef464ab6bc3fd16f5951e
+      internalID: 539644152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6ee59f42fe740bd4aa7ea07f8590978e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      medusa_abyssal_slash_0: 5248678247783393302
+      medusa_abyssal_slash_000: -452893083
+      medusa_abyssal_slash_001: 2121865198
+      medusa_abyssal_slash_002: -1819975937
+      medusa_abyssal_slash_003: -283219512
+      medusa_abyssal_slash_004: -864636638
+      medusa_abyssal_slash_005: 835926920
+      medusa_abyssal_slash_006: 206507515
+      medusa_abyssal_slash_007: -846283572
+      medusa_abyssal_slash_008: -990012806
+      medusa_abyssal_slash_009: 1593813411
+      medusa_abyssal_slash_010: -1371423380
+      medusa_abyssal_slash_011: 539644152
+      medusa_abyssal_slash_012: -248720883
+      medusa_abyssal_slash_1: 9105000528100935396
+      medusa_abyssal_slash_10: 5751486831397616140
+      medusa_abyssal_slash_11: 5650503759466501476
+      medusa_abyssal_slash_12: -5256909189123297441
+      medusa_abyssal_slash_2: 5103705690131958158
+      medusa_abyssal_slash_3: -2024590697691702357
+      medusa_abyssal_slash_4: 3624463581951231928
+      medusa_abyssal_slash_5: -7847744098577243261
+      medusa_abyssal_slash_6: -6733832865861376421
+      medusa_abyssal_slash_7: 6356870452810358329
+      medusa_abyssal_slash_8: -1401876317705234139
+      medusa_abyssal_slash_9: -2806389123947710205
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

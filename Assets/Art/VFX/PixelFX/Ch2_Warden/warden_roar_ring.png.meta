@@ -1,0 +1,628 @@
+fileFormatVersion: 2
+guid: 8ac55387c4ac105478caf45826130806
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6609224202148743854
+    second: warden_roar_ring_0
+  - first:
+      213: -6689714116071273642
+    second: warden_roar_ring_1
+  - first:
+      213: -4866754840660983429
+    second: warden_roar_ring_2
+  - first:
+      213: 1838255893390709459
+    second: warden_roar_ring_3
+  - first:
+      213: -223252124567866687
+    second: warden_roar_ring_4
+  - first:
+      213: -8510602190397037874
+    second: warden_roar_ring_5
+  - first:
+      213: 1936450500928968007
+    second: warden_roar_ring_6
+  - first:
+      213: 7215237249487199286
+    second: warden_roar_ring_7
+  - first:
+      213: -2378992770135575304
+    second: warden_roar_ring_8
+  - first:
+      213: -5438836622099165625
+    second: warden_roar_ring_9
+  - first:
+      213: 7607453599517428099
+    second: warden_roar_ring_10
+  - first:
+      213: -5305867047954705847
+    second: warden_roar_ring_11
+  - first:
+      213: -7990934293695136327
+    second: warden_roar_ring_12
+  - first:
+      213: 4270270994639881158
+    second: warden_roar_ring_13
+  - first:
+      213: -3881036489986796079
+    second: warden_roar_ring_14
+  - first:
+      213: 514666537475979310
+    second: warden_roar_ring_15
+  - first:
+      213: 3135189573700766319
+    second: warden_roar_ring_16
+  - first:
+      213: -4440860128970300074
+    second: warden_roar_ring_17
+  - first:
+      213: 1251577345202534331
+    second: warden_roar_ring_18
+  - first:
+      213: -3390879804349502961
+    second: warden_roar_ring_19
+  - first:
+      213: -8658963765912277253
+    second: warden_roar_ring_20
+  - first:
+      213: -8569389016565721283
+    second: warden_roar_ring_21
+  - first:
+      213: 6327372603891710684
+    second: warden_roar_ring_22
+  - first:
+      213: -4367208350525590824
+    second: warden_roar_ring_23
+  - first:
+      213: 4261530891009327289
+    second: warden_roar_ring_24
+  - first:
+      213: -605433295481669098
+    second: warden_roar_ring_25
+  - first:
+      213: -6043253440753292031
+    second: warden_roar_ring_26
+  - first:
+      213: -7146682805227567079
+    second: warden_roar_ring_27
+  - first:
+      213: -8000952853917535166
+    second: warden_roar_ring_28
+  - first:
+      213: -6361954583478955458
+    second: warden_roar_ring_29
+  - first:
+      213: 7524497925366593356
+    second: warden_roar_ring_30
+  - first:
+      213: -5924286951815740722
+    second: warden_roar_ring_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: warden_roar_ring_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 468
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 425948a6ffb7c474ab100cc48c82ace1
+      internalID: -414325745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_001
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 468
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f49f74601fc4cb943ad771f30ad1ba02
+      internalID: 2053676466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_002
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 468
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fa845894b78e0440882dd9c173ed584
+      internalID: -1885520360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_003
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 468
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d3d99ab454667340ba3f458d8af20c0
+      internalID: -553313620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc2fb7f5df70385449cfd5accc98cfb2
+      internalID: 1616024734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_005
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 312
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd3003defda151d4c879006185065d75
+      internalID: -1168456510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_006
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 312
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6710dc13029c4d74299603931447238d
+      internalID: 1685244956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_007
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 312
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eda0095f88498374e83add4b77994fe5
+      internalID: 1665808861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 156
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7220abcdabc926d4aae80704961a393e
+      internalID: 1347111714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_009
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 156
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1adc916de9f0abb429602d29f3719f99
+      internalID: -1342436643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_010
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 156
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e83f437c42342d148b9fb7685e94b124
+      internalID: 1529270667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_011
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 156
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a7404f4f32f39e4da78c86225c09932
+      internalID: -61158754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b47508ce2e57b442b7e545ceefe6b89
+      internalID: 649623896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_013
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 0
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f70f5554214f9064b9b735e306bd82ab
+      internalID: 1826861670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_014
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf8c19c8b70d85c45887ec7e24cd5c04
+      internalID: 668811700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_roar_ring_015
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 0
+        width: 156
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d103261b71fbf44398a68fcc787e9ac
+      internalID: 367608924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3d278310b58937f4d9ea61c4c8a71244
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      warden_roar_ring_0: -6609224202148743854
+      warden_roar_ring_000: -414325745
+      warden_roar_ring_001: 2053676466
+      warden_roar_ring_002: -1885520360
+      warden_roar_ring_003: -553313620
+      warden_roar_ring_004: 1616024734
+      warden_roar_ring_005: -1168456510
+      warden_roar_ring_006: 1685244956
+      warden_roar_ring_007: 1665808861
+      warden_roar_ring_008: 1347111714
+      warden_roar_ring_009: -1342436643
+      warden_roar_ring_010: 1529270667
+      warden_roar_ring_011: -61158754
+      warden_roar_ring_012: 649623896
+      warden_roar_ring_013: 1826861670
+      warden_roar_ring_014: 668811700
+      warden_roar_ring_015: 367608924
+      warden_roar_ring_1: -6689714116071273642
+      warden_roar_ring_10: 7607453599517428099
+      warden_roar_ring_11: -5305867047954705847
+      warden_roar_ring_12: -7990934293695136327
+      warden_roar_ring_13: 4270270994639881158
+      warden_roar_ring_14: -3881036489986796079
+      warden_roar_ring_15: 514666537475979310
+      warden_roar_ring_16: 3135189573700766319
+      warden_roar_ring_17: -4440860128970300074
+      warden_roar_ring_18: 1251577345202534331
+      warden_roar_ring_19: -3390879804349502961
+      warden_roar_ring_2: -4866754840660983429
+      warden_roar_ring_20: -8658963765912277253
+      warden_roar_ring_21: -8569389016565721283
+      warden_roar_ring_22: 6327372603891710684
+      warden_roar_ring_23: -4367208350525590824
+      warden_roar_ring_24: 4261530891009327289
+      warden_roar_ring_25: -605433295481669098
+      warden_roar_ring_26: -6043253440753292031
+      warden_roar_ring_27: -7146682805227567079
+      warden_roar_ring_28: -8000952853917535166
+      warden_roar_ring_29: -6361954583478955458
+      warden_roar_ring_3: 1838255893390709459
+      warden_roar_ring_30: 7524497925366593356
+      warden_roar_ring_31: -5924286951815740722
+      warden_roar_ring_4: -223252124567866687
+      warden_roar_ring_5: -8510602190397037874
+      warden_roar_ring_6: 1936450500928968007
+      warden_roar_ring_7: 7215237249487199286
+      warden_roar_ring_8: -2378992770135575304
+      warden_roar_ring_9: -5438836622099165625
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

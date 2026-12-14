@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67311c1f02ff989418bd72f4e18c9c9d, type: 3}
+  m_Name: ConsumableLootTable
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.ConsumableLootTable
+  normalEnemyDropChance: 0.06
+  normalEnemyPool:
+  - itemId: pot_hp_small
+    weight: 65
+    minRunTier: 1
+  - itemId: pot_regen_herb
+    weight: 35
+    minRunTier: 1
+  eliteRewardPool:
+  - itemId: pot_hp_medium
+    weight: 30
+    minRunTier: 1
+  - itemId: pot_regen_herb
+    weight: 20
+    minRunTier: 1
+  - itemId: elixir_might
+    weight: 15
+    minRunTier: 1
+  - itemId: elixir_arcana
+    weight: 15
+    minRunTier: 1
+  - itemId: elixir_iron
+    weight: 10
+    minRunTier: 1
+  - itemId: elixir_gale
+    weight: 10
+    minRunTier: 1
+  bossSecondDropChance: 0.55
+  bossHighTierPool:
+  - itemId: pot_hp_large
+    weight: 30
+    minRunTier: 1
+  - itemId: elixir_focus
+    weight: 25
+    minRunTier: 1
+  - itemId: charm_aegis
+    weight: 25
+    minRunTier: 1
+  - itemId: charm_revive_bell
+    weight: 20
+    minRunTier: 1

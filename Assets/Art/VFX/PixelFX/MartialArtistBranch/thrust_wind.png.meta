@@ -1,0 +1,996 @@
+fileFormatVersion: 2
+guid: 72b2116490852ce46b13aadb9869b36b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6780277804583440304
+    second: thrust_wind_0
+  - first:
+      213: 3146125689281060529
+    second: thrust_wind_1
+  - first:
+      213: 8577761459493293270
+    second: thrust_wind_2
+  - first:
+      213: 4333400546140608151
+    second: thrust_wind_3
+  - first:
+      213: 6589174430258288240
+    second: thrust_wind_4
+  - first:
+      213: -84676637715782226
+    second: thrust_wind_5
+  - first:
+      213: 995178109336535175
+    second: thrust_wind_6
+  - first:
+      213: 278281395409647369
+    second: thrust_wind_7
+  - first:
+      213: 4803865626221134609
+    second: thrust_wind_8
+  - first:
+      213: -4003704325553000616
+    second: thrust_wind_9
+  - first:
+      213: -7280441304873579990
+    second: thrust_wind_10
+  - first:
+      213: -224519644144220862
+    second: thrust_wind_11
+  - first:
+      213: 7774238593874791102
+    second: thrust_wind_12
+  - first:
+      213: 5253973332710552091
+    second: thrust_wind_13
+  - first:
+      213: 7369776509971398989
+    second: thrust_wind_14
+  - first:
+      213: -5641982290977248820
+    second: thrust_wind_15
+  - first:
+      213: 7896718552687714548
+    second: thrust_wind_16
+  - first:
+      213: -3310449278275736040
+    second: thrust_wind_17
+  - first:
+      213: -3250344001635402976
+    second: thrust_wind_18
+  - first:
+      213: 118988341646978336
+    second: thrust_wind_19
+  - first:
+      213: 8606393874051264955
+    second: thrust_wind_20
+  - first:
+      213: 3012456343147829652
+    second: thrust_wind_21
+  - first:
+      213: 5421708130646754279
+    second: thrust_wind_22
+  - first:
+      213: 5020066286706340800
+    second: thrust_wind_23
+  - first:
+      213: 11544364210822942
+    second: thrust_wind_24
+  - first:
+      213: 477552108847113764
+    second: thrust_wind_25
+  - first:
+      213: -2407911967605504560
+    second: thrust_wind_26
+  - first:
+      213: 5726488062799450254
+    second: thrust_wind_27
+  - first:
+      213: 3259221189638808719
+    second: thrust_wind_28
+  - first:
+      213: -3041471962670122431
+    second: thrust_wind_29
+  - first:
+      213: 6969303208145530812
+    second: thrust_wind_30
+  - first:
+      213: -7403250813382386679
+    second: thrust_wind_31
+  - first:
+      213: 1160620866212216603
+    second: thrust_wind_32
+  - first:
+      213: 6766910422775415527
+    second: thrust_wind_33
+  - first:
+      213: -8283611442976467119
+    second: thrust_wind_34
+  - first:
+      213: -7475717427578368003
+    second: thrust_wind_35
+  - first:
+      213: -6636753057478526057
+    second: thrust_wind_36
+  - first:
+      213: 138991083574065583
+    second: thrust_wind_37
+  - first:
+      213: 1612077554528374690
+    second: thrust_wind_38
+  - first:
+      213: -6200223805005203622
+    second: thrust_wind_39
+  - first:
+      213: 419718303662561778
+    second: thrust_wind_40
+  - first:
+      213: 3240367328300002725
+    second: thrust_wind_41
+  - first:
+      213: 2851524003876221916
+    second: thrust_wind_42
+  - first:
+      213: 5725461065047195414
+    second: thrust_wind_43
+  - first:
+      213: -3289669523623395213
+    second: thrust_wind_44
+  - first:
+      213: 9142289000430058937
+    second: thrust_wind_45
+  - first:
+      213: 6326242049448782575
+    second: thrust_wind_46
+  - first:
+      213: -2097035907211152315
+    second: thrust_wind_47
+  - first:
+      213: 8964150763941176656
+    second: thrust_wind_48
+  - first:
+      213: -8657292070315993746
+    second: thrust_wind_49
+  - first:
+      213: 8736224283883910551
+    second: thrust_wind_50
+  - first:
+      213: -7859554820722922829
+    second: thrust_wind_51
+  - first:
+      213: -2496752011796290567
+    second: thrust_wind_52
+  - first:
+      213: 8517284358984517440
+    second: thrust_wind_53
+  - first:
+      213: 8221814889614953565
+    second: thrust_wind_54
+  - first:
+      213: -3347447544372517248
+    second: thrust_wind_55
+  - first:
+      213: 6946831995109257227
+    second: thrust_wind_56
+  - first:
+      213: 844575015109661936
+    second: thrust_wind_57
+  - first:
+      213: -6891094010682399860
+    second: thrust_wind_58
+  - first:
+      213: -3984339510547489437
+    second: thrust_wind_59
+  - first:
+      213: 2393073812048326117
+    second: thrust_wind_60
+  - first:
+      213: -2771959159428660338
+    second: thrust_wind_61
+  - first:
+      213: 4021352997556958646
+    second: thrust_wind_62
+  - first:
+      213: 1949881063381896966
+    second: thrust_wind_63
+  - first:
+      213: -251465769170585198
+    second: thrust_wind_64
+  - first:
+      213: 323200895917867006
+    second: thrust_wind_65
+  - first:
+      213: -2341292321213714160
+    second: thrust_wind_66
+  - first:
+      213: -383959102894668632
+    second: thrust_wind_67
+  - first:
+      213: -5907247477967079119
+    second: thrust_wind_68
+  - first:
+      213: 1505159144760989270
+    second: thrust_wind_69
+  - first:
+      213: -4685185108063964723
+    second: thrust_wind_70
+  - first:
+      213: 3540408058506461124
+    second: thrust_wind_71
+  - first:
+      213: 6456306054502949635
+    second: thrust_wind_72
+  - first:
+      213: 2172376275724745209
+    second: thrust_wind_73
+  - first:
+      213: 7615186580411594663
+    second: thrust_wind_74
+  - first:
+      213: -7554743681179907864
+    second: thrust_wind_75
+  - first:
+      213: 7526634651311461952
+    second: thrust_wind_76
+  - first:
+      213: 2282971485405993148
+    second: thrust_wind_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: thrust_wind_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 380
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 246771cf70461224983b78f9c748c59a
+      internalID: 702288281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_001
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 380
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52cc84498578cc04285c5083808486fc
+      internalID: 1293712191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_002
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 380
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c4dc57049495c1469b6b666dd2e1df0
+      internalID: -2009242394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_003
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 380
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94e019efd24888547bb8cd0ff15d6257
+      internalID: -1538138794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80f83ffe3b6cefb468c38ae116e9aa0b
+      internalID: 1501987224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_005
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 304
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fba521bba4f1794bb058ad6b67db607
+      internalID: -537747568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_006
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 304
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfecf9bdc66347244906bc50b88fcfa7
+      internalID: -453928729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_007
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 304
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59c9f45570619604daed3c0f169c502d
+      internalID: 319596360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 228
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00a6f06ef1b1e734a81df8d342af105f
+      internalID: 137412820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_009
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 228
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85edb7a129551004ba181ecc49611257
+      internalID: -1443042659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_010
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 228
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61b7bc8c0f73ba94bad483824a0723b7
+      internalID: 842300846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_011
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 228
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50c8b4b0c5abeb84a922928771f51270
+      internalID: 1671833602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63bf3dcba093adc40994e1f160536478
+      internalID: -1518355664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_013
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 152
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5a97ede1066b3246ac60ced921d8157
+      internalID: 2047929795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_014
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 152
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5ec7b2d9672dbb459484925475866a5
+      internalID: -1587119790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_015
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 152
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1c0dba2b7268db45ac066778041542e
+      internalID: -2117742240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e335fc0536e2a748b25cbb97e59fae0
+      internalID: 536115531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_017
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 76
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ea35d546c2669c48944228ebb1f24c3
+      internalID: 423160350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_018
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 76
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 601fa739d21e01940a305f3cec4afe39
+      internalID: 1237466642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_019
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 76
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aa21328acc477343aa8ca80605638b7
+      internalID: -340902574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93105a4a01626d6498a3affdea7bf15f
+      internalID: 827975002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_021
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 0
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddd1f00bb4decb04a985e73dba56fadb
+      internalID: -1684530980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_022
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 0
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a43fa1c759a206546aeafce6ef0cf660
+      internalID: -133675193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_wind_023
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 0
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ca85b1f7e25937419f1657aece7a399
+      internalID: 1988251118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6cf655156e407534f95a23eddf513f3c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      thrust_wind_0: 6780277804583440304
+      thrust_wind_000: 702288281
+      thrust_wind_001: 1293712191
+      thrust_wind_002: -2009242394
+      thrust_wind_003: -1538138794
+      thrust_wind_004: 1501987224
+      thrust_wind_005: -537747568
+      thrust_wind_006: -453928729
+      thrust_wind_007: 319596360
+      thrust_wind_008: 137412820
+      thrust_wind_009: -1443042659
+      thrust_wind_010: 842300846
+      thrust_wind_011: 1671833602
+      thrust_wind_012: -1518355664
+      thrust_wind_013: 2047929795
+      thrust_wind_014: -1587119790
+      thrust_wind_015: -2117742240
+      thrust_wind_016: 536115531
+      thrust_wind_017: 423160350
+      thrust_wind_018: 1237466642
+      thrust_wind_019: -340902574
+      thrust_wind_020: 827975002
+      thrust_wind_021: -1684530980
+      thrust_wind_022: -133675193
+      thrust_wind_023: 1988251118
+      thrust_wind_1: 3146125689281060529
+      thrust_wind_10: -7280441304873579990
+      thrust_wind_11: -224519644144220862
+      thrust_wind_12: 7774238593874791102
+      thrust_wind_13: 5253973332710552091
+      thrust_wind_14: 7369776509971398989
+      thrust_wind_15: -5641982290977248820
+      thrust_wind_16: 7896718552687714548
+      thrust_wind_17: -3310449278275736040
+      thrust_wind_18: -3250344001635402976
+      thrust_wind_19: 118988341646978336
+      thrust_wind_2: 8577761459493293270
+      thrust_wind_20: 8606393874051264955
+      thrust_wind_21: 3012456343147829652
+      thrust_wind_22: 5421708130646754279
+      thrust_wind_23: 5020066286706340800
+      thrust_wind_24: 11544364210822942
+      thrust_wind_25: 477552108847113764
+      thrust_wind_26: -2407911967605504560
+      thrust_wind_27: 5726488062799450254
+      thrust_wind_28: 3259221189638808719
+      thrust_wind_29: -3041471962670122431
+      thrust_wind_3: 4333400546140608151
+      thrust_wind_30: 6969303208145530812
+      thrust_wind_31: -7403250813382386679
+      thrust_wind_32: 1160620866212216603
+      thrust_wind_33: 6766910422775415527
+      thrust_wind_34: -8283611442976467119
+      thrust_wind_35: -7475717427578368003
+      thrust_wind_36: -6636753057478526057
+      thrust_wind_37: 138991083574065583
+      thrust_wind_38: 1612077554528374690
+      thrust_wind_39: -6200223805005203622
+      thrust_wind_4: 6589174430258288240
+      thrust_wind_40: 419718303662561778
+      thrust_wind_41: 3240367328300002725
+      thrust_wind_42: 2851524003876221916
+      thrust_wind_43: 5725461065047195414
+      thrust_wind_44: -3289669523623395213
+      thrust_wind_45: 9142289000430058937
+      thrust_wind_46: 6326242049448782575
+      thrust_wind_47: -2097035907211152315
+      thrust_wind_48: 8964150763941176656
+      thrust_wind_49: -8657292070315993746
+      thrust_wind_5: -84676637715782226
+      thrust_wind_50: 8736224283883910551
+      thrust_wind_51: -7859554820722922829
+      thrust_wind_52: -2496752011796290567
+      thrust_wind_53: 8517284358984517440
+      thrust_wind_54: 8221814889614953565
+      thrust_wind_55: -3347447544372517248
+      thrust_wind_56: 6946831995109257227
+      thrust_wind_57: 844575015109661936
+      thrust_wind_58: -6891094010682399860
+      thrust_wind_59: -3984339510547489437
+      thrust_wind_6: 995178109336535175
+      thrust_wind_60: 2393073812048326117
+      thrust_wind_61: -2771959159428660338
+      thrust_wind_62: 4021352997556958646
+      thrust_wind_63: 1949881063381896966
+      thrust_wind_64: -251465769170585198
+      thrust_wind_65: 323200895917867006
+      thrust_wind_66: -2341292321213714160
+      thrust_wind_67: -383959102894668632
+      thrust_wind_68: -5907247477967079119
+      thrust_wind_69: 1505159144760989270
+      thrust_wind_7: 278281395409647369
+      thrust_wind_70: -4685185108063964723
+      thrust_wind_71: 3540408058506461124
+      thrust_wind_72: 6456306054502949635
+      thrust_wind_73: 2172376275724745209
+      thrust_wind_74: 7615186580411594663
+      thrust_wind_75: -7554743681179907864
+      thrust_wind_76: 7526634651311461952
+      thrust_wind_77: 2282971485405993148
+      thrust_wind_8: 4803865626221134609
+      thrust_wind_9: -4003704325553000616
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

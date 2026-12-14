@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb2c21d6f016b44d8437b48e66b136a, type: 3}
+  m_Name: Ch1_M3
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.HistoricalMissionData
+  missionId: Ch1_M3
+  chapterNumber: 1
+  missionIndexInChapter: 3
+  chapterTitle: "Ch\u01B0\u01A1ng 1 \u2014 Th\xE0nh C\u1ED5 & R\u1EEBng \u0110\u1ECF"
+  missionTitle: "\u0110i\u1EC7n Th\u1EDD H\xF3a \u0110\xE1"
+  historicalDate: "\u0110\xEAm 16/09/N\u0103m 412 K\u1EF7 Nguy\xEAn Tro T\xE0n"
+  historicalSubtitle: "\u0110\xEAm Gi\u1EA3i \u1EA4n \u0110i\u1EC7n Th\u1EDD H\xF3a \u0110\xE1"
+  missionMode: 3
+  sceneName: Ch1_M3_MedusaSanctum
+  recommendedMinLevel: 13
+  recommendedMaxLevel: 18
+  rewardExp: 720
+  rewardGold: 380
+  rewardRelicId: relic_ch1_stone_seal
+  rewardRelicName: "M\u1EA3nh C\u1ED5 V\u1EADt 1/4 \u2014 M\u1EA3nh K\xFD \u1EE8c Th\u1EA1ch \u1EA4n"
+  requiredMissionIds:
+  - Ch1_M2
+  requiredRelicCount: 0
+  storySummary: "Ti\u1EBFn v\xE0o th\xE1nh \u0111i\u1EC7n \u0111\xE1 c\u1ED5, \u0111\xE1nh b\u1EA1i Ti\xEAn Phong Tr\u1EA5n C\u1EEDa r\u1ED3i h\u1EA1 g\u1EE5c N\u1EEF Ho\xE0ng H\xF3a \u0110\xE1 Medusa (2 giai \u0111o\u1EA1n) \u0111\u1EC3 \u0111o\u1EA1t M\u1EA3nh C\u1ED5 V\u1EADt th\u1EE9 nh\u1EA5t."
+  preMissionDialogue: "Medusa: \"L\u1EA1i th\xEAm l\u0169 s\xE2u b\u1ECD mang m\xF9i \xE1nh s\xE1ng gi\u1EA3 t\u1EA1o t\xECm \u0111\u1EBFn b\u1EC7 th\u1EDD... H\xE3y h\xF3a \u0111\xE1 c\xF9ng \u0111\xE1m ti\u1EC1n b\u1ED1i \u0111i!\""
+  postMissionDialogue: "Medusa: \"\u0110\xF4i c\xE1nh v\xE0ng d\u1EABn \u0111\u01B0\u1EDDng sau l\u01B0ng c\xE1c ng\u01B0\u01A1i t\u1EEBng t\u1EDBi \u0111\xE2y h\xE0ng tr\u0103m n\u0103m tr\u01B0\u1EDBc... H\u1EAFn kh\xF4ng ph\u1EA3i v\u1ECB c\u1EE9u tinh...\""

@@ -1,0 +1,943 @@
+fileFormatVersion: 2
+guid: 1f4e063585a1a084e845706ff4288fdb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3811887990818592769
+    second: warden_bone_hand_0
+  - first:
+      213: -3395689906560076310
+    second: warden_bone_hand_1
+  - first:
+      213: 2288291084732632772
+    second: warden_bone_hand_2
+  - first:
+      213: 4555115078780808601
+    second: warden_bone_hand_3
+  - first:
+      213: 6428153233088702246
+    second: warden_bone_hand_4
+  - first:
+      213: 6632333491486568098
+    second: warden_bone_hand_5
+  - first:
+      213: 6299283055376060356
+    second: warden_bone_hand_6
+  - first:
+      213: 1735321378217067735
+    second: warden_bone_hand_7
+  - first:
+      213: 4702860126731140388
+    second: warden_bone_hand_8
+  - first:
+      213: 6541928464939583630
+    second: warden_bone_hand_9
+  - first:
+      213: 9130753739725431794
+    second: warden_bone_hand_10
+  - first:
+      213: -6513131107720771358
+    second: warden_bone_hand_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: warden_bone_hand_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5b68e43924909a4c9d56d3f52d80cbf
+      internalID: -2109319301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_001
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 720
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27d7a8d6c33256e4bbbef244c53ecc5f
+      internalID: 1791101878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_002
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 720
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c3735170bc1c714dbc969d406a3d8d0
+      internalID: -1633946793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_003
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 720
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce1dc72fba559bf4596287fdaca70902
+      internalID: -1376030720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_004
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 720
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65a62900636036c4483491ae5250af42
+      internalID: 182696945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_005
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 720
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73998b0549a5a5d4ba09bec62c3892ff
+      internalID: 1083612159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d0d22bc877687a4c8158d17295cef4f
+      internalID: -1412568132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_007
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0acd1566c58386a4daac9a64cb13f0b2
+      internalID: -100839739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_008
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38eedc9c90ac53e45877b442be2f3df0
+      internalID: 787784597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_009
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c87ea015a60762c4781a0077de1fb020
+      internalID: -1176066442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_010
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 914269d8906365a40832bb9b9108765f
+      internalID: 1978820800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_011
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 576
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b6dd1dfcddc97b419fdbcb2508464e7
+      internalID: -1528604753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fab58f9791c19e40931af0f2dca06d7
+      internalID: -1248910383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_013
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42fbc419e56a136459f6e7b7b971002f
+      internalID: -1645731278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_014
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32a86989bfbefad4794860db6faef998
+      internalID: -302670489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_015
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4caa1576d3c422a4d9b8de57a951563c
+      internalID: -1664398344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_016
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dacc7622e2123d64692db4088bdcee8e
+      internalID: -1837116281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_017
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 432
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45faedbf45c68e746ad8e735f0e910a1
+      internalID: -52916491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07fa8e1e16f688d44a163287ddcd2676
+      internalID: 1104832941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_019
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb16f2b41064a694bbb4156c4d630a32
+      internalID: 443620173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_020
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 358307e6c25fa8e42b5085335e382683
+      internalID: -795152134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_021
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94de1c09bec07a94bb46399243cb46a2
+      internalID: 109931560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_022
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24241531ca5d52b4595f225b8f2fc3a7
+      internalID: -1354503714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_023
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 288
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c03c05d724a9674cb3f21d1f719322d
+      internalID: 180222449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ff5bb5927541514cabe28ca9bbc199e
+      internalID: -959231582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_025
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edc0e265dba5a2141b4a7f6f3234c5c6
+      internalID: -348160481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_026
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbd5c825153eea848b60d844a55d1dcc
+      internalID: 427095463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_027
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 231ecfbce3b8ecc48aeb743eaec90854
+      internalID: -1492781963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_028
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9211e9a552fcf5e40b801123cc4cec3b
+      internalID: -2035693335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_029
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 144
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29bba661f1db00c41a639a23d0461c92
+      internalID: -1245071527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aedba31457da4045bee6a3501e0c538
+      internalID: -71256841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_031
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe71eaf07b33ba04ebe52e92e9ae0737
+      internalID: 40762686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warden_bone_hand_032
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 176
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b2548dda636fed4aaf4bbe8936cd708
+      internalID: 525625958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b5cddc39e09a80847a03d0e9d6c19a9c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      warden_bone_hand_0: -3811887990818592769
+      warden_bone_hand_000: -2109319301
+      warden_bone_hand_001: 1791101878
+      warden_bone_hand_002: -1633946793
+      warden_bone_hand_003: -1376030720
+      warden_bone_hand_004: 182696945
+      warden_bone_hand_005: 1083612159
+      warden_bone_hand_006: -1412568132
+      warden_bone_hand_007: -100839739
+      warden_bone_hand_008: 787784597
+      warden_bone_hand_009: -1176066442
+      warden_bone_hand_010: 1978820800
+      warden_bone_hand_011: -1528604753
+      warden_bone_hand_012: -1248910383
+      warden_bone_hand_013: -1645731278
+      warden_bone_hand_014: -302670489
+      warden_bone_hand_015: -1664398344
+      warden_bone_hand_016: -1837116281
+      warden_bone_hand_017: -52916491
+      warden_bone_hand_018: 1104832941
+      warden_bone_hand_019: 443620173
+      warden_bone_hand_020: -795152134
+      warden_bone_hand_021: 109931560
+      warden_bone_hand_022: -1354503714
+      warden_bone_hand_023: 180222449
+      warden_bone_hand_024: -959231582
+      warden_bone_hand_025: -348160481
+      warden_bone_hand_026: 427095463
+      warden_bone_hand_027: -1492781963
+      warden_bone_hand_028: -2035693335
+      warden_bone_hand_029: -1245071527
+      warden_bone_hand_030: -71256841
+      warden_bone_hand_031: 40762686
+      warden_bone_hand_032: 525625958
+      warden_bone_hand_033: -1679414100
+      warden_bone_hand_034: -391450763
+      warden_bone_hand_035: 2107731360
+      warden_bone_hand_036: -1679623784
+      warden_bone_hand_1: -3395689906560076310
+      warden_bone_hand_10: 9130753739725431794
+      warden_bone_hand_11: -6513131107720771358
+      warden_bone_hand_2: 2288291084732632772
+      warden_bone_hand_3: 4555115078780808601
+      warden_bone_hand_4: 6428153233088702246
+      warden_bone_hand_5: 6632333491486568098
+      warden_bone_hand_6: 6299283055376060356
+      warden_bone_hand_7: 1735321378217067735
+      warden_bone_hand_8: 4702860126731140388
+      warden_bone_hand_9: 6541928464939583630
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

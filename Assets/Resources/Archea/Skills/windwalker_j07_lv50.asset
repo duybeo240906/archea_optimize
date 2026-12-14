@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: windwalker_j07_lv50
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: windwalker_j07_lv50
+  displayName: "Thi\xEAn Phong D\u1EF1c V\u0169"
+  description: "3.8 AD + 1.2 AP, v\xF9ng 7.0m. H\xF3a th\xE0nh lu\u1ED3ng gi\xF3 ch\u1EDBp l\u01B0\u1EDBt ch\xE9m zic-zac 5 l\u1EA7n qua to\xE0n b\u1ED9 m\u1EE5c ti\xEAu trong v\xF9ng r\u1ED3i \u0111\xE1p xu\u1ED1ng tung ch\u01B0\u1EDFng k\u1EBFt."
+  icon: {fileID: 21300000, guid: 16a161dfe0fe3b24394feaf5feee9e57, type: 3}
+  ownerClass: 1
+  ownerJob: 5
+  requiredLevel: 50
+  category: 1
+  baseCooldown: 21
+  adRatio: 3.8
+  apRatio: 1.2
+  damageType: 0
+  executionArchetype: 2
+  scalingPerLevel: 0.13
+  range: 7
+  vfxColor: {r: 0.45, g: 1, b: 0.78, a: 1}
+  vfxAssetId: melee/dagger-flurry
+  windup: 0.18
+  hitStop: 0.14
+  shake: 0.22
+  recovery: 0.24
+  allowAirCast: 1
+  requiresTargetPoint: 1

@@ -1,0 +1,1656 @@
+fileFormatVersion: 2
+guid: be724828f62dec346b3e97505a90f8ac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4585145024030571965
+    second: status_haste_0
+  - first:
+      213: -2710469900585790657
+    second: status_haste_1
+  - first:
+      213: -55350256519094892
+    second: status_haste_2
+  - first:
+      213: 1661094240605733040
+    second: status_haste_3
+  - first:
+      213: 1374836365648600322
+    second: status_haste_4
+  - first:
+      213: -1830915111394776598
+    second: status_haste_5
+  - first:
+      213: 5022423524386280915
+    second: status_haste_6
+  - first:
+      213: -3132563149519735218
+    second: status_haste_7
+  - first:
+      213: -5702781033165212571
+    second: status_haste_8
+  - first:
+      213: -936793912136397789
+    second: status_haste_9
+  - first:
+      213: -3606679528291077700
+    second: status_haste_10
+  - first:
+      213: -1237615964787717098
+    second: status_haste_11
+  - first:
+      213: 1082576888417863471
+    second: status_haste_12
+  - first:
+      213: -3977771865094837971
+    second: status_haste_13
+  - first:
+      213: 5342441654827770270
+    second: status_haste_14
+  - first:
+      213: -242494046813407708
+    second: status_haste_15
+  - first:
+      213: -5877970713089037160
+    second: status_haste_16
+  - first:
+      213: 6361608305392582871
+    second: status_haste_17
+  - first:
+      213: 7257048600813731212
+    second: status_haste_18
+  - first:
+      213: 8510229831170654665
+    second: status_haste_19
+  - first:
+      213: -2319394405433491105
+    second: status_haste_20
+  - first:
+      213: 4025069436980245162
+    second: status_haste_21
+  - first:
+      213: 6375491556144500844
+    second: status_haste_22
+  - first:
+      213: -2604465714935721852
+    second: status_haste_23
+  - first:
+      213: 3797227395883264404
+    second: status_haste_24
+  - first:
+      213: 3528913609083695443
+    second: status_haste_25
+  - first:
+      213: 5102848597810439009
+    second: status_haste_26
+  - first:
+      213: 2013328932789895273
+    second: status_haste_27
+  - first:
+      213: 2831682256601097337
+    second: status_haste_28
+  - first:
+      213: -9017638785094367927
+    second: status_haste_29
+  - first:
+      213: -6060013161172482072
+    second: status_haste_30
+  - first:
+      213: 8498695562800587506
+    second: status_haste_31
+  - first:
+      213: 7784887041656427119
+    second: status_haste_32
+  - first:
+      213: 3014079190606190235
+    second: status_haste_33
+  - first:
+      213: -2320984195625741227
+    second: status_haste_34
+  - first:
+      213: -1980271766567934608
+    second: status_haste_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: status_haste_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ba09f6f471bd6e4e9608ae9307e1419
+      internalID: -1954477422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_001
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be9bd781a59050b4f9fae308efdc054c
+      internalID: -1791630164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_002
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8da44c3a807b3b44fa8257b4964df397
+      internalID: -151673818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_003
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f880f318a848d3469b8f3b4eea712e7
+      internalID: 1004339781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_004
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdcc3b7faf85030408fe84875cfe8b69
+      internalID: -1853743183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_005
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd5624ea615e5b54594de3beceb91bfb
+      internalID: 1103425094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_006
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffd0769430c05b4499d1b46ef4f5800e
+      internalID: -1328140201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_007
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99c545b07c8510f408217413a3cb4003
+      internalID: 1836358458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 450aeff0da5952c48b44ebc4886df6f7
+      internalID: 1916915243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_009
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a595c207e93d3240ac00dc5126d6661
+      internalID: -1194217104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_010
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98f60f55a1b0f6949920ba21ac17edaa
+      internalID: -460349062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_011
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 356ecce5b76c6474caf062e621313b86
+      internalID: -567609345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_012
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09ace02b1556cf34e9ba9b0891603a77
+      internalID: -713328685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_013
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a68c277534a24e343a037f189cead99d
+      internalID: -1295806698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_014
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da966178b439f504db461eec550ca99c
+      internalID: 789593953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_015
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d6315f6bb9a0524d99fae8739558f86
+      internalID: -1145340796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 573f5bb421fc4a644baf42313cbb1ff2
+      internalID: -219376981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_017
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89d60960393aa5c4b94a0c6e074858c0
+      internalID: -305906552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_018
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 426a7004fee43e04d96585fcf854139b
+      internalID: -326147541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_019
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f92655870379434da4f11ebc9ffbbb3
+      internalID: 1062274221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_020
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 353996ea5dbac5f4bb5bc61fb3762272
+      internalID: 2080069785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_021
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 898f42d4ce0a64b4db1e29bc8f971423
+      internalID: 434360553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_022
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ddc8e1551764134a8ae9eaae01f60ff
+      internalID: -668204026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_023
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce17f85e56e720e429ba94e03762fa4d
+      internalID: -1257224191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c44b26a94999abf4c9d36523e45e64a0
+      internalID: -1506238203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_025
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba6325ae2428dc74887e5ee400d7761b
+      internalID: 1387393646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_026
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcdebc9258349864c9c878c36050f784
+      internalID: 1989774289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_027
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 662396d4bc593b04a8b148dfe6dbdbbe
+      internalID: -194293201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_028
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5e51c0830b63734c91f6bd67dd79bee
+      internalID: 1634304133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_029
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5986345eac5db84aa8edce9116b1780
+      internalID: -1230606286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_030
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fd697180185eac49ba763e15391be40
+      internalID: -557613636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_031
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c03f9d3e9b70b0f4aa7f9e9a1413e4ec
+      internalID: 2092274344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0af1ce3c7757ab4a8a9e11a11c91165
+      internalID: 138358844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_033
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82b1da3b56db3164597d292dffe10fc9
+      internalID: -1677622234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_034
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f332fb54cf991e4449e387c53fbaec81
+      internalID: 653682391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_035
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 237c160d6d9ba9d4db817e9a04bab272
+      internalID: 757948893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_036
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f074a49733459954e84e4004ea7fa8a8
+      internalID: -1206282268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_037
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b36d388dd13a63489aae8e89daad809
+      internalID: 1562961876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_038
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9500cc3c4f19b7498fcfb8717ed1dd8
+      internalID: 1690184136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_039
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1382178f4c42ef4f8567950d70d3b62
+      internalID: -1719914320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acfe18ad55f71404bb149b678efac190
+      internalID: -1830065983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_041
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ccf0773b85024441a36d75f1ed954ee
+      internalID: 1239101684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_042
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01d5734d920c05c4f963400d533350ea
+      internalID: -879272483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_043
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cc8177608e8e4a44bcc6198a74bade7
+      internalID: 1036781103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_044
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d7ccaea607a4464cbb49c557277f859
+      internalID: -1522973999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_045
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da4a117619e422241b85ff14287a6cf1
+      internalID: 1191589691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_046
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a64500b5944854cb5e46788a4bd922
+      internalID: -1086964790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_047
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: affae8c239b7e6e418c80063a4bc9c75
+      internalID: -147055860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94c8680ec8c278e4a8d05a8e54a52613
+      internalID: -1212583385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_049
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d456da5ceaa1f8844a1c318ac7ea6aff
+      internalID: 357930486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_050
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0f37a92009eed0469e42fb1b48a12e7
+      internalID: -405884256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_051
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aab408b568b669441947b9ce7d06db6a
+      internalID: -332667242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_052
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec3670a5792d8349932b2c10ce6d95e
+      internalID: -143597432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_053
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 829a727512712b04d87228cb087390da
+      internalID: 1794099455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_054
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d921b400d578ce44f820d6641abed071
+      internalID: 504834677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_055
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e9a9f75e869f8b4794fe99ffc6bd42a
+      internalID: -1261656867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fdd44f33793841459e28e9685c8e87a
+      internalID: 72871810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_057
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e774bc9af036d841bb5065d5ef7c668
+      internalID: 2119187043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_058
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5720e879935e5f140a1bcd6ffa316fc6
+      internalID: -1416041413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_haste_059
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cd3cfbcfd6ea9e44bdd1fafe18ed534
+      internalID: -1226181407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b6c61c2d22585ba48998e53e4e2b1a8d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      status_haste_0: -4585145024030571965
+      status_haste_000: -1954477422
+      status_haste_001: -1791630164
+      status_haste_002: -151673818
+      status_haste_003: 1004339781
+      status_haste_004: -1853743183
+      status_haste_005: 1103425094
+      status_haste_006: -1328140201
+      status_haste_007: 1836358458
+      status_haste_008: 1916915243
+      status_haste_009: -1194217104
+      status_haste_010: -460349062
+      status_haste_011: -567609345
+      status_haste_012: -713328685
+      status_haste_013: -1295806698
+      status_haste_014: 789593953
+      status_haste_015: -1145340796
+      status_haste_016: -219376981
+      status_haste_017: -305906552
+      status_haste_018: -326147541
+      status_haste_019: 1062274221
+      status_haste_020: 2080069785
+      status_haste_021: 434360553
+      status_haste_022: -668204026
+      status_haste_023: -1257224191
+      status_haste_024: -1506238203
+      status_haste_025: 1387393646
+      status_haste_026: 1989774289
+      status_haste_027: -194293201
+      status_haste_028: 1634304133
+      status_haste_029: -1230606286
+      status_haste_030: -557613636
+      status_haste_031: 2092274344
+      status_haste_032: 138358844
+      status_haste_033: -1677622234
+      status_haste_034: 653682391
+      status_haste_035: 757948893
+      status_haste_036: -1206282268
+      status_haste_037: 1562961876
+      status_haste_038: 1690184136
+      status_haste_039: -1719914320
+      status_haste_040: -1830065983
+      status_haste_041: 1239101684
+      status_haste_042: -879272483
+      status_haste_043: 1036781103
+      status_haste_044: -1522973999
+      status_haste_045: 1191589691
+      status_haste_046: -1086964790
+      status_haste_047: -147055860
+      status_haste_048: -1212583385
+      status_haste_049: 357930486
+      status_haste_050: -405884256
+      status_haste_051: -332667242
+      status_haste_052: -143597432
+      status_haste_053: 1794099455
+      status_haste_054: 504834677
+      status_haste_055: -1261656867
+      status_haste_056: 72871810
+      status_haste_057: 2119187043
+      status_haste_058: -1416041413
+      status_haste_059: -1226181407
+      status_haste_1: -2710469900585790657
+      status_haste_10: -3606679528291077700
+      status_haste_11: -1237615964787717098
+      status_haste_12: 1082576888417863471
+      status_haste_13: -3977771865094837971
+      status_haste_14: 5342441654827770270
+      status_haste_15: -242494046813407708
+      status_haste_16: -5877970713089037160
+      status_haste_17: 6361608305392582871
+      status_haste_18: 7257048600813731212
+      status_haste_19: 8510229831170654665
+      status_haste_2: -55350256519094892
+      status_haste_20: -2319394405433491105
+      status_haste_21: 4025069436980245162
+      status_haste_22: 6375491556144500844
+      status_haste_23: -2604465714935721852
+      status_haste_24: 3797227395883264404
+      status_haste_25: 3528913609083695443
+      status_haste_26: 5102848597810439009
+      status_haste_27: 2013328932789895273
+      status_haste_28: 2831682256601097337
+      status_haste_29: -9017638785094367927
+      status_haste_3: 1661094240605733040
+      status_haste_30: -6060013161172482072
+      status_haste_31: 8498695562800587506
+      status_haste_32: 7784887041656427119
+      status_haste_33: 3014079190606190235
+      status_haste_34: -2320984195625741227
+      status_haste_35: -1980271766567934608
+      status_haste_4: 1374836365648600322
+      status_haste_5: -1830915111394776598
+      status_haste_6: 5022423524386280915
+      status_haste_7: -3132563149519735218
+      status_haste_8: -5702781033165212571
+      status_haste_9: -936793912136397789
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

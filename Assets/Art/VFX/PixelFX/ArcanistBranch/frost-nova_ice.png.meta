@@ -1,0 +1,3458 @@
+fileFormatVersion: 2
+guid: 217069a60ccdf6f4780c45a3fdf0a4fb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8360100804003623882
+    second: frost-nova_ice_0
+  - first:
+      213: -369650857350110451
+    second: frost-nova_ice_1
+  - first:
+      213: -269598390875951175
+    second: frost-nova_ice_2
+  - first:
+      213: 7287333771419201006
+    second: frost-nova_ice_3
+  - first:
+      213: 6496893250044901074
+    second: frost-nova_ice_4
+  - first:
+      213: -436764381094453872
+    second: frost-nova_ice_5
+  - first:
+      213: 6895413643305460152
+    second: frost-nova_ice_6
+  - first:
+      213: 5931341978911397512
+    second: frost-nova_ice_7
+  - first:
+      213: 8229574040197661872
+    second: frost-nova_ice_8
+  - first:
+      213: -7791896125568194707
+    second: frost-nova_ice_9
+  - first:
+      213: -3793209670799817980
+    second: frost-nova_ice_10
+  - first:
+      213: 2824554110576885964
+    second: frost-nova_ice_11
+  - first:
+      213: -6494401309603586045
+    second: frost-nova_ice_12
+  - first:
+      213: -6039620428592836627
+    second: frost-nova_ice_13
+  - first:
+      213: 3073533533279104585
+    second: frost-nova_ice_14
+  - first:
+      213: -5738825281869136948
+    second: frost-nova_ice_15
+  - first:
+      213: 2017601825094854423
+    second: frost-nova_ice_16
+  - first:
+      213: -457724065626266369
+    second: frost-nova_ice_17
+  - first:
+      213: 3077803473831176733
+    second: frost-nova_ice_18
+  - first:
+      213: -5945842935921187271
+    second: frost-nova_ice_19
+  - first:
+      213: -6728327224578065367
+    second: frost-nova_ice_20
+  - first:
+      213: 1687648697329450072
+    second: frost-nova_ice_21
+  - first:
+      213: 3924338986732782283
+    second: frost-nova_ice_22
+  - first:
+      213: 8349476856452830045
+    second: frost-nova_ice_23
+  - first:
+      213: -1759057252711614569
+    second: frost-nova_ice_24
+  - first:
+      213: 1801060219044965841
+    second: frost-nova_ice_25
+  - first:
+      213: -7235237247425044175
+    second: frost-nova_ice_26
+  - first:
+      213: 9038366376689940588
+    second: frost-nova_ice_27
+  - first:
+      213: 3050391433625537382
+    second: frost-nova_ice_28
+  - first:
+      213: 1491079991348853924
+    second: frost-nova_ice_29
+  - first:
+      213: -2025442802744328632
+    second: frost-nova_ice_30
+  - first:
+      213: -4408091221382795486
+    second: frost-nova_ice_31
+  - first:
+      213: 2334763466599391444
+    second: frost-nova_ice_32
+  - first:
+      213: 4091153540942680674
+    second: frost-nova_ice_33
+  - first:
+      213: 581742979664330268
+    second: frost-nova_ice_34
+  - first:
+      213: 6062099172569247422
+    second: frost-nova_ice_35
+  - first:
+      213: -1649945941489730585
+    second: frost-nova_ice_36
+  - first:
+      213: -6613621831793279092
+    second: frost-nova_ice_37
+  - first:
+      213: -99473589093651548
+    second: frost-nova_ice_38
+  - first:
+      213: -5190949840964435457
+    second: frost-nova_ice_39
+  - first:
+      213: 4635964528814366663
+    second: frost-nova_ice_40
+  - first:
+      213: -1778562376739392969
+    second: frost-nova_ice_41
+  - first:
+      213: 4785866272071291264
+    second: frost-nova_ice_42
+  - first:
+      213: -5758356384959937468
+    second: frost-nova_ice_43
+  - first:
+      213: 7316800461889110967
+    second: frost-nova_ice_44
+  - first:
+      213: -912586496004471423
+    second: frost-nova_ice_45
+  - first:
+      213: 5631466446457420971
+    second: frost-nova_ice_46
+  - first:
+      213: 1717141769162168351
+    second: frost-nova_ice_47
+  - first:
+      213: 2635164009108529959
+    second: frost-nova_ice_48
+  - first:
+      213: 7057351677845426327
+    second: frost-nova_ice_49
+  - first:
+      213: -3337463954921818849
+    second: frost-nova_ice_50
+  - first:
+      213: 7927509069466241356
+    second: frost-nova_ice_51
+  - first:
+      213: 773179396081465409
+    second: frost-nova_ice_52
+  - first:
+      213: -2302939052183762784
+    second: frost-nova_ice_53
+  - first:
+      213: -5475695162854962300
+    second: frost-nova_ice_54
+  - first:
+      213: -8506576353109197048
+    second: frost-nova_ice_55
+  - first:
+      213: -2641998978438917229
+    second: frost-nova_ice_56
+  - first:
+      213: 4158863776891151589
+    second: frost-nova_ice_57
+  - first:
+      213: 4249559008625523009
+    second: frost-nova_ice_58
+  - first:
+      213: 636126648203878980
+    second: frost-nova_ice_59
+  - first:
+      213: 4039049321552645133
+    second: frost-nova_ice_60
+  - first:
+      213: 5366789371036992602
+    second: frost-nova_ice_61
+  - first:
+      213: -1407966757055049310
+    second: frost-nova_ice_62
+  - first:
+      213: -6349335944469479210
+    second: frost-nova_ice_63
+  - first:
+      213: 2336644904618703349
+    second: frost-nova_ice_64
+  - first:
+      213: 3826874136896839052
+    second: frost-nova_ice_65
+  - first:
+      213: -3593745222111490368
+    second: frost-nova_ice_66
+  - first:
+      213: 9046432420325274172
+    second: frost-nova_ice_67
+  - first:
+      213: -6514436004010341175
+    second: frost-nova_ice_68
+  - first:
+      213: -8133586349823671545
+    second: frost-nova_ice_69
+  - first:
+      213: 2881931283211385889
+    second: frost-nova_ice_70
+  - first:
+      213: -591188232086431922
+    second: frost-nova_ice_71
+  - first:
+      213: 7550187209468501595
+    second: frost-nova_ice_72
+  - first:
+      213: 5660482396981009053
+    second: frost-nova_ice_73
+  - first:
+      213: -5756913124621369463
+    second: frost-nova_ice_74
+  - first:
+      213: -2764737452545589823
+    second: frost-nova_ice_75
+  - first:
+      213: 5293658407538728904
+    second: frost-nova_ice_76
+  - first:
+      213: -8886585092545613786
+    second: frost-nova_ice_77
+  - first:
+      213: 3862700419094344155
+    second: frost-nova_ice_78
+  - first:
+      213: 690892868296019832
+    second: frost-nova_ice_79
+  - first:
+      213: 537370046016811775
+    second: frost-nova_ice_80
+  - first:
+      213: 9057760606408277466
+    second: frost-nova_ice_81
+  - first:
+      213: -388788026667139356
+    second: frost-nova_ice_82
+  - first:
+      213: -8228460242085708839
+    second: frost-nova_ice_83
+  - first:
+      213: -2460730842394958135
+    second: frost-nova_ice_84
+  - first:
+      213: -1329632393796534532
+    second: frost-nova_ice_85
+  - first:
+      213: -4419536363167492042
+    second: frost-nova_ice_86
+  - first:
+      213: 7055645683190620638
+    second: frost-nova_ice_87
+  - first:
+      213: 6274667631048405510
+    second: frost-nova_ice_88
+  - first:
+      213: -176892895542307776
+    second: frost-nova_ice_89
+  - first:
+      213: -880404883070953368
+    second: frost-nova_ice_90
+  - first:
+      213: -7827169984091639803
+    second: frost-nova_ice_91
+  - first:
+      213: 1633064715723386818
+    second: frost-nova_ice_92
+  - first:
+      213: 83045675544539323
+    second: frost-nova_ice_93
+  - first:
+      213: -4851251772872707381
+    second: frost-nova_ice_94
+  - first:
+      213: 6335376087806529429
+    second: frost-nova_ice_95
+  - first:
+      213: 8971498121014176634
+    second: frost-nova_ice_96
+  - first:
+      213: 4105457633309436768
+    second: frost-nova_ice_97
+  - first:
+      213: -8735307611889283352
+    second: frost-nova_ice_98
+  - first:
+      213: -7003271079371569519
+    second: frost-nova_ice_99
+  - first:
+      213: 1820417930515782220
+    second: frost-nova_ice_100
+  - first:
+      213: -5815565251143625037
+    second: frost-nova_ice_101
+  - first:
+      213: 5712088831753820248
+    second: frost-nova_ice_102
+  - first:
+      213: -6864423983026263562
+    second: frost-nova_ice_103
+  - first:
+      213: -5050963999845422342
+    second: frost-nova_ice_104
+  - first:
+      213: -7010073426499826820
+    second: frost-nova_ice_105
+  - first:
+      213: 8818437570672755006
+    second: frost-nova_ice_106
+  - first:
+      213: -8217822026210772368
+    second: frost-nova_ice_107
+  - first:
+      213: 9065264413129372687
+    second: frost-nova_ice_108
+  - first:
+      213: -2078961189451618090
+    second: frost-nova_ice_109
+  - first:
+      213: -7664969788970547996
+    second: frost-nova_ice_110
+  - first:
+      213: -1351302152699853630
+    second: frost-nova_ice_111
+  - first:
+      213: -700971572811371972
+    second: frost-nova_ice_112
+  - first:
+      213: 3461196147676592489
+    second: frost-nova_ice_113
+  - first:
+      213: -5332421864861881082
+    second: frost-nova_ice_114
+  - first:
+      213: 3677461193061429104
+    second: frost-nova_ice_115
+  - first:
+      213: 1972075700432187338
+    second: frost-nova_ice_116
+  - first:
+      213: 103354890364938280
+    second: frost-nova_ice_117
+  - first:
+      213: -8072138165006775168
+    second: frost-nova_ice_118
+  - first:
+      213: 2128872815914088491
+    second: frost-nova_ice_119
+  - first:
+      213: 1362099959870088496
+    second: frost-nova_ice_120
+  - first:
+      213: -6856153565809742870
+    second: frost-nova_ice_121
+  - first:
+      213: -3147563510663359271
+    second: frost-nova_ice_122
+  - first:
+      213: 919037729053075392
+    second: frost-nova_ice_123
+  - first:
+      213: -7080449330170159698
+    second: frost-nova_ice_124
+  - first:
+      213: -1915802329400615127
+    second: frost-nova_ice_125
+  - first:
+      213: -8233993138728606470
+    second: frost-nova_ice_126
+  - first:
+      213: -5346811035346973698
+    second: frost-nova_ice_127
+  - first:
+      213: 743444315517263163
+    second: frost-nova_ice_128
+  - first:
+      213: -642863802901488037
+    second: frost-nova_ice_129
+  - first:
+      213: 6133336727686888196
+    second: frost-nova_ice_130
+  - first:
+      213: 7229538280483433124
+    second: frost-nova_ice_131
+  - first:
+      213: 5459071588192707247
+    second: frost-nova_ice_132
+  - first:
+      213: 4114115810307869803
+    second: frost-nova_ice_133
+  - first:
+      213: -8336781315845718492
+    second: frost-nova_ice_134
+  - first:
+      213: -6007693497776759349
+    second: frost-nova_ice_135
+  - first:
+      213: -3935127324564506527
+    second: frost-nova_ice_136
+  - first:
+      213: -8598547590721944755
+    second: frost-nova_ice_137
+  - first:
+      213: -9106930157874714520
+    second: frost-nova_ice_138
+  - first:
+      213: 1903810390263456401
+    second: frost-nova_ice_139
+  - first:
+      213: 7524479430990077051
+    second: frost-nova_ice_140
+  - first:
+      213: 7391135457814922738
+    second: frost-nova_ice_141
+  - first:
+      213: -1923171578227121797
+    second: frost-nova_ice_142
+  - first:
+      213: -992289079663864593
+    second: frost-nova_ice_143
+  - first:
+      213: 6536637320829752546
+    second: frost-nova_ice_144
+  - first:
+      213: -5905649653903617308
+    second: frost-nova_ice_145
+  - first:
+      213: -670570398350299255
+    second: frost-nova_ice_146
+  - first:
+      213: -578796447315486136
+    second: frost-nova_ice_147
+  - first:
+      213: 6140338299686834333
+    second: frost-nova_ice_148
+  - first:
+      213: 873845785888269048
+    second: frost-nova_ice_149
+  - first:
+      213: -6579795322520700834
+    second: frost-nova_ice_150
+  - first:
+      213: -937776168357942073
+    second: frost-nova_ice_151
+  - first:
+      213: 2549809912960670436
+    second: frost-nova_ice_152
+  - first:
+      213: -185130953406106012
+    second: frost-nova_ice_153
+  - first:
+      213: 5496262830449170739
+    second: frost-nova_ice_154
+  - first:
+      213: -4901324211197146924
+    second: frost-nova_ice_155
+  - first:
+      213: -1431664387069630773
+    second: frost-nova_ice_156
+  - first:
+      213: 3399485227103070311
+    second: frost-nova_ice_157
+  - first:
+      213: 1534203097530125786
+    second: frost-nova_ice_158
+  - first:
+      213: -8013700390847909759
+    second: frost-nova_ice_159
+  - first:
+      213: -914875899015290811
+    second: frost-nova_ice_160
+  - first:
+      213: -2913740608104795478
+    second: frost-nova_ice_161
+  - first:
+      213: 1876903968330518478
+    second: frost-nova_ice_162
+  - first:
+      213: 4517379366910528579
+    second: frost-nova_ice_163
+  - first:
+      213: 715017486781110040
+    second: frost-nova_ice_164
+  - first:
+      213: -6359259275825743847
+    second: frost-nova_ice_165
+  - first:
+      213: 8682569497447615367
+    second: frost-nova_ice_166
+  - first:
+      213: -5877663001105405759
+    second: frost-nova_ice_167
+  - first:
+      213: 5711426267367939367
+    second: frost-nova_ice_168
+  - first:
+      213: -1214227585244062658
+    second: frost-nova_ice_169
+  - first:
+      213: -8685785348783841348
+    second: frost-nova_ice_170
+  - first:
+      213: 2551891757183993670
+    second: frost-nova_ice_171
+  - first:
+      213: 8937858836305462703
+    second: frost-nova_ice_172
+  - first:
+      213: -5517127306171283173
+    second: frost-nova_ice_173
+  - first:
+      213: 2638043011202677721
+    second: frost-nova_ice_174
+  - first:
+      213: 8813197799389996156
+    second: frost-nova_ice_175
+  - first:
+      213: 7757414389046495608
+    second: frost-nova_ice_176
+  - first:
+      213: 329636943477019141
+    second: frost-nova_ice_177
+  - first:
+      213: 2426704906076804577
+    second: frost-nova_ice_178
+  - first:
+      213: -218598314547218346
+    second: frost-nova_ice_179
+  - first:
+      213: 1178897363182975014
+    second: frost-nova_ice_180
+  - first:
+      213: 9170133082278441786
+    second: frost-nova_ice_181
+  - first:
+      213: 1609350659574957700
+    second: frost-nova_ice_182
+  - first:
+      213: 4978366951476532056
+    second: frost-nova_ice_183
+  - first:
+      213: -2046176366694632206
+    second: frost-nova_ice_184
+  - first:
+      213: -70360819984746581
+    second: frost-nova_ice_185
+  - first:
+      213: -8682272728998037555
+    second: frost-nova_ice_186
+  - first:
+      213: -2691183078531917006
+    second: frost-nova_ice_187
+  - first:
+      213: -4558601814882510354
+    second: frost-nova_ice_188
+  - first:
+      213: -6195964801135133092
+    second: frost-nova_ice_189
+  - first:
+      213: 7161311023121568802
+    second: frost-nova_ice_190
+  - first:
+      213: 8397693186298578287
+    second: frost-nova_ice_191
+  - first:
+      213: 1460236074641481407
+    second: frost-nova_ice_192
+  - first:
+      213: -6985649140950418944
+    second: frost-nova_ice_193
+  - first:
+      213: -899094916892823583
+    second: frost-nova_ice_194
+  - first:
+      213: 6860226571605471198
+    second: frost-nova_ice_195
+  - first:
+      213: 7074176761069580783
+    second: frost-nova_ice_196
+  - first:
+      213: 412712624683578163
+    second: frost-nova_ice_197
+  - first:
+      213: -3110507292480522106
+    second: frost-nova_ice_198
+  - first:
+      213: 93266018329151047
+    second: frost-nova_ice_199
+  - first:
+      213: -9069195922435013880
+    second: frost-nova_ice_200
+  - first:
+      213: -2350143851740712780
+    second: frost-nova_ice_201
+  - first:
+      213: 6975621290677039410
+    second: frost-nova_ice_202
+  - first:
+      213: -821928403571454571
+    second: frost-nova_ice_203
+  - first:
+      213: 2803931046198405603
+    second: frost-nova_ice_204
+  - first:
+      213: 3247024774848501652
+    second: frost-nova_ice_205
+  - first:
+      213: 33835944420620230
+    second: frost-nova_ice_206
+  - first:
+      213: 4734060664184353045
+    second: frost-nova_ice_207
+  - first:
+      213: 5547896736261323175
+    second: frost-nova_ice_208
+  - first:
+      213: -5741067537727120745
+    second: frost-nova_ice_209
+  - first:
+      213: 5893463746178601355
+    second: frost-nova_ice_210
+  - first:
+      213: 4934708226278673196
+    second: frost-nova_ice_211
+  - first:
+      213: 4965236393831901015
+    second: frost-nova_ice_212
+  - first:
+      213: -3920363696049100589
+    second: frost-nova_ice_213
+  - first:
+      213: -7339617771507973592
+    second: frost-nova_ice_214
+  - first:
+      213: -7699439370759041753
+    second: frost-nova_ice_215
+  - first:
+      213: 5713316393036694812
+    second: frost-nova_ice_216
+  - first:
+      213: -8437199457347274948
+    second: frost-nova_ice_217
+  - first:
+      213: 53357220540784974
+    second: frost-nova_ice_218
+  - first:
+      213: 3307497292120914607
+    second: frost-nova_ice_219
+  - first:
+      213: -4633842813971199878
+    second: frost-nova_ice_220
+  - first:
+      213: -8199736592500858744
+    second: frost-nova_ice_221
+  - first:
+      213: 1991750263712490615
+    second: frost-nova_ice_222
+  - first:
+      213: -6166709747001563751
+    second: frost-nova_ice_223
+  - first:
+      213: 3376230983568927660
+    second: frost-nova_ice_224
+  - first:
+      213: 6294215823520784235
+    second: frost-nova_ice_225
+  - first:
+      213: -4819000712345979109
+    second: frost-nova_ice_226
+  - first:
+      213: -3502635002663307366
+    second: frost-nova_ice_227
+  - first:
+      213: -351000859522002354
+    second: frost-nova_ice_228
+  - first:
+      213: 3679985671535159806
+    second: frost-nova_ice_229
+  - first:
+      213: 6675959696167000521
+    second: frost-nova_ice_230
+  - first:
+      213: 9204486785942692996
+    second: frost-nova_ice_231
+  - first:
+      213: -2404186760010445918
+    second: frost-nova_ice_232
+  - first:
+      213: -7068413989790518055
+    second: frost-nova_ice_233
+  - first:
+      213: 6086351895941163101
+    second: frost-nova_ice_234
+  - first:
+      213: -103713116072285542
+    second: frost-nova_ice_235
+  - first:
+      213: 4115724294797081680
+    second: frost-nova_ice_236
+  - first:
+      213: -6822249930978412492
+    second: frost-nova_ice_237
+  - first:
+      213: -3755627967496417794
+    second: frost-nova_ice_238
+  - first:
+      213: -4683027492810000675
+    second: frost-nova_ice_239
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: frost-nova_ice_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2112
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23d293ce0185a8742b81ef4e3e87c442
+      internalID: 79265481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_001
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 2112
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fd3a595d3d5a29488cea0f0b589af55
+      internalID: 1094051280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_002
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 2112
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 473428d365abb4d4fbd58dec97bdcd06
+      internalID: 1685609970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_003
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 2112
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b67417eeb5eac9e4aad80060ad251b39
+      internalID: -236801685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_004
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 2112
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 271b1d6d14aceba42acde132a67241ec
+      internalID: -87394658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_005
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2112
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d5951a15296cd94cacbbe21aae35fcc
+      internalID: -2080501571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_006
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 2112
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc43da3a5c010742a2c83099765485c
+      internalID: 1756524401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_007
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 2112
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68843d39413eead4d8106ae3ff20f6a2
+      internalID: 2138682663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_008
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2112
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 615cf94864f2fac4bbf194e5e9f4f19c
+      internalID: -500492890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1920
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bd3f612cdec6c040a8e7f24bd80ce8c
+      internalID: 3642632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_010
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1920
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51c60c1b68336f74f88e8680b0563b4f
+      internalID: -1493518991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_011
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1920
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1e98a5c848865147909a6db46776b91
+      internalID: 2111624273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_012
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1920
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c7cce7494d82164eb316f818e739863
+      internalID: -652789587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_013
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1920
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3aceebad5b9eb6b47812a41385ea188c
+      internalID: 1309737346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_014
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1920
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82b751afa665382499e56202eab04b14
+      internalID: 1251158054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_015
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1920
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aff73709f0abea4998e624c58fb6031
+      internalID: -461904460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_016
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1920
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e17cdf2b93547f048a0fe78d3c42e2e3
+      internalID: 1364665669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_017
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1920
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f41abbaab83c7448a9f6a0eabbfb87e
+      internalID: 29903117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1728
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59b6292690e2b1140917e03efc87cc3d
+      internalID: 792765976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_019
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1728
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e84e27d455c7e3f469d5e4ff74a14a04
+      internalID: 361665432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_020
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1728
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b06e8033b1439d041b9fa2e11d689571
+      internalID: 671554869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_021
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1728
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06fe5a9a8e1b46b4dac8c7191e50d1b1
+      internalID: 1292344217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_022
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1728
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 650afcb068cea734b87973d46ff5c19e
+      internalID: -1509800215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_023
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1728
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7416ffbf961b3704eb724e01df9b1cc2
+      internalID: 1887675486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_024
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1728
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7795b6d22e7723d4ea5ba27997562670
+      internalID: 1356610358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_025
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1728
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 651c3b3a46883274299d9e6b4fef74ec
+      internalID: -1490751140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_026
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1728
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e1b7fc2842426744ad98d1eb84efdfb
+      internalID: -1447937148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e2d903e0d6eb1a4bab2ecf74ec456ba
+      internalID: 643352243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_028
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1536
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af9f3f7ff95e7d046acc54d0fde7d9c1
+      internalID: 496423304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_029
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1536
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f218a39cfe7e647a34f3ee30adf869
+      internalID: 677115729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_030
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1536
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a0852749c8619b4dae257a7234ed084
+      internalID: 2125571357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_031
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1536
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 316f8678385b4f545b51c540bf63f405
+      internalID: -314191699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_032
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1536
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d47132ad61886c94fb12d1331d7f493b
+      internalID: -1279991412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_033
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1536
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fa576433408d2a4f9355a6f65a0f997
+      internalID: -509511744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_034
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1536
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cdd8e2e575326747b23c8c03957d89c
+      internalID: -1882026642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_035
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ea7ce285e5dbf7439f161957c7c189a
+      internalID: -2051167034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 740a6dac652870346bbf6ec8cca404ee
+      internalID: -1028550714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_037
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1344
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b023a9e05bae925468d750a9f117faed
+      internalID: 1215415227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_038
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1344
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 901a763a7263c32499cde5a2164526a4
+      internalID: 427002802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_039
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1344
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff7b5338f8daff64bb3d96b06c049753
+      internalID: 412621623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_040
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1344
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fc977b1b318a474aaa7584c23105cdf
+      internalID: -1290173315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_041
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1344
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86791af3550e76a41981761321fd2f51
+      internalID: 81233610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_042
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1344
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc4313d1245e3e4f8afe7ef38fc48d0
+      internalID: -1620212948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_043
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1344
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51e078e4c5cf38b4b9a2f1c2002b25f7
+      internalID: -1903806020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_044
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1344
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f52f273a0a412e34f8d1108fe6b56b41
+      internalID: -581417292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43f2427a8b45aa149af3fb854681f1da
+      internalID: -2011780978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_046
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1152
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3546965aa23e5548a22d259c22039b3
+      internalID: -2124875014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_047
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1152
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 710b6d62d544d1a45972ea8f851ac99d
+      internalID: 1860196302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_048
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1152
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ccb7d7735f6c1c4ebc711c1b44b14f3
+      internalID: 1034424224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_049
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1152
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f8da8c0165e0584b973e131cd551117
+      internalID: -156281525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_050
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1152
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74d346baf4e1125418eb1ef9a53c658a
+      internalID: -1288011192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_051
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1152
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 911f10dc7789aab4388be3ad260943bb
+      internalID: 1300340064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_052
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1152
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5c666df6eabe184cbf5ab89690deb7c
+      internalID: 348402305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_053
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1152
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 478edfa4d98234943932589718de2e57
+      internalID: -375852165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aae5564a6cb994d40955c9713ed5d1c0
+      internalID: 179410027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_055
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 960
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64d7bce8e839ac74d8e3e11b3a559cf8
+      internalID: -496741562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_056
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 960
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1b3ad82d3853b840b6c2b2cd2e8463f
+      internalID: -655081710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_057
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 960
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 494942928a23cf3439a646ec66379613
+      internalID: -528288313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_058
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 960
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f73aa09d076852546b8b346d1c931894
+      internalID: 1628286010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_059
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 960
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf390f4f24d42c24db21c4767d1a947d
+      internalID: 844229189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_060
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 960
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad6211af96c2e114eac1cc464702bfec
+      internalID: -660205463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_061
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 960
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ca94158e993690409f5a996b67c8105
+      internalID: 1405222174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_062
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 960
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8c0da786496d294a87e3a2195cf93bb
+      internalID: 2041458937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1453c0e8167a92c49a792ac289bb47a9
+      internalID: 696404028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_064
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 768
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b3620ec5d62c9c4a8119bf31d0a0139
+      internalID: -1284107768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_065
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 768
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09c4876cb441f554087a0a912cfb20dd
+      internalID: -2001692628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_066
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 768
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4a82d762486dde488639b155f2c1368
+      internalID: -533788223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_067
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 768
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 795fc09679dd1344588b21de43a5ff19
+      internalID: -596603545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_068
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 768
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c3406ec50c0c0545b95b1b80cc3f478
+      internalID: -1828124810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_069
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 768
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0849175db16524e43b4d85369b8eba8e
+      internalID: -832127905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_070
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 768
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eea12a6e59d04b49b8ff74970e8d273
+      internalID: -1185452536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_071
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff7d6ef66ba16b6459a281857528cbc9
+      internalID: -84058630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac6b915831a7b9f46be770c95c628e96
+      internalID: -427260178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_073
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 576
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57d842ba6c32a674c9a107117f560159
+      internalID: 1334605372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_074
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 576
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c97554919103b547b0bf23ace69c1cf
+      internalID: -1934479817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_075
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 576
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb621295b614d4d44abc5257a45f8832
+      internalID: 1472789832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_076
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 576
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d4bb424f0da8cd4482267816e0b5f06
+      internalID: -1647281507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_077
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 576
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 950a215f77cf7f742ad61e3213f99def
+      internalID: 1120555373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_078
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 576
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04d403eb5cf652e4fae8567604462728
+      internalID: 1443256197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_079
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 576
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f9f9c6490b7ef5459d943c70b186364
+      internalID: 1784770528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_080
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 576
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aa039f307f12184a9b634271d4cee12
+      internalID: -2074397422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_081
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 040c2961b7c85d04ca8fa06bb175fb86
+      internalID: 1781969440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_082
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 384
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b26be9bf25c50a44a7b6ac081e1c2ff
+      internalID: -939618413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_083
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc98d36b042346b438eaa9dae2dbbbc5
+      internalID: -1913500675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_084
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 384
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2d12aa3d672dfe468df06499042d2e3
+      internalID: 441179746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_085
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c40a9e229a3e6f4a8aa1b9fa4cefebf
+      internalID: 546959469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_086
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 384
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4723e23499fa4d498b029bdd1239539
+      internalID: 2072095360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_087
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 384
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390c6a03e5b417f43ab41b1b6586e3bf
+      internalID: 1447344104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_088
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 384
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27b111242941e0348b7d258e5d81a565
+      internalID: 675072527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_089
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 384
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a9b6cdadc418dc4fb936e30f6a6fae2
+      internalID: 1760850952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 149e988b1da81714e914e3feda39abf3
+      internalID: -653745281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_091
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 192
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75421bffe36e824429b829e4aac73ea0
+      internalID: -1274314426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_092
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c21d9dc240100ed429a5f828531cf50f
+      internalID: -455057534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_093
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 192
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d7346b125a2f0f489701821cadd3306
+      internalID: 1241637863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_094
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 192
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49a5d450b0cdc6348a80701edf9a2bac
+      internalID: 2101485912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_095
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 192
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 905ac75b4f64c3e4fb4f3948e5798a18
+      internalID: 809858312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_096
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 192
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c0bc152360baed499d7e0ed79928f89
+      internalID: 925700862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_097
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 192
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a463d70fab5d6394bb51b034da301e25
+      internalID: 86806974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_098
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 192
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3214ac507f348948b88aaf49a825781
+      internalID: 1587821259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_099
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78da2f7fdd6186742a3ef5d4eea87a69
+      internalID: -2053161849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_100
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7b361f2a93493041bba64bd3a9af33e
+      internalID: 1820417930515782220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_101
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68008e9af2188684c96a5372868c369c
+      internalID: -5815565251143625037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-nova_ice_102
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 288
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bf5f79fcd959a446b0900880b9c6eb9
+      internalID: 5712088831753820248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a7eccd38a16a0954798a38ac2d01caa3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      frost-nova_ice_0: 8360100804003623882
+      frost-nova_ice_000: 79265481
+      frost-nova_ice_001: 1094051280
+      frost-nova_ice_002: 1685609970
+      frost-nova_ice_003: -236801685
+      frost-nova_ice_004: -87394658
+      frost-nova_ice_005: -2080501571
+      frost-nova_ice_006: 1756524401
+      frost-nova_ice_007: 2138682663
+      frost-nova_ice_008: -500492890
+      frost-nova_ice_009: 3642632
+      frost-nova_ice_010: -1493518991
+      frost-nova_ice_011: 2111624273
+      frost-nova_ice_012: -652789587
+      frost-nova_ice_013: 1309737346
+      frost-nova_ice_014: 1251158054
+      frost-nova_ice_015: -461904460
+      frost-nova_ice_016: 1364665669
+      frost-nova_ice_017: 29903117
+      frost-nova_ice_018: 792765976
+      frost-nova_ice_019: 361665432
+      frost-nova_ice_020: 671554869
+      frost-nova_ice_021: 1292344217
+      frost-nova_ice_022: -1509800215
+      frost-nova_ice_023: 1887675486
+      frost-nova_ice_024: 1356610358
+      frost-nova_ice_025: -1490751140
+      frost-nova_ice_026: -1447937148
+      frost-nova_ice_027: 643352243
+      frost-nova_ice_028: 496423304
+      frost-nova_ice_029: 677115729
+      frost-nova_ice_030: 2125571357
+      frost-nova_ice_031: -314191699
+      frost-nova_ice_032: -1279991412
+      frost-nova_ice_033: -509511744
+      frost-nova_ice_034: -1882026642
+      frost-nova_ice_035: -2051167034
+      frost-nova_ice_036: -1028550714
+      frost-nova_ice_037: 1215415227
+      frost-nova_ice_038: 427002802
+      frost-nova_ice_039: 412621623
+      frost-nova_ice_040: -1290173315
+      frost-nova_ice_041: 81233610
+      frost-nova_ice_042: -1620212948
+      frost-nova_ice_043: -1903806020
+      frost-nova_ice_044: -581417292
+      frost-nova_ice_045: -2011780978
+      frost-nova_ice_046: -2124875014
+      frost-nova_ice_047: 1860196302
+      frost-nova_ice_048: 1034424224
+      frost-nova_ice_049: -156281525
+      frost-nova_ice_050: -1288011192
+      frost-nova_ice_051: 1300340064
+      frost-nova_ice_052: 348402305
+      frost-nova_ice_053: -375852165
+      frost-nova_ice_054: 179410027
+      frost-nova_ice_055: -496741562
+      frost-nova_ice_056: -655081710
+      frost-nova_ice_057: -528288313
+      frost-nova_ice_058: 1628286010
+      frost-nova_ice_059: 844229189
+      frost-nova_ice_060: -660205463
+      frost-nova_ice_061: 1405222174
+      frost-nova_ice_062: 2041458937
+      frost-nova_ice_063: 696404028
+      frost-nova_ice_064: -1284107768
+      frost-nova_ice_065: -2001692628
+      frost-nova_ice_066: -533788223
+      frost-nova_ice_067: -596603545
+      frost-nova_ice_068: -1828124810
+      frost-nova_ice_069: -832127905
+      frost-nova_ice_070: -1185452536
+      frost-nova_ice_071: -84058630
+      frost-nova_ice_072: -427260178
+      frost-nova_ice_073: 1334605372
+      frost-nova_ice_074: -1934479817
+      frost-nova_ice_075: 1472789832
+      frost-nova_ice_076: -1647281507
+      frost-nova_ice_077: 1120555373
+      frost-nova_ice_078: 1443256197
+      frost-nova_ice_079: 1784770528
+      frost-nova_ice_080: -2074397422
+      frost-nova_ice_081: 1781969440
+      frost-nova_ice_082: -939618413
+      frost-nova_ice_083: -1913500675
+      frost-nova_ice_084: 441179746
+      frost-nova_ice_085: 546959469
+      frost-nova_ice_086: 2072095360
+      frost-nova_ice_087: 1447344104
+      frost-nova_ice_088: 675072527
+      frost-nova_ice_089: 1760850952
+      frost-nova_ice_090: -653745281
+      frost-nova_ice_091: -1274314426
+      frost-nova_ice_092: -455057534
+      frost-nova_ice_093: 1241637863
+      frost-nova_ice_094: 2101485912
+      frost-nova_ice_095: 809858312
+      frost-nova_ice_096: 925700862
+      frost-nova_ice_097: 86806974
+      frost-nova_ice_098: 1587821259
+      frost-nova_ice_099: -2053161849
+      frost-nova_ice_1: -369650857350110451
+      frost-nova_ice_10: -3793209670799817980
+      frost-nova_ice_100: 1820417930515782220
+      frost-nova_ice_101: -5815565251143625037
+      frost-nova_ice_102: 5712088831753820248
+      frost-nova_ice_103: -6864423983026263562
+      frost-nova_ice_104: -5050963999845422342
+      frost-nova_ice_105: -7010073426499826820
+      frost-nova_ice_106: 8818437570672755006
+      frost-nova_ice_107: -8217822026210772368
+      frost-nova_ice_108: 9065264413129372687
+      frost-nova_ice_109: -2078961189451618090
+      frost-nova_ice_11: 2824554110576885964
+      frost-nova_ice_110: -7664969788970547996
+      frost-nova_ice_111: -1351302152699853630
+      frost-nova_ice_112: -700971572811371972
+      frost-nova_ice_113: 3461196147676592489
+      frost-nova_ice_114: -5332421864861881082
+      frost-nova_ice_115: 3677461193061429104
+      frost-nova_ice_116: 1972075700432187338
+      frost-nova_ice_117: 103354890364938280
+      frost-nova_ice_118: -8072138165006775168
+      frost-nova_ice_119: 2128872815914088491
+      frost-nova_ice_12: -6494401309603586045
+      frost-nova_ice_120: 1362099959870088496
+      frost-nova_ice_121: -6856153565809742870
+      frost-nova_ice_122: -3147563510663359271
+      frost-nova_ice_123: 919037729053075392
+      frost-nova_ice_124: -7080449330170159698
+      frost-nova_ice_125: -1915802329400615127
+      frost-nova_ice_126: -8233993138728606470
+      frost-nova_ice_127: -5346811035346973698
+      frost-nova_ice_128: 743444315517263163
+      frost-nova_ice_129: -642863802901488037
+      frost-nova_ice_13: -6039620428592836627
+      frost-nova_ice_130: 6133336727686888196
+      frost-nova_ice_131: 7229538280483433124
+      frost-nova_ice_132: 5459071588192707247
+      frost-nova_ice_133: 4114115810307869803
+      frost-nova_ice_134: -8336781315845718492
+      frost-nova_ice_135: -6007693497776759349
+      frost-nova_ice_136: -3935127324564506527
+      frost-nova_ice_137: -8598547590721944755
+      frost-nova_ice_138: -9106930157874714520
+      frost-nova_ice_139: 1903810390263456401
+      frost-nova_ice_14: 3073533533279104585
+      frost-nova_ice_140: 7524479430990077051
+      frost-nova_ice_141: 7391135457814922738
+      frost-nova_ice_142: -1923171578227121797
+      frost-nova_ice_143: -992289079663864593
+      frost-nova_ice_144: 6536637320829752546
+      frost-nova_ice_145: -5905649653903617308
+      frost-nova_ice_146: -670570398350299255
+      frost-nova_ice_147: -578796447315486136
+      frost-nova_ice_148: 6140338299686834333
+      frost-nova_ice_149: 873845785888269048
+      frost-nova_ice_15: -5738825281869136948
+      frost-nova_ice_150: -6579795322520700834
+      frost-nova_ice_151: -937776168357942073
+      frost-nova_ice_152: 2549809912960670436
+      frost-nova_ice_153: -185130953406106012
+      frost-nova_ice_154: 5496262830449170739
+      frost-nova_ice_155: -4901324211197146924
+      frost-nova_ice_156: -1431664387069630773
+      frost-nova_ice_157: 3399485227103070311
+      frost-nova_ice_158: 1534203097530125786
+      frost-nova_ice_159: -8013700390847909759
+      frost-nova_ice_16: 2017601825094854423
+      frost-nova_ice_160: -914875899015290811
+      frost-nova_ice_161: -2913740608104795478
+      frost-nova_ice_162: 1876903968330518478
+      frost-nova_ice_163: 4517379366910528579
+      frost-nova_ice_164: 715017486781110040
+      frost-nova_ice_165: -6359259275825743847
+      frost-nova_ice_166: 8682569497447615367
+      frost-nova_ice_167: -5877663001105405759
+      frost-nova_ice_168: 5711426267367939367
+      frost-nova_ice_169: -1214227585244062658
+      frost-nova_ice_17: -457724065626266369
+      frost-nova_ice_170: -8685785348783841348
+      frost-nova_ice_171: 2551891757183993670
+      frost-nova_ice_172: 8937858836305462703
+      frost-nova_ice_173: -5517127306171283173
+      frost-nova_ice_174: 2638043011202677721
+      frost-nova_ice_175: 8813197799389996156
+      frost-nova_ice_176: 7757414389046495608
+      frost-nova_ice_177: 329636943477019141
+      frost-nova_ice_178: 2426704906076804577
+      frost-nova_ice_179: -218598314547218346
+      frost-nova_ice_18: 3077803473831176733
+      frost-nova_ice_180: 1178897363182975014
+      frost-nova_ice_181: 9170133082278441786
+      frost-nova_ice_182: 1609350659574957700
+      frost-nova_ice_183: 4978366951476532056
+      frost-nova_ice_184: -2046176366694632206
+      frost-nova_ice_185: -70360819984746581
+      frost-nova_ice_186: -8682272728998037555
+      frost-nova_ice_187: -2691183078531917006
+      frost-nova_ice_188: -4558601814882510354
+      frost-nova_ice_189: -6195964801135133092
+      frost-nova_ice_19: -5945842935921187271
+      frost-nova_ice_190: 7161311023121568802
+      frost-nova_ice_191: 8397693186298578287
+      frost-nova_ice_192: 1460236074641481407
+      frost-nova_ice_193: -6985649140950418944
+      frost-nova_ice_194: -899094916892823583
+      frost-nova_ice_195: 6860226571605471198
+      frost-nova_ice_196: 7074176761069580783
+      frost-nova_ice_197: 412712624683578163
+      frost-nova_ice_198: -3110507292480522106
+      frost-nova_ice_199: 93266018329151047
+      frost-nova_ice_2: -269598390875951175
+      frost-nova_ice_20: -6728327224578065367
+      frost-nova_ice_200: -9069195922435013880
+      frost-nova_ice_201: -2350143851740712780
+      frost-nova_ice_202: 6975621290677039410
+      frost-nova_ice_203: -821928403571454571
+      frost-nova_ice_204: 2803931046198405603
+      frost-nova_ice_205: 3247024774848501652
+      frost-nova_ice_206: 33835944420620230
+      frost-nova_ice_207: 4734060664184353045
+      frost-nova_ice_208: 5547896736261323175
+      frost-nova_ice_209: -5741067537727120745
+      frost-nova_ice_21: 1687648697329450072
+      frost-nova_ice_210: 5893463746178601355
+      frost-nova_ice_211: 4934708226278673196
+      frost-nova_ice_212: 4965236393831901015
+      frost-nova_ice_213: -3920363696049100589
+      frost-nova_ice_214: -7339617771507973592
+      frost-nova_ice_215: -7699439370759041753
+      frost-nova_ice_216: 5713316393036694812
+      frost-nova_ice_217: -8437199457347274948
+      frost-nova_ice_218: 53357220540784974
+      frost-nova_ice_219: 3307497292120914607
+      frost-nova_ice_22: 3924338986732782283
+      frost-nova_ice_220: -4633842813971199878
+      frost-nova_ice_221: -8199736592500858744
+      frost-nova_ice_222: 1991750263712490615
+      frost-nova_ice_223: -6166709747001563751
+      frost-nova_ice_224: 3376230983568927660
+      frost-nova_ice_225: 6294215823520784235
+      frost-nova_ice_226: -4819000712345979109
+      frost-nova_ice_227: -3502635002663307366
+      frost-nova_ice_228: -351000859522002354
+      frost-nova_ice_229: 3679985671535159806
+      frost-nova_ice_23: 8349476856452830045
+      frost-nova_ice_230: 6675959696167000521
+      frost-nova_ice_231: 9204486785942692996
+      frost-nova_ice_232: -2404186760010445918
+      frost-nova_ice_233: -7068413989790518055
+      frost-nova_ice_234: 6086351895941163101
+      frost-nova_ice_235: -103713116072285542
+      frost-nova_ice_236: 4115724294797081680
+      frost-nova_ice_237: -6822249930978412492
+      frost-nova_ice_238: -3755627967496417794
+      frost-nova_ice_239: -4683027492810000675
+      frost-nova_ice_24: -1759057252711614569
+      frost-nova_ice_25: 1801060219044965841
+      frost-nova_ice_26: -7235237247425044175
+      frost-nova_ice_27: 9038366376689940588
+      frost-nova_ice_28: 3050391433625537382
+      frost-nova_ice_29: 1491079991348853924
+      frost-nova_ice_3: 7287333771419201006
+      frost-nova_ice_30: -2025442802744328632
+      frost-nova_ice_31: -4408091221382795486
+      frost-nova_ice_32: 2334763466599391444
+      frost-nova_ice_33: 4091153540942680674
+      frost-nova_ice_34: 581742979664330268
+      frost-nova_ice_35: 6062099172569247422
+      frost-nova_ice_36: -1649945941489730585
+      frost-nova_ice_37: -6613621831793279092
+      frost-nova_ice_38: -99473589093651548
+      frost-nova_ice_39: -5190949840964435457
+      frost-nova_ice_4: 6496893250044901074
+      frost-nova_ice_40: 4635964528814366663
+      frost-nova_ice_41: -1778562376739392969
+      frost-nova_ice_42: 4785866272071291264
+      frost-nova_ice_43: -5758356384959937468
+      frost-nova_ice_44: 7316800461889110967
+      frost-nova_ice_45: -912586496004471423
+      frost-nova_ice_46: 5631466446457420971
+      frost-nova_ice_47: 1717141769162168351
+      frost-nova_ice_48: 2635164009108529959
+      frost-nova_ice_49: 7057351677845426327
+      frost-nova_ice_5: -436764381094453872
+      frost-nova_ice_50: -3337463954921818849
+      frost-nova_ice_51: 7927509069466241356
+      frost-nova_ice_52: 773179396081465409
+      frost-nova_ice_53: -2302939052183762784
+      frost-nova_ice_54: -5475695162854962300
+      frost-nova_ice_55: -8506576353109197048
+      frost-nova_ice_56: -2641998978438917229
+      frost-nova_ice_57: 4158863776891151589
+      frost-nova_ice_58: 4249559008625523009
+      frost-nova_ice_59: 636126648203878980
+      frost-nova_ice_6: 6895413643305460152
+      frost-nova_ice_60: 4039049321552645133
+      frost-nova_ice_61: 5366789371036992602
+      frost-nova_ice_62: -1407966757055049310
+      frost-nova_ice_63: -6349335944469479210
+      frost-nova_ice_64: 2336644904618703349
+      frost-nova_ice_65: 3826874136896839052
+      frost-nova_ice_66: -3593745222111490368
+      frost-nova_ice_67: 9046432420325274172
+      frost-nova_ice_68: -6514436004010341175
+      frost-nova_ice_69: -8133586349823671545
+      frost-nova_ice_7: 5931341978911397512
+      frost-nova_ice_70: 2881931283211385889
+      frost-nova_ice_71: -591188232086431922
+      frost-nova_ice_72: 7550187209468501595
+      frost-nova_ice_73: 5660482396981009053
+      frost-nova_ice_74: -5756913124621369463
+      frost-nova_ice_75: -2764737452545589823
+      frost-nova_ice_76: 5293658407538728904
+      frost-nova_ice_77: -8886585092545613786
+      frost-nova_ice_78: 3862700419094344155
+      frost-nova_ice_79: 690892868296019832
+      frost-nova_ice_8: 8229574040197661872
+      frost-nova_ice_80: 537370046016811775
+      frost-nova_ice_81: 9057760606408277466
+      frost-nova_ice_82: -388788026667139356
+      frost-nova_ice_83: -8228460242085708839
+      frost-nova_ice_84: -2460730842394958135
+      frost-nova_ice_85: -1329632393796534532
+      frost-nova_ice_86: -4419536363167492042
+      frost-nova_ice_87: 7055645683190620638
+      frost-nova_ice_88: 6274667631048405510
+      frost-nova_ice_89: -176892895542307776
+      frost-nova_ice_9: -7791896125568194707
+      frost-nova_ice_90: -880404883070953368
+      frost-nova_ice_91: -7827169984091639803
+      frost-nova_ice_92: 1633064715723386818
+      frost-nova_ice_93: 83045675544539323
+      frost-nova_ice_94: -4851251772872707381
+      frost-nova_ice_95: 6335376087806529429
+      frost-nova_ice_96: 8971498121014176634
+      frost-nova_ice_97: 4105457633309436768
+      frost-nova_ice_98: -8735307611889283352
+      frost-nova_ice_99: -7003271079371569519
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

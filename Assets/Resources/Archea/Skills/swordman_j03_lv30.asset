@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: swordman_j03_lv30
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: swordman_j03_lv30
+  displayName: "Thi\u1EBFt B\xEDch H\u1ED9 Th\xE2n"
+  description: "T\u0103ng +35% PDF/MDF v\xE0 t\u1EA1o gi\xE1p h\u1EA5p th\u1EE5 20% MaxHP trong 5s (chia s\u1EBB 50% gi\xE1p cho \u0111\u1ED3ng \u0111\u1ED9i g\u1EA7n)."
+  icon: {fileID: 21300000, guid: 9596e31d908cbc145a1207cae958f5d8, type: 3}
+  ownerClass: 0
+  ownerJob: 1
+  requiredLevel: 30
+  category: 0
+  baseCooldown: 12.5
+  adRatio: 0
+  apRatio: 0
+  damageType: 3
+  executionArchetype: 4
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 0.68, g: 0.88, b: 1, a: 1}
+  vfxAssetId: scifi/force-field
+  windup: 0.14
+  hitStop: 0
+  shake: 0
+  recovery: 0.16
+  allowAirCast: 0
+  requiresTargetPoint: 0

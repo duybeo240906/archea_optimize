@@ -1,0 +1,2350 @@
+fileFormatVersion: 2
+guid: 0018601c7922af24d8850ede643c2afb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3604090643262993892
+    second: status_rage_0
+  - first:
+      213: 5672339818985839961
+    second: status_rage_1
+  - first:
+      213: 3462836222043014974
+    second: status_rage_2
+  - first:
+      213: -6088053259903687901
+    second: status_rage_3
+  - first:
+      213: 6663627257988508433
+    second: status_rage_4
+  - first:
+      213: -8633911372659606630
+    second: status_rage_5
+  - first:
+      213: -6693281540438458953
+    second: status_rage_6
+  - first:
+      213: 267130492700521980
+    second: status_rage_7
+  - first:
+      213: 5424869315694191426
+    second: status_rage_8
+  - first:
+      213: -3759051252422041143
+    second: status_rage_9
+  - first:
+      213: -2845405130794167505
+    second: status_rage_10
+  - first:
+      213: 6560657123384729214
+    second: status_rage_11
+  - first:
+      213: -8647212999019588885
+    second: status_rage_12
+  - first:
+      213: -2841096989555528462
+    second: status_rage_13
+  - first:
+      213: 6233785417405811431
+    second: status_rage_14
+  - first:
+      213: -7863783678936984447
+    second: status_rage_15
+  - first:
+      213: 2178509678378986414
+    second: status_rage_16
+  - first:
+      213: -5825125369005383032
+    second: status_rage_17
+  - first:
+      213: -3320042225804173554
+    second: status_rage_18
+  - first:
+      213: 6492243166027305792
+    second: status_rage_19
+  - first:
+      213: 4424613144517058195
+    second: status_rage_20
+  - first:
+      213: 8254981023438371205
+    second: status_rage_21
+  - first:
+      213: -3843174621033873093
+    second: status_rage_22
+  - first:
+      213: 1804092924931254273
+    second: status_rage_23
+  - first:
+      213: -2339384992419415911
+    second: status_rage_24
+  - first:
+      213: -7177172873467968687
+    second: status_rage_25
+  - first:
+      213: 5544604745119113881
+    second: status_rage_26
+  - first:
+      213: -5006547192489631299
+    second: status_rage_27
+  - first:
+      213: -8955021179642516522
+    second: status_rage_28
+  - first:
+      213: 3475945529161913435
+    second: status_rage_29
+  - first:
+      213: -3569979057192445420
+    second: status_rage_30
+  - first:
+      213: -3368648603817330146
+    second: status_rage_31
+  - first:
+      213: 1934529367735800784
+    second: status_rage_32
+  - first:
+      213: -4085945480391319524
+    second: status_rage_33
+  - first:
+      213: 4219887110896058639
+    second: status_rage_34
+  - first:
+      213: -4771323339398447154
+    second: status_rage_35
+  - first:
+      213: -1770715411554550018
+    second: status_rage_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: status_rage_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 868
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb48fccd910d0f941a3d10de969df2d5
+      internalID: -1924527269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_001
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 868
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7037eb18959d1ca449438aaddbc8b1af
+      internalID: -1522719377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_002
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 868
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bf688a098ac0624ab88ea6a338c0a2d
+      internalID: 592009886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_003
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 868
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84a9033d5608b5443a0088c897b1a8b8
+      internalID: 1923387172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_004
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 868
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5709b9b9fbdf01d4eb94973ce8e7d4e3
+      internalID: -1264704318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_005
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 868
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be37528ce3e73e248bd01f25a656c0d1
+      internalID: 2081226018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_006
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 868
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15254e2ba17be684bbee825adc7f3e0d
+      internalID: 1149142491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_007
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 868
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb57c9dee773d5e469d5dd1e91f04eb6
+      internalID: -901212715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_008
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 868
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaad5bf35b050754fbe764afb9a9e384
+      internalID: -1749655316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_009
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 868
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 987a53feb0d91dd40a1e0005b2a700e8
+      internalID: 98770699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_010
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 868
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e39cf77a34085d478057d850cea6acf
+      internalID: 1912541620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_011
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 868
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 286650af873072946b11bcda0f1d4b1b
+      internalID: 52555667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 744
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7744d765dd0d01a45943e11685fd567e
+      internalID: 1319663319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_013
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 744
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73ba68872f924ac45aee251cc13bfae8
+      internalID: 1916910033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_014
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 744
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6d3c2002d773514a9ff6bbcc2957819
+      internalID: 1423630011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_015
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 744
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2b825c2660b3544bb7547bb8f151ba9
+      internalID: -1994156830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_016
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 744
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c99581cb0871554d9e2b1161ce5accc
+      internalID: -364338538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_017
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 744
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 373266078e4afd24f879529545ae60ff
+      internalID: 43479463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_018
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 744
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ed1dc978c8baef4ca24b2bfed510117
+      internalID: -1329258412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_019
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 744
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 975b27714ce396d479f5342df6f1306e
+      internalID: -809607502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_020
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 744
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1f4f5902cd7e134f9c84b2a371afbef
+      internalID: 58960921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_021
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 744
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8a79e92f98591048b1606f9fbb08938
+      internalID: 982760129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_022
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 744
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ed102f072594d7419126fcf14b68752
+      internalID: -932098438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_023
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 744
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d36f343d0db8e4b89e59f21e20da57
+      internalID: 1328534104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 620
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3af61d29a57c1744db676635cb4c5d7e
+      internalID: -1460808818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_025
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 620
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40dcc015843c49348a9de8908793ebfd
+      internalID: -1839682741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_026
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 620
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3aa98c4057c8d3444b810e0cb8f1dc66
+      internalID: 356231236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_027
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 620
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8938fdc9f81734d4f8ea56b164c5c944
+      internalID: 1984087137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_028
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 620
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72e3b2750a343a345a93a34a43bd45a7
+      internalID: -1507759637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_029
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 620
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1246d049a7821c942ac5a99f42ec8a13
+      internalID: -1426202322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_030
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 620
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57c6a20307356044c89946684c97757c
+      internalID: 784237349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_031
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 620
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10e039ab515323f48b904011cc18ea52
+      internalID: -428011364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_032
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 620
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5c8932f0c13a2949b8e192c50c2dfd0
+      internalID: 1516223847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_033
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 620
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 977fcaf8e2e868f4ebff9f09cf95c3d4
+      internalID: -120081809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_034
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 620
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 525296531d93baf4f974f442e3dbb4af
+      internalID: 837258062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_035
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 620
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20fcde743a765e04da9aad480f93d66d
+      internalID: 342170506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 496
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 359d30d28bd4a6c43b422d9acda4c1b4
+      internalID: -2141110928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_037
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 496
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcc7467931aa44d4f8b85c2cbf1a35ef
+      internalID: -486237652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_038
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 496
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 510f9a21ef8925c4ca54f5d69bacf4ff
+      internalID: 1196962081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_039
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 496
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c270356606d8c84488ef3023be37996b
+      internalID: 511435148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_040
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 496
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c7c986bbd19d764ebfedd6c08441e19
+      internalID: -192281980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_041
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 496
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f63702ec46a29b43b0f80c0d4686aab
+      internalID: 1053139598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_042
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 496
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8764583bff4d315438a6c6d939ea2eec
+      internalID: 1392060347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_043
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 496
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a5560fa212c26c498c6c06063e6572f
+      internalID: -2013759245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_044
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 496
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b773f6d0add1b0a4685a50876ffca027
+      internalID: -369248807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_045
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 496
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dce49fb2557ab34a8a7a33933d12cfc
+      internalID: -1152039338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_046
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 496
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36da664de96023b49b705d076dcd1232
+      internalID: 703386557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_047
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 496
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b62602b649211e44d95b3cae891db2d4
+      internalID: 157473939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 372
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1afe9ec1f6d04b4b848bfd15811e074
+      internalID: -1691637835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_049
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 372
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc11ad7156c8ccc478064b1c54ea648f
+      internalID: 1564064572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_050
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 372
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c6fedd71f4bc42468ec4b1e7cdcd7f1
+      internalID: 1813980126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_051
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 372
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e92ecb95a268864ebfb701f9bddcbcd
+      internalID: 1968984689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_052
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 372
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54f7e9ed3b1cc244a8d36bb2c78a3817
+      internalID: 939562457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_053
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 372
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db18d6b261bf5434a802cffd0caf6f71
+      internalID: -125175692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_054
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 372
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16a5509898d1c39478ed34efc974904e
+      internalID: 1659675099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_055
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 372
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81b30663167a72c43b5ccd969d1116e5
+      internalID: 773574474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_056
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 372
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cedb953f3652e6449dda637c339de34
+      internalID: -1142307182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_057
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 372
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a91f18e6f312b6c499d2827bb41b5e19
+      internalID: -1002915724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_058
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 372
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 750530bca8efb14479384e980024a106
+      internalID: -454113367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_059
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 372
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 345f969140746c149bf6de093f0175ef
+      internalID: 222780050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4669c937ba27944aa23dd097a7bcd3c
+      internalID: -2001943875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_061
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 248
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4b3a887ccf167945b2ba6854ccbe0f1
+      internalID: -258344699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_062
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 248
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd563aeb29b251145b2fe1838fbc1bbd
+      internalID: -1130160752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_063
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 248
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59129f30a17033e4e85b5ce18fb191d1
+      internalID: -1114008128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_064
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 248
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95e0b4b635b32844981e8ece89589297
+      internalID: 711717332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_065
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 248
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 256b0b2d7f8f3ba479352054eb550711
+      internalID: 2056930084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_066
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 248
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d2d810a2ffcef44e84f3944628dde8c
+      internalID: -1238575419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_067
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 248
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e79995316017d64e9729d9bd6eec529
+      internalID: 1363623653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_068
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 248
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2da694986ae4ed840b02b0d9c5b09873
+      internalID: 959764655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_069
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 248
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 903d9e8637f2dbe469004820f664fa32
+      internalID: -1313422706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_070
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 248
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80bfaba8ed798034fa661aad163dcfc6
+      internalID: 1858156064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_071
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 248
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acd39effc501c9943a7672c1da79dbcd
+      internalID: -22333789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 124
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e277e3c26cdab54e8bc738273dac3c0
+      internalID: 1148142826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_073
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 124
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5296bb95e8736414e89aec701c1804f9
+      internalID: 433394103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_074
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 124
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad8808612e4f55b47b2d183c93246c4b
+      internalID: -489314474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_075
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 124
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3012f89e087504b45945e648daab25a9
+      internalID: 410330920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_076
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 124
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90793c56a8191c140be1a427a0ce7dd1
+      internalID: -1011426184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_077
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 124
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b788b3504c0236748a26650e07a6ce5c
+      internalID: 1535985626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_078
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 124
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76c3fa85d3f4ba54980aac5f16e97436
+      internalID: -1011145474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_079
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 124
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e1ade2e17038042812df790c732f13
+      internalID: -1314409738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_080
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 124
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b9307c44bc7f0f498458e99b603cb33
+      internalID: -1448614238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_081
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 124
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fb0860e2db5cb342bfdbf28333cd3cc
+      internalID: -1541755730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_082
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 124
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1bf50950a2af854190d6453d44640bc
+      internalID: -68004832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_083
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 124
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8122743025706c47b3db94442aec9a9
+      internalID: -1060528773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cef70bc90328dba4098dea5247898839
+      internalID: -1206334963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_085
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb60698f9c6fd5146823322ce416ca2c
+      internalID: -306764414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_086
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de2b63692e845ca42b4582c68c00411c
+      internalID: -249591314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_087
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbc1100e3ef614444bc659b36cc2901c
+      internalID: 2033620377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_088
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8860fe9717a53314cbfb81e3f038a6f2
+      internalID: 803732013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_rage_089
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24193548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de40606439c364848bbf58887e602619
+      internalID: -399952874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6ed94037b837ae147839820852859889
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      status_rage_0: -3604090643262993892
+      status_rage_000: -1924527269
+      status_rage_001: -1522719377
+      status_rage_002: 592009886
+      status_rage_003: 1923387172
+      status_rage_004: -1264704318
+      status_rage_005: 2081226018
+      status_rage_006: 1149142491
+      status_rage_007: -901212715
+      status_rage_008: -1749655316
+      status_rage_009: 98770699
+      status_rage_010: 1912541620
+      status_rage_011: 52555667
+      status_rage_012: 1319663319
+      status_rage_013: 1916910033
+      status_rage_014: 1423630011
+      status_rage_015: -1994156830
+      status_rage_016: -364338538
+      status_rage_017: 43479463
+      status_rage_018: -1329258412
+      status_rage_019: -809607502
+      status_rage_020: 58960921
+      status_rage_021: 982760129
+      status_rage_022: -932098438
+      status_rage_023: 1328534104
+      status_rage_024: -1460808818
+      status_rage_025: -1839682741
+      status_rage_026: 356231236
+      status_rage_027: 1984087137
+      status_rage_028: -1507759637
+      status_rage_029: -1426202322
+      status_rage_030: 784237349
+      status_rage_031: -428011364
+      status_rage_032: 1516223847
+      status_rage_033: -120081809
+      status_rage_034: 837258062
+      status_rage_035: 342170506
+      status_rage_036: -2141110928
+      status_rage_037: -486237652
+      status_rage_038: 1196962081
+      status_rage_039: 511435148
+      status_rage_040: -192281980
+      status_rage_041: 1053139598
+      status_rage_042: 1392060347
+      status_rage_043: -2013759245
+      status_rage_044: -369248807
+      status_rage_045: -1152039338
+      status_rage_046: 703386557
+      status_rage_047: 157473939
+      status_rage_048: -1691637835
+      status_rage_049: 1564064572
+      status_rage_050: 1813980126
+      status_rage_051: 1968984689
+      status_rage_052: 939562457
+      status_rage_053: -125175692
+      status_rage_054: 1659675099
+      status_rage_055: 773574474
+      status_rage_056: -1142307182
+      status_rage_057: -1002915724
+      status_rage_058: -454113367
+      status_rage_059: 222780050
+      status_rage_060: -2001943875
+      status_rage_061: -258344699
+      status_rage_062: -1130160752
+      status_rage_063: -1114008128
+      status_rage_064: 711717332
+      status_rage_065: 2056930084
+      status_rage_066: -1238575419
+      status_rage_067: 1363623653
+      status_rage_068: 959764655
+      status_rage_069: -1313422706
+      status_rage_070: 1858156064
+      status_rage_071: -22333789
+      status_rage_072: 1148142826
+      status_rage_073: 433394103
+      status_rage_074: -489314474
+      status_rage_075: 410330920
+      status_rage_076: -1011426184
+      status_rage_077: 1535985626
+      status_rage_078: -1011145474
+      status_rage_079: -1314409738
+      status_rage_080: -1448614238
+      status_rage_081: -1541755730
+      status_rage_082: -68004832
+      status_rage_083: -1060528773
+      status_rage_084: -1206334963
+      status_rage_085: -306764414
+      status_rage_086: -249591314
+      status_rage_087: 2033620377
+      status_rage_088: 803732013
+      status_rage_089: -399952874
+      status_rage_1: 5672339818985839961
+      status_rage_10: -2845405130794167505
+      status_rage_11: 6560657123384729214
+      status_rage_12: -8647212999019588885
+      status_rage_13: -2841096989555528462
+      status_rage_14: 6233785417405811431
+      status_rage_15: -7863783678936984447
+      status_rage_16: 2178509678378986414
+      status_rage_17: -5825125369005383032
+      status_rage_18: -3320042225804173554
+      status_rage_19: 6492243166027305792
+      status_rage_2: 3462836222043014974
+      status_rage_20: 4424613144517058195
+      status_rage_21: 8254981023438371205
+      status_rage_22: -3843174621033873093
+      status_rage_23: 1804092924931254273
+      status_rage_24: -2339384992419415911
+      status_rage_25: -7177172873467968687
+      status_rage_26: 5544604745119113881
+      status_rage_27: -5006547192489631299
+      status_rage_28: -8955021179642516522
+      status_rage_29: 3475945529161913435
+      status_rage_3: -6088053259903687901
+      status_rage_30: -3569979057192445420
+      status_rage_31: -3368648603817330146
+      status_rage_32: 1934529367735800784
+      status_rage_33: -4085945480391319524
+      status_rage_34: 4219887110896058639
+      status_rage_35: -4771323339398447154
+      status_rage_36: -1770715411554550018
+      status_rage_4: 6663627257988508433
+      status_rage_5: -8633911372659606630
+      status_rage_6: -6693281540438458953
+      status_rage_7: 267130492700521980
+      status_rage_8: 5424869315694191426
+      status_rage_9: -3759051252422041143
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

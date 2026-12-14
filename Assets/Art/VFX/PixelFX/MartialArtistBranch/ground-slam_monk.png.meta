@@ -1,0 +1,4187 @@
+fileFormatVersion: 2
+guid: 8c959455d682a3444aebd25b0ba7fedd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3065004277449967310
+    second: ground-slam_monk_0
+  - first:
+      213: -4892482241495581634
+    second: ground-slam_monk_1
+  - first:
+      213: 457053122797351786
+    second: ground-slam_monk_2
+  - first:
+      213: -21072857320926382
+    second: ground-slam_monk_3
+  - first:
+      213: 3614600381583133798
+    second: ground-slam_monk_4
+  - first:
+      213: 1753762118312809619
+    second: ground-slam_monk_5
+  - first:
+      213: -2550054908176608992
+    second: ground-slam_monk_6
+  - first:
+      213: 6232574933752245479
+    second: ground-slam_monk_7
+  - first:
+      213: -2012087782225635110
+    second: ground-slam_monk_8
+  - first:
+      213: -6571581861095184020
+    second: ground-slam_monk_9
+  - first:
+      213: -3909582800709445092
+    second: ground-slam_monk_10
+  - first:
+      213: 2164973276004825359
+    second: ground-slam_monk_11
+  - first:
+      213: 7505978231927839737
+    second: ground-slam_monk_12
+  - first:
+      213: -7308780995247603556
+    second: ground-slam_monk_13
+  - first:
+      213: 7720486881969244113
+    second: ground-slam_monk_14
+  - first:
+      213: -2689704940908481256
+    second: ground-slam_monk_15
+  - first:
+      213: -1443708331963788847
+    second: ground-slam_monk_16
+  - first:
+      213: 6032639494601399543
+    second: ground-slam_monk_17
+  - first:
+      213: -1313985953265276727
+    second: ground-slam_monk_18
+  - first:
+      213: 7393162771265856930
+    second: ground-slam_monk_19
+  - first:
+      213: 3538843991907150616
+    second: ground-slam_monk_20
+  - first:
+      213: 8567901211417273758
+    second: ground-slam_monk_21
+  - first:
+      213: -7180671292878367007
+    second: ground-slam_monk_22
+  - first:
+      213: -3998706745234482416
+    second: ground-slam_monk_23
+  - first:
+      213: -3764222524831339480
+    second: ground-slam_monk_24
+  - first:
+      213: 12663980866623115
+    second: ground-slam_monk_25
+  - first:
+      213: 6426068937017503150
+    second: ground-slam_monk_26
+  - first:
+      213: -4935319571201235491
+    second: ground-slam_monk_27
+  - first:
+      213: -1281411186232612341
+    second: ground-slam_monk_28
+  - first:
+      213: 3112440527207225500
+    second: ground-slam_monk_29
+  - first:
+      213: 5940575747848125861
+    second: ground-slam_monk_30
+  - first:
+      213: -8118342884364679921
+    second: ground-slam_monk_31
+  - first:
+      213: -7689112886656846866
+    second: ground-slam_monk_32
+  - first:
+      213: 6643980227244731234
+    second: ground-slam_monk_33
+  - first:
+      213: 4477222241460672366
+    second: ground-slam_monk_34
+  - first:
+      213: -3921914043218404782
+    second: ground-slam_monk_35
+  - first:
+      213: -7941819392662461350
+    second: ground-slam_monk_36
+  - first:
+      213: -702467194991525287
+    second: ground-slam_monk_37
+  - first:
+      213: 7899135944787067086
+    second: ground-slam_monk_38
+  - first:
+      213: 5238736920081289531
+    second: ground-slam_monk_39
+  - first:
+      213: 7398940912370556190
+    second: ground-slam_monk_40
+  - first:
+      213: -3019283157020242262
+    second: ground-slam_monk_41
+  - first:
+      213: -5208583881359248167
+    second: ground-slam_monk_42
+  - first:
+      213: 7690016900379113489
+    second: ground-slam_monk_43
+  - first:
+      213: 747213437663793022
+    second: ground-slam_monk_44
+  - first:
+      213: 2373938823520527405
+    second: ground-slam_monk_45
+  - first:
+      213: -519730658844755947
+    second: ground-slam_monk_46
+  - first:
+      213: 2807678294403629977
+    second: ground-slam_monk_47
+  - first:
+      213: -1896466203982012543
+    second: ground-slam_monk_48
+  - first:
+      213: 5112514467496133471
+    second: ground-slam_monk_49
+  - first:
+      213: 8822953120631838901
+    second: ground-slam_monk_50
+  - first:
+      213: -7924442513213451697
+    second: ground-slam_monk_51
+  - first:
+      213: -7693120840182937400
+    second: ground-slam_monk_52
+  - first:
+      213: 1355719979488459198
+    second: ground-slam_monk_53
+  - first:
+      213: 5949450860857370042
+    second: ground-slam_monk_54
+  - first:
+      213: 3134641253677144415
+    second: ground-slam_monk_55
+  - first:
+      213: 5166665028904741350
+    second: ground-slam_monk_56
+  - first:
+      213: 1657463795092202690
+    second: ground-slam_monk_57
+  - first:
+      213: -7553705509079964429
+    second: ground-slam_monk_58
+  - first:
+      213: 6863967536913056785
+    second: ground-slam_monk_59
+  - first:
+      213: 8329595856622501392
+    second: ground-slam_monk_60
+  - first:
+      213: -8092193052465719023
+    second: ground-slam_monk_61
+  - first:
+      213: -3449042165270154648
+    second: ground-slam_monk_62
+  - first:
+      213: 3177630257072727792
+    second: ground-slam_monk_63
+  - first:
+      213: -3226969590302055586
+    second: ground-slam_monk_64
+  - first:
+      213: -9195568024648411392
+    second: ground-slam_monk_65
+  - first:
+      213: -7532358027794554576
+    second: ground-slam_monk_66
+  - first:
+      213: -8763832006349539366
+    second: ground-slam_monk_67
+  - first:
+      213: -5269340114635993416
+    second: ground-slam_monk_68
+  - first:
+      213: -3388991308694041590
+    second: ground-slam_monk_69
+  - first:
+      213: 284843786957500516
+    second: ground-slam_monk_70
+  - first:
+      213: 5235902306154534240
+    second: ground-slam_monk_71
+  - first:
+      213: -4739947688107570096
+    second: ground-slam_monk_72
+  - first:
+      213: -6007762377738332216
+    second: ground-slam_monk_73
+  - first:
+      213: -5790568471948573711
+    second: ground-slam_monk_74
+  - first:
+      213: 6853627244866646468
+    second: ground-slam_monk_75
+  - first:
+      213: 913185920517178290
+    second: ground-slam_monk_76
+  - first:
+      213: -2235983388504872854
+    second: ground-slam_monk_77
+  - first:
+      213: -6657035969781194588
+    second: ground-slam_monk_78
+  - first:
+      213: -726296066592117996
+    second: ground-slam_monk_79
+  - first:
+      213: -5930640722929268763
+    second: ground-slam_monk_80
+  - first:
+      213: -7048318096242192333
+    second: ground-slam_monk_81
+  - first:
+      213: 4054923568029871508
+    second: ground-slam_monk_82
+  - first:
+      213: 775125983386308085
+    second: ground-slam_monk_83
+  - first:
+      213: -2706752298599152823
+    second: ground-slam_monk_84
+  - first:
+      213: -2438443874364231886
+    second: ground-slam_monk_85
+  - first:
+      213: -6266558143117777894
+    second: ground-slam_monk_86
+  - first:
+      213: 4551915784782579855
+    second: ground-slam_monk_87
+  - first:
+      213: -8897792802741313601
+    second: ground-slam_monk_88
+  - first:
+      213: -578675981932562552
+    second: ground-slam_monk_89
+  - first:
+      213: 7335167419740342627
+    second: ground-slam_monk_90
+  - first:
+      213: -693824192648389924
+    second: ground-slam_monk_91
+  - first:
+      213: 3227583846771513062
+    second: ground-slam_monk_92
+  - first:
+      213: -388256381031935578
+    second: ground-slam_monk_93
+  - first:
+      213: 5232277355561198142
+    second: ground-slam_monk_94
+  - first:
+      213: 840204961125109489
+    second: ground-slam_monk_95
+  - first:
+      213: -4465393047807341472
+    second: ground-slam_monk_96
+  - first:
+      213: 1983272179637061287
+    second: ground-slam_monk_97
+  - first:
+      213: 8574593373113053237
+    second: ground-slam_monk_98
+  - first:
+      213: -618942197239137774
+    second: ground-slam_monk_99
+  - first:
+      213: 7181502134447256505
+    second: ground-slam_monk_100
+  - first:
+      213: -6287531881850588957
+    second: ground-slam_monk_101
+  - first:
+      213: -371886704553923888
+    second: ground-slam_monk_102
+  - first:
+      213: 1602945461368813348
+    second: ground-slam_monk_103
+  - first:
+      213: -5898084399901101543
+    second: ground-slam_monk_104
+  - first:
+      213: 6433608070994789222
+    second: ground-slam_monk_105
+  - first:
+      213: -5093974927877542099
+    second: ground-slam_monk_106
+  - first:
+      213: 4300725216464042265
+    second: ground-slam_monk_107
+  - first:
+      213: 4779557888918531496
+    second: ground-slam_monk_108
+  - first:
+      213: -5695193209444518823
+    second: ground-slam_monk_109
+  - first:
+      213: -891550588875633599
+    second: ground-slam_monk_110
+  - first:
+      213: 3821033086974422671
+    second: ground-slam_monk_111
+  - first:
+      213: -2819714673106405331
+    second: ground-slam_monk_112
+  - first:
+      213: 6352711960341764753
+    second: ground-slam_monk_113
+  - first:
+      213: -6888395849776735079
+    second: ground-slam_monk_114
+  - first:
+      213: 4839408099889226782
+    second: ground-slam_monk_115
+  - first:
+      213: -460932599956714962
+    second: ground-slam_monk_116
+  - first:
+      213: 1922864108291420926
+    second: ground-slam_monk_117
+  - first:
+      213: -96229933840962168
+    second: ground-slam_monk_118
+  - first:
+      213: 5174038447597854889
+    second: ground-slam_monk_119
+  - first:
+      213: 2225711597349824225
+    second: ground-slam_monk_120
+  - first:
+      213: 5934917280911555561
+    second: ground-slam_monk_121
+  - first:
+      213: 7403401542598985776
+    second: ground-slam_monk_122
+  - first:
+      213: 5825037414351327962
+    second: ground-slam_monk_123
+  - first:
+      213: -3588328780361682143
+    second: ground-slam_monk_124
+  - first:
+      213: 6984462886286787327
+    second: ground-slam_monk_125
+  - first:
+      213: -7830722107560681995
+    second: ground-slam_monk_126
+  - first:
+      213: -8439056283377195906
+    second: ground-slam_monk_127
+  - first:
+      213: 5592971194779536951
+    second: ground-slam_monk_128
+  - first:
+      213: 5511374271707191108
+    second: ground-slam_monk_129
+  - first:
+      213: 2493616983353578515
+    second: ground-slam_monk_130
+  - first:
+      213: 4739548196332489826
+    second: ground-slam_monk_131
+  - first:
+      213: -2052647900200114891
+    second: ground-slam_monk_132
+  - first:
+      213: 4429826249153251910
+    second: ground-slam_monk_133
+  - first:
+      213: -7948406513496243791
+    second: ground-slam_monk_134
+  - first:
+      213: -4173309447100383377
+    second: ground-slam_monk_135
+  - first:
+      213: 6378156674037550418
+    second: ground-slam_monk_136
+  - first:
+      213: -2041714670155304485
+    second: ground-slam_monk_137
+  - first:
+      213: -2454501348093366935
+    second: ground-slam_monk_138
+  - first:
+      213: -3203589855491931025
+    second: ground-slam_monk_139
+  - first:
+      213: -1301182568352641950
+    second: ground-slam_monk_140
+  - first:
+      213: 976966320489883019
+    second: ground-slam_monk_141
+  - first:
+      213: -6996089635707597529
+    second: ground-slam_monk_142
+  - first:
+      213: -4991274488615815215
+    second: ground-slam_monk_143
+  - first:
+      213: -7584983645230755749
+    second: ground-slam_monk_144
+  - first:
+      213: -2129104625614908996
+    second: ground-slam_monk_145
+  - first:
+      213: -3100732220936059242
+    second: ground-slam_monk_146
+  - first:
+      213: -3478688698885897460
+    second: ground-slam_monk_147
+  - first:
+      213: 8404934434458820019
+    second: ground-slam_monk_148
+  - first:
+      213: 4419546169534212621
+    second: ground-slam_monk_149
+  - first:
+      213: -4856109885108168112
+    second: ground-slam_monk_150
+  - first:
+      213: 583030965242798550
+    second: ground-slam_monk_151
+  - first:
+      213: 5474874362523835047
+    second: ground-slam_monk_152
+  - first:
+      213: 7858709097736905811
+    second: ground-slam_monk_153
+  - first:
+      213: -4727258834591483239
+    second: ground-slam_monk_154
+  - first:
+      213: -7283734782741513108
+    second: ground-slam_monk_155
+  - first:
+      213: -1731502585123289750
+    second: ground-slam_monk_156
+  - first:
+      213: -874543333264424527
+    second: ground-slam_monk_157
+  - first:
+      213: -1949244682548316211
+    second: ground-slam_monk_158
+  - first:
+      213: -3617286835418923911
+    second: ground-slam_monk_159
+  - first:
+      213: -8443150038652719337
+    second: ground-slam_monk_160
+  - first:
+      213: -7203159212324469846
+    second: ground-slam_monk_161
+  - first:
+      213: -1597045646393113331
+    second: ground-slam_monk_162
+  - first:
+      213: -3994233087091310350
+    second: ground-slam_monk_163
+  - first:
+      213: -8488350553299578071
+    second: ground-slam_monk_164
+  - first:
+      213: -7681062728650944945
+    second: ground-slam_monk_165
+  - first:
+      213: 5564632920207554775
+    second: ground-slam_monk_166
+  - first:
+      213: -3734116725028236941
+    second: ground-slam_monk_167
+  - first:
+      213: 5572910179806503479
+    second: ground-slam_monk_168
+  - first:
+      213: 8577110535891794219
+    second: ground-slam_monk_169
+  - first:
+      213: -3352335674460640711
+    second: ground-slam_monk_170
+  - first:
+      213: 3799190514913690002
+    second: ground-slam_monk_171
+  - first:
+      213: 5422643778857898879
+    second: ground-slam_monk_172
+  - first:
+      213: -3134902021973713607
+    second: ground-slam_monk_173
+  - first:
+      213: 6849246416414182923
+    second: ground-slam_monk_174
+  - first:
+      213: -4111055650313033466
+    second: ground-slam_monk_175
+  - first:
+      213: -2358799198403770367
+    second: ground-slam_monk_176
+  - first:
+      213: 4997906632193456777
+    second: ground-slam_monk_177
+  - first:
+      213: 5899495879682323054
+    second: ground-slam_monk_178
+  - first:
+      213: -3311252103517152445
+    second: ground-slam_monk_179
+  - first:
+      213: 7581936420038201157
+    second: ground-slam_monk_180
+  - first:
+      213: 5090407697862019833
+    second: ground-slam_monk_181
+  - first:
+      213: 2096920073146789726
+    second: ground-slam_monk_182
+  - first:
+      213: 6671168271908268745
+    second: ground-slam_monk_183
+  - first:
+      213: -9186787606187666604
+    second: ground-slam_monk_184
+  - first:
+      213: -3767252364941221878
+    second: ground-slam_monk_185
+  - first:
+      213: 3371769732319467715
+    second: ground-slam_monk_186
+  - first:
+      213: -6417821892600932029
+    second: ground-slam_monk_187
+  - first:
+      213: 4227898687886409491
+    second: ground-slam_monk_188
+  - first:
+      213: 4905719584497068199
+    second: ground-slam_monk_189
+  - first:
+      213: 2714090667550876446
+    second: ground-slam_monk_190
+  - first:
+      213: 1445475836377366186
+    second: ground-slam_monk_191
+  - first:
+      213: 3160607313367203586
+    second: ground-slam_monk_192
+  - first:
+      213: 2980772313143165498
+    second: ground-slam_monk_193
+  - first:
+      213: -8615321374831777817
+    second: ground-slam_monk_194
+  - first:
+      213: 846034418196542187
+    second: ground-slam_monk_195
+  - first:
+      213: 5592827105005790563
+    second: ground-slam_monk_196
+  - first:
+      213: -2841614299067292643
+    second: ground-slam_monk_197
+  - first:
+      213: 652919014654810481
+    second: ground-slam_monk_198
+  - first:
+      213: 5034187882107331347
+    second: ground-slam_monk_199
+  - first:
+      213: 5744553056119243496
+    second: ground-slam_monk_200
+  - first:
+      213: -8571176423094739221
+    second: ground-slam_monk_201
+  - first:
+      213: 1029718838909954188
+    second: ground-slam_monk_202
+  - first:
+      213: 2005999275441317307
+    second: ground-slam_monk_203
+  - first:
+      213: 7128158999191862354
+    second: ground-slam_monk_204
+  - first:
+      213: -6230718778158217144
+    second: ground-slam_monk_205
+  - first:
+      213: 6057653008211368485
+    second: ground-slam_monk_206
+  - first:
+      213: -5317533470284779621
+    second: ground-slam_monk_207
+  - first:
+      213: -1250922636288619438
+    second: ground-slam_monk_208
+  - first:
+      213: 4347692018876258145
+    second: ground-slam_monk_209
+  - first:
+      213: -7683398894684984410
+    second: ground-slam_monk_210
+  - first:
+      213: 3845714243754461928
+    second: ground-slam_monk_211
+  - first:
+      213: -4204408842099155025
+    second: ground-slam_monk_212
+  - first:
+      213: 1854319608631222564
+    second: ground-slam_monk_213
+  - first:
+      213: 3226584283752502258
+    second: ground-slam_monk_214
+  - first:
+      213: -3904921567781496007
+    second: ground-slam_monk_215
+  - first:
+      213: 2725005323109663871
+    second: ground-slam_monk_216
+  - first:
+      213: -2153928490927476691
+    second: ground-slam_monk_217
+  - first:
+      213: -4471177648614283971
+    second: ground-slam_monk_218
+  - first:
+      213: 7256445144267567762
+    second: ground-slam_monk_219
+  - first:
+      213: 1041006423775405918
+    second: ground-slam_monk_220
+  - first:
+      213: -3482635011090608368
+    second: ground-slam_monk_221
+  - first:
+      213: 7941173213946331394
+    second: ground-slam_monk_222
+  - first:
+      213: -5440677918959870785
+    second: ground-slam_monk_223
+  - first:
+      213: 7345492090212598528
+    second: ground-slam_monk_224
+  - first:
+      213: -5084668587783381488
+    second: ground-slam_monk_225
+  - first:
+      213: -4846745496672618707
+    second: ground-slam_monk_226
+  - first:
+      213: 551283525109165687
+    second: ground-slam_monk_227
+  - first:
+      213: 3898378716440078710
+    second: ground-slam_monk_228
+  - first:
+      213: -3780641103065226607
+    second: ground-slam_monk_229
+  - first:
+      213: 7708968345952244075
+    second: ground-slam_monk_230
+  - first:
+      213: 2292034093032960618
+    second: ground-slam_monk_231
+  - first:
+      213: -2123213719111942271
+    second: ground-slam_monk_232
+  - first:
+      213: -188916264879860247
+    second: ground-slam_monk_233
+  - first:
+      213: 1368159320540469201
+    second: ground-slam_monk_234
+  - first:
+      213: 484482264780427138
+    second: ground-slam_monk_235
+  - first:
+      213: 4887990143491887903
+    second: ground-slam_monk_236
+  - first:
+      213: -8230166841171768329
+    second: ground-slam_monk_237
+  - first:
+      213: 7578179337230961908
+    second: ground-slam_monk_238
+  - first:
+      213: 7125359338127837602
+    second: ground-slam_monk_239
+  - first:
+      213: -4064349730669119397
+    second: ground-slam_monk_240
+  - first:
+      213: 8417925356506040922
+    second: ground-slam_monk_241
+  - first:
+      213: -3645834730995458527
+    second: ground-slam_monk_242
+  - first:
+      213: 1505628477245295313
+    second: ground-slam_monk_243
+  - first:
+      213: -3868690273332333556
+    second: ground-slam_monk_244
+  - first:
+      213: -4893172724032421112
+    second: ground-slam_monk_245
+  - first:
+      213: 8515689348083734566
+    second: ground-slam_monk_246
+  - first:
+      213: -4736528494902070604
+    second: ground-slam_monk_247
+  - first:
+      213: 5076149664654736833
+    second: ground-slam_monk_248
+  - first:
+      213: -6853004942039346217
+    second: ground-slam_monk_249
+  - first:
+      213: -8987247944287659402
+    second: ground-slam_monk_250
+  - first:
+      213: -7303379370553405282
+    second: ground-slam_monk_251
+  - first:
+      213: 3864701499583749847
+    second: ground-slam_monk_252
+  - first:
+      213: -7679527828358559551
+    second: ground-slam_monk_253
+  - first:
+      213: 6741958629689037234
+    second: ground-slam_monk_254
+  - first:
+      213: -7641670332537277599
+    second: ground-slam_monk_255
+  - first:
+      213: -8195711205293664172
+    second: ground-slam_monk_256
+  - first:
+      213: -7796419699577233809
+    second: ground-slam_monk_257
+  - first:
+      213: 5077220260814335793
+    second: ground-slam_monk_258
+  - first:
+      213: 8047702057930752161
+    second: ground-slam_monk_259
+  - first:
+      213: -726990659514152888
+    second: ground-slam_monk_260
+  - first:
+      213: -4539784710994075945
+    second: ground-slam_monk_261
+  - first:
+      213: 3758369773289310967
+    second: ground-slam_monk_262
+  - first:
+      213: -8778386656772329419
+    second: ground-slam_monk_263
+  - first:
+      213: 8962463880131319581
+    second: ground-slam_monk_264
+  - first:
+      213: 7431970980794583061
+    second: ground-slam_monk_265
+  - first:
+      213: 1684513758533635367
+    second: ground-slam_monk_266
+  - first:
+      213: 6633246778562997576
+    second: ground-slam_monk_267
+  - first:
+      213: -5503487034507724277
+    second: ground-slam_monk_268
+  - first:
+      213: 5880529925109425888
+    second: ground-slam_monk_269
+  - first:
+      213: 1326513338855308168
+    second: ground-slam_monk_270
+  - first:
+      213: 586398342274932844
+    second: ground-slam_monk_271
+  - first:
+      213: -518193508906186465
+    second: ground-slam_monk_272
+  - first:
+      213: 7977385363195505780
+    second: ground-slam_monk_273
+  - first:
+      213: -3798869678880915743
+    second: ground-slam_monk_274
+  - first:
+      213: 4331230427511238770
+    second: ground-slam_monk_275
+  - first:
+      213: -7717933963960760977
+    second: ground-slam_monk_276
+  - first:
+      213: -6363287770389401113
+    second: ground-slam_monk_277
+  - first:
+      213: 6378560790752803509
+    second: ground-slam_monk_278
+  - first:
+      213: -6766865332494129471
+    second: ground-slam_monk_279
+  - first:
+      213: 6459876667284888324
+    second: ground-slam_monk_280
+  - first:
+      213: 8125525764403001895
+    second: ground-slam_monk_281
+  - first:
+      213: -6101208766376013825
+    second: ground-slam_monk_282
+  - first:
+      213: -528193654308247630
+    second: ground-slam_monk_283
+  - first:
+      213: 6824368571894727717
+    second: ground-slam_monk_284
+  - first:
+      213: 5276289139653181463
+    second: ground-slam_monk_285
+  - first:
+      213: 6318930365301933868
+    second: ground-slam_monk_286
+  - first:
+      213: -8344966173755623779
+    second: ground-slam_monk_287
+  - first:
+      213: -9211382709363521630
+    second: ground-slam_monk_288
+  - first:
+      213: -2819114141817544692
+    second: ground-slam_monk_289
+  - first:
+      213: -7927683191796882006
+    second: ground-slam_monk_290
+  - first:
+      213: 4684942511573811624
+    second: ground-slam_monk_291
+  - first:
+      213: -1740154132436965014
+    second: ground-slam_monk_292
+  - first:
+      213: -1266080000102832911
+    second: ground-slam_monk_293
+  - first:
+      213: 8688055646873767605
+    second: ground-slam_monk_294
+  - first:
+      213: -2161907615115275902
+    second: ground-slam_monk_295
+  - first:
+      213: -9140677629929590151
+    second: ground-slam_monk_296
+  - first:
+      213: -1438849818254880442
+    second: ground-slam_monk_297
+  - first:
+      213: -4400006569363247532
+    second: ground-slam_monk_298
+  - first:
+      213: -608840019450015626
+    second: ground-slam_monk_299
+  - first:
+      213: 4225896482841608856
+    second: ground-slam_monk_300
+  - first:
+      213: -6171688608528556770
+    second: ground-slam_monk_301
+  - first:
+      213: -3911262402267200724
+    second: ground-slam_monk_302
+  - first:
+      213: 7776877960273471040
+    second: ground-slam_monk_303
+  - first:
+      213: 4305099456286610567
+    second: ground-slam_monk_304
+  - first:
+      213: -8934175813735544336
+    second: ground-slam_monk_305
+  - first:
+      213: 1119780795418530533
+    second: ground-slam_monk_306
+  - first:
+      213: -659154477137612464
+    second: ground-slam_monk_307
+  - first:
+      213: 7624152841663422511
+    second: ground-slam_monk_308
+  - first:
+      213: 8584629123441935705
+    second: ground-slam_monk_309
+  - first:
+      213: -3896616494235830890
+    second: ground-slam_monk_310
+  - first:
+      213: -8924511641790866179
+    second: ground-slam_monk_311
+  - first:
+      213: 7689363443436318619
+    second: ground-slam_monk_312
+  - first:
+      213: -8764178799787148187
+    second: ground-slam_monk_313
+  - first:
+      213: -450596142568358625
+    second: ground-slam_monk_314
+  - first:
+      213: 4929696332430125875
+    second: ground-slam_monk_315
+  - first:
+      213: -8493894651946074156
+    second: ground-slam_monk_316
+  - first:
+      213: 5498676518427625512
+    second: ground-slam_monk_317
+  - first:
+      213: -5352308826561042769
+    second: ground-slam_monk_318
+  - first:
+      213: 1461919652056324981
+    second: ground-slam_monk_319
+  - first:
+      213: 3315802175917489188
+    second: ground-slam_monk_320
+  - first:
+      213: -8952958010738144675
+    second: ground-slam_monk_321
+  - first:
+      213: 3706130163686732459
+    second: ground-slam_monk_322
+  - first:
+      213: 707506947697571636
+    second: ground-slam_monk_323
+  - first:
+      213: -4932051594406881255
+    second: ground-slam_monk_324
+  - first:
+      213: 8569680804388356333
+    second: ground-slam_monk_325
+  - first:
+      213: 8155103576077175945
+    second: ground-slam_monk_326
+  - first:
+      213: -2997329445814659115
+    second: ground-slam_monk_327
+  - first:
+      213: 7823469891197909939
+    second: ground-slam_monk_328
+  - first:
+      213: 1379080189081349199
+    second: ground-slam_monk_329
+  - first:
+      213: -7250309699313294053
+    second: ground-slam_monk_330
+  - first:
+      213: 6280949905154171050
+    second: ground-slam_monk_331
+  - first:
+      213: -7085113247896594856
+    second: ground-slam_monk_332
+  - first:
+      213: -4341583255602007177
+    second: ground-slam_monk_333
+  - first:
+      213: -1895707936576694034
+    second: ground-slam_monk_334
+  - first:
+      213: 8216354860669067260
+    second: ground-slam_monk_335
+  - first:
+      213: 1720974427340425110
+    second: ground-slam_monk_336
+  - first:
+      213: -1582669617028877250
+    second: ground-slam_monk_337
+  - first:
+      213: -3053584455733434346
+    second: ground-slam_monk_338
+  - first:
+      213: -8477234478142661739
+    second: ground-slam_monk_339
+  - first:
+      213: 7114234609728282582
+    second: ground-slam_monk_340
+  - first:
+      213: 2430457313732187542
+    second: ground-slam_monk_341
+  - first:
+      213: -6653836206269119570
+    second: ground-slam_monk_342
+  - first:
+      213: -7610597195652381373
+    second: ground-slam_monk_343
+  - first:
+      213: -1421932382843569677
+    second: ground-slam_monk_344
+  - first:
+      213: -5105855653137488205
+    second: ground-slam_monk_345
+  - first:
+      213: -5783617469495695270
+    second: ground-slam_monk_346
+  - first:
+      213: 606787732076352889
+    second: ground-slam_monk_347
+  - first:
+      213: -8719166174066542180
+    second: ground-slam_monk_348
+  - first:
+      213: 7807377544294888249
+    second: ground-slam_monk_349
+  - first:
+      213: 2235588260893632271
+    second: ground-slam_monk_350
+  - first:
+      213: 7931092810930603029
+    second: ground-slam_monk_351
+  - first:
+      213: -2801660361192161559
+    second: ground-slam_monk_352
+  - first:
+      213: 3187810957386344213
+    second: ground-slam_monk_353
+  - first:
+      213: -1233896012656560038
+    second: ground-slam_monk_354
+  - first:
+      213: 406395709348857481
+    second: ground-slam_monk_355
+  - first:
+      213: -8858113551043834967
+    second: ground-slam_monk_356
+  - first:
+      213: -6730061576030563405
+    second: ground-slam_monk_357
+  - first:
+      213: -3542669825380423360
+    second: ground-slam_monk_358
+  - first:
+      213: 6923310366136654733
+    second: ground-slam_monk_359
+  - first:
+      213: -8059311543725177939
+    second: ground-slam_monk_360
+  - first:
+      213: 3263590634164616955
+    second: ground-slam_monk_361
+  - first:
+      213: 7589376230898038187
+    second: ground-slam_monk_362
+  - first:
+      213: 6020217292497151977
+    second: ground-slam_monk_363
+  - first:
+      213: 6933860050228333474
+    second: ground-slam_monk_364
+  - first:
+      213: -972968959554002296
+    second: ground-slam_monk_365
+  - first:
+      213: 2819588953347861078
+    second: ground-slam_monk_366
+  - first:
+      213: 3859728868089363912
+    second: ground-slam_monk_367
+  - first:
+      213: -7157458291012882965
+    second: ground-slam_monk_368
+  - first:
+      213: 9215224410305951595
+    second: ground-slam_monk_369
+  - first:
+      213: 5654882304517771965
+    second: ground-slam_monk_370
+  - first:
+      213: 24938037055319429
+    second: ground-slam_monk_371
+  - first:
+      213: -4879580129397386608
+    second: ground-slam_monk_372
+  - first:
+      213: 9178418539061893413
+    second: ground-slam_monk_373
+  - first:
+      213: 463415247435933034
+    second: ground-slam_monk_374
+  - first:
+      213: 6133159122133786610
+    second: ground-slam_monk_375
+  - first:
+      213: 948353264405546219
+    second: ground-slam_monk_376
+  - first:
+      213: -8024232634067899055
+    second: ground-slam_monk_377
+  - first:
+      213: -8726030802544701968
+    second: ground-slam_monk_378
+  - first:
+      213: -3591027196541473753
+    second: ground-slam_monk_379
+  - first:
+      213: -7405031703001521363
+    second: ground-slam_monk_380
+  - first:
+      213: 8943802958505436650
+    second: ground-slam_monk_381
+  - first:
+      213: -6662193402628614896
+    second: ground-slam_monk_382
+  - first:
+      213: 2387745822899800909
+    second: ground-slam_monk_383
+  - first:
+      213: 1836183429102729704
+    second: ground-slam_monk_384
+  - first:
+      213: -560773245878000893
+    second: ground-slam_monk_385
+  - first:
+      213: -3928592257098030052
+    second: ground-slam_monk_386
+  - first:
+      213: -1133467680441111504
+    second: ground-slam_monk_387
+  - first:
+      213: 2192865579004169022
+    second: ground-slam_monk_388
+  - first:
+      213: -7716056178065105571
+    second: ground-slam_monk_389
+  - first:
+      213: 5528932250430160392
+    second: ground-slam_monk_390
+  - first:
+      213: 4706701171277016575
+    second: ground-slam_monk_391
+  - first:
+      213: 464099099479771517
+    second: ground-slam_monk_392
+  - first:
+      213: 4421448172989491014
+    second: ground-slam_monk_393
+  - first:
+      213: -5937665405685088753
+    second: ground-slam_monk_394
+  - first:
+      213: 4280068607107889844
+    second: ground-slam_monk_395
+  - first:
+      213: 2618472563272260722
+    second: ground-slam_monk_396
+  - first:
+      213: 7990200676640877947
+    second: ground-slam_monk_397
+  - first:
+      213: -4111809965299270460
+    second: ground-slam_monk_398
+  - first:
+      213: -2091503012952332790
+    second: ground-slam_monk_399
+  - first:
+      213: 2009313362143775746
+    second: ground-slam_monk_400
+  - first:
+      213: 4086427877031727189
+    second: ground-slam_monk_401
+  - first:
+      213: -2355835253103056281
+    second: ground-slam_monk_402
+  - first:
+      213: -1469841495233974128
+    second: ground-slam_monk_403
+  - first:
+      213: 5476963578657127363
+    second: ground-slam_monk_404
+  - first:
+      213: -2680775193875989349
+    second: ground-slam_monk_405
+  - first:
+      213: -9178014756855312503
+    second: ground-slam_monk_406
+  - first:
+      213: -8457342942707105949
+    second: ground-slam_monk_407
+  - first:
+      213: -3849417621412676707
+    second: ground-slam_monk_408
+  - first:
+      213: -6164311347992583986
+    second: ground-slam_monk_409
+  - first:
+      213: -2336276115146427085
+    second: ground-slam_monk_410
+  - first:
+      213: -5932460772102161770
+    second: ground-slam_monk_411
+  - first:
+      213: -8885347774231864837
+    second: ground-slam_monk_412
+  - first:
+      213: 122402434539798954
+    second: ground-slam_monk_413
+  - first:
+      213: -577569146887864248
+    second: ground-slam_monk_414
+  - first:
+      213: 1339484639229341812
+    second: ground-slam_monk_415
+  - first:
+      213: 5887938838707245323
+    second: ground-slam_monk_416
+  - first:
+      213: 6421025736229187767
+    second: ground-slam_monk_417
+  - first:
+      213: -3642772165715159485
+    second: ground-slam_monk_418
+  - first:
+      213: 3945017708367125156
+    second: ground-slam_monk_419
+  - first:
+      213: 4732665903719818053
+    second: ground-slam_monk_420
+  - first:
+      213: -3960182416131812391
+    second: ground-slam_monk_421
+  - first:
+      213: -2914249830809076786
+    second: ground-slam_monk_422
+  - first:
+      213: -4385260304290008304
+    second: ground-slam_monk_423
+  - first:
+      213: -8741311608622413741
+    second: ground-slam_monk_424
+  - first:
+      213: 6922978554209365978
+    second: ground-slam_monk_425
+  - first:
+      213: 2818336390558048359
+    second: ground-slam_monk_426
+  - first:
+      213: 5903563203696554710
+    second: ground-slam_monk_427
+  - first:
+      213: -3397531793264543187
+    second: ground-slam_monk_428
+  - first:
+      213: -880627803457957045
+    second: ground-slam_monk_429
+  - first:
+      213: -6719158359757480882
+    second: ground-slam_monk_430
+  - first:
+      213: -4960034178865769302
+    second: ground-slam_monk_431
+  - first:
+      213: -8311218402188990928
+    second: ground-slam_monk_432
+  - first:
+      213: -5779796287079696325
+    second: ground-slam_monk_433
+  - first:
+      213: 4790325615277778817
+    second: ground-slam_monk_434
+  - first:
+      213: -9190903112111911637
+    second: ground-slam_monk_435
+  - first:
+      213: -1471063022988431440
+    second: ground-slam_monk_436
+  - first:
+      213: -2119170950766017629
+    second: ground-slam_monk_437
+  - first:
+      213: 913658360436092619
+    second: ground-slam_monk_438
+  - first:
+      213: 6334702908376524342
+    second: ground-slam_monk_439
+  - first:
+      213: 4903528742901425388
+    second: ground-slam_monk_440
+  - first:
+      213: 3465229361749355429
+    second: ground-slam_monk_441
+  - first:
+      213: 4763301381696644068
+    second: ground-slam_monk_442
+  - first:
+      213: -1824241963098245290
+    second: ground-slam_monk_443
+  - first:
+      213: 6522644189429135580
+    second: ground-slam_monk_444
+  - first:
+      213: 4784442333992536976
+    second: ground-slam_monk_445
+  - first:
+      213: -2183391781004085223
+    second: ground-slam_monk_446
+  - first:
+      213: 8743052753843195056
+    second: ground-slam_monk_447
+  - first:
+      213: -5781069071351155857
+    second: ground-slam_monk_448
+  - first:
+      213: 22115505460613287
+    second: ground-slam_monk_449
+  - first:
+      213: -8227729358980745434
+    second: ground-slam_monk_450
+  - first:
+      213: 5126298735253347276
+    second: ground-slam_monk_451
+  - first:
+      213: -1148472663480252251
+    second: ground-slam_monk_452
+  - first:
+      213: 4080253053096764484
+    second: ground-slam_monk_453
+  - first:
+      213: -3309779084164709593
+    second: ground-slam_monk_454
+  - first:
+      213: -9093539948684032103
+    second: ground-slam_monk_455
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ground-slam_monk_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 337b6a09890aadc4cba5f32142ac4384
+      internalID: -629593213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_001
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6395cef31cf838c4d80d0fb78c80a2a7
+      internalID: 1189012117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_002
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1f1f2fb94dde5543a824912574884e0
+      internalID: -867348519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_003
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f8fb0154dbee24baf54b5cf1f848ab
+      internalID: -2033767627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_004
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9f8dac21a34d124996c7a2c3762cf48
+      internalID: -1156560344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_005
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7555e1878edff274ea3698eba53e2ef9
+      internalID: -70025708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_006
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7173fd1282ace3949b2a4e098122d8a3
+      internalID: 328348094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_007
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 058096e4387d43549a9aeb4afbddb79b
+      internalID: 1623177489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_008
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de1b5c634fe59ce46846c839b898fed6
+      internalID: 2103096829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4084ecad9bb8f3b4d981406463b9e956
+      internalID: -792005392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_010
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e70c7ac9814de341b97ac7018421d03
+      internalID: -1749096052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_011
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1565864d1a7bdd74e8ff4a543f0a490e
+      internalID: -1398663476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_012
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fca7d593e4c34ef4e843f2e9721d1645
+      internalID: -490449097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_013
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ad601c28881a29438929f0f34aed447
+      internalID: 1797149755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_014
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1b946bdfc052a04bb2e0248b68a2ac6
+      internalID: -1016067440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_015
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecb2679ce520b9445816d435debdf511
+      internalID: 378976592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_016
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76b4f1e77e58de143a10369cb176ca7e
+      internalID: 1631711350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_017
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee4ae2c263fb0a47aab8eb05a11687f
+      internalID: -20326359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83e2319ce3a9e73448eb8dd54c8810d7
+      internalID: 955565943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_019
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad6c03448162ef94481b6f72c8417764
+      internalID: -1720668657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_020
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9320d725d65041f4e89c7f4609957d0f
+      internalID: -151107746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_021
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3425ca61dc0f9c342a23323baff27f95
+      internalID: 435322099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_022
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d4f03a8c1499924d86f2a3390e75343
+      internalID: -369023136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_023
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c324704aa9235824fb86a4e672097d60
+      internalID: -1058684828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_024
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65c17223677ad2449a12ca47a3f84d61
+      internalID: -379352722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_025
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98364ab0711d53f46a048f9d02dc035a
+      internalID: -712612208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_026
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc8625b6f2c5b2f49b8e5c7149113a01
+      internalID: 437192966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b0a77d8e5b5cfe46a64715d906acfbd
+      internalID: -557596879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_028
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8de4954413fb26140bcd670377e4b549
+      internalID: 530863604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_029
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eed1b2a30678bdb4ab44b88ac55dbe8c
+      internalID: 100294007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_030
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80aa1c05db46a2c4ba93b1bdfee9fd3a
+      internalID: -30356884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_031
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fb9b4fb5f38ab245a7f92a08420d01d
+      internalID: 1473921818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_032
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee29a4c88641cd843a2e8accdd551340
+      internalID: -1048411641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_033
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 603ab89b3906bae47973269978acdb6f
+      internalID: 829049044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_034
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7deddaebc3c8e34e8b59c55c095c86b
+      internalID: 1236784768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_035
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cfbaefe7f174194293bb7ecac19c51d
+      internalID: -1667237438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a9b5baaa813ff64cba05e040a94ea3d
+      internalID: 1208724398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_037
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a5ad955bb1b50f48bf9e68957c3216f
+      internalID: 1450751542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_038
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89dce964b67f2bf4fa4f4666e902e31d
+      internalID: 38993215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_039
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f029bb8d5f4729146922f2fc5692795d
+      internalID: -348606313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_040
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e7d41d193c2f08438de23697e19396a
+      internalID: 208757374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_041
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1451a62c5d9c4534a832ca412013366f
+      internalID: -323859160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_042
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f464f3b166339cc4aba0f365939ea591
+      internalID: -445136349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_043
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb192769588bfa44ea95ba0b03a9b149
+      internalID: 1889071401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_044
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 540bb7a043289834c83f5e59ba23218b
+      internalID: -565963955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a264526c9894d848adce9603b4ba02d
+      internalID: 702866378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_046
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04c1777470e5f7a40b3ec4be7e180a4c
+      internalID: 1218164298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_047
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7864b599faaeb248b8cddc1a6f2102b
+      internalID: -1162355440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_048
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 397d0e1f015b1b645bbb369b43e7a57f
+      internalID: 1991964184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_049
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e33ae0c62c11004da571f32e0950107
+      internalID: -884486526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_050
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00eb3d155e92ace4a99bc07bad9a8a86
+      internalID: 1315930616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_051
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebf6e44dbb9750944a62c6c914a94246
+      internalID: -1026706960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_052
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78d72bf9ca0f4a7408e09e19c3339365
+      internalID: -1262075687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_053
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c385071c74858b34ba2897e6aef44406
+      internalID: 358312895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab2a3f05d73dc5c46b5056a735ce875f
+      internalID: -362379601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_055
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7cf01169d856bc418741b223c41dc19
+      internalID: 1828441073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_056
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c863a4c5f4cf5eb48977803d919a14ff
+      internalID: -1239403172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_057
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1240f0f2c4e2f64d8ccb3330d8f9d57
+      internalID: 305462371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_058
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eba3d2e65461b9b4dae58c378e8a39d1
+      internalID: -53661466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_059
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cdea3a74938990449f87e12f805fefb
+      internalID: 1533083204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_060
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c372032252902a4496f2cef5bdbb175
+      internalID: 1121721152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_061
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b8be625b56a667438c8ef42b8f09885
+      internalID: 1027434580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_062
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17273e3507294f84c84af2f041eadc7d
+      internalID: 1511790441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0150962b56515bb41831447d00ef37e8
+      internalID: -411176703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_064
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2876b2e75ae0c2545b1ca3a6f70d95b6
+      internalID: -879950570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_065
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7080e786df97b846a1affbd4d6673ac
+      internalID: 482397125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_066
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3b0d85c65058f9429219b061a9ed697
+      internalID: -1184882638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_067
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f05b810b007ea5342a4db44eab0a08bc
+      internalID: 1974688515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_068
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 689333162486d61489b212271a284954
+      internalID: -30986813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_069
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b73dc67c21ee25047bc2745dc8b1829f
+      internalID: 1954261120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_070
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6756303818d0204fb4deb81cf3189b1
+      internalID: -1215310710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_071
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e574d4f1e2e1fb14eb6a93c8b373d516
+      internalID: 231893007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeb29630f9ec7cd479fa1b8992d96a05
+      internalID: -1346205183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_073
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cc67933b02a3aa4c9c5effac7b4101a
+      internalID: -328145105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_074
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fd65ef8969370846b3e3a0805c3eee1
+      internalID: 708772736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_075
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4310537889d6ba4418f82641dcefe42e
+      internalID: -190993205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_076
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abdafc96b09875a459f10cb065a271f4
+      internalID: -958036712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_077
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6d14d1c6b8736048a9650a2caa390e9
+      internalID: 1304538933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_078
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2beca97198f12bf4aae1a08b528ab9f1
+      internalID: -1954203956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_079
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbeb796068b914e4ab3c77559ba151ab
+      internalID: -1553134143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_080
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eba134555b921d49b9a156c82bb52da
+      internalID: -1706373201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_081
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 247525703827f97409bc4a3e8251fa3c
+      internalID: -463951659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_082
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 968fef709adc41746b3fd1eb46a6c05c
+      internalID: 1867019849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_083
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36cafa26fcf7fe94e87d03896dba993d
+      internalID: 761067420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_084
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cda345924d37cb4495bf65d11692dc0
+      internalID: -630918950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_085
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cbdca0f03a231a4cb466ef6dc8b4d6a
+      internalID: -1159408643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_086
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec0a8ffb7789b9a429771bc6995ecb73
+      internalID: 1891945514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_087
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 906c0ab9c6cb20e459826a155d7251ea
+      internalID: -1222738608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_088
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52e57f8ba49ae4e4ab40d256d4ca3e9d
+      internalID: 987213632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_089
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9d3a39ed06d60742b108f0c8733eb19
+      internalID: 1703485118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a63eadb0ed933184cab0455a92112432
+      internalID: 1707291109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_091
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ceeab71a063084409cb564fe20093e2
+      internalID: -1947192248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_092
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53995e1f8929cf8429f9792f82028fbe
+      internalID: -858308618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_093
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ea669452d030804f8d17d4793be0ef3
+      internalID: 1743753381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_094
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6eb1e7e38bcfc2468368485f1ff8aa2
+      internalID: 410826032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_095
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5348be40083c8d942832087d5a943aba
+      internalID: -480645619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-slam_monk_096
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0566c444841a46a45a55dd91d8eb5510
+      internalID: -1384679602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9d685da21e9da8f49b0ccc1b3e143ed6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ground-slam_monk_0: -3065004277449967310
+      ground-slam_monk_000: -629593213
+      ground-slam_monk_001: 1189012117
+      ground-slam_monk_002: -867348519
+      ground-slam_monk_003: -2033767627
+      ground-slam_monk_004: -1156560344
+      ground-slam_monk_005: -70025708
+      ground-slam_monk_006: 328348094
+      ground-slam_monk_007: 1623177489
+      ground-slam_monk_008: 2103096829
+      ground-slam_monk_009: -792005392
+      ground-slam_monk_010: -1749096052
+      ground-slam_monk_011: -1398663476
+      ground-slam_monk_012: -490449097
+      ground-slam_monk_013: 1797149755
+      ground-slam_monk_014: -1016067440
+      ground-slam_monk_015: 378976592
+      ground-slam_monk_016: 1631711350
+      ground-slam_monk_017: -20326359
+      ground-slam_monk_018: 955565943
+      ground-slam_monk_019: -1720668657
+      ground-slam_monk_020: -151107746
+      ground-slam_monk_021: 435322099
+      ground-slam_monk_022: -369023136
+      ground-slam_monk_023: -1058684828
+      ground-slam_monk_024: -379352722
+      ground-slam_monk_025: -712612208
+      ground-slam_monk_026: 437192966
+      ground-slam_monk_027: -557596879
+      ground-slam_monk_028: 530863604
+      ground-slam_monk_029: 100294007
+      ground-slam_monk_030: -30356884
+      ground-slam_monk_031: 1473921818
+      ground-slam_monk_032: -1048411641
+      ground-slam_monk_033: 829049044
+      ground-slam_monk_034: 1236784768
+      ground-slam_monk_035: -1667237438
+      ground-slam_monk_036: 1208724398
+      ground-slam_monk_037: 1450751542
+      ground-slam_monk_038: 38993215
+      ground-slam_monk_039: -348606313
+      ground-slam_monk_040: 208757374
+      ground-slam_monk_041: -323859160
+      ground-slam_monk_042: -445136349
+      ground-slam_monk_043: 1889071401
+      ground-slam_monk_044: -565963955
+      ground-slam_monk_045: 702866378
+      ground-slam_monk_046: 1218164298
+      ground-slam_monk_047: -1162355440
+      ground-slam_monk_048: 1991964184
+      ground-slam_monk_049: -884486526
+      ground-slam_monk_050: 1315930616
+      ground-slam_monk_051: -1026706960
+      ground-slam_monk_052: -1262075687
+      ground-slam_monk_053: 358312895
+      ground-slam_monk_054: -362379601
+      ground-slam_monk_055: 1828441073
+      ground-slam_monk_056: -1239403172
+      ground-slam_monk_057: 305462371
+      ground-slam_monk_058: -53661466
+      ground-slam_monk_059: 1533083204
+      ground-slam_monk_060: 1121721152
+      ground-slam_monk_061: 1027434580
+      ground-slam_monk_062: 1511790441
+      ground-slam_monk_063: -411176703
+      ground-slam_monk_064: -879950570
+      ground-slam_monk_065: 482397125
+      ground-slam_monk_066: -1184882638
+      ground-slam_monk_067: 1974688515
+      ground-slam_monk_068: -30986813
+      ground-slam_monk_069: 1954261120
+      ground-slam_monk_070: -1215310710
+      ground-slam_monk_071: 231893007
+      ground-slam_monk_072: -1346205183
+      ground-slam_monk_073: -328145105
+      ground-slam_monk_074: 708772736
+      ground-slam_monk_075: -190993205
+      ground-slam_monk_076: -958036712
+      ground-slam_monk_077: 1304538933
+      ground-slam_monk_078: -1954203956
+      ground-slam_monk_079: -1553134143
+      ground-slam_monk_080: -1706373201
+      ground-slam_monk_081: -463951659
+      ground-slam_monk_082: 1867019849
+      ground-slam_monk_083: 761067420
+      ground-slam_monk_084: -630918950
+      ground-slam_monk_085: -1159408643
+      ground-slam_monk_086: 1891945514
+      ground-slam_monk_087: -1222738608
+      ground-slam_monk_088: 987213632
+      ground-slam_monk_089: 1703485118
+      ground-slam_monk_090: 1707291109
+      ground-slam_monk_091: -1947192248
+      ground-slam_monk_092: -858308618
+      ground-slam_monk_093: 1743753381
+      ground-slam_monk_094: 410826032
+      ground-slam_monk_095: -480645619
+      ground-slam_monk_096: -1384679602
+      ground-slam_monk_1: -4892482241495581634
+      ground-slam_monk_10: -3909582800709445092
+      ground-slam_monk_100: 7181502134447256505
+      ground-slam_monk_101: -6287531881850588957
+      ground-slam_monk_102: -371886704553923888
+      ground-slam_monk_103: 1602945461368813348
+      ground-slam_monk_104: -5898084399901101543
+      ground-slam_monk_105: 6433608070994789222
+      ground-slam_monk_106: -5093974927877542099
+      ground-slam_monk_107: 4300725216464042265
+      ground-slam_monk_108: 4779557888918531496
+      ground-slam_monk_109: -5695193209444518823
+      ground-slam_monk_11: 2164973276004825359
+      ground-slam_monk_110: -891550588875633599
+      ground-slam_monk_111: 3821033086974422671
+      ground-slam_monk_112: -2819714673106405331
+      ground-slam_monk_113: 6352711960341764753
+      ground-slam_monk_114: -6888395849776735079
+      ground-slam_monk_115: 4839408099889226782
+      ground-slam_monk_116: -460932599956714962
+      ground-slam_monk_117: 1922864108291420926
+      ground-slam_monk_118: -96229933840962168
+      ground-slam_monk_119: 5174038447597854889
+      ground-slam_monk_12: 7505978231927839737
+      ground-slam_monk_120: 2225711597349824225
+      ground-slam_monk_121: 5934917280911555561
+      ground-slam_monk_122: 7403401542598985776
+      ground-slam_monk_123: 5825037414351327962
+      ground-slam_monk_124: -3588328780361682143
+      ground-slam_monk_125: 6984462886286787327
+      ground-slam_monk_126: -7830722107560681995
+      ground-slam_monk_127: -8439056283377195906
+      ground-slam_monk_128: 5592971194779536951
+      ground-slam_monk_129: 5511374271707191108
+      ground-slam_monk_13: -7308780995247603556
+      ground-slam_monk_130: 2493616983353578515
+      ground-slam_monk_131: 4739548196332489826
+      ground-slam_monk_132: -2052647900200114891
+      ground-slam_monk_133: 4429826249153251910
+      ground-slam_monk_134: -7948406513496243791
+      ground-slam_monk_135: -4173309447100383377
+      ground-slam_monk_136: 6378156674037550418
+      ground-slam_monk_137: -2041714670155304485
+      ground-slam_monk_138: -2454501348093366935
+      ground-slam_monk_139: -3203589855491931025
+      ground-slam_monk_14: 7720486881969244113
+      ground-slam_monk_140: -1301182568352641950
+      ground-slam_monk_141: 976966320489883019
+      ground-slam_monk_142: -6996089635707597529
+      ground-slam_monk_143: -4991274488615815215
+      ground-slam_monk_144: -7584983645230755749
+      ground-slam_monk_145: -2129104625614908996
+      ground-slam_monk_146: -3100732220936059242
+      ground-slam_monk_147: -3478688698885897460
+      ground-slam_monk_148: 8404934434458820019
+      ground-slam_monk_149: 4419546169534212621
+      ground-slam_monk_15: -2689704940908481256
+      ground-slam_monk_150: -4856109885108168112
+      ground-slam_monk_151: 583030965242798550
+      ground-slam_monk_152: 5474874362523835047
+      ground-slam_monk_153: 7858709097736905811
+      ground-slam_monk_154: -4727258834591483239
+      ground-slam_monk_155: -7283734782741513108
+      ground-slam_monk_156: -1731502585123289750
+      ground-slam_monk_157: -874543333264424527
+      ground-slam_monk_158: -1949244682548316211
+      ground-slam_monk_159: -3617286835418923911
+      ground-slam_monk_16: -1443708331963788847
+      ground-slam_monk_160: -8443150038652719337
+      ground-slam_monk_161: -7203159212324469846
+      ground-slam_monk_162: -1597045646393113331
+      ground-slam_monk_163: -3994233087091310350
+      ground-slam_monk_164: -8488350553299578071
+      ground-slam_monk_165: -7681062728650944945
+      ground-slam_monk_166: 5564632920207554775
+      ground-slam_monk_167: -3734116725028236941
+      ground-slam_monk_168: 5572910179806503479
+      ground-slam_monk_169: 8577110535891794219
+      ground-slam_monk_17: 6032639494601399543
+      ground-slam_monk_170: -3352335674460640711
+      ground-slam_monk_171: 3799190514913690002
+      ground-slam_monk_172: 5422643778857898879
+      ground-slam_monk_173: -3134902021973713607
+      ground-slam_monk_174: 6849246416414182923
+      ground-slam_monk_175: -4111055650313033466
+      ground-slam_monk_176: -2358799198403770367
+      ground-slam_monk_177: 4997906632193456777
+      ground-slam_monk_178: 5899495879682323054
+      ground-slam_monk_179: -3311252103517152445
+      ground-slam_monk_18: -1313985953265276727
+      ground-slam_monk_180: 7581936420038201157
+      ground-slam_monk_181: 5090407697862019833
+      ground-slam_monk_182: 2096920073146789726
+      ground-slam_monk_183: 6671168271908268745
+      ground-slam_monk_184: -9186787606187666604
+      ground-slam_monk_185: -3767252364941221878
+      ground-slam_monk_186: 3371769732319467715
+      ground-slam_monk_187: -6417821892600932029
+      ground-slam_monk_188: 4227898687886409491
+      ground-slam_monk_189: 4905719584497068199
+      ground-slam_monk_19: 7393162771265856930
+      ground-slam_monk_190: 2714090667550876446
+      ground-slam_monk_191: 1445475836377366186
+      ground-slam_monk_192: 3160607313367203586
+      ground-slam_monk_193: 2980772313143165498
+      ground-slam_monk_194: -8615321374831777817
+      ground-slam_monk_195: 846034418196542187
+      ground-slam_monk_196: 5592827105005790563
+      ground-slam_monk_197: -2841614299067292643
+      ground-slam_monk_198: 652919014654810481
+      ground-slam_monk_199: 5034187882107331347
+      ground-slam_monk_2: 457053122797351786
+      ground-slam_monk_20: 3538843991907150616
+      ground-slam_monk_200: 5744553056119243496
+      ground-slam_monk_201: -8571176423094739221
+      ground-slam_monk_202: 1029718838909954188
+      ground-slam_monk_203: 2005999275441317307
+      ground-slam_monk_204: 7128158999191862354
+      ground-slam_monk_205: -6230718778158217144
+      ground-slam_monk_206: 6057653008211368485
+      ground-slam_monk_207: -5317533470284779621
+      ground-slam_monk_208: -1250922636288619438
+      ground-slam_monk_209: 4347692018876258145
+      ground-slam_monk_21: 8567901211417273758
+      ground-slam_monk_210: -7683398894684984410
+      ground-slam_monk_211: 3845714243754461928
+      ground-slam_monk_212: -4204408842099155025
+      ground-slam_monk_213: 1854319608631222564
+      ground-slam_monk_214: 3226584283752502258
+      ground-slam_monk_215: -3904921567781496007
+      ground-slam_monk_216: 2725005323109663871
+      ground-slam_monk_217: -2153928490927476691
+      ground-slam_monk_218: -4471177648614283971
+      ground-slam_monk_219: 7256445144267567762
+      ground-slam_monk_22: -7180671292878367007
+      ground-slam_monk_220: 1041006423775405918
+      ground-slam_monk_221: -3482635011090608368
+      ground-slam_monk_222: 7941173213946331394
+      ground-slam_monk_223: -5440677918959870785
+      ground-slam_monk_224: 7345492090212598528
+      ground-slam_monk_225: -5084668587783381488
+      ground-slam_monk_226: -4846745496672618707
+      ground-slam_monk_227: 551283525109165687
+      ground-slam_monk_228: 3898378716440078710
+      ground-slam_monk_229: -3780641103065226607
+      ground-slam_monk_23: -3998706745234482416
+      ground-slam_monk_230: 7708968345952244075
+      ground-slam_monk_231: 2292034093032960618
+      ground-slam_monk_232: -2123213719111942271
+      ground-slam_monk_233: -188916264879860247
+      ground-slam_monk_234: 1368159320540469201
+      ground-slam_monk_235: 484482264780427138
+      ground-slam_monk_236: 4887990143491887903
+      ground-slam_monk_237: -8230166841171768329
+      ground-slam_monk_238: 7578179337230961908
+      ground-slam_monk_239: 7125359338127837602
+      ground-slam_monk_24: -3764222524831339480
+      ground-slam_monk_240: -4064349730669119397
+      ground-slam_monk_241: 8417925356506040922
+      ground-slam_monk_242: -3645834730995458527
+      ground-slam_monk_243: 1505628477245295313
+      ground-slam_monk_244: -3868690273332333556
+      ground-slam_monk_245: -4893172724032421112
+      ground-slam_monk_246: 8515689348083734566
+      ground-slam_monk_247: -4736528494902070604
+      ground-slam_monk_248: 5076149664654736833
+      ground-slam_monk_249: -6853004942039346217
+      ground-slam_monk_25: 12663980866623115
+      ground-slam_monk_250: -8987247944287659402
+      ground-slam_monk_251: -7303379370553405282
+      ground-slam_monk_252: 3864701499583749847
+      ground-slam_monk_253: -7679527828358559551
+      ground-slam_monk_254: 6741958629689037234
+      ground-slam_monk_255: -7641670332537277599
+      ground-slam_monk_256: -8195711205293664172
+      ground-slam_monk_257: -7796419699577233809
+      ground-slam_monk_258: 5077220260814335793
+      ground-slam_monk_259: 8047702057930752161
+      ground-slam_monk_26: 6426068937017503150
+      ground-slam_monk_260: -726990659514152888
+      ground-slam_monk_261: -4539784710994075945
+      ground-slam_monk_262: 3758369773289310967
+      ground-slam_monk_263: -8778386656772329419
+      ground-slam_monk_264: 8962463880131319581
+      ground-slam_monk_265: 7431970980794583061
+      ground-slam_monk_266: 1684513758533635367
+      ground-slam_monk_267: 6633246778562997576
+      ground-slam_monk_268: -5503487034507724277
+      ground-slam_monk_269: 5880529925109425888
+      ground-slam_monk_27: -4935319571201235491
+      ground-slam_monk_270: 1326513338855308168
+      ground-slam_monk_271: 586398342274932844
+      ground-slam_monk_272: -518193508906186465
+      ground-slam_monk_273: 7977385363195505780
+      ground-slam_monk_274: -3798869678880915743
+      ground-slam_monk_275: 4331230427511238770
+      ground-slam_monk_276: -7717933963960760977
+      ground-slam_monk_277: -6363287770389401113
+      ground-slam_monk_278: 6378560790752803509
+      ground-slam_monk_279: -6766865332494129471
+      ground-slam_monk_28: -1281411186232612341
+      ground-slam_monk_280: 6459876667284888324
+      ground-slam_monk_281: 8125525764403001895
+      ground-slam_monk_282: -6101208766376013825
+      ground-slam_monk_283: -528193654308247630
+      ground-slam_monk_284: 6824368571894727717
+      ground-slam_monk_285: 5276289139653181463
+      ground-slam_monk_286: 6318930365301933868
+      ground-slam_monk_287: -8344966173755623779
+      ground-slam_monk_288: -9211382709363521630
+      ground-slam_monk_289: -2819114141817544692
+      ground-slam_monk_29: 3112440527207225500
+      ground-slam_monk_290: -7927683191796882006
+      ground-slam_monk_291: 4684942511573811624
+      ground-slam_monk_292: -1740154132436965014
+      ground-slam_monk_293: -1266080000102832911
+      ground-slam_monk_294: 8688055646873767605
+      ground-slam_monk_295: -2161907615115275902
+      ground-slam_monk_296: -9140677629929590151
+      ground-slam_monk_297: -1438849818254880442
+      ground-slam_monk_298: -4400006569363247532
+      ground-slam_monk_299: -608840019450015626
+      ground-slam_monk_3: -21072857320926382
+      ground-slam_monk_30: 5940575747848125861
+      ground-slam_monk_300: 4225896482841608856
+      ground-slam_monk_301: -6171688608528556770
+      ground-slam_monk_302: -3911262402267200724
+      ground-slam_monk_303: 7776877960273471040
+      ground-slam_monk_304: 4305099456286610567
+      ground-slam_monk_305: -8934175813735544336
+      ground-slam_monk_306: 1119780795418530533
+      ground-slam_monk_307: -659154477137612464
+      ground-slam_monk_308: 7624152841663422511
+      ground-slam_monk_309: 8584629123441935705
+      ground-slam_monk_31: -8118342884364679921
+      ground-slam_monk_310: -3896616494235830890
+      ground-slam_monk_311: -8924511641790866179
+      ground-slam_monk_312: 7689363443436318619
+      ground-slam_monk_313: -8764178799787148187
+      ground-slam_monk_314: -450596142568358625
+      ground-slam_monk_315: 4929696332430125875
+      ground-slam_monk_316: -8493894651946074156
+      ground-slam_monk_317: 5498676518427625512
+      ground-slam_monk_318: -5352308826561042769
+      ground-slam_monk_319: 1461919652056324981
+      ground-slam_monk_32: -7689112886656846866
+      ground-slam_monk_320: 3315802175917489188
+      ground-slam_monk_321: -8952958010738144675
+      ground-slam_monk_322: 3706130163686732459
+      ground-slam_monk_323: 707506947697571636
+      ground-slam_monk_324: -4932051594406881255
+      ground-slam_monk_325: 8569680804388356333
+      ground-slam_monk_326: 8155103576077175945
+      ground-slam_monk_327: -2997329445814659115
+      ground-slam_monk_328: 7823469891197909939
+      ground-slam_monk_329: 1379080189081349199
+      ground-slam_monk_33: 6643980227244731234
+      ground-slam_monk_330: -7250309699313294053
+      ground-slam_monk_331: 6280949905154171050
+      ground-slam_monk_332: -7085113247896594856
+      ground-slam_monk_333: -4341583255602007177
+      ground-slam_monk_334: -1895707936576694034
+      ground-slam_monk_335: 8216354860669067260
+      ground-slam_monk_336: 1720974427340425110
+      ground-slam_monk_337: -1582669617028877250
+      ground-slam_monk_338: -3053584455733434346
+      ground-slam_monk_339: -8477234478142661739
+      ground-slam_monk_34: 4477222241460672366
+      ground-slam_monk_340: 7114234609728282582
+      ground-slam_monk_341: 2430457313732187542
+      ground-slam_monk_342: -6653836206269119570
+      ground-slam_monk_343: -7610597195652381373
+      ground-slam_monk_344: -1421932382843569677
+      ground-slam_monk_345: -5105855653137488205
+      ground-slam_monk_346: -5783617469495695270
+      ground-slam_monk_347: 606787732076352889
+      ground-slam_monk_348: -8719166174066542180
+      ground-slam_monk_349: 7807377544294888249
+      ground-slam_monk_35: -3921914043218404782
+      ground-slam_monk_350: 2235588260893632271
+      ground-slam_monk_351: 7931092810930603029
+      ground-slam_monk_352: -2801660361192161559
+      ground-slam_monk_353: 3187810957386344213
+      ground-slam_monk_354: -1233896012656560038
+      ground-slam_monk_355: 406395709348857481
+      ground-slam_monk_356: -8858113551043834967
+      ground-slam_monk_357: -6730061576030563405
+      ground-slam_monk_358: -3542669825380423360
+      ground-slam_monk_359: 6923310366136654733
+      ground-slam_monk_36: -7941819392662461350
+      ground-slam_monk_360: -8059311543725177939
+      ground-slam_monk_361: 3263590634164616955
+      ground-slam_monk_362: 7589376230898038187
+      ground-slam_monk_363: 6020217292497151977
+      ground-slam_monk_364: 6933860050228333474
+      ground-slam_monk_365: -972968959554002296
+      ground-slam_monk_366: 2819588953347861078
+      ground-slam_monk_367: 3859728868089363912
+      ground-slam_monk_368: -7157458291012882965
+      ground-slam_monk_369: 9215224410305951595
+      ground-slam_monk_37: -702467194991525287
+      ground-slam_monk_370: 5654882304517771965
+      ground-slam_monk_371: 24938037055319429
+      ground-slam_monk_372: -4879580129397386608
+      ground-slam_monk_373: 9178418539061893413
+      ground-slam_monk_374: 463415247435933034
+      ground-slam_monk_375: 6133159122133786610
+      ground-slam_monk_376: 948353264405546219
+      ground-slam_monk_377: -8024232634067899055
+      ground-slam_monk_378: -8726030802544701968
+      ground-slam_monk_379: -3591027196541473753
+      ground-slam_monk_38: 7899135944787067086
+      ground-slam_monk_380: -7405031703001521363
+      ground-slam_monk_381: 8943802958505436650
+      ground-slam_monk_382: -6662193402628614896
+      ground-slam_monk_383: 2387745822899800909
+      ground-slam_monk_384: 1836183429102729704
+      ground-slam_monk_385: -560773245878000893
+      ground-slam_monk_386: -3928592257098030052
+      ground-slam_monk_387: -1133467680441111504
+      ground-slam_monk_388: 2192865579004169022
+      ground-slam_monk_389: -7716056178065105571
+      ground-slam_monk_39: 5238736920081289531
+      ground-slam_monk_390: 5528932250430160392
+      ground-slam_monk_391: 4706701171277016575
+      ground-slam_monk_392: 464099099479771517
+      ground-slam_monk_393: 4421448172989491014
+      ground-slam_monk_394: -5937665405685088753
+      ground-slam_monk_395: 4280068607107889844
+      ground-slam_monk_396: 2618472563272260722
+      ground-slam_monk_397: 7990200676640877947
+      ground-slam_monk_398: -4111809965299270460
+      ground-slam_monk_399: -2091503012952332790
+      ground-slam_monk_4: 3614600381583133798
+      ground-slam_monk_40: 7398940912370556190
+      ground-slam_monk_400: 2009313362143775746
+      ground-slam_monk_401: 4086427877031727189
+      ground-slam_monk_402: -2355835253103056281
+      ground-slam_monk_403: -1469841495233974128
+      ground-slam_monk_404: 5476963578657127363
+      ground-slam_monk_405: -2680775193875989349
+      ground-slam_monk_406: -9178014756855312503
+      ground-slam_monk_407: -8457342942707105949
+      ground-slam_monk_408: -3849417621412676707
+      ground-slam_monk_409: -6164311347992583986
+      ground-slam_monk_41: -3019283157020242262
+      ground-slam_monk_410: -2336276115146427085
+      ground-slam_monk_411: -5932460772102161770
+      ground-slam_monk_412: -8885347774231864837
+      ground-slam_monk_413: 122402434539798954
+      ground-slam_monk_414: -577569146887864248
+      ground-slam_monk_415: 1339484639229341812
+      ground-slam_monk_416: 5887938838707245323
+      ground-slam_monk_417: 6421025736229187767
+      ground-slam_monk_418: -3642772165715159485
+      ground-slam_monk_419: 3945017708367125156
+      ground-slam_monk_42: -5208583881359248167
+      ground-slam_monk_420: 4732665903719818053
+      ground-slam_monk_421: -3960182416131812391
+      ground-slam_monk_422: -2914249830809076786
+      ground-slam_monk_423: -4385260304290008304
+      ground-slam_monk_424: -8741311608622413741
+      ground-slam_monk_425: 6922978554209365978
+      ground-slam_monk_426: 2818336390558048359
+      ground-slam_monk_427: 5903563203696554710
+      ground-slam_monk_428: -3397531793264543187
+      ground-slam_monk_429: -880627803457957045
+      ground-slam_monk_43: 7690016900379113489
+      ground-slam_monk_430: -6719158359757480882
+      ground-slam_monk_431: -4960034178865769302
+      ground-slam_monk_432: -8311218402188990928
+      ground-slam_monk_433: -5779796287079696325
+      ground-slam_monk_434: 4790325615277778817
+      ground-slam_monk_435: -9190903112111911637
+      ground-slam_monk_436: -1471063022988431440
+      ground-slam_monk_437: -2119170950766017629
+      ground-slam_monk_438: 913658360436092619
+      ground-slam_monk_439: 6334702908376524342
+      ground-slam_monk_44: 747213437663793022
+      ground-slam_monk_440: 4903528742901425388
+      ground-slam_monk_441: 3465229361749355429
+      ground-slam_monk_442: 4763301381696644068
+      ground-slam_monk_443: -1824241963098245290
+      ground-slam_monk_444: 6522644189429135580
+      ground-slam_monk_445: 4784442333992536976
+      ground-slam_monk_446: -2183391781004085223
+      ground-slam_monk_447: 8743052753843195056
+      ground-slam_monk_448: -5781069071351155857
+      ground-slam_monk_449: 22115505460613287
+      ground-slam_monk_45: 2373938823520527405
+      ground-slam_monk_450: -8227729358980745434
+      ground-slam_monk_451: 5126298735253347276
+      ground-slam_monk_452: -1148472663480252251
+      ground-slam_monk_453: 4080253053096764484
+      ground-slam_monk_454: -3309779084164709593
+      ground-slam_monk_455: -9093539948684032103
+      ground-slam_monk_46: -519730658844755947
+      ground-slam_monk_47: 2807678294403629977
+      ground-slam_monk_48: -1896466203982012543
+      ground-slam_monk_49: 5112514467496133471
+      ground-slam_monk_5: 1753762118312809619
+      ground-slam_monk_50: 8822953120631838901
+      ground-slam_monk_51: -7924442513213451697
+      ground-slam_monk_52: -7693120840182937400
+      ground-slam_monk_53: 1355719979488459198
+      ground-slam_monk_54: 5949450860857370042
+      ground-slam_monk_55: 3134641253677144415
+      ground-slam_monk_56: 5166665028904741350
+      ground-slam_monk_57: 1657463795092202690
+      ground-slam_monk_58: -7553705509079964429
+      ground-slam_monk_59: 6863967536913056785
+      ground-slam_monk_6: -2550054908176608992
+      ground-slam_monk_60: 8329595856622501392
+      ground-slam_monk_61: -8092193052465719023
+      ground-slam_monk_62: -3449042165270154648
+      ground-slam_monk_63: 3177630257072727792
+      ground-slam_monk_64: -3226969590302055586
+      ground-slam_monk_65: -9195568024648411392
+      ground-slam_monk_66: -7532358027794554576
+      ground-slam_monk_67: -8763832006349539366
+      ground-slam_monk_68: -5269340114635993416
+      ground-slam_monk_69: -3388991308694041590
+      ground-slam_monk_7: 6232574933752245479
+      ground-slam_monk_70: 284843786957500516
+      ground-slam_monk_71: 5235902306154534240
+      ground-slam_monk_72: -4739947688107570096
+      ground-slam_monk_73: -6007762377738332216
+      ground-slam_monk_74: -5790568471948573711
+      ground-slam_monk_75: 6853627244866646468
+      ground-slam_monk_76: 913185920517178290
+      ground-slam_monk_77: -2235983388504872854
+      ground-slam_monk_78: -6657035969781194588
+      ground-slam_monk_79: -726296066592117996
+      ground-slam_monk_8: -2012087782225635110
+      ground-slam_monk_80: -5930640722929268763
+      ground-slam_monk_81: -7048318096242192333
+      ground-slam_monk_82: 4054923568029871508
+      ground-slam_monk_83: 775125983386308085
+      ground-slam_monk_84: -2706752298599152823
+      ground-slam_monk_85: -2438443874364231886
+      ground-slam_monk_86: -6266558143117777894
+      ground-slam_monk_87: 4551915784782579855
+      ground-slam_monk_88: -8897792802741313601
+      ground-slam_monk_89: -578675981932562552
+      ground-slam_monk_9: -6571581861095184020
+      ground-slam_monk_90: 7335167419740342627
+      ground-slam_monk_91: -693824192648389924
+      ground-slam_monk_92: 3227583846771513062
+      ground-slam_monk_93: -388256381031935578
+      ground-slam_monk_94: 5232277355561198142
+      ground-slam_monk_95: 840204961125109489
+      ground-slam_monk_96: -4465393047807341472
+      ground-slam_monk_97: 1983272179637061287
+      ground-slam_monk_98: 8574593373113053237
+      ground-slam_monk_99: -618942197239137774
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

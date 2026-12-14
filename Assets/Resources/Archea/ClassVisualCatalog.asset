@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd46638bb4bde2a458a1561563687cf1, type: 3}
+  m_Name: ClassVisualCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.ClassVisualCatalog
+  entries:
+  - key: swordsman_base
+    baseClass: 0
+    jobId: 0
+    displayTitle: "Ki\u1EBFm S\u0129"
+    animatorController: {fileID: 22100000, guid: f9b978ebe527a6f4b9a04c9bc1cc0c2c, type: 2}
+    portraitSprite: {fileID: 21300000, guid: f4ba9f098d4f0ca498ba0942d886796a, type: 3}
+    idlePreviewSprite: {fileID: -1693840577, guid: 4d709c0811acb914db7307b70749efc6, type: 3}
+  - key: fighter_base
+    baseClass: 1
+    jobId: 0
+    displayTitle: "Quy\u1EC1n S\u01B0"
+    animatorController: {fileID: 22100000, guid: ffd85bb935e83dd4986435b82a5c0cfc, type: 2}
+    portraitSprite: {fileID: 21300000, guid: 2a2e0bc3356a203478a1ae1c94532a9e, type: 3}
+    idlePreviewSprite: {fileID: 1807708912, guid: d613a5fb5ebf39b4080061d6edcf0a7e, type: 3}
+  - key: wizard_base
+    baseClass: 2
+    jobId: 0
+    displayTitle: "Ma Ph\xE1p S\u01B0"
+    animatorController: {fileID: 22100000, guid: 875fee31866b70a4eba763875e014b7b, type: 2}
+    portraitSprite: {fileID: 21300000, guid: 54b342e1dd128c049a255868e391a649, type: 3}
+    idlePreviewSprite: {fileID: 1471626727, guid: f454f325f36a5e846b65c04b50e076ed, type: 3}
+  - key: knight
+    baseClass: 0
+    jobId: 1
+    displayTitle: "Hi\u1EC7p S\u0129"
+    animatorController: {fileID: 22100000, guid: e99c7f86add686c45931ed05f07f3a70, type: 2}
+    portraitSprite: {fileID: 21300000, guid: 0507b8c09599d45419186f471920a9ed, type: 3}
+    idlePreviewSprite: {fileID: 547442560, guid: 02d70024c52d21a4a9b1f6eb08769ce5, type: 3}
+  - key: paladin
+    baseClass: 0
+    jobId: 2
+    displayTitle: "Th\xE1nh K\u1EF5 S\u0129"
+    animatorController: {fileID: 22100000, guid: a2551a3f0585c88498aca48ad09ec799, type: 2}
+    portraitSprite: {fileID: 21300000, guid: 5091ace75a94aaa4a818a3de39da21eb, type: 3}
+    idlePreviewSprite: {fileID: -561428084, guid: 92f99fe1027a7a14db74df6b95638913, type: 3}
+  - key: berserker
+    baseClass: 0
+    jobId: 3
+    displayTitle: "Cu\u1ED3ng Chi\u1EBFn S\u0129"
+    animatorController: {fileID: 22100000, guid: 5f011840808bfc647b9833045f191628, type: 2}
+    portraitSprite: {fileID: 21300000, guid: 99538f8fc1d897a4a9b4740912b6c7bc, type: 3}
+    idlePreviewSprite: {fileID: -367275252, guid: 1e42d941ac6cc03468c9d8cdf1e39db6, type: 3}
+  - key: monk
+    baseClass: 1
+    jobId: 4
+    displayTitle: "V\xF5 T\u0103ng"
+    animatorController: {fileID: 22100000, guid: 5865c13df36d89349a60dee7243a8e2f, type: 2}
+    portraitSprite: {fileID: 21300000, guid: 9aa6b96e29fffc2488cd3d263436424a, type: 3}
+    idlePreviewSprite: {fileID: -594614640, guid: 717832afe5ea0e24ca12e23b62a82772, type: 3}
+  - key: windwalker
+    baseClass: 1
+    jobId: 5
+    displayTitle: "Phong H\xE0nh Gi\u1EA3"
+    animatorController: {fileID: 22100000, guid: fd45efb7f426e61439ffb97b201a45fb, type: 2}
+    portraitSprite: {fileID: 21300000, guid: 1c16286eb1f761e45bb7776fce8188e4, type: 3}
+    idlePreviewSprite: {fileID: 2086481687, guid: 73a2d941f900ada49825d3d53c1b1fe6, type: 3}
+  - key: beastfist
+    baseClass: 1
+    jobId: 6
+    displayTitle: "Th\xFA Quy\u1EC1n S\u01B0"
+    animatorController: {fileID: 22100000, guid: 147b6c2cce4e53c49a696aefa735d56f, type: 2}
+    portraitSprite: {fileID: 21300000, guid: cc1d4534a0d66d7428671361eb9b30cb, type: 3}
+    idlePreviewSprite: {fileID: 1212228449, guid: bc5c8ce9bfa75cd4185eac62c234124f, type: 3}
+  - key: warlock
+    baseClass: 2
+    jobId: 7
+    displayTitle: "H\u1EAFc Thu\u1EADt S\u01B0"
+    animatorController: {fileID: 22100000, guid: 254eeeba1edaa6e4eabedf3c7d81df1f, type: 2}
+    portraitSprite: {fileID: 21300000, guid: 733a9d0b616bbe549b46a0c0b8839878, type: 3}
+    idlePreviewSprite: {fileID: 265950075, guid: ef7302e9fcd1ca74d8a2b9c9bd4daa95, type: 3}
+  - key: bloodmage
+    baseClass: 2
+    jobId: 8
+    displayTitle: "Huy\u1EBFt Ph\xE1p S\u01B0"
+    animatorController: {fileID: 22100000, guid: e53db11c351b57b4f8846dd0cb3e67fc, type: 2}
+    portraitSprite: {fileID: 21300000, guid: f6c5b5a73c19135418959b513e19eddb, type: 3}
+    idlePreviewSprite: {fileID: 124107223, guid: fedfb4bfc51e9ee4081f1e1d7aa519e3, type: 3}
+  - key: mage
+    baseClass: 2
+    jobId: 9
+    displayTitle: "Ph\xE1p S\u01B0 Nguy\xEAn T\u1ED1"
+    animatorController: {fileID: 22100000, guid: c9c8f651d8a9fea46a93180fa7a0b4ea, type: 2}
+    portraitSprite: {fileID: 21300000, guid: 5be2e945ffc28e949bcae5b3c56f2f84, type: 3}
+    idlePreviewSprite: {fileID: 928403850, guid: 84125539e1aed644d877ce33e274b5d7, type: 3}
+  - key: bard
+    baseClass: 2
+    jobId: 10
+    displayTitle: "Ngh\u1EC7 S\u0129 Du Ca"
+    animatorController: {fileID: 22100000, guid: d9eb90979fe4df645a9bf1335690ecf7, type: 2}
+    portraitSprite: {fileID: 21300000, guid: effc8277120645a4f8c016de1939f589, type: 3}
+    idlePreviewSprite: {fileID: -1087815671, guid: e0d11d0a14aff2b47a1f35d6a2caf109, type: 3}

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: berserker_j06_lv45
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: berserker_j06_lv45
+  displayName: "Chi\u1EBFn H\u1ED1ng Uy Hi\u1EBFp"
+  description: "2.0 AD, b\xE1n k\xEDnh 5.2m. G\u1EA7m vang l\xE0m cho\xE1ng k\u1EBB \u0111\u1ECBch 1.0s v\xE0 t\u0103ng +20% AD cho b\u1EA3n th\xE2n th\xEAm 4s."
+  icon: {fileID: 21300000, guid: f3a4a3ea35fde2442a968981c69afc99, type: 3}
+  ownerClass: 0
+  ownerJob: 3
+  requiredLevel: 45
+  category: 0
+  baseCooldown: 11.5
+  adRatio: 2
+  apRatio: 0
+  damageType: 0
+  executionArchetype: 3
+  scalingPerLevel: 0.13
+  range: 5.2
+  vfxColor: {r: 1, g: 0.42, b: 0.36, a: 1}
+  vfxAssetId: lightning/thunderclap
+  windup: 0.15
+  hitStop: 0.08
+  shake: 0.15
+  recovery: 0.18
+  allowAirCast: 0
+  requiresTargetPoint: 0

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb2c21d6f016b44d8437b48e66b136a, type: 3}
+  m_Name: Ch4_M2
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.HistoricalMissionData
+  missionId: Ch4_M2
+  chapterNumber: 4
+  missionIndexInChapter: 2
+  chapterTitle: "Ch\u01B0\u01A1ng 4 \u2014 V\u1EF1c \u0110\u1ECBa Ng\u1EE5c & L\xF2 R\xE8n Nham Th\u1EA1ch"
+  missionTitle: "L\xF2 R\xE8n H\u1EAFc Di\u1EC7n Th\u1EA1ch"
+  historicalDate: "Ng\xE0y 10/07/N\u0103m 420 K\u1EF7 Nguy\xEAn Tro T\xE0n"
+  historicalSubtitle: "Tr\u1EADn Th\u1EE7 L\xF5i L\xF2 R\xE8n H\u1EAFc Di\u1EC7n Th\u1EA1ch"
+  missionMode: 0
+  sceneName: Ch4_M2_ObsidianForge
+  recommendedMinLevel: 49
+  recommendedMaxLevel: 53
+  rewardExp: 3150
+  rewardGold: 1520
+  rewardRelicId: 
+  rewardRelicName: 
+  requiredMissionIds:
+  - Ch4_M1
+  requiredRelicCount: 0
+  storySummary: "K\xEDch ho\u1EA1t v\xE0 b\u1EA3o v\u1EC7 L\xF5i Kh\xF3a Nhi\u1EC7t gi\u1EEFa S\u1EA3nh L\xF2 R\xE8n tr\u01B0\u1EDBc 3 \u0111\u1EE3t t\u1ED5ng c\xF4ng k\xEDch hai c\xE1nh c\u1EE7a qu\xE2n \u0111o\xE0n H\u1EAFc Di\u1EC7n Th\u1EA1ch \u0111\u1EC3 l\xE0m ngu\u1ED9i c\u1ED5ng xu\u1ED1ng V\u1EF1c S\xE2u."
+  preMissionDialogue: "Uriel: \"Gi\u1EEF L\xF5i Kh\xF3a Nhi\u1EC7t ho\u1EA1t \u0111\u1ED9ng t\u1EDBi khi c\u1EEDa s\u1EAFt V\u1EF1c S\xE2u \u0110\u1ECBa Ng\u1EE5c m\u1EDF ho\xE0n to\xE0n!\""
+  postMissionDialogue: "Uriel: \"\u0110\u01B0\u1EDDng xu\u1ED1ng \u0111\xE1y V\u1EF1c S\xE2u \u0111\xE3 th\xF4ng. M\u1EA3nh C\u1ED5 V\u1EADt 4/4 \u0111ang \u1EDF ngay tr\u01B0\u1EDBc m\u1EAFt.\""

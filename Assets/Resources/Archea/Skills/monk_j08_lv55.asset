@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: monk_j08_lv55
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: monk_j08_lv55
+  displayName: "Thi\xEAn Th\u1EE7 Li\xEAn Ch\u01B0\u1EDFng"
+  description: "2.7 AD (5 nh\u1ECBp c\u1EF1c nhanh), t\u1EA7m 4.5m. Xu\u1EA5t li\xEAn ho\xE0n \u1EA3o \u1EA3nh h\xE0ng ch\u1EE5c b\xE0n tay v\xE0ng \u0111\xE1nh d\u1ED3n ph\xEDa tr\u01B0\u1EDBc."
+  icon: {fileID: 21300000, guid: 07bfa2f2424538541a7c6e5cde780fad, type: 3}
+  ownerClass: 1
+  ownerJob: 4
+  requiredLevel: 55
+  category: 0
+  baseCooldown: 9.5
+  adRatio: 2.7
+  apRatio: 0
+  damageType: 0
+  executionArchetype: 0
+  scalingPerLevel: 0.13
+  range: 4.5
+  vfxColor: {r: 1, g: 0.78, b: 0.4, a: 1}
+  vfxAssetId: melee/dagger-flurry
+  windup: 0.1
+  hitStop: 0.08
+  shake: 0.12
+  recovery: 0.18
+  allowAirCast: 0
+  requiresTargetPoint: 0

@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 681b0344fc7aaee46aa69f5dfbfd5d9d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 160065314446156503
+    second: sc_crimson_cleave_wave_0
+  - first:
+      213: -7445837786688499627
+    second: sc_crimson_cleave_wave_1
+  - first:
+      213: -8083490714837248391
+    second: sc_crimson_cleave_wave_2
+  - first:
+      213: 449082780495195847
+    second: sc_crimson_cleave_wave_3
+  - first:
+      213: -1288836991966689734
+    second: sc_crimson_cleave_wave_4
+  - first:
+      213: -3613087374798751154
+    second: sc_crimson_cleave_wave_5
+  - first:
+      213: 461122007024463126
+    second: sc_crimson_cleave_wave_6
+  - first:
+      213: 2460050438163627287
+    second: sc_crimson_cleave_wave_7
+  - first:
+      213: -811215908881137107
+    second: sc_crimson_cleave_wave_8
+  - first:
+      213: 1576420605257525666
+    second: sc_crimson_cleave_wave_9
+  - first:
+      213: -129760322987678334
+    second: sc_crimson_cleave_wave_10
+  - first:
+      213: 5826918586202477228
+    second: sc_crimson_cleave_wave_11
+  - first:
+      213: 8629774077183057067
+    second: sc_crimson_cleave_wave_12
+  - first:
+      213: -8388142097642533726
+    second: sc_crimson_cleave_wave_13
+  - first:
+      213: 537052800507554892
+    second: sc_crimson_cleave_wave_14
+  - first:
+      213: 3237021182976692589
+    second: sc_crimson_cleave_wave_15
+  - first:
+      213: 5867387190135124021
+    second: sc_crimson_cleave_wave_16
+  - first:
+      213: 3847400249723584780
+    second: sc_crimson_cleave_wave_17
+  - first:
+      213: 7487174804881276046
+    second: sc_crimson_cleave_wave_18
+  - first:
+      213: -6952471480661489899
+    second: sc_crimson_cleave_wave_19
+  - first:
+      213: -7324191240829213074
+    second: sc_crimson_cleave_wave_20
+  - first:
+      213: -5404849683212463532
+    second: sc_crimson_cleave_wave_21
+  - first:
+      213: -4823552370373316004
+    second: sc_crimson_cleave_wave_22
+  - first:
+      213: -5682275392323522522
+    second: sc_crimson_cleave_wave_23
+  - first:
+      213: 7399843631326990259
+    second: sc_crimson_cleave_wave_24
+  - first:
+      213: -7826871795990661863
+    second: sc_crimson_cleave_wave_25
+  - first:
+      213: 1178560997028374960
+    second: sc_crimson_cleave_wave_26
+  - first:
+      213: -2854906545051551011
+    second: sc_crimson_cleave_wave_27
+  - first:
+      213: 1864179973283723048
+    second: sc_crimson_cleave_wave_28
+  - first:
+      213: 6530238950521166307
+    second: sc_crimson_cleave_wave_29
+  - first:
+      213: 8436896560784072425
+    second: sc_crimson_cleave_wave_30
+  - first:
+      213: 5446401701054632858
+    second: sc_crimson_cleave_wave_31
+  - first:
+      213: -116471641254792871
+    second: sc_crimson_cleave_wave_32
+  - first:
+      213: -6735423267414267111
+    second: sc_crimson_cleave_wave_33
+  - first:
+      213: 7418079890337644556
+    second: sc_crimson_cleave_wave_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sc_crimson_cleave_wave_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8afdf6afae39224ca2a6b5969456e5f
+      internalID: -453491706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_crimson_cleave_wave_001
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 240
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61143a11faf9360418290c9baa545c0c
+      internalID: 1759433574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_crimson_cleave_wave_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 240
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 542114a9b7e18cf4e9a74053f9348da2
+      internalID: -1577170141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_crimson_cleave_wave_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbc13b12ee5e879438e1853cdd5e9ea8
+      internalID: 1102070171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_crimson_cleave_wave_004
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 160
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53e623d0fc9dda847804165492fc8414
+      internalID: -633181372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_crimson_cleave_wave_005
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 160
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6093428be5113cd42909f3f6ee21971b
+      internalID: -542976076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_crimson_cleave_wave_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3825b60924269c2409cb363421405202
+      internalID: -995619089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_crimson_cleave_wave_007
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 80
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0b7d556590752d4ba360475a7c985e6
+      internalID: -1880598305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_crimson_cleave_wave_008
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 80
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 791301f8e00b0e2448c9aa206bc1db97
+      internalID: 1073653655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_crimson_cleave_wave_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfee997c19acf4e4dae9d604beb74ee6
+      internalID: 176429482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_crimson_cleave_wave_010
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b0c9151f4dd8fc43ad4b0de656765bd
+      internalID: 1577680603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sc_crimson_cleave_wave_011
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c62437eca7aa5e6499063f12fa01c484
+      internalID: 1566889412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b2c6a8a0b71d4d34bb65fd78a022e6b4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sc_crimson_cleave_wave_0: 160065314446156503
+      sc_crimson_cleave_wave_000: -453491706
+      sc_crimson_cleave_wave_001: 1759433574
+      sc_crimson_cleave_wave_002: -1577170141
+      sc_crimson_cleave_wave_003: 1102070171
+      sc_crimson_cleave_wave_004: -633181372
+      sc_crimson_cleave_wave_005: -542976076
+      sc_crimson_cleave_wave_006: -995619089
+      sc_crimson_cleave_wave_007: -1880598305
+      sc_crimson_cleave_wave_008: 1073653655
+      sc_crimson_cleave_wave_009: 176429482
+      sc_crimson_cleave_wave_010: 1577680603
+      sc_crimson_cleave_wave_011: 1566889412
+      sc_crimson_cleave_wave_1: -7445837786688499627
+      sc_crimson_cleave_wave_10: -129760322987678334
+      sc_crimson_cleave_wave_11: 5826918586202477228
+      sc_crimson_cleave_wave_12: 8629774077183057067
+      sc_crimson_cleave_wave_13: -8388142097642533726
+      sc_crimson_cleave_wave_14: 537052800507554892
+      sc_crimson_cleave_wave_15: 3237021182976692589
+      sc_crimson_cleave_wave_16: 5867387190135124021
+      sc_crimson_cleave_wave_17: 3847400249723584780
+      sc_crimson_cleave_wave_18: 7487174804881276046
+      sc_crimson_cleave_wave_19: -6952471480661489899
+      sc_crimson_cleave_wave_2: -8083490714837248391
+      sc_crimson_cleave_wave_20: -7324191240829213074
+      sc_crimson_cleave_wave_21: -5404849683212463532
+      sc_crimson_cleave_wave_22: -4823552370373316004
+      sc_crimson_cleave_wave_23: -5682275392323522522
+      sc_crimson_cleave_wave_24: 7399843631326990259
+      sc_crimson_cleave_wave_25: -7826871795990661863
+      sc_crimson_cleave_wave_26: 1178560997028374960
+      sc_crimson_cleave_wave_27: -2854906545051551011
+      sc_crimson_cleave_wave_28: 1864179973283723048
+      sc_crimson_cleave_wave_29: 6530238950521166307
+      sc_crimson_cleave_wave_3: 449082780495195847
+      sc_crimson_cleave_wave_30: 8436896560784072425
+      sc_crimson_cleave_wave_31: 5446401701054632858
+      sc_crimson_cleave_wave_32: -116471641254792871
+      sc_crimson_cleave_wave_33: -6735423267414267111
+      sc_crimson_cleave_wave_34: 7418079890337644556
+      sc_crimson_cleave_wave_4: -1288836991966689734
+      sc_crimson_cleave_wave_5: -3613087374798751154
+      sc_crimson_cleave_wave_6: 461122007024463126
+      sc_crimson_cleave_wave_7: 2460050438163627287
+      sc_crimson_cleave_wave_8: -811215908881137107
+      sc_crimson_cleave_wave_9: 1576420605257525666
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

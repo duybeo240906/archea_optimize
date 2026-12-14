@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: mage_j09_lv60
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: mage_j09_lv60
+  displayName: "H\u1ECFa Ph\u01B0\u1EE3ng T\xE1i Sinh"
+  description: "3.3 AP, t\u1EA7m 12.0m. Ph\xF3ng h\xECnh \u1EA3nh Ph\u01B0\u1EE3ng Ho\xE0ng L\u1EEDa bay xuy\xEAn to\xE0n b\u1ED9 k\u1EBB \u0111\u1ECBch, \u0111\u1EC3 l\u1EA1i d\u1EA3i l\u1EEDa ch\xE1y tr\xEAn m\u1EB7t \u0111\u1EA5t 2.5s."
+  icon: {fileID: 21300000, guid: 751cab159174f164dbcf079579b5eb49, type: 3}
+  ownerClass: 2
+  ownerJob: 9
+  requiredLevel: 60
+  category: 0
+  baseCooldown: 12
+  adRatio: 0
+  apRatio: 3.3
+  damageType: 1
+  executionArchetype: 1
+  scalingPerLevel: 0.13
+  range: 12
+  vfxColor: {r: 0.44, g: 0.82, b: 1, a: 1}
+  vfxAssetId: fire/phoenix-wave
+  windup: 0.2
+  hitStop: 0.1
+  shake: 0.16
+  recovery: 0.22
+  allowAirCast: 0
+  requiresTargetPoint: 0

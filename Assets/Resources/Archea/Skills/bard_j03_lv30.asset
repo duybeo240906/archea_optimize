@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 490c31911490a434ba64d76b1d44d8d1, type: 3}
+  m_Name: bard_j03_lv30
+  m_EditorClassIdentifier: Assembly-CSharp::Archea.SkillDefinitionData
+  skillId: bard_j03_lv30
+  displayName: "H\u1EE3p \xC2m H\u1ED9 Th\u1EC3"
+  description: "T\u1EA1o khi\xEAn \xE2m thanh h\u1EA5p th\u1EE5 1.8 AP s\xE1t th\u01B0\u01A1ng cho b\u1EA3n th\xE2n & \u0111\u1ED3ng \u0111\u1ED9i trong 5.5m (t\u1ED3n t\u1EA1i 5s)."
+  icon: {fileID: 21300000, guid: 015d8d9e39883774893439ccaec57866, type: 3}
+  ownerClass: 2
+  ownerJob: 10
+  requiredLevel: 30
+  category: 0
+  baseCooldown: 12.5
+  adRatio: 0
+  apRatio: 1.8
+  damageType: 3
+  executionArchetype: 4
+  scalingPerLevel: 0.13
+  range: 4.6
+  vfxColor: {r: 0.98, g: 0.72, b: 1, a: 1}
+  vfxAssetId: holy/divine-shield
+  windup: 0.14
+  hitStop: 0
+  shake: 0
+  recovery: 0.14
+  allowAirCast: 0
+  requiresTargetPoint: 0
