@@ -323,6 +323,26 @@ namespace Archea
             RecordCampaignProgressAndSave(seenCutsceneId: cutsceneId);
         }
 
+        public static void SetHeavensGateUnlockedAndSave(bool unlocked = true)
+        {
+            var p = ActiveProfile;
+            if (p.heavensGateUnlocked == unlocked) return;
+            p.heavensGateUnlocked = unlocked;
+            p.lastUrielRestorationAckMask |= p.GetRestorationBitmask();
+            p.ValidateAndClamp();
+            SaveProfile(p);
+            OnActiveProfileChanged?.Invoke(p);
+        }
+
+        public static void AcknowledgeUrielRestorationMaskAndSave(int mask)
+        {
+            var p = ActiveProfile;
+            int nextMask = p.lastUrielRestorationAckMask | mask;
+            if (nextMask == p.lastUrielRestorationAckMask) return;
+            p.lastUrielRestorationAckMask = nextMask;
+            SaveProfile(p);
+        }
+
         public static void SaveCurrentProfile()
         {
             if (_activeProfile != null)

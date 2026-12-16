@@ -728,6 +728,7 @@ namespace Archea
             Vector3 eye = GetEyeOrigin();
             var chargeGo = BossSkillProjectile.SpawnOneShot(vfxGazeCharge, eye, false, 1.0f, duration, 27);
             if (chargeGo != null) chargeGo.transform.SetParent(transform, true);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossTelegraph, 0.95f, 0.04f);
             BattleCommsUI.Instance?.Enqueue("Cảnh Báo Hóa Đá", bossPortrait, "MEDUSA ĐANG TỤ ÁNH NHÌN HÓA ĐÁ — NẤP SAU CỘT ĐÁ NGAY!", 2.2f);
         }
 
@@ -785,6 +786,7 @@ namespace Archea
         private void FireGazeRayLocal(Vector3 from, Vector3 to)
         {
             CameraShake2D.Shake(0.42f, 0.30f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossBeamEclipse, 0.98f, 0.04f);
             Vector2 delta = to - from;
             float totalLen = Mathf.Max(1.5f, delta.magnitude);
             float ang = Mathf.Atan2(delta.y, delta.x) * Mathf.Rad2Deg;
@@ -817,6 +819,7 @@ namespace Archea
         private void PlayTailWhipLocal(Vector3 pos, bool flipX)
         {
             CameraShake2D.Shake(0.32f, 0.24f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossSweepWing, 0.95f, 0.05f);
             BossSkillProjectile.SpawnOneShot(vfxTailWhip, pos, flipX, 1.12f, 0.72f, 25);
         }
 
@@ -826,6 +829,7 @@ namespace Archea
         private void PlaySlashFanBurstLocal(Vector3 pos)
         {
             CameraShake2D.Shake(0.28f, 0.22f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossSweepWing, 0.92f, 0.06f);
             BossSkillProjectile.SpawnOneShot(vfxPhaseBurst, pos, false, 0.55f, 0.55f, 22);
         }
 
@@ -852,6 +856,10 @@ namespace Archea
         private void PlayPhase2Local()
         {
             CameraShake2D.Shake(0.65f, 0.48f);
+            ArcheaAudioManager.Instance?.PlayBgm(ArcheaBgmId.BossMedusaP2, 0.65f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossPhaseShift, 1.0f, 0.03f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossRoarMedusa, 1.0f, 0.04f);
+            GamepadSupportManager.Instance?.TriggerRumble(0.55f, 0.65f, 0.30f);
             BossSkillProjectile.SpawnOneShot(vfxPhaseBurst, transform.position + Vector3.up * 2.0f, false, 1.15f, 1.25f, 25);
             BattleCommsUI.Instance?.Enqueue("Nữ Hoàng Medusa", bossPortrait, "Lột xác! Đòn Quật Đuôi và Trảm Hư Không sẽ nghiền nát ngươi!", 3.2f);
         }

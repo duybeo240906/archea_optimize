@@ -79,6 +79,7 @@ namespace Archea
         private readonly List<ShopItemViewData> _allItems = new List<ShopItemViewData>(12);
         private readonly List<ShopItemViewData> _filteredItems = new List<ShopItemViewData>(12);
         private string _activeCategory = "Tất cả";
+        private int _activeTabIndex = 0;
         private int _selectedIndex = -1;
         private int _openedFrame = -1;
         private int _discountPercent = 0;
@@ -154,6 +155,7 @@ namespace Archea
 
             _openedFrame = Time.frameCount;
             overlayRoot.SetActive(true);
+            ArcheaAudioManager.Instance?.PlayUiOpen();
             RefreshView();
 
             if (EventSystem.current != null && itemSlots != null && itemSlots.Length > 0 && itemSlots[0]?.button != null && _filteredItems.Count > 0)
@@ -446,8 +448,28 @@ namespace Archea
                 return;
             }
             var gp = Gamepad.current;
-            if (gp != null && gp.buttonEast.wasPressedThisFrame)
+            if (gp == null) return;
+            if (gp.buttonEast.wasPressedThisFrame)
+            {
                 Close();
+                return;
+            }
+            if (gp.buttonWest.wasPressedThisFrame && buyButton != null && buyButton.interactable)
+                HandleBuyClicked();
+            else if (gp.buttonNorth.wasPressedThisFrame && sellButton != null && sellButton.interactable)
+                HandleSellClicked();
+            else if (gp.leftShoulder.wasPressedThisFrame && categoryTabButtons != null && categoryTabButtons.Length > 0)
+            {
+                _activeTabIndex = (_activeTabIndex <= 0 ? categoryTabButtons.Length - 1 : _activeTabIndex - 1);
+                categoryTabButtons[_activeTabIndex]?.onClick.Invoke();
+                ArcheaAudioManager.Instance?.PlayUiClick();
+            }
+            else if (gp.rightShoulder.wasPressedThisFrame && categoryTabButtons != null && categoryTabButtons.Length > 0)
+            {
+                _activeTabIndex = (_activeTabIndex + 1) % categoryTabButtons.Length;
+                categoryTabButtons[_activeTabIndex]?.onClick.Invoke();
+                ArcheaAudioManager.Instance?.PlayUiClick();
+            }
         }
     }
 }

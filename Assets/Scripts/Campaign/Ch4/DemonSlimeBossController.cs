@@ -192,8 +192,21 @@ namespace Archea
             ShakeSynced(0.60f, 0.42f);
 
             SpawnHealingMagmaSlimesServer();
+            if (IsSpawned && IsServer) AnnouncePhase2AudioClientRpc();
+            else PlayPhase2AudioLocal();
             if (IsSpawned && IsServer) AnnounceSplitClientRpc("Chúa Tể Slime rực cháy Phase 2! DIỆT MAGMA SLIME — CHẶN HỒI MÁU!");
             else BattleCommsUI.Instance?.Enqueue("Demon Slime Overlord", null, "Dung nham tách thể! DIỆT MAGMA SLIME — CHẶN HỒI MÁU!", 3.6f);
+        }
+
+        [ClientRpc]
+        private void AnnouncePhase2AudioClientRpc() => PlayPhase2AudioLocal();
+
+        private void PlayPhase2AudioLocal()
+        {
+            ArcheaAudioManager.Instance?.PlayBgm(ArcheaBgmId.BossDemonSlimeP2, 0.65f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossPhaseShift, 1.0f, 0.03f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossRoarSlime, 1.0f, 0.04f);
+            GamepadSupportManager.Instance?.TriggerRumble(0.55f, 0.65f, 0.30f);
         }
 
         public void OnSplitSlimeMergedServer(BossHealingSlimeHelper slime)
@@ -692,6 +705,11 @@ namespace Archea
                 BossSkillProjectile.SpawnOneShot(pf, pos, flipX, scale, 0f, 22, tint);
             else
                 PixelFxPlayer.SpawnImpactBurst(pos, new Color(1f, 0.42f, 0.10f, 1f), true);
+
+            if (vfxKind == 1 || vfxKind == 2)
+                ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossSlamShockwave, 0.92f, 0.06f);
+            else if (vfxKind == 6)
+                ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossTelegraph, 0.90f, 0.04f);
         }
 
         private void ShakeSynced(float dur, float mag)

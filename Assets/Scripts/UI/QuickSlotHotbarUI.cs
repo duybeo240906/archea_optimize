@@ -42,9 +42,22 @@ namespace Archea
             Instance = this;
         }
 
-        private void OnEnable() => SceneManager.sceneLoaded += HandleSceneLoaded;
-        private void OnDisable() => SceneManager.sceneLoaded -= HandleSceneLoaded;
+        private static readonly string[] GamepadSlotLabels = { "▲", "►", "▼", "◄" };
+
+        private void OnEnable()
+        {
+            SceneManager.sceneLoaded += HandleSceneLoaded;
+            if (GamepadSupportManager.Instance != null)
+                GamepadSupportManager.Instance.OnInputSchemeChanged += HandleInputSchemeChanged;
+        }
+        private void OnDisable()
+        {
+            SceneManager.sceneLoaded -= HandleSceneLoaded;
+            if (GamepadSupportManager.Instance != null)
+                GamepadSupportManager.Instance.OnInputSchemeChanged -= HandleInputSchemeChanged;
+        }
         private void HandleSceneLoaded(Scene _, LoadSceneMode __) => RefreshSlots();
+        private void HandleInputSchemeChanged(bool _) => RefreshSlots();
 
         private void Start()
         {
@@ -103,8 +116,9 @@ namespace Archea
                 bool hasItem = data != null;
                 bool isReserveHubSlot = (i == 3 && !inCombat && !hasItem);
 
+                bool gpMode = GamepadSupportManager.Instance != null && GamepadSupportManager.Instance.IsUsingGamepad;
                 if (sv.keycapText != null)
-                    sv.keycapText.text = (i + 1).ToString();
+                    sv.keycapText.text = gpMode ? GamepadSlotLabels[i] : (i + 1).ToString();
 
                 if (sv.iconImage != null)
                 {

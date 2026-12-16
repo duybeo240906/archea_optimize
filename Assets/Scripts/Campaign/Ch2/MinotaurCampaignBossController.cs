@@ -706,10 +706,14 @@ namespace Archea
         {
             BossSkillProjectile.SpawnOneShot(vfxQuakeBurst, pos + Vector3.up * 0.2f, false, 1.55f, 0.65f, 25);
             CameraShake2D.Shake(0.50f, 0.32f);
+            ArcheaAudioManager.Instance?.PlayBgm(ArcheaBgmId.BossMinotaurP2, 0.65f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossPhaseShift, 1.0f, 0.03f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossRoarMinotaur, 1.0f, 0.04f);
+            GamepadSupportManager.Instance?.TriggerRumble(0.55f, 0.65f, 0.30f);
             ToastNoticeUI.Instance?.Enqueue("MINOTAUR NỔI ĐIÊN — PHASE 2: ĐÁ RƠI & ĐẠI ĐỊA PHÁ TOÁI!");
         }
 
-        [ClientRpc] private void AnnounceSkillClientRpc(string msg, float shake) { ToastNoticeUI.Instance?.Enqueue(msg); CameraShake2D.Shake(shake, 0.22f); }
+        [ClientRpc] private void AnnounceSkillClientRpc(string msg, float shake) { ToastNoticeUI.Instance?.Enqueue(msg); CameraShake2D.Shake(shake, 0.22f); ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossTelegraph, 0.9f, 0.04f); }
 
         [ClientRpc] private void PlayOneShotVfxClientRpc(int kindIdx, Vector3 pos, float scale) => PlayOneShotVfxLocal(kindIdx, pos, scale);
         private void PlayOneShotVfxLocal(int kindIdx, Vector3 pos, float scale)
@@ -717,6 +721,7 @@ namespace Archea
             GameObject pf = kindIdx == 1 ? vfxEarthSpike : (kindIdx == 2 ? vfxRockImpact : vfxQuakeBurst);
             BossSkillProjectile.SpawnOneShot(pf, pos, false, scale, 0.60f, 24);
             CameraShake2D.Shake(0.24f, 0.18f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossSlamShockwave, 0.92f, 0.06f);
         }
 
         [ClientRpc] private void SpawnFireTrailClientRpc(Vector3 pos, int tickDmg) => SpawnFireTrailLocal(pos, tickDmg, authoritative: IsServer);

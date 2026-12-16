@@ -4,10 +4,10 @@ using UnityEngine;
 namespace Archea
 {
     /// <summary>
-    /// Phase 7.4 — Complete Start-to-End Campaign Narrative Catalog:
-    /// - Post-stage Uriel Debrief Dialogues for EVERY mission (Ch1_M1 -> Ch4_M3 & Ch5_M1)
-    ///   so players experience the full cohesive story arc before selecting the next stage!
-    /// - 4-Relic Heaven's Gate Unlock Dialogue with Uriel at the Village Hub (World.unity).
+    /// Complete Start-to-End Campaign Narrative Catalog:
+    /// - Post-stage Uriel Debrief Dialogues for EVERY mission (Ch1_M1 -> Ch4_M3 &amp; Ch5_M1),
+    ///   explicitly confirming each chapter's land restoration visible on the Unified Hub horizon.
+    /// - 4-Relic Heaven's Gate Unsealing Dialogue triggered when talking to Uriel at the Hub with 4/4 Relics.
     /// All speakers automatically receive live character avatars via DialoguePortraitResolver!
     /// </summary>
     public static class CampaignNarrativeCatalog
@@ -25,23 +25,23 @@ namespace Archea
                 text, DialogueSpeakerSide.Left);
 
         /// <summary>
-        /// Dramatic 5-line dialogue with Uriel at the Heaven's Gate in World.unity when the player
-        /// brings all 4 Relic Shards to unseal and enter Chapter 5 (Ch5_M1_CelestialStairs).
+        /// Dramatic dialogue with Uriel at the Unified Hub when the player brings all 4 Relic Shards
+        /// and talks to Uriel to unseal and manifest Cổng Thiên Đường (leading to Ch5_M1).
         /// </summary>
         public static DialogueEntry[] GetHeavensGateUnlockDialogue()
         {
             return new[]
             {
-                UrielLine("Cuối cùng ngươi cũng đã trở về cùng cả bốn Mảnh Cổ Vật! Ta cảm nhận được dòng thời gian đang rung chuyển quanh quảng trường này."),
-                HeroLine("Con Mắt Hóa Đá, Sừng Minotaur, Phong Ấn Song Yêu và Ấn Ký Địa Ngục... Tất cả đã ở đây, Uriel. Cánh cổng Thiên Đường trước mặt đang phát sáng!"),
-                UrielLine("Hãy đặt cả bốn Mảnh Cổ Vật lên vòng Nhật Thực của cánh cổng. Phong ấn ngăn cách phàm giới và Thiên Giới suốt trăm năm sẽ được giải trừ ngay lúc này."),
-                HeroLine("Vượt qua cánh cổng này, chúng ta sẽ chấm dứt nguồn gốc của tận thế và cứu lấy Archea một lần và mãi mãi!"),
-                UrielLine("Phải... Mọi thứ ngươi chiến đấu suốt thời gian qua đều dẫn tới khoảnh khắc này. Hãy bước qua Bậc Thềm Thiên Giới — ta sẽ chờ ngươi tại Đại Sảnh.")
+                UrielLine("Cuối cùng ngươi cũng đã trở về cùng cả bốn Mảnh Cổ Vật! Ta cảm nhận được dòng thời gian của cả bốn kỷ nguyên đang cộng hưởng quanh quảng trường Làng Cổ này!"),
+                HeroLine("Con Mắt Hóa Đá, Sừng Minotaur, Phong Ấn Song Yêu và Ấn Ký Địa Ngục... Tất cả đã ở đây, Uriel. Đã đến lúc mở Cổng Thiên Đường rồi!"),
+                UrielLine("Hãy giơ cao cả bốn Mảnh Cổ Vật. Bằng quyền năng Tổng Lãnh Thiên Sứ, ta sẽ giải trừ phong ấn trăm năm và triệu hồi Cổng Thiên Đường ngay tại quảng trường này!"),
+                HeroLine("Ánh sáng đang tụ lại bên phía tây quảng trường... Cổng Thiên Đường thật sự đã hiện ra rồi!"),
+                UrielLine("Đúng vậy... Mọi trận chiến ngươi vượt qua suốt bốn kỷ nguyên đều dẫn tới khoảnh khắc này. Hãy tiến tới Cổng Thiên Đường và bước lên Bậc Thềm Thiên Giới (Màn 5-1) — ta sẽ chờ ngươi phía trên.")
             };
         }
 
         /// <summary>
-        /// Post-stage debrief dialogue with Uriel played right after winning a stage (Ch1_M1 -> Ch4_M3 & Ch5_M1),
+        /// Post-stage debrief dialogue with Uriel played right after winning a stage (Ch1_M1 -> Ch4_M3 &amp; Ch5_M1),
         /// before the Victory Summary / Next Stage selection appears.
         /// </summary>
         public static bool TryGetPostStageUrielDebrief(string missionId, out DialogueEntry[] entries)
@@ -51,7 +51,7 @@ namespace Archea
 
             switch (missionId.Trim())
             {
-                // === CHAPTER 1: THÀNH CỔ ARCHEA ===
+                // === CHAPTER 1: RỪNG ĐỎ & THÀNH CỔ ARCHEA ===
                 case "Ch1_M1":
                     entries = new[]
                     {
@@ -66,20 +66,20 @@ namespace Archea
                     {
                         UrielLine("Đoàn hộ tống đã vượt qua Rừng Đỏ an toàn! Dòng lịch sử bi thương của Chương 1 đang dần được viết lại."),
                         HeroLine("Phía trước là Điện Thờ Hóa Đá — nơi Nữ Hoàng Medusa đang nắm giữ Mảnh Cổ Vật đầu tiên."),
-                        UrielLine("Hãy cẩn trọng ánh nhìn hóa đá của ả. Đánh bại Medusa để đoạt lấy Mảnh Cổ Vật thứ nhất!")
+                        UrielLine("Hãy cẩn trọng ánh nhìn hóa đá của ả. Đánh bại Medusa để đoạt lấy Mảnh Cổ Vật thứ nhất và khôi phục vùng đất Chương 1!")
                     };
                     return true;
 
                 case "Ch1_M3":
                     entries = new[]
                     {
-                        UrielLine("Tuyệt vời! Con Mắt Hóa Đá — Mảnh Cổ Vật đầu tiên (1/4) — đã thuộc về ngươi. Ánh sáng của Archea bắt đầu hồi sinh!"),
-                        HeroLine("Một mảnh đã nằm trong tay. Nhưng ký ức tận thế vẫn chưa dừng lại — tiếp theo chúng ta phải đi đâu?"),
-                        UrielLine("Hầm Mộ Cổ dưới lòng Cao Nguyên Phế Tích đang rỉ ra tử khí. Hãy mở Sổ Biên Niên Sử tiến sang Chương 2!")
+                        UrielLine("Tuyệt vời! Con Mắt Hóa Đá — Mảnh Cổ Vật đầu tiên (1/4) — đã thuộc về ngươi! Rừng Đỏ và Thành Cổ Archea của Chương 1 đã thoát khỏi vòng xoáy hủy diệt!"),
+                        HeroLine("Tôi có thể cảm nhận được sinh khí đang trở lại với Archea. Tiếp theo chúng ta phải tiến tới đâu?"),
+                        UrielLine("Hãy quay về Làng chuẩn bị rồi mở Sổ Biên Niên Sử — Đền Thờ Đá Cổ ở Chương 2 đang chờ ngươi!")
                     };
                     return true;
 
-                // === CHAPTER 2: HẦM MỘ CỔ ===
+                // === CHAPTER 2: ĐỀN THỜ ĐÁ & HẦM MỘ CỔ ===
                 case "Ch2_M1":
                     entries = new[]
                     {
@@ -94,20 +94,20 @@ namespace Archea
                     {
                         UrielLine("Phong Ấn Thánh Đường đã được giữ vững! Cánh cửa dẫn thẳng vào Pháo Đài Bò Rừng đã mở ra."),
                         HeroLine("Tôi có thể nghe thấy tiếng gầm của Minotaur vang lên từ lõi pháo đài rồi."),
-                        UrielLine("Sừng Minotaur là Mảnh Cổ Vật thứ hai. Hãy hạ gục Chúa Tể Mê Cung ở mốc cuối Chương 2!")
+                        UrielLine("Sừng Minotaur là Mảnh Cổ Vật thứ hai. Hãy hạ gục Chúa Tể Mê Cung để khôi phục Đền Thờ Đá ở Chương 2!")
                     };
                     return true;
 
                 case "Ch2_M3":
                     entries = new[]
                     {
-                        UrielLine("Xuất sắc! Sừng Minotaur — Mảnh Cổ Vật thứ hai (2/4) — đã cộng hưởng! Ngươi mạnh lên nhanh hơn cả... à, vượt xa mọi dự đoán của ta."),
+                        UrielLine("Xuất sắc! Sừng Minotaur — Mảnh Cổ Vật thứ hai (2/4) — đã cộng hưởng! Đền Thờ Đá Cổ và Pháo Đài Bò Rừng đã được giải cứu! Ngươi mạnh lên nhanh hơn cả... à, vượt xa mọi dự đoán của ta."),
                         HeroLine("Vừa rồi ngài định nói 'nhanh hơn cả những lần trước' sao, Uriel?"),
-                        UrielLine("Không có gì đâu. Khí yêu từ Yêu Giới Phương Đông đang dâng cao — hãy tiến sang Chương 3 để tìm Mảnh Cổ Vật thứ ba!")
+                        UrielLine("Không có gì đâu. Hãy trở về Làng và mở Sổ Biên Niên Sử tiến sang Chương 3 — Cổ Trấn & Đền Yêu Phương Đông đang chờ được thanh tẩy!")
                     };
                     return true;
 
-                // === CHAPTER 3: YÊU GIỚI PHƯƠNG ĐÔNG ===
+                // === CHAPTER 3: CỔ TRẤN & ĐỀN YÊU PHƯƠNG ĐÔNG ===
                 case "Ch3_M1":
                     entries = new[]
                     {
@@ -122,20 +122,20 @@ namespace Archea
                     {
                         UrielLine("Dốc Đền Torii đã được khai thông! Phía sau cánh cổng đỏ là nơi Thiên Cẩu và Cửu Vĩ Hồ trấn giữ Mảnh Cổ Vật thứ ba."),
                         HeroLine("Hai thủ lĩnh cùng lúc sao? Tôi sẽ hạ Thiên Cẩu trước để phá vỡ kết giới của Cửu Vĩ Hồ!"),
-                        UrielLine("Chiến thuật sắc bén lắm. Tiến vào Chính Điện Song Yêu và đoạt lấy Phong Ấn Song Yêu đi!")
+                        UrielLine("Chiến thuật sắc bén lắm. Tiến vào Chính Điện Song Yêu và đoạt lấy Phong Ấn Song Yêu để giải cứu vùng đất Chương 3!")
                     };
                     return true;
 
                 case "Ch3_M3":
                     entries = new[]
                     {
-                        UrielLine("Phong Ấn Song Yêu — Mảnh Cổ Vật thứ ba (3/4) — đã thuộc về ngươi! Chỉ còn đúng một mảnh cuối cùng nữa thôi."),
-                        HeroLine("Chỉ còn một mảnh nữa là Cổng Thiên Đường sẽ mở ra. Nó đang ở đâu?"),
-                        UrielLine("Dưới đáy Vực Thẳm Địa Ngục ở Chương 4 — nơi lửa dung nham thiêu rụi mọi sinh linh. Hãy chuẩn bị thật kỹ trước khi xuống đó!")
+                        UrielLine("Phong Ấn Song Yêu — Mảnh Cổ Vật thứ ba (3/4) — đã thuộc về ngươi! Cổ Trấn & Đền Yêu Phương Đông đã thoát khỏi màn sương yêu khí!"),
+                        HeroLine("Ba trong bốn Mảnh Cổ Vật đã nằm trong tay. Mảnh cuối cùng đang ở đâu?"),
+                        UrielLine("Dưới đáy Khu Vực Núi Lửa & Lò Rèn Nham Thạch ở Chương 4. Hãy về Làng chuẩn bị thật kỹ trước khi mở Chương 4 trong Sổ Biên Niên Sử!")
                     };
                     return true;
 
-                // === CHAPTER 4: VỰC THẲM ĐỊA NGỤC ===
+                // === CHAPTER 4: KHU VỰC NÚI LỬA & VỰC ĐỊA NGỤC ===
                 case "Ch4_M1":
                     entries = new[]
                     {
@@ -149,7 +149,7 @@ namespace Archea
                     entries = new[]
                     {
                         UrielLine("Lõi Khóa Nhiệt đã ổn định! Vực Sâu Địa Ngục — nơi cất giữ Mảnh Cổ Vật thứ tư — đã mở lối ngay dưới chân ngươi."),
-                        HeroLine("Gollux và Chúa Tể Dung Nham... Chỉ cần hạ gục chúng là đủ 4 Cổ Vật rồi."),
+                        HeroLine("Gollux và Chúa Tể Dung Nham... Chỉ cần hạ gục chúng là cả 4 vùng đất Archea sẽ hồi sinh."),
                         UrielLine("Hãy dốc toàn lực cho trận chiến cuối cùng dưới Địa Ngục này. Ta đang chờ tin chiến thắng của ngươi!")
                     };
                     return true;
@@ -157,9 +157,9 @@ namespace Archea
                 case "Ch4_M3":
                     entries = new[]
                     {
-                        UrielLine("Đủ cả 4/4 Mảnh Cổ Vật rồi! Ấn Ký Địa Ngục đã hòa nhịp cùng ba mảnh trước — Cổng Thiên Đường đã hiện ra ngay tại quảng trường Làng!"),
-                        HeroLine("Cuối cùng cũng tới lúc này! Tôi sẽ quay về Làng ngay lập tức."),
-                        UrielLine("Hãy tiến tới trước Cổng Thiên Đường và trò chuyện với ta — chúng ta sẽ cùng khai mở cánh cổng bước vào Thiên Giới!")
+                        UrielLine("Đủ cả 4/4 Mảnh Cổ Vật rồi! Ấn Ký Địa Ngục đã hòa nhịp cùng ba mảnh trước — sức mạnh để phá vỡ phong ấn Thiên Giới đã hoàn chỉnh!"),
+                        HeroLine("Cuối cùng cũng tới lúc này! Tôi sẽ quay về Làng gặp ngài ngay lập tức."),
+                        UrielLine("Hãy trở về quảng trường Làng và trực tiếp nói chuyện với ta — ta sẽ cùng ngươi giải trừ phong ấn và mở ra Cổng Thiên Đường!")
                     };
                     return true;
 
@@ -169,7 +169,7 @@ namespace Archea
                     {
                         UrielLine("Ngươi đã đánh gục cả hai phòng tuyến Thiên Sứ Sa Ngã... Quả nhiên là quân cờ tiến xa nhất trong suốt một trăm vòng lặp.", cold: true),
                         HeroLine("Uriel?! Giọng nói đó... sao lại lạnh lẽo như vậy? Ngài vừa nói 'quân cờ' là sao?!"),
-                        UrielLine("Bước qua cánh cổng Đại Sảnh Phản Bội đi. Mọi câu hỏi của ngươi sẽ được ta tự tay giải đáp ngay bây giờ.", cold: true)
+                        UrielLine("Đại Sảnh Phản Bội (Màn 5-2) nay đã mở ra như một lựa chọn tại Cổng Thiên Đường. Bước vào đi — mọi chân tướng và cả Ngai Vàng Trống phía sau sẽ được ta tự tay giải đáp.", cold: true)
                     };
                     return true;
 

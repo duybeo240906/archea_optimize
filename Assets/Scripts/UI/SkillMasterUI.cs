@@ -230,9 +230,17 @@ namespace Archea
             string catTag = isUlt ? "[ULT]" : "[REG]";
             string lvText = unlocked ? $"Lv {curLv}/10" : $"Khóa (Lv {def.requiredLevel})";
             string tierTag = def.IsBaseSkill ? "T1" : "T2";
+            HiddenStats stats = _boundPlayer.CurrentHiddenStats;
+            float effCd = stats.ScaleSkillCooldown(def.baseCooldown);
+            int stepPct = Mathf.RoundToInt(Mathf.Max(0f, def.scalingPerLevel) * 100f);
+            string ratioTag = unlocked
+                ? (curLv < SkillDefinitionData.MaxSkillLevel
+                    ? $"{def.FormatScaledRatio(curLv)}→{def.FormatScaledRatio(curLv + 1)}"
+                    : $"{def.FormatScaledRatio(curLv)} Max")
+                : $"{def.FormatScaledRatio(1)} (+{stepPct}%/cấp)";
             var lbl = CreateMiniText(rowGo.transform, "Info",
-                $"{tierTag} {catTag} {def.displayName} — {lvText} (CD {def.baseCooldown:F1}s)",
-                14, new Vector2(-132f, 0f), new Vector2(335f, 30f),
+                $"{tierTag} {catTag} {def.displayName} — {lvText} · {ratioTag} · CD {effCd:F1}s",
+                12, new Vector2(-132f, 0f), new Vector2(335f, 30f),
                 unlocked ? (isUlt ? new Color(1.0f, 0.88f, 0.42f, 1f) : new Color(0.92f, 0.94f, 1f, 1f))
                          : new Color(0.55f, 0.56f, 0.64f, 1f),
                 TextAnchor.MiddleLeft);
@@ -263,9 +271,9 @@ namespace Archea
                 }
                 else
                 {
-                    // 1 Ultimate equip button: Ô R
+                    // 1 Ultimate equip button: Ô P
                     bool equippedUlt = string.Equals(_boundSkills.GetEquippedSkillId(PlayerSkillManager.UltimateSlotIndex), def.skillId, StringComparison.OrdinalIgnoreCase);
-                    var ultBtn = CreateMiniButton(rowGo.transform, "BtnUlt", "Gắn [R] ULT", 13,
+                    var ultBtn = CreateMiniButton(rowGo.transform, "BtnUlt", "Gắn [P] ULT", 13,
                         new Vector2(172f, 0f), new Vector2(136f, 26f),
                         equippedUlt ? new Color(0.72f, 0.50f, 0.14f, 1f) : new Color(0.36f, 0.26f, 0.14f, 1f));
                     ultBtn.onClick.AddListener(() => _boundSkills.RequestEquipSkill(PlayerSkillManager.UltimateSlotIndex, capturedId));

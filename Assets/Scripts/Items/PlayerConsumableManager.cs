@@ -245,6 +245,7 @@ namespace Archea
         public void RequestBuyConsumable(string itemId, int quantity = 1, int discountPercent = 0)
         {
             if (!HasLocalControl) return;
+            ArcheaAudioManager.Instance?.PlayUiGold();
             if (IsSpawned) BuyConsumableServerRpc(new FixedString32Bytes(itemId ?? ""), quantity, discountPercent);
             else ExecuteBuyServer(itemId, quantity, discountPercent);
         }
@@ -252,6 +253,7 @@ namespace Archea
         public void RequestSellConsumable(string itemId, int quantity = 1)
         {
             if (!HasLocalControl) return;
+            ArcheaAudioManager.Instance?.PlayUiGold();
             if (IsSpawned) SellConsumableServerRpc(new FixedString32Bytes(itemId ?? ""), quantity);
             else ExecuteSellServer(itemId, quantity);
         }
@@ -289,6 +291,14 @@ namespace Archea
             if (!HasLocalControl) return;
             if (slotIndex < 0 || slotIndex >= MaxCombatSlots) return;
             if (string.IsNullOrEmpty(_pouchSlots[slotIndex])) return;
+            var item = GetPouchItemData(slotIndex);
+            if (item != null)
+            {
+                ArcheaSfxId sfx = item.category == ConsumableCategory.Healing
+                    ? ArcheaSfxId.PotionDrink
+                    : (item.category == ConsumableCategory.Buff ? ArcheaSfxId.BuffAura : ArcheaSfxId.HealChime);
+                ArcheaAudioManager.Instance?.PlaySfx(sfx, 0.85f, 0.05f);
+            }
             SelectedPouchSlotIndex = slotIndex;
             if (IsSpawned) UseQuickSlotServerRpc(slotIndex);
             else ExecuteUseQuickSlotServer(slotIndex);

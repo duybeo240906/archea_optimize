@@ -1,3 +1,4 @@
+using Unity.Netcode;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 using UnityEngine.SceneManagement;
@@ -5,10 +6,12 @@ using UnityEngine.SceneManagement;
 namespace Archea
 {
     /// <summary>
-    /// Phase 7.3.13 / 7.4 — Cổng Thiên Đường (Heaven's Gate) manifested at the Village Hub (World.unity)
-    /// once Chapter 4 is completed, and at the end of Ch5_M1 leading directly into Uriel's Hall (Ch5_M2).
-    /// When autoAdvanceChapter5 is true (Hub Gate), automatically targets the player's next Chapter 5 milestone:
-    /// Ch5_M1 (Bậc Thềm Thiên Giới) -> Ch5_M2 (Đại Sảnh Phản Bội — Uriel) -> Ch5_M3 (Ngai Vàng Trống — Lucifer)!
+    /// Cổng Thiên Đường (Heaven's Gate):
+    /// - At the Unified Hub (autoAdvanceChapter5 = true): remains HIDDEN until the player collects all 4 Relics
+    ///   AND talks to Uriel to unseal it (profile.IsHeavensGateUnsealed / Host-synced ChronicleManager).
+    ///   Interacting [E] opens CelestialGateUI (dedicated Chapter 5 choice menu separated from Sổ Biên Niên Sử):
+    ///   Màn 5-1 -> unlocks Màn 5-2 choice -> Màn 5-2 transitions straight into Màn 5-3 (Lucifer)!
+    /// - At the end of Ch5_M1_CelestialStairs (autoAdvanceChapter5 = false): directly transitions into Ch5_M2!
     /// </summary>
     public class CelestialGatePortal : MonoBehaviour, ICampaignInteractable
     {
@@ -17,9 +20,9 @@ namespace Archea
         public string requiredAlteredMissionId = "Ch4_M3";
         public bool autoAdvanceChapter5 = true;
         public float interactRadius = 3.4f;
-        public string promptText = "[E] Bước vào Cổng Thiên Đường — Bậc Thềm Thiên Giới (5-1)";
+        public string promptText = "[E] Mở Cổng Thiên Đường — Chương V: Thiên Đường Sa Ngã";
 
-        [Header("Visuals & Glow (Hidden until unlocked)")]
+        [Header("Visuals & Glow (Hidden until Uriel unseals it with 4 Relics)")]
         public GameObject visualRoot;
         public SpriteRenderer gateRenderer;
         public Light2D portalGlowLight;
@@ -35,15 +38,22 @@ namespace Archea
         public Transform InteractTransform => transform;
         public string PromptText => string.IsNullOrEmpty(_resolvedPrompt) ? promptText : _resolvedPrompt;
 
+        private bool IsHubGate => autoAdvanceChapter5 &&
+                                  string.Equals(targetMissionId, "Ch5_M1", System.StringComparison.OrdinalIgnoreCase);
+
         private void OnEnable()
         {
             ProfileManager.OnActiveProfileChanged += HandleProfileChanged;
+            if (ChronicleManager.Instance != null)
+                ChronicleManager.Instance.OnChronicleStateChanged += RefreshVisibility;
             RefreshVisibility();
         }
 
         private void OnDisable()
         {
             ProfileManager.OnActiveProfileChanged -= HandleProfileChanged;
+            if (ChronicleManager.Instance != null)
+                ChronicleManager.Instance.OnChronicleStateChanged -= RefreshVisibility;
         }
 
         private void Start()
@@ -56,43 +66,48 @@ namespace Archea
             RefreshVisibility();
         }
 
-        private void ResolveTargetMission(PlayerProfileData profile)
+        private void ResolvePrompt(PlayerProfileData profile)
         {
             _resolvedMissionId = targetMissionId;
-            _resolvedPrompt = promptText;
-
-            if (!autoAdvanceChapter5 || profile == null) return;
-            if (!string.Equals(targetMissionId, "Ch5_M1", System.StringComparison.OrdinalIgnoreCase)) return;
-
-            if (profile.HasAlteredMission("Ch5_M2"))
+            if (!IsHubGate)
             {
-                _resolvedMissionId = "Ch5_M3";
-                _resolvedPrompt = "[E] Bước lên Ngai Vàng Trống — Quyết Chiến Lucifer (5-3)";
+                _resolvedPrompt = promptText;
+                return;
             }
-            else if (profile.HasAlteredMission("Ch5_M1"))
-            {
-                _resolvedMissionId = "Ch5_M2";
-                _resolvedPrompt = "[E] Bước vào Đại Sảnh Phản Bội — Đối Mặt Uriel (5-2)";
-            }
+
+            if (profile != null && profile.HasAlteredMission("Ch5_M3"))
+                _resolvedPrompt = "[E] Cổng Thiên Đường — Chương V (5-1 · 5-2 · 5-3)";
+            else if (profile != null && profile.HasAlteredMission("Ch5_M1"))
+                _resolvedPrompt = "[E] Cổng Thiên Đường — Chọn Màn 5-1 / 5-2 (Đại Sảnh Phản Bội)";
             else
-            {
-                _resolvedMissionId = "Ch5_M1";
-                _resolvedPrompt = "[E] Bước vào Cổng Thiên Đường — Bậc Thềm Thiên Giới (5-1)";
-            }
+                _resolvedPrompt = "[E] Cổng Thiên Đường — Bước vào Màn 5-1 (Bậc Thềm Thiên Giới)";
         }
 
         public void RefreshVisibility()
         {
             var profile = ProfileManager.ActiveProfile;
-            ResolveTargetMission(profile);
+            ResolvePrompt(profile);
 
-            var catalog = ChronicleCatalog.Instance;
-            var targetMission = catalog != null ? catalog.GetById(_resolvedMissionId) : null;
-
-            bool unlockedByMission = targetMission != null && targetMission.IsUnlockedFor(profile);
-            bool unlockedByPrereq = profile != null &&
-                (!string.IsNullOrWhiteSpace(requiredAlteredMissionId) && profile.HasAlteredMission(requiredAlteredMissionId));
-            _isUnlocked = unlockedByMission || unlockedByPrereq;
+            if (IsHubGate)
+            {
+                // Hub Gate strictly requires talking to Uriel after collecting 4/4 Relics (or Host-synced unlock in Co-op)!
+                bool localUnsealed = profile != null && profile.IsHeavensGateUnsealed;
+                bool hostUnsealed = ChronicleManager.Instance != null &&
+                                    NetworkManager.Singleton != null &&
+                                    NetworkManager.Singleton.IsListening &&
+                                    !NetworkManager.Singleton.IsServer &&
+                                    ChronicleManager.Instance.SyncedHeavensGateUnlocked;
+                _isUnlocked = localUnsealed || hostUnsealed;
+            }
+            else
+            {
+                var catalog = ChronicleCatalog.Instance;
+                var targetMission = catalog != null ? catalog.GetById(_resolvedMissionId) : null;
+                bool unlockedByMission = targetMission != null && targetMission.IsUnlockedFor(profile);
+                bool unlockedByPrereq = profile != null &&
+                    (!string.IsNullOrWhiteSpace(requiredAlteredMissionId) && profile.HasAlteredMission(requiredAlteredMissionId));
+                _isUnlocked = unlockedByMission || unlockedByPrereq;
+            }
 
             if (visualRoot != null) visualRoot.SetActive(_isUnlocked);
             else if (gateRenderer != null) gateRenderer.enabled = _isUnlocked;
@@ -116,35 +131,15 @@ namespace Archea
                              Vector2.Distance(local.transform.position, transform.position) <= interactRadius;
         }
 
-        private bool _gateDialoguePlaying;
-
         public void Interact(PlayerController player)
         {
-            if (!_isUnlocked || player == null || _gateDialoguePlaying) return;
-            ResolveTargetMission(ProfileManager.ActiveProfile);
+            if (!_isUnlocked || player == null) return;
 
-            // Phase 7.4: When opening Heaven's Gate at the Hub with all 4 Relics for the first time,
-            // play the 5-line Unsealing Dialogue with Archangel Uriel before entering Ch5_M1!
-            bool shouldPlayUrielGateDialogue =
-                autoAdvanceChapter5 &&
-                string.Equals(_resolvedMissionId, "Ch5_M1", System.StringComparison.OrdinalIgnoreCase) &&
-                DialogueUI.Instance != null &&
-                !DialogueUI.Instance.IsOpen;
-
-            if (shouldPlayUrielGateDialogue)
+            if (IsHubGate)
             {
-                _gateDialoguePlaying = true;
-                player.SetInputLocked(true);
-                DialogueUI.Instance.Open(
-                    CampaignNarrativeCatalog.GetHeavensGateUnlockDialogue(),
-                    transform,
-                    onCompleted: () =>
-                    {
-                        _gateDialoguePlaying = false;
-                        if (player != null) player.SetInputLocked(false);
-                        LaunchResolvedMission(player);
-                    },
-                    allowEscapeClose: false);
+                // Open dedicated Chapter 5 Choice Modal (M1 -> unlocks M2 choice -> M2 transitions directly to M3)
+                var ui = CelestialGateUI.GetOrCreate();
+                ui?.Open();
                 return;
             }
 
@@ -157,7 +152,6 @@ namespace Archea
             if (mgr != null && mgr.RequestStartMission(_resolvedMissionId))
                 return;
 
-            // Direct fallback scene load when ChronicleManager is not present in scene
             var catalog = ChronicleCatalog.Instance;
             var mission = catalog != null ? catalog.GetById(_resolvedMissionId) : null;
             string sceneName = mission != null && !string.IsNullOrWhiteSpace(mission.sceneName)
@@ -167,7 +161,7 @@ namespace Archea
             if (Application.CanStreamedLevelBeLoaded(sceneName))
             {
                 if (player != null) player.SaveLocalProfile();
-                var nm = Unity.Netcode.NetworkManager.Singleton;
+                var nm = NetworkManager.Singleton;
                 if (nm != null && nm.IsListening && nm.IsServer && nm.SceneManager != null)
                     nm.SceneManager.LoadScene(sceneName, LoadSceneMode.Single);
                 else

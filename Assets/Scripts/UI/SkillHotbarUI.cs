@@ -25,6 +25,7 @@ namespace Archea
         }
 
         public static readonly string[] HotkeyLabels = { "U", "I", "O", "P" };
+        public static readonly string[] GamepadLabels = { "LB", "RB", "LT", "RT" };
 
         [Header("Root & 4 Slots (0..2 Regular [U/I/O], 3 Ultimate [P])")]
         public GameObject hotbarRoot;
@@ -63,11 +64,27 @@ namespace Archea
             _cooldowns = null;
         }
 
+        private void OnEnable()
+        {
+            if (GamepadSupportManager.Instance != null)
+                GamepadSupportManager.Instance.OnInputSchemeChanged += HandleInputSchemeChanged;
+        }
+
+        private void OnDisable()
+        {
+            if (GamepadSupportManager.Instance != null)
+                GamepadSupportManager.Instance.OnInputSchemeChanged -= HandleInputSchemeChanged;
+        }
+
+        private void HandleInputSchemeChanged(bool _) => RefreshIcons();
+
         private void OnDestroy() => Unbind();
 
         public void RefreshIcons()
         {
             if (slots == null) return;
+            bool gpMode = GamepadSupportManager.Instance != null && GamepadSupportManager.Instance.IsUsingGamepad;
+            string[] labels = gpMode ? GamepadLabels : HotkeyLabels;
             for (int i = 0; i < slots.Length && i < PlayerSkillManager.TotalLoadoutSlots; i++)
             {
                 var sv = slots[i];
@@ -75,7 +92,7 @@ namespace Archea
                 var def = _skills != null ? _skills.GetEquippedSkillDefinition(i) : null;
                 bool isPassive = def != null && SkillExecutionEngine.IsPassiveSkillId(def.skillId);
                 if (sv.keycapText != null)
-                    sv.keycapText.text = isPassive ? "★" : HotkeyLabels[i];
+                    sv.keycapText.text = isPassive ? "★" : labels[i];
 
                 if (sv.iconImage != null)
                 {
@@ -105,6 +122,8 @@ namespace Archea
             {
                 bool hide = (DialogueUI.Instance != null && DialogueUI.Instance.IsOpen) ||
                             (ChronicleMapUI.Instance != null && ChronicleMapUI.Instance.IsOpen) ||
+                            (CelestialGateUI.Instance != null && CelestialGateUI.Instance.IsOpen) ||
+                            (AudioGamepadSettingsUI.Instance != null && AudioGamepadSettingsUI.Instance.IsOpen) ||
                             (RunSummaryUI.Instance != null && RunSummaryUI.Instance.IsOpen) ||
                             (NetworkBootstrapUI.Instance != null && NetworkBootstrapUI.Instance.IsMenuOpen) ||
                             (ShopUI.Instance != null && ShopUI.Instance.IsOpen) ||

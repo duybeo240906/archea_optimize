@@ -141,10 +141,30 @@ namespace Archea
         {
             if (!IsOpen) return;
 
-            if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+            var kb = Keyboard.current;
+            var gp = Gamepad.current;
+            if ((kb != null && kb.escapeKey.wasPressedThisFrame) ||
+                (gp != null && gp.buttonEast.wasPressedThisFrame))
             {
                 Close();
                 return;
+            }
+
+            // Gamepad LB/RB switches between Chapters 1..4 seamlessly
+            if (gp != null)
+            {
+                if (gp.leftShoulder.wasPressedThisFrame)
+                {
+                    int prev = _selectedChapter <= 1 ? ChronicleCatalog.ChronicleDisplayChapterCount : _selectedChapter - 1;
+                    SelectChapter(prev);
+                    ArcheaAudioManager.Instance?.PlayUiClick();
+                }
+                else if (gp.rightShoulder.wasPressedThisFrame)
+                {
+                    int next = _selectedChapter >= ChronicleCatalog.ChronicleDisplayChapterCount ? 1 : _selectedChapter + 1;
+                    SelectChapter(next);
+                    ArcheaAudioManager.Instance?.PlayUiClick();
+                }
             }
 
             // Focus trap inside modal for gamepad/keyboard navigation (game-ui-ux)
@@ -180,12 +200,18 @@ namespace Archea
 
             HistoricalMissionData target = !string.IsNullOrWhiteSpace(focusMissionId) && catalog != null
                 ? catalog.GetById(focusMissionId)
-                : (catalog != null ? catalog.GetNextRecommendedMission(profile) : null);
+                : (catalog != null ? catalog.GetNextRecommendedMission(profile, ChronicleCatalog.ChronicleDisplayChapterCount) : null);
 
-            if (target != null)
+            if (target != null && target.chapterNumber <= ChronicleCatalog.ChronicleDisplayChapterCount)
             {
                 _selectedChapter = target.chapterNumber;
                 _selectedMissionId = target.missionId;
+            }
+            else if (catalog != null)
+            {
+                var ch1 = catalog.GetByChapter(1);
+                _selectedChapter = 1;
+                if (ch1.Count > 0) _selectedMissionId = ch1[0].missionId;
             }
 
             SubscribeEvents();
@@ -209,7 +235,7 @@ namespace Archea
 
         public void SelectChapter(int chapterNumber)
         {
-            _selectedChapter = Mathf.Clamp(chapterNumber, 1, ChronicleCatalog.ChapterCount);
+            _selectedChapter = Mathf.Clamp(chapterNumber, 1, ChronicleCatalog.ChronicleDisplayChapterCount);
             var catalog = ChronicleCatalog.Instance;
             if (catalog != null)
             {
@@ -269,21 +295,34 @@ namespace Archea
             }
 
             int relicCount = profile != null ? Mathf.Clamp(profile.CollectedRelicCount, 0, ChronicleCatalog.TotalRelicGoal) : 0;
+            bool allRelics = profile != null && profile.HasAllFourRelics;
+            bool gateUnsealed = profile != null && profile.IsHeavensGateUnsealed;
             if (relicProgressText != null)
-                relicProgressText.text = $"Mảnh Cổ Vật: {relicCount}/{ChronicleCatalog.TotalRelicGoal}";
+            {
+                if (allRelics)
+                {
+                    relicProgressText.text = gateUnsealed
+                        ? $"Mảnh Cổ Vật: 4/4  •  Cổng Thiên Đường đã khai mở tại Hub!"
+                        : $"Mảnh Cổ Vật: 4/4  •  Hãy nói chuyện với Uriel để mở Cổng Thiên Đường!";
+                }
+                else
+                {
+                    relicProgressText.text = $"Mảnh Cổ Vật: {relicCount}/{ChronicleCatalog.TotalRelicGoal}  •  Khôi phục 4 vùng đất Archea";
+                }
+            }
             if (relicBarFill != null)
-                relicBarFill.fillAmount = (float)relicCount / ChronicleCatalog.TotalRelicGoal;
+                relicBarFill.fillAmount = (float)(allRelics ? ChronicleCatalog.TotalRelicGoal : relicCount) / ChronicleCatalog.TotalRelicGoal;
 
             if (relicPipImages != null)
             {
                 for (int i = 0; i < relicPipImages.Length; i++)
                 {
                     if (relicPipImages[i] != null)
-                        relicPipImages[i].color = i < relicCount ? RelicPipFilledColor : RelicPipEmptyColor;
+                        relicPipImages[i].color = (allRelics || i < relicCount) ? RelicPipFilledColor : RelicPipEmptyColor;
                 }
             }
 
-            // 2. Chapter Tabs
+            // 2. Chapter Tabs (Strictly Chapters 1-4; Chapter 5 is separated into Cổng Thiên Đường)
             if (chapterTabs != null && catalog != null)
             {
                 for (int i = 0; i < chapterTabs.Length; i++)
@@ -291,16 +330,24 @@ namespace Archea
                     var tab = chapterTabs[i];
                     if (tab == null) continue;
                     int ch = tab.chapterNumber > 0 ? tab.chapterNumber : (i + 1);
+                    bool visibleInChronicle = ch >= 1 && ch <= ChronicleCatalog.ChronicleDisplayChapterCount;
+                    if (tab.button != null)
+                        tab.button.gameObject.SetActive(visibleInChronicle);
+                    if (!visibleInChronicle) continue;
+
                     bool chUnlocked = catalog.IsChapterUnlocked(ch, profile);
                     bool chSelected = ch == _selectedChapter;
                     int altered = catalog.GetAlteredCountInChapter(ch, profile, out int total);
+                    bool restored = profile != null && profile.IsChapterRestored(ch);
 
                     if (tab.bgImage != null)
                         tab.bgImage.color = chSelected ? TabSelectedColor : (chUnlocked ? TabNormalColor : TabLockedColor);
                     if (tab.labelText != null)
-                        tab.labelText.text = chUnlocked ? $"Chương {ch}" : $"Chương {ch} [Khóa]";
+                        tab.labelText.text = !chUnlocked
+                            ? $"Chương {ch} [Khóa]"
+                            : (restored ? $"Chương {ch} ★" : $"Chương {ch}");
                     if (tab.progressText != null)
-                        tab.progressText.text = $"{altered}/{total}";
+                        tab.progressText.text = restored ? "Đã khôi phục" : $"{altered}/{total}";
                 }
             }
 

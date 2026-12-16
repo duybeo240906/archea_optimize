@@ -8,6 +8,7 @@ using Unity.Netcode;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 namespace Archea
@@ -115,6 +116,30 @@ namespace Archea
             false, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Server);
         public readonly NetworkVariable<float> NetReviveProgress = new NetworkVariable<float>(
             0f, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Server);
+        public readonly NetworkVariable<bool> NetIsReady = new NetworkVariable<bool>(
+            false, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Server);
+
+        public bool IsLobbyReady => IsSpawned ? NetIsReady.Value : true;
+
+        public void RequestSetReady(bool ready)
+        {
+            if (!HasLocalControl) return;
+            if (IsSpawned)
+                SetLobbyReadyServerRpc(ready);
+        }
+
+        public void SetLobbyReadyServer(bool ready)
+        {
+            if (CanWriteServerNetVars)
+                NetIsReady.Value = ready;
+        }
+
+        [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)]
+        private void SetLobbyReadyServerRpc(bool ready)
+        {
+            if (CanWriteServerNetVars)
+                NetIsReady.Value = ready;
+        }
 
         public event Action OnPlayerDied;
         public event Action<PlayerController> OnVitalsOrIdentityChanged;
@@ -366,6 +391,91 @@ namespace Archea
                 var labelTf = transform.Find("PlayerLabelCanvas/LabelText");
                 if (labelTf != null) playerLabelText = labelTf.GetComponent<Text>();
             }
+            SceneManager.sceneLoaded += HandleSceneLoadedLocal;
+        }
+
+        private void HandleSceneLoadedLocal(Scene scene, LoadSceneMode mode)
+        {
+            if (!Application.isPlaying) return;
+            if (string.Equals(scene.name, ChronicleManager.HubSceneName, StringComparison.OrdinalIgnoreCase))
+            {
+                StartCoroutine(EnsureHubArrivalIntegrityRoutine());
+            }
+        }
+
+        private IEnumerator EnsureHubArrivalIntegrityRoutine()
+        {
+            yield return null;
+            if (this == null || !gameObject) yield break;
+
+            // Guarantee player sprite, scale, physics, and input are cleanly restored upon returning to Hub
+            if (!gameObject.activeSelf) gameObject.SetActive(true);
+            SetSceneScale(1f);
+            var srs = GetComponentsInChildren<SpriteRenderer>(true);
+            for (int i = 0; i < srs.Length; i++)
+            {
+                if (srs[i] == null) continue;
+                srs[i].enabled = true;
+                var c = srs[i].color;
+                if (c.a < 0.9f) { c.a = 1f; srs[i].color = c; }
+            }
+
+            if (!HasLocalControl) yield break;
+
+            Time.timeScale = 1f;
+            SetInputLocked(false);
+            SetCutsceneInvulnerable(false);
+            if (_rb != null)
+            {
+                _rb.bodyType = RigidbodyType2D.Dynamic;
+                _rb.simulated = true;
+                _rb.gravityScale = 3.2f;
+                _rb.linearVelocity = Vector2.zero;
+            }
+
+            var spawner = ArcheaNetworkSpawner.Instance;
+            Vector3 hubSpawn = spawner != null
+                ? spawner.GetSpawnPositionForSlot(SlotIndex)
+                : new Vector3(20f + SlotIndex * 1.4f, 6.25f, 0f);
+
+            // If we arrived from a Campaign scene (e.g. y = 0.25 below Hub floor y = 6.25, or out of bounds), snap cleanly to Hub spawn!
+            bool outOfHubBounds = transform.position.y < hubSpawn.y - 2.0f ||
+                                  transform.position.y > hubSpawn.y + 16f ||
+                                  transform.position.x < 1.5f ||
+                                  transform.position.x > 125f;
+            if (outOfHubBounds)
+            {
+                TeleportTo(hubSpawn);
+                SetCheckpoint(hubSpawn, "Village");
+            }
+
+            var rm = RegionManager.Instance != null ? RegionManager.Instance : FindAnyObjectByType<RegionManager>();
+            if (rm != null)
+            {
+                rm.BindLocalPlayer(this);
+            }
+            else
+            {
+                var vcam = FindAnyObjectByType<CinemachineCamera>();
+                if (vcam != null)
+                {
+                    vcam.Follow = transform;
+                    vcam.Target.TrackingTarget = transform;
+                    vcam.OnTargetObjectWarped(transform, Vector3.zero);
+                }
+            }
+
+            if (hud == null) hud = FindAnyObjectByType<PlayerHUD>();
+            if (hud != null)
+            {
+                hud.SetBossBarVisible(false);
+                hud.SetPlayerIdentity(this);
+                hud.SetHP(currentHP, maxHP, instant: true);
+                hud.BindSkillHotbar(this);
+                PushProfileHud();
+                PushCooldownHudIfChanged(force: true);
+            }
+            QuickSlotHotbarUI.Instance?.RefreshSlots();
         }
 
         private void Start()
@@ -540,6 +650,7 @@ namespace Archea
 
         public override void OnDestroy()
         {
+            SceneManager.sceneLoaded -= HandleSceneLoadedLocal;
             ReleaseInput();
             PlayerRegistry.Unregister(this);
             base.OnDestroy();
@@ -887,6 +998,7 @@ namespace Archea
             if (animHint == "Dash")
             {
                 TriggerAnim(AnimDash);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.Dash, 0.80f, 0.07f, isRemoteCoopPeer: !HasLocalControl);
                 EmitDust(8, 2.5f);
                 return;
             }
@@ -1056,6 +1168,11 @@ namespace Archea
 
         private IEnumerator SpawnLevelUpPopupRoutine()
         {
+            if (HasLocalControl)
+            {
+                ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.LevelUp, 0.95f, 0.02f);
+                GamepadSupportManager.Instance?.TriggerRumble(0.25f, 0.45f, 0.22f);
+            }
             var go = new GameObject("VFX_LevelUpText");
             go.transform.position = transform.position + new Vector3(0f, 3.15f, 0f);
             go.transform.localScale = new Vector3(0.017f, 0.017f, 1f);
@@ -1391,9 +1508,12 @@ namespace Archea
             bool shopOpen = ShopUI.Instance != null && ShopUI.Instance.IsOpen;
             bool bagOpen = ConsumableBagUI.Instance != null && ConsumableBagUI.Instance.IsOpen;
             bool pauseOpen = PauseMenuUI.Instance != null && PauseMenuUI.Instance.IsOpen;
+            bool settingsOpen = AudioGamepadSettingsUI.Instance != null && AudioGamepadSettingsUI.Instance.IsOpen;
             bool debugOpen = DebugMenuUI.Instance != null && DebugMenuUI.Instance.IsOpen;
             bool stageOpen = StageSelectUI.Instance != null && StageSelectUI.Instance.IsOpen;
             bool chronicleOpen = ChronicleMapUI.Instance != null && ChronicleMapUI.Instance.IsOpen;
+            bool celestialGateOpen = CelestialGateUI.Instance != null && CelestialGateUI.Instance.IsOpen;
+            bool coopModalOpen = CoopLobbyHudUI.Instance != null && CoopLobbyHudUI.Instance.IsOnlineModalOpen;
             bool summaryOpen = RunSummaryUI.Instance != null && RunSummaryUI.Instance.IsOpen;
             bool menuOpen = NetworkBootstrapUI.Instance != null && NetworkBootstrapUI.Instance.IsMenuOpen;
             bool typingInput = EventSystem.current != null &&
@@ -1420,7 +1540,8 @@ namespace Archea
                               (kb != null && kb.escapeKey.wasPressedThisFrame);
             if (escPressed && !menuOpen && !typingInput)
             {
-                if (debugOpen) { DebugMenuUI.Instance.Close(); debugOpen = false; }
+                if (settingsOpen) { AudioGamepadSettingsUI.Instance.Close(); settingsOpen = false; }
+                else if (debugOpen) { DebugMenuUI.Instance.Close(); debugOpen = false; }
                 else if (dialogueOpen) { DialogueUI.Instance.Close(); dialogueOpen = false; }
                 else if (shopOpen) { ShopUI.Instance.Close(); shopOpen = false; }
                 else if (bagOpen) { ConsumableBagUI.Instance.Close(); bagOpen = false; }
@@ -1428,6 +1549,8 @@ namespace Archea
                 else if (skillMasterOpen) { SkillMasterUI.Instance.Close(); skillMasterOpen = false; }
                 else if (stageOpen) { StageSelectUI.Instance.Close(); stageOpen = false; }
                 else if (chronicleOpen) { ChronicleMapUI.Instance.Close(); chronicleOpen = false; }
+                else if (celestialGateOpen) { CelestialGateUI.Instance.Close(); celestialGateOpen = false; }
+                else if (coopModalOpen) { CoopLobbyHudUI.Instance.CloseOnlineModal(); coopModalOpen = false; }
                 else if (pauseOpen) { PauseMenuUI.Instance.Close(); pauseOpen = false; }
                 else if (!summaryOpen && PauseMenuUI.Instance != null) { PauseMenuUI.Instance.Open(); pauseOpen = true; }
             }
@@ -1469,7 +1592,7 @@ namespace Archea
                 }
             }
 
-            bool modalOpen = debugOpen || dialogueOpen || skillTreeOpen || skillMasterOpen || shopOpen || bagOpen || pauseOpen || stageOpen || chronicleOpen || summaryOpen || menuOpen || typingInput;
+            bool modalOpen = settingsOpen || debugOpen || dialogueOpen || skillTreeOpen || skillMasterOpen || shopOpen || bagOpen || pauseOpen || stageOpen || chronicleOpen || celestialGateOpen || coopModalOpen || summaryOpen || menuOpen || typingInput;
 
             // Phase 6 Quick-Slot Hotkeys [1-4] (Use) & [Shift + 1-4] (Toss to teammate)
             // Checked before casting/CC lock so Bùa Tịnh Hóa works even while Stunned/Frozen/Rooted!
@@ -1620,7 +1743,10 @@ namespace Archea
             _rb.linearVelocity = new Vector2(_moveInput.x * moveSpeed * mult * statusMult, _rb.linearVelocity.y);
 
             if (_jumpBufferTimer > 0f && (_coyoteTimer > 0f || CanAirJump()))
+            {
+                ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.Jump, 0.72f, 0.06f);
                 ExecuteJump();
+            }
         }
 
         // =========================================================================
@@ -1856,6 +1982,7 @@ namespace Archea
             _dashSpeed = dashDistance / Mathf.Max(0.05f, dashDuration);
 
             TriggerAnim(AnimDash);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.Dash, 0.80f, 0.07f, isRemoteCoopPeer: !HasLocalControl);
 
             float prevGravity = _rb.gravityScale;
             _rb.gravityScale = 0f;
@@ -1968,6 +2095,15 @@ namespace Archea
                 _anim.Play(stateHash, 0, 0f);
             else
                 TriggerAnim(AnimAttack);
+
+            bool remote = !HasLocalControl;
+            var cls = BaseClass;
+            ArcheaSfxId swingId = cls == CharacterClassId.Arcanist
+                ? ArcheaSfxId.MagicCast
+                : (cls == CharacterClassId.MartialArtist
+                    ? ArcheaSfxId.FistSwing
+                    : (step == 2 ? ArcheaSfxId.SwordSwing3 : (step == 1 ? ArcheaSfxId.SwordSwing2 : ArcheaSfxId.SwordSwing1)));
+            ArcheaAudioManager.Instance?.PlaySfx(swingId, step == 2 ? 0.90f : 0.78f, 0.06f, isRemoteCoopPeer: remote);
         }
 
         [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)]
@@ -2606,6 +2742,11 @@ namespace Archea
             _invulnTimer = invulnDuration;
 
             TriggerAnim(AnimHit);
+            if (HasLocalControl)
+            {
+                ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.PlayerHurt, 0.90f, 0.06f);
+                GamepadSupportManager.Instance?.TriggerRumble(0.45f, 0.55f, 0.16f);
+            }
             float knockDir = transform.position.x >= attackerPos.x ? 1f : -1f;
             _rb.linearVelocity = new Vector2(knockDir * 4.5f * knockbackScale, 4.2f * Mathf.Clamp(knockbackScale, 0.8f, 1.4f));
             yield return new WaitForSeconds(hitStunDuration);

@@ -49,12 +49,26 @@ namespace Archea
                 NetworkVariableReadPermission.Everyone,
                 NetworkVariableWritePermission.Server);
 
+        public readonly NetworkVariable<int> NetHubRestorationMask =
+            new NetworkVariable<int>(
+                0,
+                NetworkVariableReadPermission.Everyone,
+                NetworkVariableWritePermission.Server);
+
+        public readonly NetworkVariable<bool> NetHeavensGateUnlocked =
+            new NetworkVariable<bool>(
+                false,
+                NetworkVariableReadPermission.Everyone,
+                NetworkVariableWritePermission.Server);
+
         public event Action OnChronicleStateChanged;
         public event Action<string, bool, string> OnMissionOutcomeReceived;
 
         private string _offlineActiveMissionId = "";
         private CampaignFlowState _offlineState = CampaignFlowState.Hub;
         private int _offlineSeed;
+        private int _offlineHubRestorationMask;
+        private bool _offlineHeavensGateUnlocked;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         private static void ResetStatics()
@@ -70,6 +84,8 @@ namespace Archea
         public string ActiveMissionId => IsSpawned ? NetActiveMissionId.Value.ToString() : _offlineActiveMissionId;
         public CampaignFlowState CurrentState => IsSpawned ? (CampaignFlowState)NetFlowState.Value : _offlineState;
         public int CurrentSeed => IsSpawned ? NetMissionSeed.Value : _offlineSeed;
+        public int SyncedHubRestorationMask => IsSpawned ? NetHubRestorationMask.Value : _offlineHubRestorationMask;
+        public bool SyncedHeavensGateUnlocked => IsSpawned ? NetHeavensGateUnlocked.Value : _offlineHeavensGateUnlocked;
 
         public HistoricalMissionData ActiveMission => ChronicleCatalog.Instance != null
             ? ChronicleCatalog.Instance.GetById(ActiveMissionId)
@@ -102,14 +118,22 @@ namespace Archea
             NetActiveMissionId.OnValueChanged += HandleMissionIdChanged;
             NetFlowState.OnValueChanged += HandleFlowStateChanged;
             NetMissionSeed.OnValueChanged += HandleSeedChanged;
+            NetHubRestorationMask.OnValueChanged += HandleHubVisualStateChanged;
+            NetHeavensGateUnlocked.OnValueChanged += HandleHubGateStateChanged;
 
             if (IsServer)
             {
-                string currentScene = SceneManager.GetActiveScene().name;
-                if (string.Equals(currentScene, HubSceneName, StringComparison.OrdinalIgnoreCase))
+                SyncHostHubProgressServer();
+                string objScene = gameObject.scene.name;
+                string activeScene = SceneManager.GetActiveScene().name;
+                bool isHub = string.Equals(objScene, HubSceneName, StringComparison.OrdinalIgnoreCase) ||
+                             string.Equals(activeScene, HubSceneName, StringComparison.OrdinalIgnoreCase);
+                if (isHub)
                 {
                     SetStateServer("", CampaignFlowState.Hub, 0);
+                    CoopRoomLobbyManager.GetOrCreate().OnReturnedToHubHost();
                     RepositionSquadAtHubServer();
+                    StartCoroutine(RepositionSquadAtHubNextFrameServer());
                 }
                 else if (!string.IsNullOrEmpty(PendingMissionId))
                 {
@@ -120,8 +144,20 @@ namespace Archea
             OnChronicleStateChanged?.Invoke();
         }
 
-        private static void RepositionSquadAtHubServer()
+        private System.Collections.IEnumerator RepositionSquadAtHubNextFrameServer()
         {
+            yield return null;
+            if (!IsSpawned || !IsServer) yield break;
+            if (string.Equals(SceneManager.GetActiveScene().name, HubSceneName, StringComparison.OrdinalIgnoreCase) ||
+                string.Equals(gameObject.scene.name, HubSceneName, StringComparison.OrdinalIgnoreCase))
+            {
+                RepositionSquadAtHubServer();
+            }
+        }
+
+        public static void RepositionSquadAtHubServer()
+        {
+            Time.timeScale = 1f;
             var spawner = ArcheaNetworkSpawner.Instance;
             var rm = RegionManager.Instance != null ? RegionManager.Instance : FindAnyObjectByType<RegionManager>();
             var players = PlayerRegistry.AllPlayers;
@@ -129,6 +165,20 @@ namespace Archea
             {
                 var p = players[i];
                 if (p == null) continue;
+                if (!p.gameObject.activeSelf) p.gameObject.SetActive(true);
+                p.SetInputLocked(false);
+                p.SetCutsceneInvulnerable(false);
+                p.SetSceneScale(1f);
+
+                var srs = p.GetComponentsInChildren<SpriteRenderer>(true);
+                for (int s = 0; s < srs.Length; s++)
+                {
+                    if (srs[s] == null) continue;
+                    srs[s].enabled = true;
+                    var col = srs[s].color;
+                    if (col.a < 0.9f) { col.a = 1f; srs[s].color = col; }
+                }
+
                 Vector3 hubPos = spawner != null
                     ? spawner.GetSpawnPositionForSlot(p.SlotIndex)
                     : new Vector3(20f + p.SlotIndex * 1.4f, 6.25f, 0f);
@@ -144,11 +194,30 @@ namespace Archea
             NetActiveMissionId.OnValueChanged -= HandleMissionIdChanged;
             NetFlowState.OnValueChanged -= HandleFlowStateChanged;
             NetMissionSeed.OnValueChanged -= HandleSeedChanged;
+            NetHubRestorationMask.OnValueChanged -= HandleHubVisualStateChanged;
+            NetHeavensGateUnlocked.OnValueChanged -= HandleHubGateStateChanged;
+        }
+
+        public void SyncHostHubProgressServer()
+        {
+            var prof = ProfileManager.ActiveProfile;
+            int mask = prof != null ? prof.GetRestorationBitmask() : 0;
+            bool gateOpen = prof != null && prof.IsHeavensGateUnsealed;
+            _offlineHubRestorationMask = mask;
+            _offlineHeavensGateUnlocked = gateOpen;
+            if (CanWriteServerNetVars)
+            {
+                NetHubRestorationMask.Value = mask;
+                NetHeavensGateUnlocked.Value = gateOpen;
+            }
+            OnChronicleStateChanged?.Invoke();
         }
 
         private void HandleMissionIdChanged(FixedString64Bytes prev, FixedString64Bytes curr) => OnChronicleStateChanged?.Invoke();
         private void HandleFlowStateChanged(int prev, int curr) => OnChronicleStateChanged?.Invoke();
         private void HandleSeedChanged(int prev, int curr) => OnChronicleStateChanged?.Invoke();
+        private void HandleHubVisualStateChanged(int prev, int curr) => OnChronicleStateChanged?.Invoke();
+        private void HandleHubGateStateChanged(bool prev, bool curr) => OnChronicleStateChanged?.Invoke();
 
         /// <summary>
         /// Host/Solo entry point to launch a historical mission for the entire squad (1-4P).
@@ -159,6 +228,14 @@ namespace Archea
             if (!CanLocalLaunchMission())
             {
                 ShowToast("Chỉ Host mới có thể khởi hành mốc lịch sử cho cả đội.");
+                return false;
+            }
+
+            // When starting from the Hub in 2-4P Co-op, require squad readiness before launching
+            bool startingFromHub = string.Equals(SceneManager.GetActiveScene().name, HubSceneName, StringComparison.OrdinalIgnoreCase);
+            if (startingFromHub && !CoopRoomLobbyManager.GetOrCreate().CanHostStartMission(out string blockReason))
+            {
+                ShowToast(blockReason);
                 return false;
             }
 
@@ -187,6 +264,7 @@ namespace Archea
 
             // Persist local player's character class/job, unlocked & equipped skills, and equipped consumables before scene transition
             PlayerRegistry.LocalPlayer?.SaveLocalProfile();
+            CoopRoomLobbyManager.GetOrCreate().OnMissionStartingHost();
 
             int seed = Environment.TickCount ^ mission.missionId.GetHashCode();
             PendingMissionId = mission.missionId;
@@ -334,6 +412,8 @@ namespace Archea
                 DialogueUI.Instance.Close();
             if (ChronicleMapUI.Instance != null && ChronicleMapUI.Instance.IsOpen)
                 ChronicleMapUI.Instance.Close();
+            if (CelestialGateUI.Instance != null && CelestialGateUI.Instance.IsOpen)
+                CelestialGateUI.Instance.Close();
             if (RunSummaryUI.Instance != null && RunSummaryUI.Instance.IsOpen)
                 RunSummaryUI.Instance.Hide();
             var hud = FindAnyObjectByType<PlayerHUD>();

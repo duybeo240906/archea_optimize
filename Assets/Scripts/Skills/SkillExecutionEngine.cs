@@ -136,6 +136,11 @@ namespace Archea
 
             _cooldowns.TryStartLocalCooldown(slotIndex);
             OnSkillCastLocal?.Invoke(slotIndex, def);
+            ArcheaAudioManager.Instance?.PlaySkillSfx(def, isRemotePeer: false);
+            if (def != null && def.category == SkillCategory.Ultimate)
+                GamepadSupportManager.Instance?.TriggerRumble(0.45f, 0.70f, 0.24f);
+            else
+                GamepadSupportManager.Instance?.TriggerRumble(0.18f, 0.28f, 0.09f);
 
             if (IsSpawned)
                 CastSkillSlotServerRpc(slotIndex, safeDir, targetPos, hasTarget, targetNetId);

@@ -8205,8 +8205,36 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1206765584168572929, guid: a652b9b4e424f0248901a025e0b413e5, type: 3}
+      propertyPath: maxHP
+      value: 120000
+      objectReference: {fileID: 0}
+    - target: {fileID: 1206765584168572929, guid: a652b9b4e424f0248901a025e0b413e5, type: 3}
+      propertyPath: maxPoise
+      value: 1250
+      objectReference: {fileID: 0}
+    - target: {fileID: 1206765584168572929, guid: a652b9b4e424f0248901a025e0b413e5, type: 3}
       propertyPath: arenaMaxX
       value: 59.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1206765584168572929, guid: a652b9b4e424f0248901a025e0b413e5, type: 3}
+      propertyPath: currentHP
+      value: 120000
+      objectReference: {fileID: 0}
+    - target: {fileID: 2967500270684804825, guid: a652b9b4e424f0248901a025e0b413e5, type: 3}
+      propertyPath: m_InScenePlaced
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2967500270684804825, guid: a652b9b4e424f0248901a025e0b413e5, type: 3}
+      propertyPath: GlobalObjectIdHash
+      value: 3079257876
+      objectReference: {fileID: 0}
+    - target: {fileID: 2967500270684804825, guid: a652b9b4e424f0248901a025e0b413e5, type: 3}
+      propertyPath: SceneMigrationSynchronization
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2967500270684804825, guid: a652b9b4e424f0248901a025e0b413e5, type: 3}
+      propertyPath: InScenePlacedSourceGlobalObjectIdHash
+      value: 1139602009
       objectReference: {fileID: 0}
     - target: {fileID: 5118925088623782809, guid: a652b9b4e424f0248901a025e0b413e5, type: 3}
       propertyPath: m_Name
@@ -13178,6 +13206,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3178641454804546652, guid: 291e5f6d26abd7b4282655e9e742ab70, type: 3}
+      propertyPath: m_InScenePlaced
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3178641454804546652, guid: 291e5f6d26abd7b4282655e9e742ab70, type: 3}
+      propertyPath: GlobalObjectIdHash
+      value: 3441667373
+      objectReference: {fileID: 0}
+    - target: {fileID: 3178641454804546652, guid: 291e5f6d26abd7b4282655e9e742ab70, type: 3}
+      propertyPath: m_InScenePlacedDisabledByDefault
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3178641454804546652, guid: 291e5f6d26abd7b4282655e9e742ab70, type: 3}
+      propertyPath: InScenePlacedSourceGlobalObjectIdHash
+      value: 1025938780
+      objectReference: {fileID: 0}
     - target: {fileID: 4336983297309618951, guid: 291e5f6d26abd7b4282655e9e742ab70, type: 3}
       propertyPath: m_LocalPosition.x
       value: 22
@@ -15561,6 +15605,18 @@ PrefabInstance:
     - target: {fileID: 4426807070226637922, guid: fe2e4897b55040248bfc1646020ff394, type: 3}
       propertyPath: consumableQuantity
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4964596776296188966, guid: fe2e4897b55040248bfc1646020ff394, type: 3}
+      propertyPath: m_InScenePlaced
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4964596776296188966, guid: fe2e4897b55040248bfc1646020ff394, type: 3}
+      propertyPath: GlobalObjectIdHash
+      value: 2773903966
+      objectReference: {fileID: 0}
+    - target: {fileID: 4964596776296188966, guid: fe2e4897b55040248bfc1646020ff394, type: 3}
+      propertyPath: InScenePlacedSourceGlobalObjectIdHash
+      value: 3490442305
       objectReference: {fileID: 0}
     - target: {fileID: 7333401501651127560, guid: fe2e4897b55040248bfc1646020ff394, type: 3}
       propertyPath: m_LocalPosition.x
@@ -25925,16 +25981,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.NetworkObject
-  GlobalObjectIdHash: 1930690561
+  GlobalObjectIdHash: 3949641290
   InScenePlacedSourceGlobalObjectIdHash: 0
   m_InScenePlacedDisabledByDefault: 0
   DeferredDespawnTick: 0
   Ownership: 1
   AlwaysReplicateAsRoot: 0
   SynchronizeTransform: 1
-  m_InScenePlaced: 0
+  m_InScenePlaced: 1
   ActiveSceneSynchronization: 0
-  SceneMigrationSynchronization: 1
+  SceneMigrationSynchronization: 0
   SpawnWithObservers: 1
   DontDestroyWithOwner: 0
   AutoObjectParentSync: 1

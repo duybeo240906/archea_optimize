@@ -1296,6 +1296,10 @@ namespace Archea
         private void AnnounceEnrageLocal(string nameStr, bool isKitsunePhase2)
         {
             CameraShake2D.Shake(0.58f, 0.38f);
+            ArcheaAudioManager.Instance?.PlayBgm(ArcheaBgmId.BossTwinYokaiP2, 0.65f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossPhaseShift, 1.0f, 0.03f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossRoarEastern, 1.0f, 0.04f);
+            GamepadSupportManager.Instance?.TriggerRumble(0.55f, 0.65f, 0.30f);
             if (isKitsunePhase2)
             {
                 ToastNoticeUI.Instance?.Enqueue("KẾT GIỚI LAM HỎA ĐÃ VỠ — CỬU VĨ HỒ TIẾN VÀO PHASE 2 (DIỆT THẾ LAM HỎA)!");

@@ -4,6 +4,7 @@ using Unity.Netcode.Transports.UTP;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem.UI;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 namespace Archea
@@ -154,8 +155,13 @@ namespace Archea
             if (hostButton != null) hostButton.onClick.AddListener(StartHostRoom);
             if (joinButton != null) joinButton.onClick.AddListener(OnJoinClicked);
             if (openProfileButton != null) openProfileButton.onClick.AddListener(() => ShowSubModal(profileModalRoot));
-            if (openMultiplayerButton != null) openMultiplayerButton.onClick.AddListener(() => ShowSubModal(multiplayerModalRoot));
-            if (openControlsButton != null) openControlsButton.onClick.AddListener(() => ShowSubModal(controlsModalRoot));
+            if (openMultiplayerButton != null) openMultiplayerButton.onClick.AddListener(OpenOnlineMultiplayerPanel);
+            if (openControlsButton != null)
+            {
+                openControlsButton.onClick.AddListener(() => AudioGamepadSettingsUI.GetOrCreate().Open());
+                var lbl = openControlsButton.GetComponentInChildren<Text>(true);
+                if (lbl != null) lbl.text = "Âm Thanh & Tay Cầm";
+            }
             if (quitGameButton != null) quitGameButton.onClick.AddListener(QuitApplication);
             if (closeModalButtons != null)
             {
@@ -175,6 +181,7 @@ namespace Archea
                 nm.OnClientConnectedCallback += OnClientConnected;
                 nm.OnClientDisconnectCallback += OnClientDisconnected;
             }
+            SceneManager.sceneLoaded += HandleSceneLoaded;
 
             // When returning to World.unity (Village Hub) from a Campaign stage while already connected,
             // keep the Title/Connect menu hidden and preserve Solo vs Co-op Host session state!
@@ -196,9 +203,46 @@ namespace Archea
             SetFeedback("");
         }
 
+        private void HandleSceneLoaded(Scene scene, LoadSceneMode mode)
+        {
+            if (!string.Equals(scene.name, ChronicleManager.HubSceneName, StringComparison.OrdinalIgnoreCase))
+                return;
+
+            Time.timeScale = 1f;
+            var nm = NetworkManager.Singleton;
+            bool inSession = nm != null && nm.IsListening;
+            if (!inSession && AutoStartSoloOnNextHubLoad)
+            {
+                AutoStartSoloOnNextHubLoad = false;
+                StartSolo();
+                return;
+            }
+
+            if (!inSession)
+            {
+                ShowMainMenuAfterDisconnect("");
+            }
+            else
+            {
+                SetMenuVisible(false);
+                if (statusBadgeRoot != null) statusBadgeRoot.SetActive(true);
+                UpdateStatusBadge(nm);
+            }
+        }
+
+        public void ShowMainMenuAfterDisconnect(string message = "")
+        {
+            Time.timeScale = 1f;
+            RefreshProfileSlotsUI(syncNameField: true);
+            SetMenuVisible(true);
+            if (statusBadgeRoot != null) statusBadgeRoot.SetActive(false);
+            SetFeedback(message ?? "");
+        }
+
         private void OnDestroy()
         {
             if (Instance == this) Instance = null;
+            SceneManager.sceneLoaded -= HandleSceneLoaded;
             if (deleteSlotButton != null) deleteSlotButton.onClick.RemoveListener(DeleteSelectedProfileSlot);
             if (nameInputField != null) nameInputField.onEndEdit.RemoveListener(OnNameEndEdit);
             if (soloButton != null) soloButton.onClick.RemoveListener(StartSolo);
@@ -355,6 +399,33 @@ namespace Archea
             }
         }
 
+        private void OpenOnlineMultiplayerPanel()
+        {
+            CloseAllSubModals();
+            OnlineSessionManager.GetOrCreate();
+            CoopRoomLobbyManager.GetOrCreate();
+            CoopLobbyHudUI.GetOrCreate().OpenOnlineModal();
+        }
+
+        public void PrepareProfileForOnlineCoop()
+        {
+            CommitSelectedProfileAndName();
+            IsCurrentSessionSolo = false;
+            _isSoloSession = false;
+        }
+
+        public void OnOnlineSessionEntered(bool isHost)
+        {
+            IsCurrentSessionSolo = false;
+            _isSoloSession = false;
+            SetMenuVisible(false);
+            if (statusBadgeRoot != null) statusBadgeRoot.SetActive(true);
+            var nm = NetworkManager.Singleton;
+            if (nm != null) UpdateStatusBadge(nm);
+            SetFeedback("");
+            CoopLobbyHudUI.GetOrCreate().RefreshHubPanelImmediate();
+        }
+
         private void CommitSelectedProfileAndName()
         {
             string raw = nameInputField != null ? nameInputField.text : PlayerPrefs.GetString(PlayerNamePrefKey, DefaultPlayerName);
@@ -394,6 +465,7 @@ namespace Archea
                 if (statusBadgeRoot != null) statusBadgeRoot.SetActive(true);
                 UpdateStatusBadge(nm);
                 SetFeedback("");
+                CoopLobbyHudUI.GetOrCreate().RefreshHubPanelImmediate();
             }
             else
             {
@@ -420,6 +492,7 @@ namespace Archea
                 if (statusBadgeRoot != null) statusBadgeRoot.SetActive(true);
                 UpdateStatusBadge(nm);
                 SetFeedback("");
+                CoopLobbyHudUI.GetOrCreate().RefreshHubPanelImmediate();
             }
             else
             {
@@ -482,13 +555,18 @@ namespace Archea
 
             if (!nm.IsHost && clientId == nm.LocalClientId)
             {
-                RefreshProfileSlotsUI(syncNameField: true);
-                SetMenuVisible(true);
-                if (statusBadgeRoot != null) statusBadgeRoot.SetActive(false);
+                PlayerRegistry.LocalPlayer?.SaveLocalProfile();
+                Time.timeScale = 1f;
+                if (!string.Equals(SceneManager.GetActiveScene().name, ChronicleManager.HubSceneName, StringComparison.OrdinalIgnoreCase) &&
+                    Application.CanStreamedLevelBeLoaded(ChronicleManager.HubSceneName))
+                {
+                    SceneManager.LoadScene(ChronicleManager.HubSceneName, LoadSceneMode.Single);
+                }
                 string reason = !string.IsNullOrEmpty(nm.DisconnectReason)
                     ? nm.DisconnectReason
-                    : "Mất kết nối hoặc không tìm thấy Host!";
-                SetFeedback(reason);
+                    : "Mất kết nối với Host — đã lưu dữ liệu và quay về Menu Chính.";
+                ShowMainMenuAfterDisconnect(reason);
+                ToastNoticeUI.Instance?.Enqueue(reason, 4.5f);
                 return;
             }
             UpdateStatusBadge(nm);
@@ -555,6 +633,11 @@ namespace Archea
             if (!visible) CloseAllSubModals();
             if (visible && EventSystem.current != null && soloButton != null)
                 EventSystem.current.SetSelectedGameObject(soloButton.gameObject);
+            if (Application.isPlaying)
+            {
+                if (visible) ArcheaAudioManager.Instance?.PlayMenuBgm();
+                else ArcheaAudioManager.Instance?.PlayHubBgm();
+            }
         }
 
         private void WireMenuNavigation()

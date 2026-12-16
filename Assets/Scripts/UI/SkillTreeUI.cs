@@ -131,6 +131,7 @@ namespace Archea
 
             _openedFrame = Time.frameCount;
             overlayRoot.SetActive(true);
+            ArcheaAudioManager.Instance?.PlayUiOpen();
             RefreshAll();
 
             if (EventSystem.current != null && confirmButton != null)
@@ -509,10 +510,19 @@ namespace Archea
                 }
             }
 
+            HiddenStats curStats = _boundPlayer != null
+                ? _boundPlayer.CurrentHiddenStats
+                : AutoStatScaler.Evaluate(AutoStatScaler.StartLevel, def.ownerClass, def.ownerJob);
+
             if (detailCooldownText != null)
             {
-                float effCd = _boundPlayer != null ? _boundPlayer.CurrentHiddenStats.ScaleSkillCooldown(def.baseCooldown) : def.baseCooldown;
-                detailCooldownText.text = _selectedIsHiddenSecret ? "—" : $"{effCd:F1} giây (gốc {def.baseCooldown:F1}s)";
+                float effCd = curStats.ScaleSkillCooldown(def.baseCooldown);
+                int cdrPct = Mathf.RoundToInt(curStats.CooldownReduction * 100f);
+                detailCooldownText.text = _selectedIsHiddenSecret
+                    ? "—"
+                    : (cdrPct > 0
+                        ? $"{effCd:F1}s (gốc {def.baseCooldown:F1}s · -{cdrPct}% CD)"
+                        : $"{effCd:F1}s (gốc {def.baseCooldown:F1}s)");
             }
             if (detailDamageText != null)
             {
@@ -525,7 +535,20 @@ namespace Archea
                     SkillDamageType.Summon => "Triệu hồi",
                     _ => "Cơ bản"
                 };
-                detailDamageText.text = _selectedIsHiddenSecret ? "Chưa khám phá" : dmg;
+                if (_selectedIsHiddenSecret)
+                {
+                    detailDamageText.text = "Chưa khám phá";
+                }
+                else
+                {
+                    int displayLv = unlocked ? curLv : 1;
+                    int nextDisplayLv = Mathf.Min(SkillDefinitionData.MaxSkillLevel, displayLv + 1);
+                    string ratioNow = def.FormatScaledRatio(displayLv);
+                    string ratioTag = displayLv < SkillDefinitionData.MaxSkillLevel
+                        ? $"{ratioNow} → {def.FormatScaledRatio(nextDisplayLv)}"
+                        : $"{ratioNow} (Max)";
+                    detailDamageText.text = $"{dmg} · {ratioTag}";
+                }
             }
             if (detailMilestoneText != null)
             {
@@ -536,9 +559,22 @@ namespace Archea
             }
             if (detailDescText != null)
             {
-                detailDescText.text = _selectedIsHiddenSecret
-                    ? "Nhánh nghề bí mật chưa được khai mở. Hãy đạt Lv.20 và hoàn thành thử thách ẩn trong chiến đấu để mở khóa."
-                    : (string.IsNullOrWhiteSpace(def.description) ? "Kỹ năng chiến đấu chuyên biệt của Archea." : def.description);
+                detailDescText.supportRichText = true;
+                detailDescText.resizeTextForBestFit = true;
+                detailDescText.resizeTextMinSize = 10;
+                detailDescText.resizeTextMaxSize = 13;
+                if (_selectedIsHiddenSecret)
+                {
+                    detailDescText.text = "Nhánh nghề bí mật chưa được khai mở. Hãy đạt Lv.20 và hoàn thành thử thách ẩn trong chiến đấu để mở khóa.";
+                }
+                else
+                {
+                    string baseDesc = string.IsNullOrWhiteSpace(def.description)
+                        ? "Kỹ năng chiến đấu chuyên biệt của Archea."
+                        : def.description.Trim();
+                    string breakdown = def.BuildUpgradeBreakdownText(curStats, unlocked ? curLv : 0);
+                    detailDescText.text = $"{baseDesc}\n\n{breakdown}";
+                }
             }
 
             // Upgrade (+1 SP) button
@@ -641,6 +677,7 @@ namespace Archea
         {
             if (_boundSkills == null || _selectedSkill == null || _selectedIsHiddenSecret) return;
             _boundSkills.RequestUpgradeSkillWithSp(_selectedSkill.skillId);
+            ArcheaAudioManager.Instance?.PlayUiUpgrade();
         }
 
         private void HandleAssignSlotClicked(int slotIndex)
@@ -769,8 +806,22 @@ namespace Archea
         {
             if (!IsOpen || Time.frameCount <= _openedFrame) return;
             var gp = Gamepad.current;
-            if (gp != null && gp.buttonEast.wasPressedThisFrame)
+            if (gp == null) return;
+            if (gp.buttonEast.wasPressedThisFrame)
+            {
                 Close();
+                return;
+            }
+            if (gp.buttonWest.wasPressedThisFrame)
+                HandleUpgradeSpClicked();
+            else if (gp.leftShoulder.wasPressedThisFrame)
+                HandleAssignSlotClicked(0);
+            else if (gp.rightShoulder.wasPressedThisFrame)
+                HandleAssignSlotClicked(1);
+            else if (gp.leftTrigger.wasPressedThisFrame)
+                HandleAssignSlotClicked(2);
+            else if (gp.rightTrigger.wasPressedThisFrame)
+                HandleAssignSlotClicked(PlayerSkillManager.UltimateSlotIndex);
         }
     }
 }

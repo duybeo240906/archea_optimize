@@ -100,9 +100,9 @@ namespace Archea
                 _rb.freezeRotation = true;
             }
 
-            maxHP = Mathf.Max(maxHP, 34000);
+            maxHP = Mathf.Max(maxHP, 120000);
             currentHP = maxHP;
-            maxPoise = Mathf.Max(maxPoise, 820f);
+            maxPoise = Mathf.Max(maxPoise, 1250f);
             _currentPoise = maxPoise;
             attackDamage = Mathf.Max(attackDamage, 295);
             moveSpeed = Mathf.Max(moveSpeed, 6.2f);
@@ -248,6 +248,10 @@ namespace Archea
         {
             if (_anim != null && _anim.isActiveAndEnabled)
                 _anim.SetBool(AnimPhase2Bool, true);
+            ArcheaAudioManager.Instance?.PlayBgm(ArcheaBgmId.BossUrielP2, 0.65f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossPhaseShift, 1.0f, 0.03f);
+            ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossHornUriel, 1.0f, 0.03f);
+            GamepadSupportManager.Instance?.TriggerRumble(0.55f, 0.65f, 0.30f);
         }
 
         protected override void TickCustomAI(bool seesPlayer, float distToPlayer)
@@ -723,6 +727,15 @@ namespace Archea
                 BossSkillProjectile.SpawnOneShot(pf, pos, flipX, scale, 0f, sortOrder, tint);
             else
                 PixelFxPlayer.SpawnImpactBurst(pos, new Color(1f, 0.88f, 0.45f, 1f), true);
+
+            if (vfxKind == 8)
+                ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossTelegraph, 0.92f, 0.04f);
+            else if (vfxKind == 2 || vfxKind == 9 || vfxKind == 6)
+                ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossBeamEclipse, 0.92f, 0.05f);
+            else if (vfxKind == 3)
+                ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossSlamShockwave, 0.90f, 0.05f);
+            else if (vfxKind == 0 || vfxKind == 10)
+                ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossSweepWing, 0.88f, 0.06f);
         }
 
         private void ShakeSynced(float dur, float mag)

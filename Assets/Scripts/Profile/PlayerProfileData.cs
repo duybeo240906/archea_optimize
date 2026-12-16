@@ -61,6 +61,10 @@ namespace Archea
         public List<string> collectedRelicIds = new List<string>();
         public List<string> seenCutsceneIds = new List<string>();
 
+        // Unified Hub restoration & Chapter 5 Heaven's Gate unseal state
+        public bool heavensGateUnlocked = false;
+        public int lastUrielRestorationAckMask = 0;
+
         public CharacterClassId BaseClassEnum => ClassIdUtility.ParseClassId(
             !string.IsNullOrWhiteSpace(baseClassId) ? baseClassId : classId);
 
@@ -227,6 +231,50 @@ namespace Archea
         }
 
         public int CollectedRelicCount => collectedRelicIds != null ? collectedRelicIds.Count : 0;
+
+        public bool IsChapterRestored(int chapterNumber)
+        {
+            if (chapterNumber < 1 || chapterNumber > 4) return false;
+            if (HasAlteredMission($"Ch{chapterNumber}_M3")) return true;
+            if (collectedRelicIds != null)
+            {
+                string chToken = $"ch{chapterNumber}";
+                for (int i = 0; i < collectedRelicIds.Count; i++)
+                {
+                    if (!string.IsNullOrEmpty(collectedRelicIds[i]) &&
+                        collectedRelicIds[i].IndexOf(chToken, StringComparison.OrdinalIgnoreCase) >= 0)
+                        return true;
+                }
+            }
+            return false;
+        }
+
+        public int GetRestorationBitmask()
+        {
+            int mask = 0;
+            for (int ch = 1; ch <= 4; ch++)
+            {
+                if (IsChapterRestored(ch))
+                    mask |= 1 << (ch - 1);
+            }
+            return mask;
+        }
+
+        public int RestoredChapterCount
+        {
+            get
+            {
+                int count = 0;
+                for (int ch = 1; ch <= 4; ch++)
+                    if (IsChapterRestored(ch)) count++;
+                return count;
+            }
+        }
+
+        public bool HasAllFourRelics => CollectedRelicCount >= ChronicleCatalog.TotalRelicGoal || RestoredChapterCount >= 4;
+
+        public bool IsHeavensGateUnsealed =>
+            heavensGateUnlocked || HasAlteredMission("Ch5_M1") || HasAlteredMission("Ch5_M2") || HasAlteredMission("Ch5_M3");
 
         public bool HasAlteredMission(string missionId)
         {

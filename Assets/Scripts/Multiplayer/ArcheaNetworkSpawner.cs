@@ -32,9 +32,16 @@ namespace Archea
 
         private NetworkManager _nm;
         private readonly Dictionary<ulong, int> _clientSlots = new Dictionary<ulong, int>(4);
+        private bool _roomLocked;
 
         public bool IsSoloMode => maxPlayers <= 1;
         public int MaxPlayers => maxPlayers;
+        public bool IsRoomLocked => _roomLocked;
+
+        public void SetRoomLocked(bool locked)
+        {
+            _roomLocked = locked;
+        }
 
         private void Awake()
         {
@@ -93,6 +100,13 @@ namespace Archea
             NetworkManager.ConnectionApprovalResponse response)
         {
             bool isHost = request.ClientNetworkId == NetworkManager.ServerClientId;
+            if (!isHost && _roomLocked)
+            {
+                response.Approved = false;
+                response.CreatePlayerObject = false;
+                response.Reason = "Đội đang trong màn chơi — chỉ có thể tham gia khi đội đang ở Hub!";
+                return;
+            }
             if (!isHost && _clientSlots.Count >= maxPlayers)
             {
                 response.Approved = false;

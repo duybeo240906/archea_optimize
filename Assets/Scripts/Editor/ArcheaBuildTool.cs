@@ -46,6 +46,13 @@ namespace Archea.Editor
 
         [MenuItem("Tools/Archea/Build Windows EXE (GD7.3)")]
         public static bool BuildWindowsExeGD7_3() => BuildWindowsExe("Builds/Archea_GD7_3");
+
+        [MenuItem("Tools/Archea/Build Windows EXE (GD8)")]
+        public static bool BuildWindowsExeGD8() => BuildWindowsExe("Builds/Archea_GD8");
+
+        [MenuItem("Tools/Archea/Build Windows EXE (GD8.5 Audio & Gamepad)")]
+        public static bool BuildWindowsExeGD8_5() => BuildWindowsExe("Builds/Archea_GD8_5");
+
 public static bool BuildWindowsExe(string buildDir)
         {
             ConfigureBuildSettingsAndPlayerSettings();

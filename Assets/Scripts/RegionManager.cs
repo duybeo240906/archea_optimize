@@ -62,7 +62,11 @@ namespace Archea
             if (confiner == null) confiner = FindAnyObjectByType<CinemachineConfiner2D>();
             if (vcam == null) vcam = FindAnyObjectByType<CinemachineCamera>();
             if (vcam != null && player != null)
+            {
+                vcam.Follow = player.transform;
                 vcam.Target.TrackingTarget = player.transform;
+                vcam.OnTargetObjectWarped(player.transform, Vector3.zero);
+            }
 
             string targetId = string.IsNullOrEmpty(_currentRegionId) ? initialRegionId : _currentRegionId;
             ApplyRegionImmediate(targetId);

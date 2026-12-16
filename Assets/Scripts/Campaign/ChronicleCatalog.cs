@@ -13,6 +13,7 @@ namespace Archea
     {
         public const string ResourcePath = "Archea/ChronicleCatalog";
         public const int ChapterCount = 5;
+        public const int ChronicleDisplayChapterCount = 4; // Chapters 1-4 in Sổ Biên Niên Sử; Chapter 5 is accessed via Cổng Thiên Đường
         public const int TotalRelicGoal = 4;
 
         public List<HistoricalMissionData> missions = new List<HistoricalMissionData>(15);
@@ -105,16 +106,19 @@ namespace Archea
             return altered;
         }
 
-        public HistoricalMissionData GetNextRecommendedMission(PlayerProfileData profile)
+        public HistoricalMissionData GetNextRecommendedMission(PlayerProfileData profile, int maxChapter = ChapterCount)
         {
             if (missions == null || missions.Count == 0) return null;
+            HistoricalMissionData fallback = null;
             for (int i = 0; i < missions.Count; i++)
             {
                 var m = missions[i];
-                if (m != null && m.IsUnlockedFor(profile) && !m.IsAlteredFor(profile))
+                if (m == null || m.chapterNumber > maxChapter) continue;
+                if (fallback == null) fallback = m;
+                if (m.IsUnlockedFor(profile) && !m.IsAlteredFor(profile))
                     return m;
             }
-            return missions[0];
+            return fallback ?? missions[0];
         }
     }
 }

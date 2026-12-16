@@ -214,6 +214,8 @@ namespace Archea
                 _rb.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
             }
             OnEnemyAwake();
+            _baseMaxHP = Mathf.Max(1, maxHP);
+            currentHP = _baseMaxHP;
         }
 
         private void ConfigureFlyingPassThrough()
@@ -991,6 +993,7 @@ namespace Archea
                 {
                     amount = Mathf.Max(1, Mathf.RoundToInt(amount * 0.30f));
                     FlashColorSynced(new Color(0.55f, 0.85f, 1f, 1f), 0.10f);
+                    ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.ShieldBlock, 0.85f, 0.06f);
                 }
             }
 
@@ -1016,6 +1019,8 @@ namespace Archea
                         _vulnerableTimer = breakDur;
                         StopAction();
                         FlashColorSynced(new Color(1f, 0.75f, 0.20f, 1f), 0.22f);
+                        ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.BossPoiseBreak, 0.95f, 0.04f);
+                        GamepadSupportManager.Instance?.TriggerRumble(0.55f, 0.75f, 0.26f);
                         OnPoiseBrokenServer();
                     }
                     else
@@ -1046,9 +1051,11 @@ namespace Archea
             _hitboxActive = false;
             _swooping = false;
             OnDamagedCustomServer(amount, attackerPos);
+            ArcheaAudioManager.Instance?.PlaySfx(amount >= 400 ? ArcheaSfxId.HitHeavy : ArcheaSfxId.HitLight, 0.85f, 0.08f);
 
             if (currentHP <= 0)
             {
+                ArcheaAudioManager.Instance?.PlaySfx(ArcheaSfxId.EnemyDeath, 0.85f, 0.08f);
                 _isChannelingSupport = false;
                 _isHeavyTelegraph = false;
                 StopAction();

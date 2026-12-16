@@ -589,6 +589,7 @@ namespace Archea
             SetEscortHudState(0f, hasPreBoss ? "Poise 100%" : "Phase 1 · Poise 100%");
             _activeMarkerTarget = hasPreBoss ? preBossObject.transform : (chapterBossObject != null ? chapterBossObject.transform : null);
             SetObjectiveText(hasPreBoss ? preBossObjectiveText : $"Tiêu diệt {bossDisplayName} để thu hồi {relicShardLabel}");
+            if (hasPreBoss) BroadcastDynamicAudioServer((int)ArcheaBgmId.PreBossSkirmish, -1);
             if (Application.isPlaying)
                 ToastNoticeUI.Instance?.Enqueue(string.IsNullOrEmpty(preBossApproachClearedToast)
                     ? "Quân canh Tiền Đồn đã gục! Cổng phía trước đã mở!"
@@ -616,6 +617,7 @@ namespace Archea
             SetEscortHudState(0f, "Phase 1 · Poise 100%");
             _activeMarkerTarget = chapterBossObject != null ? chapterBossObject.transform : null;
             SetObjectiveText(restHallObjectiveText);
+            BroadcastDynamicAudioServer((int)ArcheaBgmId.RestHall, -1);
             if (Application.isPlaying)
                 ToastNoticeUI.Instance?.Enqueue("Nội Thành đã sạch bóng quân địch! Hồi sức tại Rương Tiếp Tế rồi tiến vào Đấu Trường!");
             EmitHudSnapshot();
@@ -762,6 +764,7 @@ namespace Archea
         {
             if (!CanWriteServer || _bossArenaEntered || CurrentStatus != MissionRunStatus.Active) return;
             _bossArenaEntered = true;
+            BroadcastBossArenaAudioServer(missionId);
             if (bossEntryBarrierObject != null)
             {
                 var b = bossEntryBarrierObject.GetComponent<SealedBarrier>();
@@ -811,6 +814,7 @@ namespace Archea
                 if (protectedNpc != null)
                     protectedNpc.EnterShelterCower(zone.shelterX);
             }
+            BroadcastDynamicAudioServer((int)ArcheaBgmId.PreBossSkirmish, -1);
 
             SetObjectiveText(zone.lockBarriers
                 ? $"{zone.zoneName} — Dọn sạch ổ phục kích hai đầu!"
@@ -866,6 +870,7 @@ namespace Archea
             }
 
             SetWaveState(clearedIndex + 1, escortAmbushZones.Length, 0);
+            BroadcastDynamicAudioServer(-2, -1); // Return to Chapter combat BGM after ambush cleared
             SetObjectiveText($"Hộ tống {_healthLabel} tiến tới Cổng Trú Ẩn!");
             EmitHudSnapshot();
         }
@@ -1245,6 +1250,7 @@ namespace Archea
                     BroadcastCommsServer(relicCollectedComms);
                 ToastNoticeUI.Instance?.Enqueue("BÁO ĐỘNG! Cổng Thời Gian đã mở phía Đông — Rút lui ngay!");
             }
+            BroadcastDynamicAudioServer((int)ArcheaBgmId.RelicEscape, (int)ArcheaSfxId.RelicPickup);
             if (riftSpawner != null && retreatAlarmWave.baseEnemyCount > 0)
             {
                 var wave = retreatAlarmWave;
@@ -1313,6 +1319,7 @@ namespace Archea
             SetEscortHudState(0f, "Phase 1 · Poise 100%");
             _activeMarkerTarget = chapterBossObject != null ? chapterBossObject.transform : null;
             SetObjectiveText(restHallObjectiveText);
+            BroadcastDynamicAudioServer((int)ArcheaBgmId.RestHall, -1);
             EmitHudSnapshot();
         }
 
@@ -1322,6 +1329,7 @@ namespace Archea
             if (_bossDefeated) return;
 
             _bossDefeated = true;
+            BroadcastDynamicAudioServer((int)ArcheaBgmId.RestHall, (int)ArcheaSfxId.BossDeath);
             if (bossEntryBarrierObject != null)
             {
                 var b = bossEntryBarrierObject.GetComponent<SealedBarrier>();
@@ -1558,7 +1566,46 @@ namespace Archea
 
             SetObjectiveText($"Bảo vệ {_healthLabel} — {defenseWaves[waveIndex].waveLabel}");
             EmitHudSnapshot();
+            if (totalWaves >= 2 && waveIndex == totalWaves - 1)
+                BroadcastDynamicAudioServer((int)ArcheaBgmId.PreBossSkirmish, -1);
             riftSpawner.StartWave(waveIndex, defenseWaves[waveIndex], totalWaves);
+        }
+
+        private void BroadcastDynamicAudioServer(int bgmIdOrCmd, int sfxIdOrNone)
+        {
+            if (IsSpawned && IsServer) SyncDynamicAudioClientRpc(bgmIdOrCmd, sfxIdOrNone);
+            else ApplyDynamicAudioLocal(bgmIdOrCmd, sfxIdOrNone);
+        }
+
+        private void BroadcastBossArenaAudioServer(string targetMissionId)
+        {
+            if (IsSpawned && IsServer) SyncBossArenaAudioClientRpc(targetMissionId ?? "");
+            else ApplyBossArenaAudioLocal(targetMissionId ?? "");
+        }
+
+        [ClientRpc]
+        private void SyncDynamicAudioClientRpc(int bgmIdOrCmd, int sfxIdOrNone)
+            => ApplyDynamicAudioLocal(bgmIdOrCmd, sfxIdOrNone);
+
+        [ClientRpc]
+        private void SyncBossArenaAudioClientRpc(string targetMissionId)
+            => ApplyBossArenaAudioLocal(targetMissionId);
+
+        private static void ApplyDynamicAudioLocal(int bgmIdOrCmd, int sfxIdOrNone)
+        {
+            var mgr = ArcheaAudioManager.Instance;
+            if (mgr == null) return;
+            if (bgmIdOrCmd == -2) mgr.ReturnToCurrentSceneBgm(1.0f);
+            else if (bgmIdOrCmd > 0) mgr.PlayBgm((ArcheaBgmId)bgmIdOrCmd, 0.85f);
+            if (sfxIdOrNone >= 0) mgr.PlaySfx((ArcheaSfxId)sfxIdOrNone, 1.0f, 0.04f);
+        }
+
+        private static void ApplyBossArenaAudioLocal(string targetMissionId)
+        {
+            var mgr = ArcheaAudioManager.Instance;
+            if (mgr == null) return;
+            mgr.PlayBossBgmForMission(targetMissionId, 1);
+            mgr.PlayBossRoarForMission(targetMissionId);
         }
 
         private void StopWaveTransitionRoutine()
@@ -1645,6 +1692,7 @@ namespace Archea
             if (riftSpawner != null) riftSpawner.StopActiveWave();
             SetStatus(victory ? MissionRunStatus.Victory : MissionRunStatus.Defeat);
             HaltAllActiveEnemiesServer();
+            ArcheaAudioManager.Instance?.PlayStinger(victory ? ArcheaStingerId.Victory : ArcheaStingerId.Defeat);
             SetObjectiveText(victory ? "LỊCH SỬ ĐÃ ĐẢO NGƯỢC — Hoàn thành nhiệm vụ!" : "NHIỆM VỤ THẤT BẠI");
             EmitHudSnapshot();
 

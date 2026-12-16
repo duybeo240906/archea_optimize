@@ -51,7 +51,12 @@ namespace Archea
                 // Hide QA Debug Menu entry & hotkey hints from main gameplay Pause UI (silent F9 still works)
                 debugMenuButton.gameObject.SetActive(false);
             }
-            if (controlsButton != null) controlsButton.onClick.AddListener(() => SetControlsVisible(true));
+            if (controlsButton != null)
+            {
+                controlsButton.onClick.AddListener(OpenAudioAndControlsSettings);
+                var lbl = controlsButton.GetComponentInChildren<Text>(true);
+                if (lbl != null) lbl.text = "Âm Thanh & Tay Cầm";
+            }
             if (controlsBackButton != null) controlsBackButton.onClick.AddListener(() => SetControlsVisible(false));
             if (returnMenuButton != null) returnMenuButton.onClick.AddListener(ReturnToMainMenu);
             if (quitButton != null) quitButton.onClick.AddListener(QuitGame);
@@ -100,6 +105,9 @@ namespace Archea
             _openedFrame = Time.frameCount;
             overlayRoot.SetActive(true);
             SetControlsVisible(false);
+            RefreshReturnButtonLabel();
+            GamepadSupportManager.Instance?.StopRumbleImmediate();
+            ArcheaAudioManager.Instance?.PlayUiOpen();
 
             // Pause timeScale in Solo sessions only (never stall multiplayer peers)
             bool isSolo = NetworkManager.Singleton == null || !NetworkManager.Singleton.IsListening ||
@@ -114,8 +122,34 @@ namespace Archea
                 EventSystem.current.SetSelectedGameObject(resumeButton.gameObject);
         }
 
+        private bool IsInsideCampaignStage()
+        {
+            if (StageObjectiveDirector.Instance != null) return true;
+            string active = SceneManager.GetActiveScene().name;
+            return !string.IsNullOrEmpty(active) &&
+                   !string.Equals(active, ChronicleManager.HubSceneName, System.StringComparison.OrdinalIgnoreCase);
+        }
+
+        private void RefreshReturnButtonLabel()
+        {
+            if (returnMenuButton == null) return;
+            var lbl = returnMenuButton.GetComponentInChildren<Text>(true);
+            if (lbl == null) return;
+            bool inStage = IsInsideCampaignStage();
+            bool isCoopClient = NetworkManager.Singleton != null && NetworkManager.Singleton.IsListening && !NetworkManager.Singleton.IsServer;
+            if (inStage)
+                lbl.text = isCoopClient ? "Rời Phòng / Menu Chính" : "Về Làng Hub";
+            else
+                lbl.text = "Về Menu Chính";
+        }
+
         public void Close()
         {
+            if (AudioGamepadSettingsUI.Instance != null && AudioGamepadSettingsUI.Instance.IsOpen)
+            {
+                AudioGamepadSettingsUI.Instance.Close();
+                return;
+            }
             if (controlsSubPanel != null && controlsSubPanel.activeSelf)
             {
                 SetControlsVisible(false);
@@ -123,6 +157,12 @@ namespace Archea
             }
             if (overlayRoot != null) overlayRoot.SetActive(false);
             RestoreTimeScale();
+            ArcheaAudioManager.Instance?.PlayUiClose();
+        }
+
+        private void OpenAudioAndControlsSettings()
+        {
+            AudioGamepadSettingsUI.GetOrCreate().Open();
         }
 
         public void Toggle()
@@ -163,31 +203,86 @@ namespace Archea
         private void ReturnToMainMenu()
         {
             RestoreTimeScale();
+            Time.timeScale = 1f;
             if (overlayRoot != null) overlayRoot.SetActive(false);
-            var local = PlayerRegistry.LocalPlayer;
-            local?.SaveLocalProfile();
 
-            // Inside a Campaign stage: return cleanly to Village Hub (World.unity) keeping active session & squad!
-            if (StageObjectiveDirector.Instance != null)
+            // Dismiss any open transient modals before transitioning
+            if (DialogueUI.Instance != null && DialogueUI.Instance.IsOpen) DialogueUI.Instance.Close();
+            if (ChronicleMapUI.Instance != null && ChronicleMapUI.Instance.IsOpen) ChronicleMapUI.Instance.Close();
+            if (CelestialGateUI.Instance != null && CelestialGateUI.Instance.IsOpen) CelestialGateUI.Instance.Close();
+            if (RunSummaryUI.Instance != null && RunSummaryUI.Instance.IsOpen) RunSummaryUI.Instance.Hide();
+            if (ShopUI.Instance != null && ShopUI.Instance.IsOpen) ShopUI.Instance.Close();
+            if (SkillTreeUI.Instance != null && SkillTreeUI.Instance.IsOpen) SkillTreeUI.Instance.Close();
+            if (ConsumableBagUI.Instance != null && ConsumableBagUI.Instance.IsOpen) ConsumableBagUI.Instance.Close();
+
+            var local = PlayerRegistry.LocalPlayer;
+            if (local != null)
             {
-                if (local != null) local.SetInputLocked(false);
-                if (ChronicleManager.Instance != null && NetworkManager.Singleton != null && NetworkManager.Singleton.IsListening)
+                local.SetInputLocked(false);
+                local.SetCutsceneInvulnerable(false);
+                local.SetSceneScale(1f);
+                local.SaveLocalProfile();
+            }
+
+            var nm = NetworkManager.Singleton;
+            bool ngoListening = nm != null && nm.IsListening;
+            bool inCampaignStage = IsInsideCampaignStage();
+
+            // 1. Inside a Campaign stage:
+            //    - Solo / Co-op Host: return cleanly to Village Hub (World.unity) keeping active session & squad!
+            //    - Co-op Client: cannot force Host back, so safely disconnect to Main Menu preserving local profile.
+            //    - Standalone direct-play (no NGO): load World.unity & auto-start Solo in Hub.
+            if (inCampaignStage)
+            {
+                if (ngoListening)
                 {
-                    if (ChronicleManager.Instance.RequestReturnToHub())
+                    if (nm.IsServer)
+                    {
+                        if (ChronicleManager.Instance != null && ChronicleManager.Instance.RequestReturnToHub())
+                            return;
+
+                        if (nm.SceneManager != null && Application.CanStreamedLevelBeLoaded(ChronicleManager.HubSceneName))
+                        {
+                            nm.SceneManager.LoadScene(ChronicleManager.HubSceneName, LoadSceneMode.Single);
+                            return;
+                        }
+                    }
+                    else
+                    {
+                        // Client leaving an active Co-op run safely leaves UGS session & returns to Main Menu
+                        if (OnlineSessionManager.Instance != null && OnlineSessionManager.Instance.HasActiveOnlineSession)
+                            _ = OnlineSessionManager.Instance.LeaveSessionAsync(alsoShutdownNetwork: true);
+                        else
+                            nm.Shutdown();
+                        if (Application.CanStreamedLevelBeLoaded(ChronicleManager.HubSceneName))
+                            SceneManager.LoadScene(ChronicleManager.HubSceneName, LoadSceneMode.Single);
+                        NetworkBootstrapUI.Instance?.ShowMainMenuAfterDisconnect("Đã rời phòng Co-op và quay về Menu Chính.");
                         return;
+                    }
                 }
+
                 if (Application.CanStreamedLevelBeLoaded(ChronicleManager.HubSceneName))
                 {
                     ChronicleManager.PrepareStandaloneReturnToHub();
-                    SceneManager.LoadScene(ChronicleManager.HubSceneName);
+                    SceneManager.LoadScene(ChronicleManager.HubSceneName, LoadSceneMode.Single);
                     return;
                 }
             }
 
-            if (NetworkManager.Singleton != null && NetworkManager.Singleton.IsListening)
-                NetworkManager.Singleton.Shutdown();
+            // 2. Already in Hub (World.unity): cleanly leave UGS session / shut down NGO & reveal Main Menu without destroying persistent Canvas
+            if (OnlineSessionManager.Instance != null && OnlineSessionManager.Instance.HasActiveOnlineSession)
+                _ = OnlineSessionManager.Instance.LeaveSessionAsync(alsoShutdownNetwork: true);
+            else if (ngoListening)
+                nm.Shutdown();
 
-            SceneManager.LoadScene(ChronicleManager.HubSceneName);
+            if (NetworkBootstrapUI.Instance != null)
+            {
+                NetworkBootstrapUI.Instance.ShowMainMenuAfterDisconnect("");
+            }
+            else if (Application.CanStreamedLevelBeLoaded(ChronicleManager.HubSceneName))
+            {
+                SceneManager.LoadScene(ChronicleManager.HubSceneName, LoadSceneMode.Single);
+            }
         }
 
         private void QuitGame()
