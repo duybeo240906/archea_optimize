@@ -1,0 +1,500 @@
+fileFormatVersion: 2
+guid: e088aaddf71d2664184e98885b620c9b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6111913094184549358
+    second: bard_attack_sheet_0
+  - first:
+      213: 1649695805256525693
+    second: bard_attack_sheet_1
+  - first:
+      213: 6634844337962574830
+    second: bard_attack_sheet_2
+  - first:
+      213: 3227051565419416327
+    second: bard_attack_sheet_3
+  - first:
+      213: 6718590112060820090
+    second: bard_attack_sheet_4
+  - first:
+      213: 9111187850865655000
+    second: bard_attack_sheet_5
+  - first:
+      213: -1889952567345933139
+    second: bard_attack_sheet_6
+  - first:
+      213: 7092977688983080817
+    second: bard_attack_sheet_7
+  - first:
+      213: -5563706354063131262
+    second: bard_attack_sheet_8
+  - first:
+      213: -2143049457244530033
+    second: bard_attack_sheet_9
+  - first:
+      213: -3906484046001237775
+    second: bard_attack_sheet_10
+  - first:
+      213: 3907038855244759624
+    second: bard_attack_sheet_11
+  - first:
+      213: -5498922979106953247
+    second: bard_attack_sheet_12
+  - first:
+      213: -2831132892868217185
+    second: bard_attack_sheet_13
+  - first:
+      213: 629388832883819089
+    second: bard_attack_sheet_14
+  - first:
+      213: 780346502481919906
+    second: bard_attack_sheet_15
+  - first:
+      213: -9072263641699463900
+    second: bard_attack_sheet_16
+  - first:
+      213: 7892668193096494112
+    second: bard_attack_sheet_17
+  - first:
+      213: 5388737678200110461
+    second: bard_attack_sheet_18
+  - first:
+      213: -6147357053410493084
+    second: bard_attack_sheet_19
+  - first:
+      213: 7681996368990029902
+    second: bard_attack_sheet_20
+  - first:
+      213: 6241357329608144782
+    second: bard_attack_sheet_21
+  - first:
+      213: 5980624431776822709
+    second: bard_attack_sheet_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bard_attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1a1604ceeea2ae4388494cf799c787d
+      internalID: 1540553145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bard_attack_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7868453df1919a4a81d602b8e8c80f2
+      internalID: 1157860648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bard_attack_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 954a9927b6082254cbc348b667abc42d
+      internalID: 973275689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bard_attack_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd90958f5d3d0414fa56254d8c53ae22
+      internalID: 1079272369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bard_attack_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a3a5e1a5ec1e5649b3b89e7ae915776
+      internalID: -1846279630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bard_attack_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a775f97f5e257384ba8c888ba069a4ed
+      internalID: -654069076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bard_attack_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6618a50dfd777a04fafde221e030f1f2
+      internalID: 1581522251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bard_attack_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbcb740be1d35ee47a041205e172a158
+      internalID: -1669178764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bard_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58818d922c0c8a54fad4f337bf0655f0
+      internalID: -566390760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bard_attack_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bafb1f6b3e89f6544b5b34698b3ddfe0
+      internalID: -937814283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bard_attack_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff5e99e53ac090f47867222251dc5c8c
+      internalID: 1195537329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bard_attack_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5dd0e3cc27679843ba5f27ef08cd6e9
+      internalID: 921368751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 685154e59acaccf4ab792b1536cb8c73
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bard_attack_0: 1540553145
+      bard_attack_1: 1157860648
+      bard_attack_10: 1195537329
+      bard_attack_11: 921368751
+      bard_attack_2: 973275689
+      bard_attack_3: 1079272369
+      bard_attack_4: -1846279630
+      bard_attack_5: -654069076
+      bard_attack_6: 1581522251
+      bard_attack_7: -1669178764
+      bard_attack_8: -566390760
+      bard_attack_9: -937814283
+      bard_attack_sheet_0: 6111913094184549358
+      bard_attack_sheet_1: 1649695805256525693
+      bard_attack_sheet_10: -3906484046001237775
+      bard_attack_sheet_11: 3907038855244759624
+      bard_attack_sheet_12: -5498922979106953247
+      bard_attack_sheet_13: -2831132892868217185
+      bard_attack_sheet_14: 629388832883819089
+      bard_attack_sheet_15: 780346502481919906
+      bard_attack_sheet_16: -9072263641699463900
+      bard_attack_sheet_17: 7892668193096494112
+      bard_attack_sheet_18: 5388737678200110461
+      bard_attack_sheet_19: -6147357053410493084
+      bard_attack_sheet_2: 6634844337962574830
+      bard_attack_sheet_20: 7681996368990029902
+      bard_attack_sheet_21: 6241357329608144782
+      bard_attack_sheet_22: 5980624431776822709
+      bard_attack_sheet_3: 3227051565419416327
+      bard_attack_sheet_4: 6718590112060820090
+      bard_attack_sheet_5: 9111187850865655000
+      bard_attack_sheet_6: -1889952567345933139
+      bard_attack_sheet_7: 7092977688983080817
+      bard_attack_sheet_8: -5563706354063131262
+      bard_attack_sheet_9: -2143049457244530033
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

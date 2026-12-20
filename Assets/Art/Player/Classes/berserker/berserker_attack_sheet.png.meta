@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: a4f562f296dbe5c4ea41d418b5b6950e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -998969997024844186
+    second: berserker_attack_sheet_0
+  - first:
+      213: -1925901018063766074
+    second: berserker_attack_sheet_1
+  - first:
+      213: 4428533286588943325
+    second: berserker_attack_sheet_2
+  - first:
+      213: 7699184908465938092
+    second: berserker_attack_sheet_3
+  - first:
+      213: -761684132212213121
+    second: berserker_attack_sheet_4
+  - first:
+      213: 8855738222361427502
+    second: berserker_attack_sheet_5
+  - first:
+      213: -5273877788566602521
+    second: berserker_attack_sheet_6
+  - first:
+      213: 6052073847539646297
+    second: berserker_attack_sheet_7
+  - first:
+      213: 1591719803320618801
+    second: berserker_attack_sheet_8
+  - first:
+      213: -6935736222366267572
+    second: berserker_attack_sheet_9
+  - first:
+      213: -6429044489006625831
+    second: berserker_attack_sheet_10
+  - first:
+      213: -4214436612569182747
+    second: berserker_attack_sheet_11
+  - first:
+      213: 6758346864174322901
+    second: berserker_attack_sheet_12
+  - first:
+      213: -6917512841970586088
+    second: berserker_attack_sheet_13
+  - first:
+      213: -1021870129746599188
+    second: berserker_attack_sheet_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: berserker_attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2db635ec783607a4c94d18649a80fa35
+      internalID: 1302067128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker_attack_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f6fc3a99c19e974abc0ff816a4cc33d
+      internalID: 1038366739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker_attack_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42931508355ead14d9a0de1fe7dbf1ab
+      internalID: -2135785412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker_attack_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f442788a586b2140b4507bd89eed861
+      internalID: 1277797090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker_attack_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91290533f8f2eb242b335789704e04e3
+      internalID: -1382822281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker_attack_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 503d8fcd672dd5548bbedf18d8025597
+      internalID: -1778001948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker_attack_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12d73e04ea2818c47a9bef3eba9b4d9b
+      internalID: -1818322338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker_attack_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fef1a78a0986242488211bd05fe369f2
+      internalID: -477283421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f58ba21894efa8a4ea2870b05b712584
+      internalID: -1225966273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker_attack_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bb7a7d60be56c34cb7a73a479b73590
+      internalID: -1432421710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker_attack_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65f32a14014e43a4e9e01c4e16bce293
+      internalID: 575439810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: berserker_attack_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3784a951d1979de4bb3e1708ac715f40
+      internalID: -1840926871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6d75517bfcb3b794eae1d22e453663e5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      berserker_attack_0: 1302067128
+      berserker_attack_1: 1038366739
+      berserker_attack_10: 575439810
+      berserker_attack_11: -1840926871
+      berserker_attack_2: -2135785412
+      berserker_attack_3: 1277797090
+      berserker_attack_4: -1382822281
+      berserker_attack_5: -1778001948
+      berserker_attack_6: -1818322338
+      berserker_attack_7: -477283421
+      berserker_attack_8: -1225966273
+      berserker_attack_9: -1432421710
+      berserker_attack_sheet_0: -998969997024844186
+      berserker_attack_sheet_1: -1925901018063766074
+      berserker_attack_sheet_10: -6429044489006625831
+      berserker_attack_sheet_11: -4214436612569182747
+      berserker_attack_sheet_12: 6758346864174322901
+      berserker_attack_sheet_13: -6917512841970586088
+      berserker_attack_sheet_14: -1021870129746599188
+      berserker_attack_sheet_2: 4428533286588943325
+      berserker_attack_sheet_3: 7699184908465938092
+      berserker_attack_sheet_4: -761684132212213121
+      berserker_attack_sheet_5: 8855738222361427502
+      berserker_attack_sheet_6: -5273877788566602521
+      berserker_attack_sheet_7: 6052073847539646297
+      berserker_attack_sheet_8: 1591719803320618801
+      berserker_attack_sheet_9: -6935736222366267572
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,322 @@
+fileFormatVersion: 2
+guid: d3b56cce0d1b0994cbb9b8587f1131ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7165145991726183472
+    second: windwalker_attack_forward_sheet_0
+  - first:
+      213: -9057160536078336109
+    second: windwalker_attack_forward_sheet_1
+  - first:
+      213: 4096013639128837166
+    second: windwalker_attack_forward_sheet_2
+  - first:
+      213: 5486980328546913753
+    second: windwalker_attack_forward_sheet_3
+  - first:
+      213: -7715234815593298837
+    second: windwalker_attack_forward_sheet_4
+  - first:
+      213: 3998388338402311873
+    second: windwalker_attack_forward_sheet_5
+  - first:
+      213: 3492691177354242412
+    second: windwalker_attack_forward_sheet_6
+  - first:
+      213: 5087286787747937960
+    second: windwalker_attack_forward_sheet_7
+  - first:
+      213: 8604109556838681468
+    second: windwalker_attack_forward_sheet_8
+  - first:
+      213: 1708490566801593144
+    second: windwalker_attack_forward_sheet_9
+  - first:
+      213: -1638161251779212187
+    second: windwalker_attack_forward_sheet_10
+  - first:
+      213: -8655546961497769571
+    second: windwalker_attack_forward_sheet_11
+  - first:
+      213: 2345457935604998587
+    second: windwalker_attack_forward_sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: windwalker_attack_forward_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88736dbe1a96c6242b3414e590495337
+      internalID: 29337040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker_attack_forward_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 852b1befaa0148940b4157b08082e918
+      internalID: 1741622125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker_attack_forward_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 313368dfd8ec1d142b88e8d60eb3c4e4
+      internalID: -1092881841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker_attack_forward_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d38439ba4fa1d5a46ada06d2d89894ff
+      internalID: -753981364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker_attack_forward_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 641e5af29f37b7c408ed57ca3bef876c
+      internalID: -1621322160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: windwalker_attack_forward_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 56
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b22d9a939149ae41ac4de3095c63071
+      internalID: -1767261553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 451ede08cd8011945beb2a1741d705bc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      windwalker_attack_forward_0: 29337040
+      windwalker_attack_forward_1: 1741622125
+      windwalker_attack_forward_2: -1092881841
+      windwalker_attack_forward_3: -753981364
+      windwalker_attack_forward_4: -1621322160
+      windwalker_attack_forward_5: -1767261553
+      windwalker_attack_forward_sheet_0: -7165145991726183472
+      windwalker_attack_forward_sheet_1: -9057160536078336109
+      windwalker_attack_forward_sheet_10: -1638161251779212187
+      windwalker_attack_forward_sheet_11: -8655546961497769571
+      windwalker_attack_forward_sheet_12: 2345457935604998587
+      windwalker_attack_forward_sheet_2: 4096013639128837166
+      windwalker_attack_forward_sheet_3: 5486980328546913753
+      windwalker_attack_forward_sheet_4: -7715234815593298837
+      windwalker_attack_forward_sheet_5: 3998388338402311873
+      windwalker_attack_forward_sheet_6: 3492691177354242412
+      windwalker_attack_forward_sheet_7: 5087286787747937960
+      windwalker_attack_forward_sheet_8: 8604109556838681468
+      windwalker_attack_forward_sheet_9: 1708490566801593144
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

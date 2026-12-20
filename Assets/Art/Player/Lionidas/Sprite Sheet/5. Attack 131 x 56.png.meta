@@ -1,0 +1,560 @@
+fileFormatVersion: 2
+guid: 9a386a8607c735345958f5494473c18b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -19073062547071739
+    second: 5. Attack 131 x 56_0
+  - first:
+      213: -4894337481457450197
+    second: 5. Attack 131 x 56_1
+  - first:
+      213: 373222667339541996
+    second: 5. Attack 131 x 56_2
+  - first:
+      213: 4659223821559019240
+    second: 5. Attack 131 x 56_3
+  - first:
+      213: 658678907757527501
+    second: 5. Attack 131 x 56_4
+  - first:
+      213: 9187138342068808669
+    second: 5. Attack 131 x 56_5
+  - first:
+      213: 8116540919482319168
+    second: 5. Attack 131 x 56_6
+  - first:
+      213: -5911271788880919984
+    second: 5. Attack 131 x 56_7
+  - first:
+      213: 4613803453294131492
+    second: 5. Attack 131 x 56_8
+  - first:
+      213: 253900573125892848
+    second: 5. Attack 131 x 56_9
+  - first:
+      213: 1567631419914147087
+    second: 5. Attack 131 x 56_10
+  - first:
+      213: 23089410826577975
+    second: 5. Attack 131 x 56_11
+  - first:
+      213: -5637612120116941185
+    second: 5. Attack 131 x 56_12
+  - first:
+      213: 1624853246204233412
+    second: 5. Attack 131 x 56_13
+  - first:
+      213: -2714974177703524080
+    second: 5. Attack 131 x 56_14
+  - first:
+      213: -5425225236488050941
+    second: 5. Attack 131 x 56_15
+  - first:
+      213: 127684885963166052
+    second: 5. Attack 131 x 56_16
+  - first:
+      213: -5195586140175137722
+    second: 5. Attack 131 x 56_17
+  - first:
+      213: 5665075888316191386
+    second: 5. Attack 131 x 56_18
+  - first:
+      213: -539847320057064516
+    second: 5. Attack 131 x 56_19
+  - first:
+      213: -7029859580874044477
+    second: 5. Attack 131 x 56_20
+  - first:
+      213: -5728063235203234124
+    second: 5. Attack 131 x 56_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.122137405, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72ede75a3550f88488c21ec515ca3703
+      internalID: -1442998522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_01
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.13740458, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02a3296968e8f2448bbea24bf4940635
+      internalID: -1817448781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_02
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.7099237, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b84e09bb868487d488a43843157dd660
+      internalID: -1795291079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_03
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.71374047, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e2af110140aeec409265460a1680a07
+      internalID: -937571027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_04
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.73282444, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32e67828f3dc4804e8690f97a12b82ee
+      internalID: 395467420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_05
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.7442748, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71cdbec8ff018af48af2df304f7b05ff
+      internalID: 1286848777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_06
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.77099234, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88093001ffbe88d4f9f163fd4891d006
+      internalID: -1516974864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_07
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.740458, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f60d45cc71aa234aa49add5563e86d2
+      internalID: -757274784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_08
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.7442748, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b75cfc2ee12cf3b42a27563b5004adb2
+      internalID: -184993344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_09
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.7633588, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4637d49394952384ab80868a22f5c96a
+      internalID: -2055976713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_10
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.7480916, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a607fd4e6e2469489c2fe595f494ade
+      internalID: 1567631419914147087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_11
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.73282444, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea4085f655a0bf6418fb85f443159a06
+      internalID: 23089410826577975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_12
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.16030534, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8772b75de79e68341a0d8737b2c27df2
+      internalID: -5637612120116941185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_13
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.15648855, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeb13ff446ffcfb4f971e698eec5c153
+      internalID: 1624853246204233412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 5. Attack 131 x 56_14
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 0
+        width: 131
+        height: 56
+      alignment: 9
+      pivot: {x: 0.122137405, y: 0.05357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c12ecd6babd9fc44a3436c5da801d05
+      internalID: -2714974177703524080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2b4bec4e6efc2bd48b52b53a1ed11fcb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      5. Attack 131 x 56_0: -19073062547071739
+      5. Attack 131 x 56_00: -1442998522
+      5. Attack 131 x 56_01: -1817448781
+      5. Attack 131 x 56_02: -1795291079
+      5. Attack 131 x 56_03: -937571027
+      5. Attack 131 x 56_04: 395467420
+      5. Attack 131 x 56_05: 1286848777
+      5. Attack 131 x 56_06: -1516974864
+      5. Attack 131 x 56_07: -757274784
+      5. Attack 131 x 56_08: -184993344
+      5. Attack 131 x 56_09: -2055976713
+      5. Attack 131 x 56_1: -4894337481457450197
+      5. Attack 131 x 56_10: 1567631419914147087
+      5. Attack 131 x 56_11: 23089410826577975
+      5. Attack 131 x 56_12: -5637612120116941185
+      5. Attack 131 x 56_13: 1624853246204233412
+      5. Attack 131 x 56_14: -2714974177703524080
+      5. Attack 131 x 56_15: -5425225236488050941
+      5. Attack 131 x 56_16: 127684885963166052
+      5. Attack 131 x 56_17: -5195586140175137722
+      5. Attack 131 x 56_18: 5665075888316191386
+      5. Attack 131 x 56_19: -539847320057064516
+      5. Attack 131 x 56_2: 373222667339541996
+      5. Attack 131 x 56_20: -7029859580874044477
+      5. Attack 131 x 56_21: -5728063235203234124
+      5. Attack 131 x 56_3: 4659223821559019240
+      5. Attack 131 x 56_4: 658678907757527501
+      5. Attack 131 x 56_5: 9187138342068808669
+      5. Attack 131 x 56_6: 8116540919482319168
+      5. Attack 131 x 56_7: -5911271788880919984
+      5. Attack 131 x 56_8: 4613803453294131492
+      5. Attack 131 x 56_9: 253900573125892848
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
